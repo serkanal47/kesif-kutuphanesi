@@ -8962,5 +8962,5379 @@
     "source": "cached",
     "ok": true,
     "bytes": 29855
+  },
+  "esyalar:masa": {
+    "category": "esyalar",
+    "tr": "Masa",
+    "slug": "masa",
+    "rel_path": "assets/cards/esyalar/masa.jpg",
+    "source": "wikipedia:en:Table (furniture)",
+    "ok": true,
+    "bytes": 8561
+  },
+  "esyalar:sandalye": {
+    "category": "esyalar",
+    "tr": "Sandalye",
+    "slug": "sandalye",
+    "rel_path": "assets/cards/esyalar/sandalye.jpg",
+    "source": "wikipedia:en:Chair",
+    "ok": true,
+    "bytes": 14480
+  },
+  "esyalar:yatak": {
+    "category": "esyalar",
+    "tr": "Yatak",
+    "slug": "yatak",
+    "rel_path": "assets/cards/esyalar/yatak.jpg",
+    "source": "wikipedia:en:Bed",
+    "ok": true,
+    "bytes": 24706
+  },
+  "esyalar:dolap": {
+    "category": "esyalar",
+    "tr": "Dolap",
+    "slug": "dolap",
+    "rel_path": "assets/cards/esyalar/dolap.jpg",
+    "source": "wikipedia:en:Cabinet (furniture)",
+    "ok": true,
+    "bytes": 32739
+  },
+  "esyalar:saat": {
+    "category": "esyalar",
+    "tr": "Saat",
+    "slug": "saat",
+    "rel_path": "assets/cards/esyalar/saat.jpg",
+    "source": "wikipedia:en:Clock",
+    "ok": true,
+    "bytes": 34641
+  },
+  "esyalar:kitap": {
+    "category": "esyalar",
+    "tr": "Kitap",
+    "slug": "kitap",
+    "rel_path": "assets/cards/esyalar/kitap.jpg",
+    "source": "wikipedia:en:Book",
+    "ok": true,
+    "bytes": 27696
+  },
+  "esyalar:kanepe": {
+    "category": "esyalar",
+    "tr": "Kanepe",
+    "slug": "kanepe",
+    "rel_path": "assets/cards/esyalar/kanepe.jpg",
+    "source": "wikipedia:en:Couch",
+    "ok": true,
+    "bytes": 23021
+  },
+  "esyalar:halı": {
+    "category": "esyalar",
+    "tr": "Halı",
+    "slug": "hali",
+    "rel_path": "assets/cards/esyalar/hali.jpg",
+    "source": "wikipedia:en:Carpet",
+    "ok": true,
+    "bytes": 37847
+  },
+  "esyalar:perde": {
+    "category": "esyalar",
+    "tr": "Perde",
+    "slug": "perde",
+    "rel_path": "assets/cards/esyalar/perde.jpg",
+    "source": "wikipedia:en:Curtain",
+    "ok": true,
+    "bytes": 29858
+  },
+  "esyalar:ayna": {
+    "category": "esyalar",
+    "tr": "Ayna",
+    "slug": "ayna",
+    "rel_path": "assets/cards/esyalar/ayna.jpg",
+    "source": "wikipedia:en:Mirror",
+    "ok": true,
+    "bytes": 21460
+  },
+  "esyalar:televizyon": {
+    "category": "esyalar",
+    "tr": "Televizyon",
+    "slug": "televizyon",
+    "rel_path": "assets/cards/esyalar/televizyon.jpg",
+    "source": "wikipedia:en:Television",
+    "ok": true,
+    "bytes": 34953
+  },
+  "esyalar:radyo": {
+    "category": "esyalar",
+    "tr": "Radyo",
+    "slug": "radyo",
+    "rel_path": "assets/cards/esyalar/radyo.jpg",
+    "source": "wikipedia:en:Radio",
+    "ok": true,
+    "bytes": 34732
+  },
+  "esyalar:fırın": {
+    "category": "esyalar",
+    "tr": "Fırın",
+    "slug": "firin",
+    "rel_path": "assets/cards/esyalar/firin.jpg",
+    "source": "wikipedia:en:Oven",
+    "ok": true,
+    "bytes": 23813
+  },
+  "esyalar:buzdolabı": {
+    "category": "esyalar",
+    "tr": "Buzdolabı",
+    "slug": "buzdolabi",
+    "rel_path": "assets/cards/esyalar/buzdolabi.jpg",
+    "source": "wikipedia:en:Refrigerator",
+    "ok": true,
+    "bytes": 21634
+  },
+  "esyalar:çamaşır makinesi": {
+    "category": "esyalar",
+    "tr": "Çamaşır Makinesi",
+    "slug": "camasir_makinesi",
+    "rel_path": "assets/cards/esyalar/camasir_makinesi.jpg",
+    "source": "wikipedia:en:Washing machine",
+    "ok": true,
+    "bytes": 21489
+  },
+  "esyalar:ütü": {
+    "category": "esyalar",
+    "tr": "Ütü",
+    "slug": "utu",
+    "rel_path": "assets/cards/esyalar/utu.jpg",
+    "source": "wikipedia:en:Clothes iron",
+    "ok": true,
+    "bytes": 17724
+  },
+  "esyalar:ütü masası": {
+    "category": "esyalar",
+    "tr": "Ütü Masası",
+    "slug": "utu_masasi",
+    "rel_path": "assets/cards/esyalar/utu_masasi.jpg",
+    "source": "wikipedia:en:Ironing board",
+    "ok": true,
+    "bytes": 30424
+  },
+  "esyalar:tencere": {
+    "category": "esyalar",
+    "tr": "Tencere",
+    "slug": "tencere",
+    "rel_path": "assets/cards/esyalar/tencere.jpg",
+    "source": "wikipedia:en:Cookware and bakeware",
+    "ok": true,
+    "bytes": 27224
+  },
+  "esyalar:tava": {
+    "category": "esyalar",
+    "tr": "Tava",
+    "slug": "tava",
+    "rel_path": "assets/cards/esyalar/tava.jpg",
+    "source": "wikipedia:en:Frying pan",
+    "ok": true,
+    "bytes": 15736
+  },
+  "esyalar:tabak": {
+    "category": "esyalar",
+    "tr": "Tabak",
+    "slug": "tabak",
+    "rel_path": "assets/cards/esyalar/tabak.jpg",
+    "source": "wikipedia:en:Plate (dishware)",
+    "ok": true,
+    "bytes": 23753
+  },
+  "esyalar:bardak": {
+    "category": "esyalar",
+    "tr": "Bardak",
+    "slug": "bardak",
+    "rel_path": "assets/cards/esyalar/bardak.jpg",
+    "source": "wikipedia:en:Drinking glass",
+    "ok": true,
+    "bytes": 7222
+  },
+  "esyalar:çatal": {
+    "category": "esyalar",
+    "tr": "Çatal",
+    "slug": "catal",
+    "rel_path": "assets/cards/esyalar/catal.jpg",
+    "source": "wikipedia:en:Fork",
+    "ok": true,
+    "bytes": 30199
+  },
+  "esyalar:kaşık": {
+    "category": "esyalar",
+    "tr": "Kaşık",
+    "slug": "kasik",
+    "rel_path": "assets/cards/esyalar/kasik.jpg",
+    "source": "wikipedia:en:Spoon",
+    "ok": true,
+    "bytes": 27287
+  },
+  "esyalar:bıçak": {
+    "category": "esyalar",
+    "tr": "Bıçak",
+    "slug": "bicak",
+    "rel_path": "assets/cards/esyalar/bicak.jpg",
+    "source": "wikipedia:en:Knife",
+    "ok": true,
+    "bytes": 19091
+  },
+  "esyalar:havlu": {
+    "category": "esyalar",
+    "tr": "Havlu",
+    "slug": "havlu",
+    "rel_path": "assets/cards/esyalar/havlu.jpg",
+    "source": "wikipedia:en:Towel",
+    "ok": true,
+    "bytes": 37837
+  },
+  "esyalar:sabun": {
+    "category": "esyalar",
+    "tr": "Sabun",
+    "slug": "sabun",
+    "rel_path": "assets/cards/esyalar/sabun.jpg",
+    "source": "wikipedia:en:Soap",
+    "ok": true,
+    "bytes": 29868
+  },
+  "esyalar:şampuan": {
+    "category": "esyalar",
+    "tr": "Şampuan",
+    "slug": "sampuan",
+    "rel_path": "assets/cards/esyalar/sampuan.jpg",
+    "source": "wikipedia:en:Shampoo",
+    "ok": true,
+    "bytes": 19065
+  },
+  "esyalar:diş fırçası": {
+    "category": "esyalar",
+    "tr": "Diş Fırçası",
+    "slug": "dis_fircasi",
+    "rel_path": "assets/cards/esyalar/dis_fircasi.jpg",
+    "source": "wikipedia:en:Toothbrush",
+    "ok": true,
+    "bytes": 15607
+  },
+  "esyalar:diş macunu": {
+    "category": "esyalar",
+    "tr": "Diş Macunu",
+    "slug": "dis_macunu",
+    "rel_path": "assets/cards/esyalar/dis_macunu.jpg",
+    "source": "wikipedia:en:Toothpaste",
+    "ok": true,
+    "bytes": 12658
+  },
+  "esyalar:tarak": {
+    "category": "esyalar",
+    "tr": "Tarak",
+    "slug": "tarak",
+    "rel_path": "assets/cards/esyalar/tarak.jpg",
+    "source": "wikipedia:en:Comb",
+    "ok": true,
+    "bytes": 12011
+  },
+  "esyalar:bulaşık makinesi": {
+    "category": "esyalar",
+    "tr": "Bulaşık Makinesi",
+    "slug": "bulasik_makinesi",
+    "rel_path": "assets/cards/esyalar/bulasik_makinesi.jpg",
+    "source": "wikipedia:en:Dishwasher",
+    "ok": true,
+    "bytes": 35252
+  },
+  "esyalar:elektrikli süpürge": {
+    "category": "esyalar",
+    "tr": "Elektrikli Süpürge",
+    "slug": "elektrikli_supurge",
+    "rel_path": "assets/cards/esyalar/elektrikli_supurge.jpg",
+    "source": "wikipedia:en:Vacuum cleaner",
+    "ok": true,
+    "bytes": 30752
+  },
+  "esyalar:vantilatör": {
+    "category": "esyalar",
+    "tr": "Vantilatör",
+    "slug": "vantilator",
+    "rel_path": "assets/cards/esyalar/vantilator.jpg",
+    "source": "wikipedia:en:Fan (machine)",
+    "ok": true,
+    "bytes": 40298
+  },
+  "esyalar:klima": {
+    "category": "esyalar",
+    "tr": "Klima",
+    "slug": "klima",
+    "rel_path": "assets/cards/esyalar/klima.jpg",
+    "source": "wikipedia:en:Air conditioning",
+    "ok": true,
+    "bytes": 35771
+  },
+  "esyalar:ısıtıcı": {
+    "category": "esyalar",
+    "tr": "Isıtıcı",
+    "slug": "isitici",
+    "rel_path": "assets/cards/esyalar/isitici.jpg",
+    "source": "wikipedia:en:Space heater",
+    "ok": true,
+    "bytes": 20489
+  },
+  "esyalar:bilgisayar": {
+    "category": "esyalar",
+    "tr": "Bilgisayar",
+    "slug": "bilgisayar",
+    "rel_path": "assets/cards/esyalar/bilgisayar.jpg",
+    "source": "wikipedia:en:Computer",
+    "ok": true,
+    "bytes": 40450
+  },
+  "esyalar:telefon": {
+    "category": "esyalar",
+    "tr": "Telefon",
+    "slug": "telefon",
+    "rel_path": "assets/cards/esyalar/telefon.jpg",
+    "source": "wikipedia:en:Telephone",
+    "ok": true,
+    "bytes": 23616
+  },
+  "esyalar:şarj aleti": {
+    "category": "esyalar",
+    "tr": "Şarj Aleti",
+    "slug": "sarj_aleti",
+    "rel_path": "assets/cards/esyalar/sarj_aleti.jpg",
+    "source": "wikipedia:en:Battery charger",
+    "ok": true,
+    "bytes": 31954
+  },
+  "esyalar:pil": {
+    "category": "esyalar",
+    "tr": "Pil",
+    "slug": "pil",
+    "rel_path": "assets/cards/esyalar/pil.jpg",
+    "source": "wikipedia:en:Electric battery",
+    "ok": true,
+    "bytes": 16287
+  },
+  "esyalar:anahtar": {
+    "category": "esyalar",
+    "tr": "Anahtar",
+    "slug": "anahtar",
+    "rel_path": "assets/cards/esyalar/anahtar.jpg",
+    "source": "wikipedia:en:Key (lock)",
+    "ok": true,
+    "bytes": 28498
+  },
+  "esyalar:cüzdan": {
+    "category": "esyalar",
+    "tr": "Cüzdan",
+    "slug": "cuzdan",
+    "rel_path": "assets/cards/esyalar/cuzdan.jpg",
+    "source": "wikipedia:en:Wallet",
+    "ok": true,
+    "bytes": 38655
+  },
+  "esyalar:çanta": {
+    "category": "esyalar",
+    "tr": "Çanta",
+    "slug": "canta",
+    "rel_path": "assets/cards/esyalar/canta.jpg",
+    "source": "wikipedia:en:Bag",
+    "ok": true,
+    "bytes": 15589
+  },
+  "esyalar:şemsiye": {
+    "category": "esyalar",
+    "tr": "Şemsiye",
+    "slug": "semsiye",
+    "rel_path": "assets/cards/esyalar/semsiye.jpg",
+    "source": "wikipedia:en:Umbrella",
+    "ok": true,
+    "bytes": 9369
+  },
+  "esyalar:gözlük": {
+    "category": "esyalar",
+    "tr": "Gözlük",
+    "slug": "gozluk",
+    "rel_path": "assets/cards/esyalar/gozluk.jpg",
+    "source": "wikipedia:en:Glasses",
+    "ok": true,
+    "bytes": 20897
+  },
+  "esyalar:saat (kol)": {
+    "category": "esyalar",
+    "tr": "Saat (Kol)",
+    "slug": "saat_kol",
+    "rel_path": "assets/cards/esyalar/saat_kol.jpg",
+    "source": "wikipedia:en:Wristwatch",
+    "ok": true,
+    "bytes": 21235
+  },
+  "esyalar:yastık": {
+    "category": "esyalar",
+    "tr": "Yastık",
+    "slug": "yastik",
+    "rel_path": "assets/cards/esyalar/yastik.jpg",
+    "source": "wikipedia:en:Pillow",
+    "ok": true,
+    "bytes": 15468
+  },
+  "esyalar:yorgan": {
+    "category": "esyalar",
+    "tr": "Yorgan",
+    "slug": "yorgan",
+    "rel_path": "assets/cards/esyalar/yorgan.jpg",
+    "source": "wikipedia:en:Duvet",
+    "ok": true,
+    "bytes": 23646
+  },
+  "esyalar:battaniye": {
+    "category": "esyalar",
+    "tr": "Battaniye",
+    "slug": "battaniye",
+    "rel_path": "assets/cards/esyalar/battaniye.jpg",
+    "source": "wikipedia:en:Blanket",
+    "ok": true,
+    "bytes": 23457
+  },
+  "esyalar:çarşaf": {
+    "category": "esyalar",
+    "tr": "Çarşaf",
+    "slug": "carsaf",
+    "rel_path": "assets/cards/esyalar/carsaf.jpg",
+    "source": "wikipedia:en:Bed sheet",
+    "ok": true,
+    "bytes": 30260
+  },
+  "esyalar:koltuk": {
+    "category": "esyalar",
+    "tr": "Koltuk",
+    "slug": "koltuk",
+    "rel_path": "assets/cards/esyalar/koltuk.jpg",
+    "source": "wikipedia:tr:Koltuk",
+    "ok": true,
+    "bytes": 17266
+  },
+  "esyalar:sehpa": {
+    "category": "esyalar",
+    "tr": "Sehpa",
+    "slug": "sehpa",
+    "rel_path": "assets/cards/esyalar/sehpa.jpg",
+    "source": "commons:Coffee table",
+    "ok": true,
+    "bytes": 22938
+  },
+  "esyalar:vazo": {
+    "category": "esyalar",
+    "tr": "Vazo",
+    "slug": "vazo",
+    "rel_path": "assets/cards/esyalar/vazo.jpg",
+    "source": "wikipedia:en:Vase",
+    "ok": true,
+    "bytes": 19648
+  },
+  "esyalar:çerçeve": {
+    "category": "esyalar",
+    "tr": "Çerçeve",
+    "slug": "cerceve",
+    "rel_path": "assets/cards/esyalar/cerceve.jpg",
+    "source": "wikipedia:en:Picture frame",
+    "ok": true,
+    "bytes": 39023
+  },
+  "esyalar:tablo": {
+    "category": "esyalar",
+    "tr": "Tablo",
+    "slug": "tablo",
+    "rel_path": "assets/cards/esyalar/tablo.jpg",
+    "source": "wikipedia:en:Painting",
+    "ok": true,
+    "bytes": 27314
+  },
+  "esyalar:süpürge": {
+    "category": "esyalar",
+    "tr": "Süpürge",
+    "slug": "supurge",
+    "rel_path": "assets/cards/esyalar/supurge.jpg",
+    "source": "wikipedia:en:Broom",
+    "ok": true,
+    "bytes": 40350
+  },
+  "esyalar:faraş": {
+    "category": "esyalar",
+    "tr": "Faraş",
+    "slug": "faras",
+    "rel_path": "assets/cards/esyalar/faras.jpg",
+    "source": "wikipedia:en:Dustpan",
+    "ok": true,
+    "bytes": 16527
+  },
+  "esyalar:kova": {
+    "category": "esyalar",
+    "tr": "Kova",
+    "slug": "kova",
+    "rel_path": "assets/cards/esyalar/kova.jpg",
+    "source": "wikipedia:en:Bucket",
+    "ok": true,
+    "bytes": 44252
+  },
+  "esyalar:paspas": {
+    "category": "esyalar",
+    "tr": "Paspas",
+    "slug": "paspas",
+    "rel_path": "assets/cards/esyalar/paspas.jpg",
+    "source": "wikipedia:en:Mop",
+    "ok": true,
+    "bytes": 16238
+  },
+  "esyalar:askı": {
+    "category": "esyalar",
+    "tr": "Askı",
+    "slug": "aski",
+    "rel_path": "assets/cards/esyalar/aski.jpg",
+    "source": "wikipedia:en:Clothes hanger",
+    "ok": true,
+    "bytes": 12176
+  },
+  "esyalar:makas": {
+    "category": "esyalar",
+    "tr": "Makas",
+    "slug": "makas",
+    "rel_path": "assets/cards/esyalar/makas.jpg",
+    "source": "wikipedia:en:Scissors",
+    "ok": true,
+    "bytes": 6956
+  },
+  "esyalar:bant": {
+    "category": "esyalar",
+    "tr": "Bant",
+    "slug": "bant",
+    "rel_path": "assets/cards/esyalar/bant.jpg",
+    "source": "wikipedia:en:Adhesive tape",
+    "ok": true,
+    "bytes": 13777
+  },
+  "esyalar:zımba": {
+    "category": "esyalar",
+    "tr": "Zımba",
+    "slug": "zimba",
+    "rel_path": "assets/cards/esyalar/zimba.jpg",
+    "source": "wikipedia:en:Stapler",
+    "ok": true,
+    "bytes": 15564
+  },
+  "esyalar:kalem": {
+    "category": "esyalar",
+    "tr": "Kalem",
+    "slug": "kalem",
+    "rel_path": "assets/cards/esyalar/kalem.jpg",
+    "source": "wikipedia:en:Pencil",
+    "ok": true,
+    "bytes": 13374
+  },
+  "esyalar:defter": {
+    "category": "esyalar",
+    "tr": "Defter",
+    "slug": "defter",
+    "rel_path": "assets/cards/esyalar/defter.jpg",
+    "source": "wikipedia:en:Notebook",
+    "ok": true,
+    "bytes": 20646
+  },
+  "esyalar:silgi": {
+    "category": "esyalar",
+    "tr": "Silgi",
+    "slug": "silgi",
+    "rel_path": "assets/cards/esyalar/silgi.jpg",
+    "source": "wikipedia:en:Eraser",
+    "ok": true,
+    "bytes": 13671
+  },
+  "esyalar:cetvel": {
+    "category": "esyalar",
+    "tr": "Cetvel",
+    "slug": "cetvel",
+    "rel_path": "assets/cards/esyalar/cetvel.jpg",
+    "source": "wikipedia:en:Ruler",
+    "ok": true,
+    "bytes": 37494
+  },
+  "esyalar:çöp kutusu": {
+    "category": "esyalar",
+    "tr": "Çöp Kutusu",
+    "slug": "cop_kutusu",
+    "rel_path": "assets/cards/esyalar/cop_kutusu.jpg",
+    "source": "wikipedia:en:Waste container",
+    "ok": true,
+    "bytes": 33131
+  },
+  "esyalar:kumbara": {
+    "category": "esyalar",
+    "tr": "Kumbara",
+    "slug": "kumbara",
+    "rel_path": "assets/cards/esyalar/kumbara.jpg",
+    "source": "wikipedia:en:Piggy bank",
+    "ok": true,
+    "bytes": 17901
+  },
+  "esyalar:oyuncak": {
+    "category": "esyalar",
+    "tr": "Oyuncak",
+    "slug": "oyuncak",
+    "rel_path": "assets/cards/esyalar/oyuncak.jpg",
+    "source": "wikipedia:en:Toy",
+    "ok": true,
+    "bytes": 15061
+  },
+  "esyalar:bebek arabası": {
+    "category": "esyalar",
+    "tr": "Bebek Arabası",
+    "slug": "bebek_arabasi",
+    "rel_path": "assets/cards/esyalar/bebek_arabasi.jpg",
+    "source": "wikipedia:en:Stroller",
+    "ok": true,
+    "bytes": 25936
+  },
+  "esyalar:şifonyer": {
+    "category": "esyalar",
+    "tr": "Şifonyer",
+    "slug": "sifonyer",
+    "rel_path": "assets/cards/esyalar/sifonyer.jpg",
+    "source": "wikipedia:en:Chest of drawers",
+    "ok": true,
+    "bytes": 24757
+  },
+  "esyalar:komodin": {
+    "category": "esyalar",
+    "tr": "Komodin",
+    "slug": "komodin",
+    "rel_path": "assets/cards/esyalar/komodin.jpg",
+    "source": "wikipedia:en:Nightstand",
+    "ok": true,
+    "bytes": 19376
+  },
+  "esyalar:kitaplık": {
+    "category": "esyalar",
+    "tr": "Kitaplık",
+    "slug": "kitaplik",
+    "rel_path": "assets/cards/esyalar/kitaplik.jpg",
+    "source": "wikipedia:en:Bookcase",
+    "ok": true,
+    "bytes": 40215
+  },
+  "esyalar:fincan": {
+    "category": "esyalar",
+    "tr": "Fincan",
+    "slug": "fincan",
+    "rel_path": "assets/cards/esyalar/fincan.jpg",
+    "source": "wikipedia:en:Cup",
+    "ok": true,
+    "bytes": 18986
+  },
+  "esyalar:tirbuşon": {
+    "category": "esyalar",
+    "tr": "Tirbuşon",
+    "slug": "tirbuson",
+    "rel_path": "assets/cards/esyalar/tirbuson.jpg",
+    "source": "wikipedia:en:Corkscrew",
+    "ok": true,
+    "bytes": 19594
+  },
+  "esyalar:rende": {
+    "category": "esyalar",
+    "tr": "Rende",
+    "slug": "rende",
+    "rel_path": "assets/cards/esyalar/rende.jpg",
+    "source": "wikipedia:en:Grater",
+    "ok": true,
+    "bytes": 20409
+  },
+  "esyalar:mikser": {
+    "category": "esyalar",
+    "tr": "Mikser",
+    "slug": "mikser",
+    "rel_path": "assets/cards/esyalar/mikser.jpg",
+    "source": "wikipedia:en:Mixer (appliance)",
+    "ok": true,
+    "bytes": 33186
+  },
+  "esyalar:blender": {
+    "category": "esyalar",
+    "tr": "Blender",
+    "slug": "blender",
+    "rel_path": "assets/cards/esyalar/blender.jpg",
+    "source": "wikipedia:tr:Blender",
+    "ok": true,
+    "bytes": 23615
+  },
+  "esyalar:tost makinesi": {
+    "category": "esyalar",
+    "tr": "Tost Makinesi",
+    "slug": "tost_makinesi",
+    "rel_path": "assets/cards/esyalar/tost_makinesi.jpg",
+    "source": "wikipedia:en:Pie iron",
+    "ok": true,
+    "bytes": 16848
+  },
+  "esyalar:su ısıtıcı": {
+    "category": "esyalar",
+    "tr": "Su Isıtıcı",
+    "slug": "su_isitici",
+    "rel_path": "assets/cards/esyalar/su_isitici.jpg",
+    "source": "wikipedia:en:Electric kettle",
+    "ok": true,
+    "bytes": 14608
+  },
+  "esyalar:kahve makinesi": {
+    "category": "esyalar",
+    "tr": "Kahve Makinesi",
+    "slug": "kahve_makinesi",
+    "rel_path": "assets/cards/esyalar/kahve_makinesi.jpg",
+    "source": "wikipedia:en:Coffeemaker",
+    "ok": true,
+    "bytes": 11437
+  },
+  "esyalar:saç kurutma makinesi": {
+    "category": "esyalar",
+    "tr": "Saç Kurutma Makinesi",
+    "slug": "sac_kurutma_makinesi",
+    "rel_path": "assets/cards/esyalar/sac_kurutma_makinesi.jpg",
+    "source": "wikipedia:en:Hair dryer",
+    "ok": true,
+    "bytes": 12852
+  },
+  "esyalar:tartı": {
+    "category": "esyalar",
+    "tr": "Tartı",
+    "slug": "tarti",
+    "rel_path": "assets/cards/esyalar/tarti.jpg",
+    "source": "wikipedia:en:Weighing scale",
+    "ok": true,
+    "bytes": 19697
+  },
+  "esyalar:matkap": {
+    "category": "esyalar",
+    "tr": "Matkap",
+    "slug": "matkap",
+    "rel_path": "assets/cards/esyalar/matkap.jpg",
+    "source": "wikipedia:tr:Matkap",
+    "ok": true,
+    "bytes": 21778
+  },
+  "esyalar:çekiç": {
+    "category": "esyalar",
+    "tr": "Çekiç",
+    "slug": "cekic",
+    "rel_path": "assets/cards/esyalar/cekic.jpg",
+    "source": "wikipedia:en:Hammer",
+    "ok": true,
+    "bytes": 9990
+  },
+  "esyalar:tornavida": {
+    "category": "esyalar",
+    "tr": "Tornavida",
+    "slug": "tornavida",
+    "rel_path": "assets/cards/esyalar/tornavida.jpg",
+    "source": "wikipedia:en:Screwdriver",
+    "ok": true,
+    "bytes": 9454
+  },
+  "esyalar:pense": {
+    "category": "esyalar",
+    "tr": "Pense",
+    "slug": "pense",
+    "rel_path": "assets/cards/esyalar/pense.jpg",
+    "source": "wikipedia:en:Pliers",
+    "ok": true,
+    "bytes": 38829
+  },
+  "esyalar:çivi": {
+    "category": "esyalar",
+    "tr": "Çivi",
+    "slug": "civi",
+    "rel_path": "assets/cards/esyalar/civi.jpg",
+    "source": "wikipedia:en:Nail (fastener)",
+    "ok": true,
+    "bytes": 9303
+  },
+  "esyalar:vida": {
+    "category": "esyalar",
+    "tr": "Vida",
+    "slug": "vida",
+    "rel_path": "assets/cards/esyalar/vida.jpg",
+    "source": "wikipedia:en:Screw",
+    "ok": true,
+    "bytes": 19919
+  },
+  "esyalar:balyoz": {
+    "category": "esyalar",
+    "tr": "Balyoz",
+    "slug": "balyoz",
+    "rel_path": "assets/cards/esyalar/balyoz.jpg",
+    "source": "wikipedia:en:Sledgehammer",
+    "ok": true,
+    "bytes": 33588
+  },
+  "esyalar:kerpeten": {
+    "category": "esyalar",
+    "tr": "Kerpeten",
+    "slug": "kerpeten",
+    "rel_path": "assets/cards/esyalar/kerpeten.jpg",
+    "source": "wikipedia:en:Pincers (tool)",
+    "ok": true,
+    "bytes": 29130
+  },
+  "esyalar:testere": {
+    "category": "esyalar",
+    "tr": "Testere",
+    "slug": "testere",
+    "rel_path": "assets/cards/esyalar/testere.jpg",
+    "source": "wikipedia:en:Saw",
+    "ok": true,
+    "bytes": 26036
+  },
+  "esyalar:fırça": {
+    "category": "esyalar",
+    "tr": "Fırça",
+    "slug": "firca",
+    "rel_path": "assets/cards/esyalar/firca.jpg",
+    "source": "wikipedia:en:Brush",
+    "ok": true,
+    "bytes": 29083
+  },
+  "esyalar:sünger": {
+    "category": "esyalar",
+    "tr": "Sünger",
+    "slug": "sunger",
+    "rel_path": "assets/cards/esyalar/sunger.jpg",
+    "source": "wikipedia:en:Sponge (tool)",
+    "ok": true,
+    "bytes": 17494
+  },
+  "esyalar:kürek": {
+    "category": "esyalar",
+    "tr": "Kürek",
+    "slug": "kurek",
+    "rel_path": "assets/cards/esyalar/kurek.jpg",
+    "source": "wikipedia:en:Shovel",
+    "ok": true,
+    "bytes": 5682
+  },
+  "esyalar:tırmık": {
+    "category": "esyalar",
+    "tr": "Tırmık",
+    "slug": "tirmik",
+    "rel_path": "assets/cards/esyalar/tirmik.jpg",
+    "source": "wikipedia:en:Rake (tool)",
+    "ok": true,
+    "bytes": 16559
+  },
+  "esyalar:hortum": {
+    "category": "esyalar",
+    "tr": "Hortum",
+    "slug": "hortum",
+    "rel_path": "assets/cards/esyalar/hortum.jpg",
+    "source": "wikipedia:en:Garden hose",
+    "ok": true,
+    "bytes": 54262
+  },
+  "esyalar:çim biçme makinesi": {
+    "category": "esyalar",
+    "tr": "Çim Biçme Makinesi",
+    "slug": "cim_bicme_makinesi",
+    "rel_path": "assets/cards/esyalar/cim_bicme_makinesi.jpg",
+    "source": "wikipedia:en:Lawn mower",
+    "ok": true,
+    "bytes": 48447
+  },
+  "esyalar:berjer": {
+    "category": "esyalar",
+    "tr": "Berjer",
+    "slug": "berjer",
+    "rel_path": "assets/cards/esyalar/berjer.jpg",
+    "source": "wikipedia:en:Bergère",
+    "ok": true,
+    "bytes": 30156
+  },
+  "esyalar:puf": {
+    "category": "esyalar",
+    "tr": "Puf",
+    "slug": "puf",
+    "rel_path": "assets/cards/esyalar/puf.jpg",
+    "source": "wikipedia:en:Ottoman (furniture)",
+    "ok": true,
+    "bytes": 28552
+  },
+  "esyalar:yemek masası": {
+    "category": "esyalar",
+    "tr": "Yemek Masası",
+    "slug": "yemek_masasi",
+    "rel_path": "assets/cards/esyalar/yemek_masasi.jpg",
+    "source": "wikipedia:en:Dining table",
+    "ok": true,
+    "bytes": 40170
+  },
+  "esyalar:tabure": {
+    "category": "esyalar",
+    "tr": "Tabure",
+    "slug": "tabure",
+    "rel_path": "assets/cards/esyalar/tabure.jpg",
+    "source": "wikipedia:en:Stool (seat)",
+    "ok": true,
+    "bytes": 13261
+  },
+  "esyalar:raf": {
+    "category": "esyalar",
+    "tr": "Raf",
+    "slug": "raf",
+    "rel_path": "assets/cards/esyalar/raf.jpg",
+    "source": "wikipedia:en:Shelf (storage)",
+    "ok": true,
+    "bytes": 17729
+  },
+  "esyalar:baza": {
+    "category": "esyalar",
+    "tr": "Baza",
+    "slug": "baza",
+    "rel_path": "assets/cards/esyalar/baza.jpg",
+    "source": "wikipedia:en:Storage bed",
+    "ok": true,
+    "bytes": 20678
+  },
+  "esyalar:başlık": {
+    "category": "esyalar",
+    "tr": "Başlık",
+    "slug": "baslik",
+    "rel_path": "assets/cards/esyalar/baslik.jpg",
+    "source": "wikipedia:tr:Başlık",
+    "ok": true,
+    "bytes": 37798
+  },
+  "esyalar:yatak örtüsü": {
+    "category": "esyalar",
+    "tr": "Yatak Örtüsü",
+    "slug": "yatak_ortusu",
+    "rel_path": "assets/cards/esyalar/yatak_ortusu.jpg",
+    "source": "wikipedia:en:Bedspread",
+    "ok": true,
+    "bytes": 30001
+  },
+  "esyalar:kırlent": {
+    "category": "esyalar",
+    "tr": "Kırlent",
+    "slug": "kirlent",
+    "rel_path": "assets/cards/esyalar/kirlent.jpg",
+    "source": "wikipedia:en:Throw pillow",
+    "ok": true,
+    "bytes": 32878
+  },
+  "esyalar:nevresim": {
+    "category": "esyalar",
+    "tr": "Nevresim",
+    "slug": "nevresim",
+    "rel_path": "assets/cards/esyalar/nevresim.jpg",
+    "source": "wikipedia:en:Duvet cover",
+    "ok": true,
+    "bytes": 19432
+  },
+  "esyalar:stor perde": {
+    "category": "esyalar",
+    "tr": "Stor Perde",
+    "slug": "stor_perde",
+    "rel_path": "assets/cards/esyalar/stor_perde.jpg",
+    "source": "wikipedia:en:Window blind",
+    "ok": true,
+    "bytes": 18528
+  },
+  "esyalar:avize": {
+    "category": "esyalar",
+    "tr": "Avize",
+    "slug": "avize",
+    "rel_path": "assets/cards/esyalar/avize.jpg",
+    "source": "wikipedia:en:Chandelier",
+    "ok": true,
+    "bytes": 50184
+  },
+  "esyalar:abajur": {
+    "category": "esyalar",
+    "tr": "Abajur",
+    "slug": "abajur",
+    "rel_path": "assets/cards/esyalar/abajur.jpg",
+    "source": "wikipedia:en:Lampshade",
+    "ok": true,
+    "bytes": 25660
+  },
+  "esyalar:saksı": {
+    "category": "esyalar",
+    "tr": "Saksı",
+    "slug": "saksi",
+    "rel_path": "assets/cards/esyalar/saksi.jpg",
+    "source": "wikipedia:en:Flowerpot",
+    "ok": true,
+    "bytes": 55796
+  },
+  "esyalar:biblo": {
+    "category": "esyalar",
+    "tr": "Biblo",
+    "slug": "biblo",
+    "rel_path": "assets/cards/esyalar/biblo.jpg",
+    "source": "wikipedia:en:Figurine",
+    "ok": true,
+    "bytes": 15766
+  },
+  "esyalar:mum": {
+    "category": "esyalar",
+    "tr": "Mum",
+    "slug": "mum",
+    "rel_path": "assets/cards/esyalar/mum.jpg",
+    "source": "wikipedia:en:Candle",
+    "ok": true,
+    "bytes": 13948
+  },
+  "esyalar:mumluk": {
+    "category": "esyalar",
+    "tr": "Mumluk",
+    "slug": "mumluk",
+    "rel_path": "assets/cards/esyalar/mumluk.jpg",
+    "source": "wikipedia:en:Candlestick",
+    "ok": true,
+    "bytes": 11800
+  },
+  "esyalar:kumanda": {
+    "category": "esyalar",
+    "tr": "Kumanda",
+    "slug": "kumanda",
+    "rel_path": "assets/cards/esyalar/kumanda.jpg",
+    "source": "wikipedia:en:Remote control",
+    "ok": true,
+    "bytes": 14847
+  },
+  "esyalar:ocak": {
+    "category": "esyalar",
+    "tr": "Ocak",
+    "slug": "ocak",
+    "rel_path": "assets/cards/esyalar/ocak.jpg",
+    "source": "wikipedia:en:Kitchen stove",
+    "ok": true,
+    "bytes": 35560
+  },
+  "esyalar:davlumbaz": {
+    "category": "esyalar",
+    "tr": "Davlumbaz",
+    "slug": "davlumbaz",
+    "rel_path": "assets/cards/esyalar/davlumbaz.jpg",
+    "source": "wikipedia:en:Kitchen hood",
+    "ok": true,
+    "bytes": 11995
+  },
+  "esyalar:mikrodalga": {
+    "category": "esyalar",
+    "tr": "Mikrodalga",
+    "slug": "mikrodalga",
+    "rel_path": "assets/cards/esyalar/mikrodalga.jpg",
+    "source": "wikipedia:en:Microwave oven",
+    "ok": true,
+    "bytes": 17199
+  },
+  "esyalar:mutfak robotu": {
+    "category": "esyalar",
+    "tr": "Mutfak Robotu",
+    "slug": "mutfak_robotu",
+    "rel_path": "assets/cards/esyalar/mutfak_robotu.jpg",
+    "source": "wikipedia:en:Food processor",
+    "ok": true,
+    "bytes": 29705
+  },
+  "esyalar:çaydanlık": {
+    "category": "esyalar",
+    "tr": "Çaydanlık",
+    "slug": "caydanlik",
+    "rel_path": "assets/cards/esyalar/caydanlik.jpg",
+    "source": "wikipedia:en:Teapot",
+    "ok": true,
+    "bytes": 16969
+  },
+  "esyalar:cezve": {
+    "category": "esyalar",
+    "tr": "Cezve",
+    "slug": "cezve",
+    "rel_path": "assets/cards/esyalar/cezve.jpg",
+    "source": "wikipedia:en:Cezve",
+    "ok": true,
+    "bytes": 24321
+  },
+  "esyalar:kase": {
+    "category": "esyalar",
+    "tr": "Kase",
+    "slug": "kase",
+    "rel_path": "assets/cards/esyalar/kase.jpg",
+    "source": "wikipedia:tr:Kase",
+    "ok": true,
+    "bytes": 15241
+  },
+  "esyalar:kupa": {
+    "category": "esyalar",
+    "tr": "Kupa",
+    "slug": "kupa",
+    "rel_path": "assets/cards/esyalar/kupa.jpg",
+    "source": "wikipedia:en:Mug",
+    "ok": true,
+    "bytes": 13522
+  },
+  "esyalar:kepçe": {
+    "category": "esyalar",
+    "tr": "Kepçe",
+    "slug": "kepce",
+    "rel_path": "assets/cards/esyalar/kepce.jpg",
+    "source": "wikipedia:en:Ladle (spoon)",
+    "ok": true,
+    "bytes": 5533
+  },
+  "esyalar:kevgir": {
+    "category": "esyalar",
+    "tr": "Kevgir",
+    "slug": "kevgir",
+    "rel_path": "assets/cards/esyalar/kevgir.jpg",
+    "source": "wikipedia:en:Skimmer (utensil)",
+    "ok": true,
+    "bytes": 19243
+  },
+  "esyalar:spatula": {
+    "category": "esyalar",
+    "tr": "Spatula",
+    "slug": "spatula",
+    "rel_path": "assets/cards/esyalar/spatula.jpg",
+    "source": "wikipedia:tr:Spatula",
+    "ok": true,
+    "bytes": 34535
+  },
+  "esyalar:maşa": {
+    "category": "esyalar",
+    "tr": "Maşa",
+    "slug": "masa",
+    "rel_path": "assets/cards/esyalar/masa.jpg",
+    "source": "wikipedia:en:Tongs",
+    "ok": true,
+    "bytes": 8561
+  },
+  "esyalar:süzgeç": {
+    "category": "esyalar",
+    "tr": "Süzgeç",
+    "slug": "suzgec",
+    "rel_path": "assets/cards/esyalar/suzgec.jpg",
+    "source": "wikipedia:en:Colander",
+    "ok": true,
+    "bytes": 13708
+  },
+  "esyalar:konserve açacağı": {
+    "category": "esyalar",
+    "tr": "Konserve Açacağı",
+    "slug": "konserve_acacagi",
+    "rel_path": "assets/cards/esyalar/konserve_acacagi.jpg",
+    "source": "wikipedia:en:Can opener",
+    "ok": true,
+    "bytes": 16422
+  },
+  "esyalar:ceviz kıracağı": {
+    "category": "esyalar",
+    "tr": "Ceviz Kıracağı",
+    "slug": "ceviz_kiracagi",
+    "rel_path": "assets/cards/esyalar/ceviz_kiracagi.jpg",
+    "source": "wikipedia:en:Nutcracker",
+    "ok": true,
+    "bytes": 13978
+  },
+  "esyalar:sarımsak ezici": {
+    "category": "esyalar",
+    "tr": "Sarımsak Ezici",
+    "slug": "sarimsak_ezici",
+    "rel_path": "assets/cards/esyalar/sarimsak_ezici.jpg",
+    "source": "wikipedia:en:Garlic press",
+    "ok": true,
+    "bytes": 17515
+  },
+  "esyalar:havan": {
+    "category": "esyalar",
+    "tr": "Havan",
+    "slug": "havan",
+    "rel_path": "assets/cards/esyalar/havan.jpg",
+    "source": "wikipedia:en:Mortar and pestle",
+    "ok": true,
+    "bytes": 15540
+  },
+  "esyalar:tepsi": {
+    "category": "esyalar",
+    "tr": "Tepsi",
+    "slug": "tepsi",
+    "rel_path": "assets/cards/esyalar/tepsi.jpg",
+    "source": "wikipedia:en:Tray",
+    "ok": true,
+    "bytes": 32243
+  },
+  "esyalar:kesme tahtası": {
+    "category": "esyalar",
+    "tr": "Kesme Tahtası",
+    "slug": "kesme_tahtasi",
+    "rel_path": "assets/cards/esyalar/kesme_tahtasi.jpg",
+    "source": "wikipedia:en:Cutting board",
+    "ok": true,
+    "bytes": 24499
+  },
+  "esyalar:ekmek kutusu": {
+    "category": "esyalar",
+    "tr": "Ekmek Kutusu",
+    "slug": "ekmek_kutusu",
+    "rel_path": "assets/cards/esyalar/ekmek_kutusu.jpg",
+    "source": "wikipedia:en:Breadbox",
+    "ok": true,
+    "bytes": 28611
+  },
+  "esyalar:tuzluk": {
+    "category": "esyalar",
+    "tr": "Tuzluk",
+    "slug": "tuzluk",
+    "rel_path": "assets/cards/esyalar/tuzluk.jpg",
+    "source": "wikipedia:en:Salt shaker",
+    "ok": true,
+    "bytes": 17088
+  },
+  "esyalar:biberlik": {
+    "category": "esyalar",
+    "tr": "Biberlik",
+    "slug": "biberlik",
+    "rel_path": "assets/cards/esyalar/biberlik.jpg",
+    "source": "wikipedia:en:Pepper shaker",
+    "ok": true,
+    "bytes": 17088
+  },
+  "esyalar:yağlık": {
+    "category": "esyalar",
+    "tr": "Yağlık",
+    "slug": "yaglik",
+    "rel_path": "assets/cards/esyalar/yaglik.jpg",
+    "source": "commons:Oil cruet",
+    "ok": true,
+    "bytes": 24744
+  },
+  "esyalar:şekerlik": {
+    "category": "esyalar",
+    "tr": "Şekerlik",
+    "slug": "sekerlik",
+    "rel_path": "assets/cards/esyalar/sekerlik.jpg",
+    "source": "wikipedia:en:Sugar bowl",
+    "ok": true,
+    "bytes": 35313
+  },
+  "esyalar:peçetelik": {
+    "category": "esyalar",
+    "tr": "Peçetelik",
+    "slug": "pecetelik",
+    "rel_path": "assets/cards/esyalar/pecetelik.jpg",
+    "source": "wikipedia:en:Napkin holder",
+    "ok": true,
+    "bytes": 23315
+  },
+  "esyalar:saç kremi": {
+    "category": "esyalar",
+    "tr": "Saç Kremi",
+    "slug": "sac_kremi",
+    "rel_path": "assets/cards/esyalar/sac_kremi.jpg",
+    "source": "wikipedia:en:Hair conditioner",
+    "ok": true,
+    "bytes": 38743
+  },
+  "esyalar:duş jeli": {
+    "category": "esyalar",
+    "tr": "Duş Jeli",
+    "slug": "dus_jeli",
+    "rel_path": "assets/cards/esyalar/dus_jeli.jpg",
+    "source": "wikipedia:en:Shower gel",
+    "ok": true,
+    "bytes": 33729
+  },
+  "esyalar:tıraş makinesi": {
+    "category": "esyalar",
+    "tr": "Tıraş Makinesi",
+    "slug": "tiras_makinesi",
+    "rel_path": "assets/cards/esyalar/tiras_makinesi.jpg",
+    "source": "wikipedia:en:Electric shaver",
+    "ok": true,
+    "bytes": 16721
+  },
+  "esyalar:çamaşır sepeti": {
+    "category": "esyalar",
+    "tr": "Çamaşır Sepeti",
+    "slug": "camasir_sepeti",
+    "rel_path": "assets/cards/esyalar/camasir_sepeti.jpg",
+    "source": "wikipedia:en:Laundry basket",
+    "ok": true,
+    "bytes": 23494
+  },
+  "esyalar:mandal": {
+    "category": "esyalar",
+    "tr": "Mandal",
+    "slug": "mandal",
+    "rel_path": "assets/cards/esyalar/mandal.jpg",
+    "source": "wikipedia:en:Clothespin",
+    "ok": true,
+    "bytes": 28779
+  },
+  "esyalar:leğen": {
+    "category": "esyalar",
+    "tr": "Leğen",
+    "slug": "legen",
+    "rel_path": "assets/cards/esyalar/legen.jpg",
+    "source": "wikipedia:en:Washbasin",
+    "ok": true,
+    "bytes": 17494
+  },
+  "esyalar:çöp poşeti": {
+    "category": "esyalar",
+    "tr": "Çöp Poşeti",
+    "slug": "cop_poseti",
+    "rel_path": "assets/cards/esyalar/cop_poseti.jpg",
+    "source": "wikipedia:en:Bin bag",
+    "ok": true,
+    "bytes": 34033
+  },
+  "esyalar:takım çantası": {
+    "category": "esyalar",
+    "tr": "Takım Çantası",
+    "slug": "takim_cantasi",
+    "rel_path": "assets/cards/esyalar/takim_cantasi.jpg",
+    "source": "wikipedia:en:Toolbox",
+    "ok": true,
+    "bytes": 27160
+  },
+  "esyalar:ingiliz anahtarı": {
+    "category": "esyalar",
+    "tr": "İngiliz Anahtarı",
+    "slug": "ingiliz_anahtari",
+    "rel_path": "assets/cards/esyalar/ingiliz_anahtari.jpg",
+    "source": "wikipedia:en:Adjustable spanner",
+    "ok": true,
+    "bytes": 21268
+  },
+  "esyalar:dübel": {
+    "category": "esyalar",
+    "tr": "Dübel",
+    "slug": "dubel",
+    "rel_path": "assets/cards/esyalar/dubel.jpg",
+    "source": "wikipedia:en:Wall plug",
+    "ok": true,
+    "bytes": 16353
+  },
+  "esyalar:metre": {
+    "category": "esyalar",
+    "tr": "Metre",
+    "slug": "metre",
+    "rel_path": "assets/cards/esyalar/metre.jpg",
+    "source": "wikipedia:en:Tape measure",
+    "ok": true,
+    "bytes": 10063
+  },
+  "esyalar:su terazisi": {
+    "category": "esyalar",
+    "tr": "Su Terazisi",
+    "slug": "su_terazisi",
+    "rel_path": "assets/cards/esyalar/su_terazisi.jpg",
+    "source": "wikipedia:en:Spirit level",
+    "ok": true,
+    "bytes": 15905
+  },
+  "esyalar:yapıştırıcı": {
+    "category": "esyalar",
+    "tr": "Yapıştırıcı",
+    "slug": "yapistirici",
+    "rel_path": "assets/cards/esyalar/yapistirici.jpg",
+    "source": "wikipedia:en:Adhesive",
+    "ok": true,
+    "bytes": 14815
+  },
+  "meslekler:öğretmen": {
+    "category": "meslekler",
+    "tr": "Öğretmen",
+    "slug": "ogretmen",
+    "rel_path": "assets/cards/meslekler/ogretmen.jpg",
+    "source": "wikipedia:en:Teacher",
+    "ok": true,
+    "bytes": 31740
+  },
+  "meslekler:doktor": {
+    "category": "meslekler",
+    "tr": "Doktor",
+    "slug": "doktor",
+    "rel_path": "assets/cards/meslekler/doktor.jpg",
+    "source": "wikipedia:en:Physician",
+    "ok": true,
+    "bytes": 21817
+  },
+  "meslekler:mühendis": {
+    "category": "meslekler",
+    "tr": "Mühendis",
+    "slug": "muhendis",
+    "rel_path": "assets/cards/meslekler/muhendis.jpg",
+    "source": "wikipedia:en:Engineer",
+    "ok": true,
+    "bytes": 25908
+  },
+  "meslekler:polis": {
+    "category": "meslekler",
+    "tr": "Polis",
+    "slug": "polis",
+    "rel_path": "assets/cards/meslekler/polis.jpg",
+    "source": "wikipedia:en:Police officer",
+    "ok": true,
+    "bytes": 27801
+  },
+  "meslekler:itfaiyeci": {
+    "category": "meslekler",
+    "tr": "İtfaiyeci",
+    "slug": "itfaiyeci",
+    "rel_path": "assets/cards/meslekler/itfaiyeci.jpg",
+    "source": "wikipedia:en:Firefighter",
+    "ok": true,
+    "bytes": 23920
+  },
+  "meslekler:pilot": {
+    "category": "meslekler",
+    "tr": "Pilot",
+    "slug": "pilot",
+    "rel_path": "assets/cards/meslekler/pilot.jpg",
+    "source": "wikipedia:en:Aircraft pilot",
+    "ok": true,
+    "bytes": 21733
+  },
+  "meslekler:hemşire": {
+    "category": "meslekler",
+    "tr": "Hemşire",
+    "slug": "hemsire",
+    "rel_path": "assets/cards/meslekler/hemsire.jpg",
+    "source": "wikipedia:en:Nurse",
+    "ok": true,
+    "bytes": 21807
+  },
+  "meslekler:ressam": {
+    "category": "meslekler",
+    "tr": "Ressam",
+    "slug": "ressam",
+    "rel_path": "assets/cards/meslekler/ressam.jpg",
+    "source": "wikipedia:en:Painter",
+    "ok": true,
+    "bytes": 27314
+  },
+  "meslekler:çiftçi": {
+    "category": "meslekler",
+    "tr": "Çiftçi",
+    "slug": "ciftci",
+    "rel_path": "assets/cards/meslekler/ciftci.jpg",
+    "source": "wikipedia:en:Farmer",
+    "ok": true,
+    "bytes": 53535
+  },
+  "meslekler:aşçı": {
+    "category": "meslekler",
+    "tr": "Aşçı",
+    "slug": "asci",
+    "rel_path": "assets/cards/meslekler/asci.jpg",
+    "source": "wikipedia:en:Chef",
+    "ok": true,
+    "bytes": 33263
+  },
+  "meslekler:avukat": {
+    "category": "meslekler",
+    "tr": "Avukat",
+    "slug": "avukat",
+    "rel_path": "assets/cards/meslekler/avukat.jpg",
+    "source": "wikipedia:en:Lawyer",
+    "ok": true,
+    "bytes": 18724
+  },
+  "meslekler:mimar": {
+    "category": "meslekler",
+    "tr": "Mimar",
+    "slug": "mimar",
+    "rel_path": "assets/cards/meslekler/mimar.jpg",
+    "source": "wikipedia:en:Architect",
+    "ok": true,
+    "bytes": 34236
+  },
+  "meslekler:yazar": {
+    "category": "meslekler",
+    "tr": "Yazar",
+    "slug": "yazar",
+    "rel_path": "assets/cards/meslekler/yazar.jpg",
+    "source": "wikipedia:en:Writer",
+    "ok": true,
+    "bytes": 28746
+  },
+  "meslekler:şarkıcı": {
+    "category": "meslekler",
+    "tr": "Şarkıcı",
+    "slug": "sarkici",
+    "rel_path": "assets/cards/meslekler/sarkici.jpg",
+    "source": "wikipedia:en:Singer",
+    "ok": true,
+    "bytes": 26483
+  },
+  "meslekler:oyuncu": {
+    "category": "meslekler",
+    "tr": "Oyuncu",
+    "slug": "oyuncu",
+    "rel_path": "assets/cards/meslekler/oyuncu.jpg",
+    "source": "wikipedia:tr:Oyuncu",
+    "ok": true,
+    "bytes": 27792
+  },
+  "meslekler:berber": {
+    "category": "meslekler",
+    "tr": "Berber",
+    "slug": "berber",
+    "rel_path": "assets/cards/meslekler/berber.jpg",
+    "source": "wikipedia:en:Barber",
+    "ok": true,
+    "bytes": 31786
+  },
+  "meslekler:terzi": {
+    "category": "meslekler",
+    "tr": "Terzi",
+    "slug": "terzi",
+    "rel_path": "assets/cards/meslekler/terzi.jpg",
+    "source": "wikipedia:en:Tailor",
+    "ok": true,
+    "bytes": 27934
+  },
+  "meslekler:kasap": {
+    "category": "meslekler",
+    "tr": "Kasap",
+    "slug": "kasap",
+    "rel_path": "assets/cards/meslekler/kasap.jpg",
+    "source": "wikipedia:en:Butcher",
+    "ok": true,
+    "bytes": 27418
+  },
+  "meslekler:fırıncı": {
+    "category": "meslekler",
+    "tr": "Fırıncı",
+    "slug": "firinci",
+    "rel_path": "assets/cards/meslekler/firinci.jpg",
+    "source": "wikipedia:en:Baker",
+    "ok": true,
+    "bytes": 25977
+  },
+  "meslekler:bakkal": {
+    "category": "meslekler",
+    "tr": "Bakkal",
+    "slug": "bakkal",
+    "rel_path": "assets/cards/meslekler/bakkal.jpg",
+    "source": "wikipedia:en:Grocer",
+    "ok": true,
+    "bytes": 40305
+  },
+  "meslekler:dişçi": {
+    "category": "meslekler",
+    "tr": "Dişçi",
+    "slug": "disci",
+    "rel_path": "assets/cards/meslekler/disci.jpg",
+    "source": "wikipedia:en:Dentist",
+    "ok": true,
+    "bytes": 30295
+  },
+  "meslekler:veteriner": {
+    "category": "meslekler",
+    "tr": "Veteriner",
+    "slug": "veteriner",
+    "rel_path": "assets/cards/meslekler/veteriner.jpg",
+    "source": "wikipedia:en:Veterinarian",
+    "ok": true,
+    "bytes": 22479
+  },
+  "meslekler:eczacı": {
+    "category": "meslekler",
+    "tr": "Eczacı",
+    "slug": "eczaci",
+    "rel_path": "assets/cards/meslekler/eczaci.jpg",
+    "source": "wikipedia:en:Pharmacist",
+    "ok": true,
+    "bytes": 34770
+  },
+  "meslekler:asker": {
+    "category": "meslekler",
+    "tr": "Asker",
+    "slug": "asker",
+    "rel_path": "assets/cards/meslekler/asker.jpg",
+    "source": "wikipedia:en:Soldier",
+    "ok": true,
+    "bytes": 40109
+  },
+  "meslekler:kaptan": {
+    "category": "meslekler",
+    "tr": "Kaptan",
+    "slug": "kaptan",
+    "rel_path": "assets/cards/meslekler/kaptan.jpg",
+    "source": "wikipedia:en:Sea captain",
+    "ok": true,
+    "bytes": 33797
+  },
+  "meslekler:astronot": {
+    "category": "meslekler",
+    "tr": "Astronot",
+    "slug": "astronot",
+    "rel_path": "assets/cards/meslekler/astronot.jpg",
+    "source": "wikipedia:en:Astronaut",
+    "ok": true,
+    "bytes": 38914
+  },
+  "meslekler:bilim insanı": {
+    "category": "meslekler",
+    "tr": "Bilim İnsanı",
+    "slug": "bilim_insani",
+    "rel_path": "assets/cards/meslekler/bilim_insani.jpg",
+    "source": "wikipedia:en:Scientist",
+    "ok": true,
+    "bytes": 29180
+  },
+  "meslekler:profesör": {
+    "category": "meslekler",
+    "tr": "Profesör",
+    "slug": "profesor",
+    "rel_path": "assets/cards/meslekler/profesor.jpg",
+    "source": "wikipedia:en:Professor",
+    "ok": true,
+    "bytes": 20488
+  },
+  "meslekler:dedektif": {
+    "category": "meslekler",
+    "tr": "Dedektif",
+    "slug": "dedektif",
+    "rel_path": "assets/cards/meslekler/dedektif.jpg",
+    "source": "wikipedia:en:Detective",
+    "ok": true,
+    "bytes": 28989
+  },
+  "meslekler:yargıç": {
+    "category": "meslekler",
+    "tr": "Yargıç",
+    "slug": "yargic",
+    "rel_path": "assets/cards/meslekler/yargic.jpg",
+    "source": "wikipedia:en:Judge",
+    "ok": true,
+    "bytes": 21384
+  },
+  "meslekler:savcı": {
+    "category": "meslekler",
+    "tr": "Savcı",
+    "slug": "savci",
+    "rel_path": "assets/cards/meslekler/savci.jpg",
+    "source": "wikipedia:en:Prosecutor",
+    "ok": true,
+    "bytes": 20730
+  },
+  "meslekler:belediye başkanı": {
+    "category": "meslekler",
+    "tr": "Belediye Başkanı",
+    "slug": "belediye_baskani",
+    "rel_path": "assets/cards/meslekler/belediye_baskani.jpg",
+    "source": "wikipedia:en:Mayor",
+    "ok": true,
+    "bytes": 43237
+  },
+  "meslekler:muhtar": {
+    "category": "meslekler",
+    "tr": "Muhtar",
+    "slug": "muhtar",
+    "rel_path": "assets/cards/meslekler/muhtar.jpg",
+    "source": "wikipedia:en:Village head",
+    "ok": true,
+    "bytes": 13864
+  },
+  "meslekler:manav": {
+    "category": "meslekler",
+    "tr": "Manav",
+    "slug": "manav",
+    "rel_path": "assets/cards/meslekler/manav.jpg",
+    "source": "wikipedia:en:Greengrocer",
+    "ok": true,
+    "bytes": 43591
+  },
+  "meslekler:balıkçı": {
+    "category": "meslekler",
+    "tr": "Balıkçı",
+    "slug": "balikci",
+    "rel_path": "assets/cards/meslekler/balikci.jpg",
+    "source": "wikipedia:en:Fisherman",
+    "ok": true,
+    "bytes": 21619
+  },
+  "meslekler:bahçıvan": {
+    "category": "meslekler",
+    "tr": "Bahçıvan",
+    "slug": "bahcivan",
+    "rel_path": "assets/cards/meslekler/bahcivan.jpg",
+    "source": "wikipedia:en:Gardener",
+    "ok": true,
+    "bytes": 30921
+  },
+  "meslekler:ormancı": {
+    "category": "meslekler",
+    "tr": "Ormancı",
+    "slug": "ormanci",
+    "rel_path": "assets/cards/meslekler/ormanci.jpg",
+    "source": "wikipedia:en:Forester",
+    "ok": true,
+    "bytes": 59291
+  },
+  "meslekler:madenci": {
+    "category": "meslekler",
+    "tr": "Madenci",
+    "slug": "madenci",
+    "rel_path": "assets/cards/meslekler/madenci.jpg",
+    "source": "wikipedia:en:Miner",
+    "ok": true,
+    "bytes": 38191
+  },
+  "meslekler:inşaat işçisi": {
+    "category": "meslekler",
+    "tr": "İnşaat İşçisi",
+    "slug": "insaat_iscisi",
+    "rel_path": "assets/cards/meslekler/insaat_iscisi.jpg",
+    "source": "wikipedia:en:Construction worker",
+    "ok": true,
+    "bytes": 45897
+  },
+  "meslekler:marangoz": {
+    "category": "meslekler",
+    "tr": "Marangoz",
+    "slug": "marangoz",
+    "rel_path": "assets/cards/meslekler/marangoz.jpg",
+    "source": "wikipedia:en:Carpenter",
+    "ok": true,
+    "bytes": 32277
+  },
+  "meslekler:tesisatçı": {
+    "category": "meslekler",
+    "tr": "Tesisatçı",
+    "slug": "tesisatci",
+    "rel_path": "assets/cards/meslekler/tesisatci.jpg",
+    "source": "wikipedia:en:Plumber",
+    "ok": true,
+    "bytes": 27241
+  },
+  "meslekler:elektrikçi": {
+    "category": "meslekler",
+    "tr": "Elektrikçi",
+    "slug": "elektrikci",
+    "rel_path": "assets/cards/meslekler/elektrikci.jpg",
+    "source": "wikipedia:en:Electrician",
+    "ok": true,
+    "bytes": 32832
+  },
+  "meslekler:tamirci": {
+    "category": "meslekler",
+    "tr": "Tamirci",
+    "slug": "tamirci",
+    "rel_path": "assets/cards/meslekler/tamirci.jpg",
+    "source": "wikipedia:en:Mechanic",
+    "ok": true,
+    "bytes": 32373
+  },
+  "meslekler:makinist": {
+    "category": "meslekler",
+    "tr": "Makinist",
+    "slug": "makinist",
+    "rel_path": "assets/cards/meslekler/makinist.jpg",
+    "source": "wikipedia:en:Train driver",
+    "ok": true,
+    "bytes": 21365
+  },
+  "meslekler:şoför": {
+    "category": "meslekler",
+    "tr": "Şoför",
+    "slug": "sofor",
+    "rel_path": "assets/cards/meslekler/sofor.jpg",
+    "source": "wikipedia:tr:Şoför",
+    "ok": true,
+    "bytes": 33621
+  },
+  "meslekler:kasiyer": {
+    "category": "meslekler",
+    "tr": "Kasiyer",
+    "slug": "kasiyer",
+    "rel_path": "assets/cards/meslekler/kasiyer.jpg",
+    "source": "wikipedia:en:Cashier",
+    "ok": true,
+    "bytes": 32508
+  },
+  "meslekler:garson": {
+    "category": "meslekler",
+    "tr": "Garson",
+    "slug": "garson",
+    "rel_path": "assets/cards/meslekler/garson.jpg",
+    "source": "wikipedia:en:Waiter",
+    "ok": true,
+    "bytes": 18504
+  },
+  "meslekler:barmen": {
+    "category": "meslekler",
+    "tr": "Barmen",
+    "slug": "barmen",
+    "rel_path": "assets/cards/meslekler/barmen.jpg",
+    "source": "wikipedia:en:Bartender",
+    "ok": true,
+    "bytes": 35653
+  },
+  "meslekler:kuaför": {
+    "category": "meslekler",
+    "tr": "Kuaför",
+    "slug": "kuafor",
+    "rel_path": "assets/cards/meslekler/kuafor.jpg",
+    "source": "wikipedia:en:Hairdresser",
+    "ok": true,
+    "bytes": 24457
+  },
+  "meslekler:makyöz": {
+    "category": "meslekler",
+    "tr": "Makyöz",
+    "slug": "makyoz",
+    "rel_path": "assets/cards/meslekler/makyoz.jpg",
+    "source": "wikipedia:en:Makeup artist",
+    "ok": true,
+    "bytes": 29177
+  },
+  "meslekler:ayakkabıcı": {
+    "category": "meslekler",
+    "tr": "Ayakkabıcı",
+    "slug": "ayakkabici",
+    "rel_path": "assets/cards/meslekler/ayakkabici.jpg",
+    "source": "wikipedia:en:Shoemaker",
+    "ok": true,
+    "bytes": 41876
+  },
+  "meslekler:saatçi": {
+    "category": "meslekler",
+    "tr": "Saatçi",
+    "slug": "saatci",
+    "rel_path": "assets/cards/meslekler/saatci.jpg",
+    "source": "wikipedia:tr:Saatçi",
+    "ok": true,
+    "bytes": 27932
+  },
+  "meslekler:kuyumcu": {
+    "category": "meslekler",
+    "tr": "Kuyumcu",
+    "slug": "kuyumcu",
+    "rel_path": "assets/cards/meslekler/kuyumcu.jpg",
+    "source": "wikipedia:en:Jeweler",
+    "ok": true,
+    "bytes": 38165
+  },
+  "meslekler:fotoğrafçı": {
+    "category": "meslekler",
+    "tr": "Fotoğrafçı",
+    "slug": "fotografci",
+    "rel_path": "assets/cards/meslekler/fotografci.jpg",
+    "source": "wikipedia:en:Photographer",
+    "ok": true,
+    "bytes": 27505
+  },
+  "meslekler:kameraman": {
+    "category": "meslekler",
+    "tr": "Kameraman",
+    "slug": "kameraman",
+    "rel_path": "assets/cards/meslekler/kameraman.jpg",
+    "source": "wikipedia:en:Camera operator",
+    "ok": true,
+    "bytes": 25493
+  },
+  "meslekler:yönetmen": {
+    "category": "meslekler",
+    "tr": "Yönetmen",
+    "slug": "yonetmen",
+    "rel_path": "assets/cards/meslekler/yonetmen.jpg",
+    "source": "wikipedia:en:Film director",
+    "ok": true,
+    "bytes": 36663
+  },
+  "meslekler:editör": {
+    "category": "meslekler",
+    "tr": "Editör",
+    "slug": "editor",
+    "rel_path": "assets/cards/meslekler/editor.jpg",
+    "source": "wikipedia:en:Editor",
+    "ok": true,
+    "bytes": 35431
+  },
+  "meslekler:gazeteci": {
+    "category": "meslekler",
+    "tr": "Gazeteci",
+    "slug": "gazeteci",
+    "rel_path": "assets/cards/meslekler/gazeteci.jpg",
+    "source": "wikipedia:en:Journalist",
+    "ok": true,
+    "bytes": 22086
+  },
+  "meslekler:muhabir": {
+    "category": "meslekler",
+    "tr": "Muhabir",
+    "slug": "muhabir",
+    "rel_path": "assets/cards/meslekler/muhabir.jpg",
+    "source": "wikipedia:en:Reporter",
+    "ok": true,
+    "bytes": 22086
+  },
+  "meslekler:sunucu": {
+    "category": "meslekler",
+    "tr": "Sunucu",
+    "slug": "sunucu",
+    "rel_path": "assets/cards/meslekler/sunucu.jpg",
+    "source": "wikipedia:en:Television presenter",
+    "ok": true,
+    "bytes": 22549
+  },
+  "meslekler:spiker": {
+    "category": "meslekler",
+    "tr": "Spiker",
+    "slug": "spiker",
+    "rel_path": "assets/cards/meslekler/spiker.jpg",
+    "source": "wikipedia:en:News presenter",
+    "ok": true,
+    "bytes": 41766
+  },
+  "meslekler:çevirmen": {
+    "category": "meslekler",
+    "tr": "Çevirmen",
+    "slug": "cevirmen",
+    "rel_path": "assets/cards/meslekler/cevirmen.jpg",
+    "source": "wikipedia:en:Translator",
+    "ok": true,
+    "bytes": 45339
+  },
+  "meslekler:rehber": {
+    "category": "meslekler",
+    "tr": "Rehber",
+    "slug": "rehber",
+    "rel_path": "assets/cards/meslekler/rehber.jpg",
+    "source": "wikipedia:en:Tour guide",
+    "ok": true,
+    "bytes": 42527
+  },
+  "meslekler:resepsiyonist": {
+    "category": "meslekler",
+    "tr": "Resepsiyonist",
+    "slug": "resepsiyonist",
+    "rel_path": "assets/cards/meslekler/resepsiyonist.jpg",
+    "source": "wikipedia:en:Receptionist",
+    "ok": true,
+    "bytes": 30774
+  },
+  "meslekler:ekonomist": {
+    "category": "meslekler",
+    "tr": "Ekonomist",
+    "slug": "ekonomist",
+    "rel_path": "assets/cards/meslekler/ekonomist.jpg",
+    "source": "wikipedia:tr:Ekonomist",
+    "ok": true,
+    "bytes": 26486
+  },
+  "meslekler:bankacı": {
+    "category": "meslekler",
+    "tr": "Bankacı",
+    "slug": "bankaci",
+    "rel_path": "assets/cards/meslekler/bankaci.jpg",
+    "source": "wikipedia:en:Banker",
+    "ok": true,
+    "bytes": 44978
+  },
+  "meslekler:sigortacı": {
+    "category": "meslekler",
+    "tr": "Sigortacı",
+    "slug": "sigortaci",
+    "rel_path": "assets/cards/meslekler/sigortaci.jpg",
+    "source": "wikipedia:en:Insurance agent",
+    "ok": true,
+    "bytes": 30180
+  },
+  "meslekler:emlakçı": {
+    "category": "meslekler",
+    "tr": "Emlakçı",
+    "slug": "emlakci",
+    "rel_path": "assets/cards/meslekler/emlakci.jpg",
+    "source": "wikipedia:en:Real estate agent",
+    "ok": true,
+    "bytes": 45110
+  },
+  "meslekler:pazarlamacı": {
+    "category": "meslekler",
+    "tr": "Pazarlamacı",
+    "slug": "pazarlamaci",
+    "rel_path": "assets/cards/meslekler/pazarlamaci.jpg",
+    "source": "wikipedia:en:Marketer",
+    "ok": true,
+    "bytes": 18290
+  },
+  "meslekler:müdür": {
+    "category": "meslekler",
+    "tr": "Müdür",
+    "slug": "mudur",
+    "rel_path": "assets/cards/meslekler/mudur.jpg",
+    "source": "wikipedia:tr:Müdür",
+    "ok": true,
+    "bytes": 43740
+  },
+  "meslekler:sekreter": {
+    "category": "meslekler",
+    "tr": "Sekreter",
+    "slug": "sekreter",
+    "rel_path": "assets/cards/meslekler/sekreter.jpg",
+    "source": "wikipedia:en:Secretary",
+    "ok": true,
+    "bytes": 27732
+  },
+  "meslekler:güvenlik görevlisi": {
+    "category": "meslekler",
+    "tr": "Güvenlik Görevlisi",
+    "slug": "guvenlik_gorevlisi",
+    "rel_path": "assets/cards/meslekler/guvenlik_gorevlisi.jpg",
+    "source": "wikipedia:en:Security guard",
+    "ok": true,
+    "bytes": 21741
+  },
+  "meslekler:temizlikçi": {
+    "category": "meslekler",
+    "tr": "Temizlikçi",
+    "slug": "temizlikci",
+    "rel_path": "assets/cards/meslekler/temizlikci.jpg",
+    "source": "wikipedia:en:Cleaner",
+    "ok": true,
+    "bytes": 19750
+  },
+  "meslekler:çöpçü": {
+    "category": "meslekler",
+    "tr": "Çöpçü",
+    "slug": "copcu",
+    "rel_path": "assets/cards/meslekler/copcu.jpg",
+    "source": "wikipedia:en:Sanitation worker",
+    "ok": true,
+    "bytes": 42123
+  },
+  "meslekler:postacı": {
+    "category": "meslekler",
+    "tr": "Postacı",
+    "slug": "postaci",
+    "rel_path": "assets/cards/meslekler/postaci.jpg",
+    "source": "wikipedia:en:Mail carrier",
+    "ok": true,
+    "bytes": 32399
+  },
+  "meslekler:kurye": {
+    "category": "meslekler",
+    "tr": "Kurye",
+    "slug": "kurye",
+    "rel_path": "assets/cards/meslekler/kurye.jpg",
+    "source": "wikipedia:en:Courier",
+    "ok": true,
+    "bytes": 38259
+  },
+  "meslekler:hostes": {
+    "category": "meslekler",
+    "tr": "Hostes",
+    "slug": "hostes",
+    "rel_path": "assets/cards/meslekler/hostes.jpg",
+    "source": "wikipedia:en:Flight attendant",
+    "ok": true,
+    "bytes": 15379
+  },
+  "meslekler:dalgıç": {
+    "category": "meslekler",
+    "tr": "Dalgıç",
+    "slug": "dalgic",
+    "rel_path": "assets/cards/meslekler/dalgic.jpg",
+    "source": "wikipedia:tr:Dalgıç",
+    "ok": true,
+    "bytes": 32817
+  },
+  "meslekler:cankurtaran": {
+    "category": "meslekler",
+    "tr": "Cankurtaran",
+    "slug": "cankurtaran",
+    "rel_path": "assets/cards/meslekler/cankurtaran.jpg",
+    "source": "wikipedia:en:Lifeguard",
+    "ok": true,
+    "bytes": 23340
+  },
+  "meslekler:antrenör": {
+    "category": "meslekler",
+    "tr": "Antrenör",
+    "slug": "antrenor",
+    "rel_path": "assets/cards/meslekler/antrenor.jpg",
+    "source": "wikipedia:tr:Antrenör",
+    "ok": true,
+    "bytes": 14849
+  },
+  "meslekler:hakem": {
+    "category": "meslekler",
+    "tr": "Hakem",
+    "slug": "hakem",
+    "rel_path": "assets/cards/meslekler/hakem.jpg",
+    "source": "wikipedia:en:Referee",
+    "ok": true,
+    "bytes": 26900
+  },
+  "meslekler:sporcu": {
+    "category": "meslekler",
+    "tr": "Sporcu",
+    "slug": "sporcu",
+    "rel_path": "assets/cards/meslekler/sporcu.jpg",
+    "source": "wikipedia:en:Athlete",
+    "ok": true,
+    "bytes": 27615
+  },
+  "meslekler:futbolcu": {
+    "category": "meslekler",
+    "tr": "Futbolcu",
+    "slug": "futbolcu",
+    "rel_path": "assets/cards/meslekler/futbolcu.jpg",
+    "source": "wikipedia:en:Football player",
+    "ok": true,
+    "bytes": 24716
+  },
+  "meslekler:basketbolcu": {
+    "category": "meslekler",
+    "tr": "Basketbolcu",
+    "slug": "basketbolcu",
+    "rel_path": "assets/cards/meslekler/basketbolcu.jpg",
+    "source": "wikipedia:en:Basketball player",
+    "ok": true,
+    "bytes": 36476
+  },
+  "meslekler:yüzücü": {
+    "category": "meslekler",
+    "tr": "Yüzücü",
+    "slug": "yuzucu",
+    "rel_path": "assets/cards/meslekler/yuzucu.jpg",
+    "source": "wikipedia:en:Swimmer",
+    "ok": true,
+    "bytes": 38944
+  },
+  "meslekler:atlet": {
+    "category": "meslekler",
+    "tr": "Atlet",
+    "slug": "atlet",
+    "rel_path": "assets/cards/meslekler/atlet.jpg",
+    "source": "wikipedia:en:Track and field athlete",
+    "ok": true,
+    "bytes": 36322
+  },
+  "meslekler:güreşçi": {
+    "category": "meslekler",
+    "tr": "Güreşçi",
+    "slug": "guresci",
+    "rel_path": "assets/cards/meslekler/guresci.jpg",
+    "source": "wikipedia:en:Wrestler",
+    "ok": true,
+    "bytes": 27567
+  },
+  "meslekler:halterci": {
+    "category": "meslekler",
+    "tr": "Halterci",
+    "slug": "halterci",
+    "rel_path": "assets/cards/meslekler/halterci.jpg",
+    "source": "wikipedia:en:Weightlifter",
+    "ok": true,
+    "bytes": 22743
+  },
+  "meslekler:jimnastikçi": {
+    "category": "meslekler",
+    "tr": "Jimnastikçi",
+    "slug": "jimnastikci",
+    "rel_path": "assets/cards/meslekler/jimnastikci.jpg",
+    "source": "wikipedia:en:Gymnast",
+    "ok": true,
+    "bytes": 17988
+  },
+  "meslekler:dansçı": {
+    "category": "meslekler",
+    "tr": "Dansçı",
+    "slug": "dansci",
+    "rel_path": "assets/cards/meslekler/dansci.jpg",
+    "source": "wikipedia:en:Dancer",
+    "ok": true,
+    "bytes": 29824
+  },
+  "meslekler:balerin": {
+    "category": "meslekler",
+    "tr": "Balerin",
+    "slug": "balerin",
+    "rel_path": "assets/cards/meslekler/balerin.jpg",
+    "source": "wikipedia:en:Ballerina",
+    "ok": true,
+    "bytes": 26899
+  },
+  "meslekler:müzisyen": {
+    "category": "meslekler",
+    "tr": "Müzisyen",
+    "slug": "muzisyen",
+    "rel_path": "assets/cards/meslekler/muzisyen.jpg",
+    "source": "wikipedia:en:Musician",
+    "ok": true,
+    "bytes": 32947
+  },
+  "meslekler:besteci": {
+    "category": "meslekler",
+    "tr": "Besteci",
+    "slug": "besteci",
+    "rel_path": "assets/cards/meslekler/besteci.jpg",
+    "source": "wikipedia:en:Composer",
+    "ok": true,
+    "bytes": 28380
+  },
+  "meslekler:heykeltıraş": {
+    "category": "meslekler",
+    "tr": "Heykeltıraş",
+    "slug": "heykeltiras",
+    "rel_path": "assets/cards/meslekler/heykeltiras.jpg",
+    "source": "wikipedia:en:Sculptor",
+    "ok": true,
+    "bytes": 29363
+  },
+  "meslekler:şair": {
+    "category": "meslekler",
+    "tr": "Şair",
+    "slug": "sair",
+    "rel_path": "assets/cards/meslekler/sair.jpg",
+    "source": "wikipedia:en:Poet",
+    "ok": true,
+    "bytes": 19806
+  },
+  "meslekler:kütüphaneci": {
+    "category": "meslekler",
+    "tr": "Kütüphaneci",
+    "slug": "kutuphaneci",
+    "rel_path": "assets/cards/meslekler/kutuphaneci.jpg",
+    "source": "wikipedia:en:Librarian",
+    "ok": true,
+    "bytes": 24956
+  },
+  "meslekler:arşivci": {
+    "category": "meslekler",
+    "tr": "Arşivci",
+    "slug": "arsivci",
+    "rel_path": "assets/cards/meslekler/arsivci.jpg",
+    "source": "wikipedia:en:Archivist",
+    "ok": true,
+    "bytes": 29044
+  },
+  "meslekler:arkeolog": {
+    "category": "meslekler",
+    "tr": "Arkeolog",
+    "slug": "arkeolog",
+    "rel_path": "assets/cards/meslekler/arkeolog.jpg",
+    "source": "wikipedia:en:Archaeologist",
+    "ok": true,
+    "bytes": 49241
+  },
+  "meslekler:tarihçi": {
+    "category": "meslekler",
+    "tr": "Tarihçi",
+    "slug": "tarihci",
+    "rel_path": "assets/cards/meslekler/tarihci.jpg",
+    "source": "wikipedia:en:Historian",
+    "ok": true,
+    "bytes": 20643
+  },
+  "meslekler:sosyolog": {
+    "category": "meslekler",
+    "tr": "Sosyolog",
+    "slug": "sosyolog",
+    "rel_path": "assets/cards/meslekler/sosyolog.jpg",
+    "source": "wikipedia:tr:Sosyolog",
+    "ok": true,
+    "bytes": 15641
+  },
+  "meslekler:psikolog": {
+    "category": "meslekler",
+    "tr": "Psikolog",
+    "slug": "psikolog",
+    "rel_path": "assets/cards/meslekler/psikolog.jpg",
+    "source": "wikipedia:en:Psychologist",
+    "ok": true,
+    "bytes": 31661
+  },
+  "meslekler:filozof": {
+    "category": "meslekler",
+    "tr": "Filozof",
+    "slug": "filozof",
+    "rel_path": "assets/cards/meslekler/filozof.jpg",
+    "source": "wikipedia:en:Philosopher",
+    "ok": true,
+    "bytes": 30834
+  },
+  "meslekler:cerrah": {
+    "category": "meslekler",
+    "tr": "Cerrah",
+    "slug": "cerrah",
+    "rel_path": "assets/cards/meslekler/cerrah.jpg",
+    "source": "wikipedia:en:Surgeon",
+    "ok": true,
+    "bytes": 26031
+  },
+  "meslekler:diyetisyen": {
+    "category": "meslekler",
+    "tr": "Diyetisyen",
+    "slug": "diyetisyen",
+    "rel_path": "assets/cards/meslekler/diyetisyen.jpg",
+    "source": "wikipedia:en:Dietitian",
+    "ok": true,
+    "bytes": 32594
+  },
+  "meslekler:pedagog": {
+    "category": "meslekler",
+    "tr": "Pedagog",
+    "slug": "pedagog",
+    "rel_path": "assets/cards/meslekler/pedagog.jpg",
+    "source": "wikipedia:en:Pedagogue",
+    "ok": true,
+    "bytes": 58076
+  },
+  "meslekler:çilingir": {
+    "category": "meslekler",
+    "tr": "Çilingir",
+    "slug": "cilingir",
+    "rel_path": "assets/cards/meslekler/cilingir.jpg",
+    "source": "wikipedia:en:Locksmith",
+    "ok": true,
+    "bytes": 34472
+  },
+  "meslekler:çoban": {
+    "category": "meslekler",
+    "tr": "Çoban",
+    "slug": "coban",
+    "rel_path": "assets/cards/meslekler/coban.jpg",
+    "source": "wikipedia:en:Shepherd",
+    "ok": true,
+    "bytes": 24263
+  },
+  "vucudumuz:kalp": {
+    "category": "vucudumuz",
+    "tr": "Kalp",
+    "slug": "kalp",
+    "rel_path": "assets/cards/vucudumuz/kalp.jpg",
+    "source": "wikipedia:en:Heart",
+    "ok": true,
+    "bytes": 28451
+  },
+  "vucudumuz:beyin": {
+    "category": "vucudumuz",
+    "tr": "Beyin",
+    "slug": "beyin",
+    "rel_path": "assets/cards/vucudumuz/beyin.jpg",
+    "source": "wikipedia:en:Brain",
+    "ok": true,
+    "bytes": 27924
+  },
+  "vucudumuz:akciğer": {
+    "category": "vucudumuz",
+    "tr": "Akciğer",
+    "slug": "akciger",
+    "rel_path": "assets/cards/vucudumuz/akciger.jpg",
+    "source": "wikipedia:tr:Akciğer",
+    "ok": true,
+    "bytes": 33479
+  },
+  "vucudumuz:mide": {
+    "category": "vucudumuz",
+    "tr": "Mide",
+    "slug": "mide",
+    "rel_path": "assets/cards/vucudumuz/mide.jpg",
+    "source": "wikipedia:tr:Mide",
+    "ok": true,
+    "bytes": 15598
+  },
+  "vucudumuz:göz": {
+    "category": "vucudumuz",
+    "tr": "Göz",
+    "slug": "goz",
+    "rel_path": "assets/cards/vucudumuz/goz.jpg",
+    "source": "wikipedia:en:Eye",
+    "ok": true,
+    "bytes": 25327
+  },
+  "vucudumuz:kulak": {
+    "category": "vucudumuz",
+    "tr": "Kulak",
+    "slug": "kulak",
+    "rel_path": "assets/cards/vucudumuz/kulak.jpg",
+    "source": "wikipedia:en:Ear",
+    "ok": true,
+    "bytes": 31311
+  },
+  "vucudumuz:kemik": {
+    "category": "vucudumuz",
+    "tr": "Kemik",
+    "slug": "kemik",
+    "rel_path": "assets/cards/vucudumuz/kemik.jpg",
+    "source": "wikipedia:en:Bone",
+    "ok": true,
+    "bytes": 14926
+  },
+  "vucudumuz:kas": {
+    "category": "vucudumuz",
+    "tr": "Kas",
+    "slug": "kas",
+    "rel_path": "assets/cards/vucudumuz/kas.jpg",
+    "source": "wikipedia:tr:Kas",
+    "ok": true,
+    "bytes": 18831
+  },
+  "vucudumuz:diş": {
+    "category": "vucudumuz",
+    "tr": "Diş",
+    "slug": "dis",
+    "rel_path": "assets/cards/vucudumuz/dis.jpg",
+    "source": "wikipedia:en:Tooth",
+    "ok": true,
+    "bytes": 25722
+  },
+  "vucudumuz:kan": {
+    "category": "vucudumuz",
+    "tr": "Kan",
+    "slug": "kan",
+    "rel_path": "assets/cards/vucudumuz/kan.jpg",
+    "source": "wikipedia:en:Blood",
+    "ok": true,
+    "bytes": 22932
+  },
+  "vucudumuz:deri": {
+    "category": "vucudumuz",
+    "tr": "Deri",
+    "slug": "deri",
+    "rel_path": "assets/cards/vucudumuz/deri.jpg",
+    "source": "wikipedia:en:Skin",
+    "ok": true,
+    "bytes": 48673
+  },
+  "vucudumuz:saç": {
+    "category": "vucudumuz",
+    "tr": "Saç",
+    "slug": "sac",
+    "rel_path": "assets/cards/vucudumuz/sac.jpg",
+    "source": "wikipedia:en:Hair",
+    "ok": true,
+    "bytes": 45972
+  },
+  "vucudumuz:baş": {
+    "category": "vucudumuz",
+    "tr": "Baş",
+    "slug": "bas",
+    "rel_path": "assets/cards/vucudumuz/bas.jpg",
+    "source": "wikipedia:en:Head",
+    "ok": true,
+    "bytes": 26383
+  },
+  "vucudumuz:yüz": {
+    "category": "vucudumuz",
+    "tr": "Yüz",
+    "slug": "yuz",
+    "rel_path": "assets/cards/vucudumuz/yuz.jpg",
+    "source": "wikipedia:en:Face",
+    "ok": true,
+    "bytes": 18689
+  },
+  "vucudumuz:burun": {
+    "category": "vucudumuz",
+    "tr": "Burun",
+    "slug": "burun",
+    "rel_path": "assets/cards/vucudumuz/burun.jpg",
+    "source": "wikipedia:en:Nose",
+    "ok": true,
+    "bytes": 31427
+  },
+  "vucudumuz:ağız": {
+    "category": "vucudumuz",
+    "tr": "Ağız",
+    "slug": "agiz",
+    "rel_path": "assets/cards/vucudumuz/agiz.jpg",
+    "source": "wikipedia:en:Mouth",
+    "ok": true,
+    "bytes": 29542
+  },
+  "vucudumuz:dudak": {
+    "category": "vucudumuz",
+    "tr": "Dudak",
+    "slug": "dudak",
+    "rel_path": "assets/cards/vucudumuz/dudak.jpg",
+    "source": "wikipedia:en:Lip",
+    "ok": true,
+    "bytes": 20868
+  },
+  "vucudumuz:dil (organ)": {
+    "category": "vucudumuz",
+    "tr": "Dil (Organ)",
+    "slug": "dil_organ",
+    "rel_path": "assets/cards/vucudumuz/dil_organ.jpg",
+    "source": "wikipedia:en:Tongue",
+    "ok": true,
+    "bytes": 33302
+  },
+  "vucudumuz:boyun": {
+    "category": "vucudumuz",
+    "tr": "Boyun",
+    "slug": "boyun",
+    "rel_path": "assets/cards/vucudumuz/boyun.jpg",
+    "source": "wikipedia:en:Neck",
+    "ok": true,
+    "bytes": 15965
+  },
+  "vucudumuz:omuz": {
+    "category": "vucudumuz",
+    "tr": "Omuz",
+    "slug": "omuz",
+    "rel_path": "assets/cards/vucudumuz/omuz.jpg",
+    "source": "wikipedia:en:Shoulder",
+    "ok": true,
+    "bytes": 12738
+  },
+  "vucudumuz:kol": {
+    "category": "vucudumuz",
+    "tr": "Kol",
+    "slug": "kol",
+    "rel_path": "assets/cards/vucudumuz/kol.jpg",
+    "source": "wikipedia:en:Arm",
+    "ok": true,
+    "bytes": 6818
+  },
+  "vucudumuz:el": {
+    "category": "vucudumuz",
+    "tr": "El",
+    "slug": "el",
+    "rel_path": "assets/cards/vucudumuz/el.jpg",
+    "source": "wikipedia:en:Hand",
+    "ok": true,
+    "bytes": 19661
+  },
+  "vucudumuz:parmak": {
+    "category": "vucudumuz",
+    "tr": "Parmak",
+    "slug": "parmak",
+    "rel_path": "assets/cards/vucudumuz/parmak.jpg",
+    "source": "wikipedia:en:Finger",
+    "ok": true,
+    "bytes": 11112
+  },
+  "vucudumuz:tırnak": {
+    "category": "vucudumuz",
+    "tr": "Tırnak",
+    "slug": "tirnak",
+    "rel_path": "assets/cards/vucudumuz/tirnak.jpg",
+    "source": "wikipedia:tr:Tırnak",
+    "ok": true,
+    "bytes": 14307
+  },
+  "vucudumuz:sırt": {
+    "category": "vucudumuz",
+    "tr": "Sırt",
+    "slug": "sirt",
+    "rel_path": "assets/cards/vucudumuz/sirt.jpg",
+    "source": "wikipedia:en:Back",
+    "ok": true,
+    "bytes": 11249
+  },
+  "vucudumuz:karın": {
+    "category": "vucudumuz",
+    "tr": "Karın",
+    "slug": "karin",
+    "rel_path": "assets/cards/vucudumuz/karin.jpg",
+    "source": "wikipedia:en:Abdomen",
+    "ok": true,
+    "bytes": 13865
+  },
+  "vucudumuz:bacak": {
+    "category": "vucudumuz",
+    "tr": "Bacak",
+    "slug": "bacak",
+    "rel_path": "assets/cards/vucudumuz/bacak.jpg",
+    "source": "wikipedia:tr:Bacak",
+    "ok": true,
+    "bytes": 14005
+  },
+  "vucudumuz:ayak": {
+    "category": "vucudumuz",
+    "tr": "Ayak",
+    "slug": "ayak",
+    "rel_path": "assets/cards/vucudumuz/ayak.jpg",
+    "source": "wikipedia:en:Foot",
+    "ok": true,
+    "bytes": 14218
+  },
+  "vucudumuz:diz": {
+    "category": "vucudumuz",
+    "tr": "Diz",
+    "slug": "diz",
+    "rel_path": "assets/cards/vucudumuz/diz.jpg",
+    "source": "wikipedia:en:Knee",
+    "ok": true,
+    "bytes": 12949
+  },
+  "vucudumuz:dirsek": {
+    "category": "vucudumuz",
+    "tr": "Dirsek",
+    "slug": "dirsek",
+    "rel_path": "assets/cards/vucudumuz/dirsek.jpg",
+    "source": "wikipedia:en:Elbow",
+    "ok": true,
+    "bytes": 9304
+  },
+  "vucudumuz:bilek": {
+    "category": "vucudumuz",
+    "tr": "Bilek",
+    "slug": "bilek",
+    "rel_path": "assets/cards/vucudumuz/bilek.jpg",
+    "source": "wikipedia:en:Wrist",
+    "ok": true,
+    "bytes": 17757
+  },
+  "vucudumuz:topuk": {
+    "category": "vucudumuz",
+    "tr": "Topuk",
+    "slug": "topuk",
+    "rel_path": "assets/cards/vucudumuz/topuk.jpg",
+    "source": "wikipedia:en:Heel",
+    "ok": true,
+    "bytes": 28569
+  },
+  "vucudumuz:ayak parmağı": {
+    "category": "vucudumuz",
+    "tr": "Ayak Parmağı",
+    "slug": "ayak_parmagi",
+    "rel_path": "assets/cards/vucudumuz/ayak_parmagi.jpg",
+    "source": "wikipedia:en:Toe",
+    "ok": true,
+    "bytes": 11455
+  },
+  "vucudumuz:çene": {
+    "category": "vucudumuz",
+    "tr": "Çene",
+    "slug": "cene",
+    "rel_path": "assets/cards/vucudumuz/cene.jpg",
+    "source": "wikipedia:en:Jaw",
+    "ok": true,
+    "bytes": 32951
+  },
+  "vucudumuz:yanak": {
+    "category": "vucudumuz",
+    "tr": "Yanak",
+    "slug": "yanak",
+    "rel_path": "assets/cards/vucudumuz/yanak.jpg",
+    "source": "wikipedia:en:Cheek",
+    "ok": true,
+    "bytes": 8381
+  },
+  "vucudumuz:alın": {
+    "category": "vucudumuz",
+    "tr": "Alın",
+    "slug": "alin",
+    "rel_path": "assets/cards/vucudumuz/alin.jpg",
+    "source": "wikipedia:en:Forehead",
+    "ok": true,
+    "bytes": 22779
+  },
+  "vucudumuz:kaş": {
+    "category": "vucudumuz",
+    "tr": "Kaş",
+    "slug": "kas",
+    "rel_path": "assets/cards/vucudumuz/kas.jpg",
+    "source": "wikipedia:en:Eyebrow",
+    "ok": true,
+    "bytes": 18831
+  },
+  "vucudumuz:kirpik": {
+    "category": "vucudumuz",
+    "tr": "Kirpik",
+    "slug": "kirpik",
+    "rel_path": "assets/cards/vucudumuz/kirpik.jpg",
+    "source": "wikipedia:en:Eyelash",
+    "ok": true,
+    "bytes": 33336
+  },
+  "vucudumuz:göz kapağı": {
+    "category": "vucudumuz",
+    "tr": "Göz Kapağı",
+    "slug": "goz_kapagi",
+    "rel_path": "assets/cards/vucudumuz/goz_kapagi.jpg",
+    "source": "wikipedia:en:Eyelid",
+    "ok": true,
+    "bytes": 37072
+  },
+  "vucudumuz:göz bebeği": {
+    "category": "vucudumuz",
+    "tr": "Göz Bebeği",
+    "slug": "goz_bebegi",
+    "rel_path": "assets/cards/vucudumuz/goz_bebegi.jpg",
+    "source": "wikipedia:en:Pupil",
+    "ok": true,
+    "bytes": 24492
+  },
+  "vucudumuz:şakak": {
+    "category": "vucudumuz",
+    "tr": "Şakak",
+    "slug": "sakak",
+    "rel_path": "assets/cards/vucudumuz/sakak.jpg",
+    "source": "wikipedia:en:Temple",
+    "ok": true,
+    "bytes": 28321
+  },
+  "vucudumuz:ense": {
+    "category": "vucudumuz",
+    "tr": "Ense",
+    "slug": "ense",
+    "rel_path": "assets/cards/vucudumuz/ense.jpg",
+    "source": "wikipedia:en:Nape",
+    "ok": true,
+    "bytes": 32656
+  },
+  "vucudumuz:boğaz": {
+    "category": "vucudumuz",
+    "tr": "Boğaz",
+    "slug": "bogaz",
+    "rel_path": "assets/cards/vucudumuz/bogaz.jpg",
+    "source": "wikipedia:en:Throat",
+    "ok": true,
+    "bytes": 17100
+  },
+  "vucudumuz:bademcik": {
+    "category": "vucudumuz",
+    "tr": "Bademcik",
+    "slug": "bademcik",
+    "rel_path": "assets/cards/vucudumuz/bademcik.jpg",
+    "source": "wikipedia:en:Tonsil",
+    "ok": true,
+    "bytes": 14302
+  },
+  "vucudumuz:nefes borusu": {
+    "category": "vucudumuz",
+    "tr": "Nefes Borusu",
+    "slug": "nefes_borusu",
+    "rel_path": "assets/cards/vucudumuz/nefes_borusu.jpg",
+    "source": "commons:Trachea",
+    "ok": true,
+    "bytes": 12360
+  },
+  "vucudumuz:karaciğer": {
+    "category": "vucudumuz",
+    "tr": "Karaciğer",
+    "slug": "karaciger",
+    "rel_path": "assets/cards/vucudumuz/karaciger.jpg",
+    "source": "wikipedia:en:Liver",
+    "ok": true,
+    "bytes": 19085
+  },
+  "vucudumuz:safra kesesi": {
+    "category": "vucudumuz",
+    "tr": "Safra Kesesi",
+    "slug": "safra_kesesi",
+    "rel_path": "assets/cards/vucudumuz/safra_kesesi.jpg",
+    "source": "wikipedia:en:Gallbladder",
+    "ok": true,
+    "bytes": 18651
+  },
+  "vucudumuz:pankreas": {
+    "category": "vucudumuz",
+    "tr": "Pankreas",
+    "slug": "pankreas",
+    "rel_path": "assets/cards/vucudumuz/pankreas.jpg",
+    "source": "wikipedia:en:Pancreas",
+    "ok": true,
+    "bytes": 18473
+  },
+  "vucudumuz:dalak": {
+    "category": "vucudumuz",
+    "tr": "Dalak",
+    "slug": "dalak",
+    "rel_path": "assets/cards/vucudumuz/dalak.jpg",
+    "source": "wikipedia:tr:Dalak",
+    "ok": true,
+    "bytes": 18079
+  },
+  "vucudumuz:böbrek": {
+    "category": "vucudumuz",
+    "tr": "Böbrek",
+    "slug": "bobrek",
+    "rel_path": "assets/cards/vucudumuz/bobrek.jpg",
+    "source": "wikipedia:en:Kidney",
+    "ok": true,
+    "bytes": 26826
+  },
+  "vucudumuz:bağırsak": {
+    "category": "vucudumuz",
+    "tr": "Bağırsak",
+    "slug": "bagirsak",
+    "rel_path": "assets/cards/vucudumuz/bagirsak.jpg",
+    "source": "commons:Intestine",
+    "ok": true,
+    "bytes": 47101
+  },
+  "vucudumuz:damar": {
+    "category": "vucudumuz",
+    "tr": "Damar",
+    "slug": "damar",
+    "rel_path": "assets/cards/vucudumuz/damar.jpg",
+    "source": "commons:Blood Vessel",
+    "ok": true,
+    "bytes": 35605
+  },
+  "vucudumuz:sinir": {
+    "category": "vucudumuz",
+    "tr": "Sinir",
+    "slug": "sinir",
+    "rel_path": "assets/cards/vucudumuz/sinir.jpg",
+    "source": "wikipedia:en:Nerve",
+    "ok": true,
+    "bytes": 28882
+  },
+  "vucudumuz:omurilik": {
+    "category": "vucudumuz",
+    "tr": "Omurilik",
+    "slug": "omurilik",
+    "rel_path": "assets/cards/vucudumuz/omurilik.jpg",
+    "source": "wikipedia:en:Spinal Cord",
+    "ok": true,
+    "bytes": 23163
+  },
+  "vucudumuz:kaburga": {
+    "category": "vucudumuz",
+    "tr": "Kaburga",
+    "slug": "kaburga",
+    "rel_path": "assets/cards/vucudumuz/kaburga.jpg",
+    "source": "wikipedia:en:Rib",
+    "ok": true,
+    "bytes": 12642
+  },
+  "vucudumuz:köprücük kemiği": {
+    "category": "vucudumuz",
+    "tr": "Köprücük Kemiği",
+    "slug": "koprucuk_kemigi",
+    "rel_path": "assets/cards/vucudumuz/koprucuk_kemigi.jpg",
+    "source": "wikipedia:en:Collarbone",
+    "ok": true,
+    "bytes": 21432
+  },
+  "vucudumuz:leğen kemiği": {
+    "category": "vucudumuz",
+    "tr": "Leğen Kemiği",
+    "slug": "legen_kemigi",
+    "rel_path": "assets/cards/vucudumuz/legen_kemigi.jpg",
+    "source": "wikipedia:en:Pelvis",
+    "ok": true,
+    "bytes": 37487
+  },
+  "vucudumuz:uyluk kemiği": {
+    "category": "vucudumuz",
+    "tr": "Uyluk Kemiği",
+    "slug": "uyluk_kemigi",
+    "rel_path": "assets/cards/vucudumuz/uyluk_kemigi.jpg",
+    "source": "wikipedia:en:Femur",
+    "ok": true,
+    "bytes": 11654
+  },
+  "vucudumuz:kaval kemiği": {
+    "category": "vucudumuz",
+    "tr": "Kaval Kemiği",
+    "slug": "kaval_kemigi",
+    "rel_path": "assets/cards/vucudumuz/kaval_kemigi.jpg",
+    "source": "wikipedia:en:Shinbone",
+    "ok": true,
+    "bytes": 11571
+  },
+  "vucudumuz:baldır": {
+    "category": "vucudumuz",
+    "tr": "Baldır",
+    "slug": "baldir",
+    "rel_path": "assets/cards/vucudumuz/baldir.jpg",
+    "source": "wikipedia:tr:Baldır",
+    "ok": true,
+    "bytes": 18561
+  },
+  "vucudumuz:kıkırdak": {
+    "category": "vucudumuz",
+    "tr": "Kıkırdak",
+    "slug": "kikirdak",
+    "rel_path": "assets/cards/vucudumuz/kikirdak.jpg",
+    "source": "wikipedia:en:Cartilage",
+    "ok": true,
+    "bytes": 34241
+  },
+  "vucudumuz:tendon": {
+    "category": "vucudumuz",
+    "tr": "Tendon",
+    "slug": "tendon",
+    "rel_path": "assets/cards/vucudumuz/tendon.jpg",
+    "source": "wikipedia:en:Tendon",
+    "ok": true,
+    "bytes": 24289
+  },
+  "vucudumuz:ilik": {
+    "category": "vucudumuz",
+    "tr": "İlik",
+    "slug": "ilik",
+    "rel_path": "assets/cards/vucudumuz/ilik.jpg",
+    "source": "wikipedia:en:Bone Marrow",
+    "ok": true,
+    "bytes": 22802
+  },
+  "vucudumuz:doku": {
+    "category": "vucudumuz",
+    "tr": "Doku",
+    "slug": "doku",
+    "rel_path": "assets/cards/vucudumuz/doku.jpg",
+    "source": "wikipedia:tr:Doku",
+    "ok": true,
+    "bytes": 30328
+  },
+  "vucudumuz:organ": {
+    "category": "vucudumuz",
+    "tr": "Organ",
+    "slug": "organ",
+    "rel_path": "assets/cards/vucudumuz/organ.jpg",
+    "source": "wikipedia:tr:Organ",
+    "ok": true,
+    "bytes": 25012
+  },
+  "vucudumuz:sistem": {
+    "category": "vucudumuz",
+    "tr": "Sistem",
+    "slug": "sistem",
+    "rel_path": "assets/cards/vucudumuz/sistem.jpg",
+    "source": "wikipedia:tr:Sistem",
+    "ok": true,
+    "bytes": 38964
+  },
+  "vucudumuz:iskelet": {
+    "category": "vucudumuz",
+    "tr": "İskelet",
+    "slug": "iskelet",
+    "rel_path": "assets/cards/vucudumuz/iskelet.jpg",
+    "source": "wikipedia:en:Skeleton",
+    "ok": true,
+    "bytes": 29169
+  },
+  "vucudumuz:tansiyon": {
+    "category": "vucudumuz",
+    "tr": "Tansiyon",
+    "slug": "tansiyon",
+    "rel_path": "assets/cards/vucudumuz/tansiyon.jpg",
+    "source": "wikipedia:en:Blood Pressure",
+    "ok": true,
+    "bytes": 20661
+  },
+  "vucudumuz:ateş": {
+    "category": "vucudumuz",
+    "tr": "Ateş",
+    "slug": "ates",
+    "rel_path": "assets/cards/vucudumuz/ates.jpg",
+    "source": "wikipedia:en:Fever",
+    "ok": true,
+    "bytes": 18064
+  },
+  "vucudumuz:ter": {
+    "category": "vucudumuz",
+    "tr": "Ter",
+    "slug": "ter",
+    "rel_path": "assets/cards/vucudumuz/ter.jpg",
+    "source": "wikipedia:en:Sweat",
+    "ok": true,
+    "bytes": 20893
+  },
+  "vucudumuz:gözyaşı": {
+    "category": "vucudumuz",
+    "tr": "Gözyaşı",
+    "slug": "gozyasi",
+    "rel_path": "assets/cards/vucudumuz/gozyasi.jpg",
+    "source": "wikipedia:tr:Gözyaşı",
+    "ok": true,
+    "bytes": 19875
+  },
+  "vucudumuz:tükürük": {
+    "category": "vucudumuz",
+    "tr": "Tükürük",
+    "slug": "tukuruk",
+    "rel_path": "assets/cards/vucudumuz/tukuruk.jpg",
+    "source": "wikipedia:en:Saliva",
+    "ok": true,
+    "bytes": 11046
+  },
+  "vucudumuz:ses": {
+    "category": "vucudumuz",
+    "tr": "Ses",
+    "slug": "ses",
+    "rel_path": "assets/cards/vucudumuz/ses.jpg",
+    "source": "wikipedia:en:Voice",
+    "ok": true,
+    "bytes": 34947
+  },
+  "vucudumuz:gülümseme": {
+    "category": "vucudumuz",
+    "tr": "Gülümseme",
+    "slug": "gulumseme",
+    "rel_path": "assets/cards/vucudumuz/gulumseme.jpg",
+    "source": "wikipedia:en:Smile",
+    "ok": true,
+    "bytes": 15305
+  },
+  "vucudumuz:kahkaha": {
+    "category": "vucudumuz",
+    "tr": "Kahkaha",
+    "slug": "kahkaha",
+    "rel_path": "assets/cards/vucudumuz/kahkaha.jpg",
+    "source": "wikipedia:en:Laughter",
+    "ok": true,
+    "bytes": 18807
+  },
+  "vucudumuz:ağlama": {
+    "category": "vucudumuz",
+    "tr": "Ağlama",
+    "slug": "aglama",
+    "rel_path": "assets/cards/vucudumuz/aglama.jpg",
+    "source": "wikipedia:en:Crying",
+    "ok": true,
+    "bytes": 24480
+  },
+  "vucudumuz:esneme": {
+    "category": "vucudumuz",
+    "tr": "Esneme",
+    "slug": "esneme",
+    "rel_path": "assets/cards/vucudumuz/esneme.jpg",
+    "source": "wikipedia:en:Yawning",
+    "ok": true,
+    "bytes": 34705
+  },
+  "vucudumuz:hapşırma": {
+    "category": "vucudumuz",
+    "tr": "Hapşırma",
+    "slug": "hapsirma",
+    "rel_path": "assets/cards/vucudumuz/hapsirma.jpg",
+    "source": "wikipedia:en:Sneezing",
+    "ok": true,
+    "bytes": 27496
+  },
+  "vucudumuz:öksürük": {
+    "category": "vucudumuz",
+    "tr": "Öksürük",
+    "slug": "oksuruk",
+    "rel_path": "assets/cards/vucudumuz/oksuruk.jpg",
+    "source": "wikipedia:en:Cough",
+    "ok": true,
+    "bytes": 15402
+  },
+  "vucudumuz:avuç içi": {
+    "category": "vucudumuz",
+    "tr": "Avuç İçi",
+    "slug": "avuc_ici",
+    "rel_path": "assets/cards/vucudumuz/avuc_ici.jpg",
+    "source": "commons:Palm",
+    "ok": true,
+    "bytes": 36322
+  },
+  "vucudumuz:göz pınarı": {
+    "category": "vucudumuz",
+    "tr": "Göz Pınarı",
+    "slug": "goz_pinari",
+    "rel_path": "assets/cards/vucudumuz/goz_pinari.jpg",
+    "source": "wikipedia:en:Tear Duct",
+    "ok": true,
+    "bytes": 24621
+  },
+  "bilim_teknoloji:bilgisayar": {
+    "category": "bilim_teknoloji",
+    "tr": "Bilgisayar",
+    "slug": "bilgisayar",
+    "rel_path": "assets/cards/bilim_teknoloji/bilgisayar.jpg",
+    "source": "wikipedia:en:Computer",
+    "ok": true,
+    "bytes": 40450
+  },
+  "bilim_teknoloji:telefon": {
+    "category": "bilim_teknoloji",
+    "tr": "Telefon",
+    "slug": "telefon",
+    "rel_path": "assets/cards/bilim_teknoloji/telefon.jpg",
+    "source": "wikipedia:en:Telephone",
+    "ok": true,
+    "bytes": 23616
+  },
+  "bilim_teknoloji:tablet": {
+    "category": "bilim_teknoloji",
+    "tr": "Tablet",
+    "slug": "tablet",
+    "rel_path": "assets/cards/bilim_teknoloji/tablet.jpg",
+    "source": "wikipedia:en:Tablet computer",
+    "ok": true,
+    "bytes": 17840
+  },
+  "bilim_teknoloji:televizyon": {
+    "category": "bilim_teknoloji",
+    "tr": "Televizyon",
+    "slug": "televizyon",
+    "rel_path": "assets/cards/bilim_teknoloji/televizyon.jpg",
+    "source": "wikipedia:en:Television",
+    "ok": true,
+    "bytes": 34953
+  },
+  "bilim_teknoloji:teleskop": {
+    "category": "bilim_teknoloji",
+    "tr": "Teleskop",
+    "slug": "teleskop",
+    "rel_path": "assets/cards/bilim_teknoloji/teleskop.jpg",
+    "source": "wikipedia:en:Telescope",
+    "ok": true,
+    "bytes": 34070
+  },
+  "bilim_teknoloji:mikroskop": {
+    "category": "bilim_teknoloji",
+    "tr": "Mikroskop",
+    "slug": "mikroskop",
+    "rel_path": "assets/cards/bilim_teknoloji/mikroskop.jpg",
+    "source": "wikipedia:en:Microscope",
+    "ok": true,
+    "bytes": 21037
+  },
+  "bilim_teknoloji:kamera": {
+    "category": "bilim_teknoloji",
+    "tr": "Kamera",
+    "slug": "kamera",
+    "rel_path": "assets/cards/bilim_teknoloji/kamera.jpg",
+    "source": "wikipedia:en:Camera",
+    "ok": true,
+    "bytes": 23754
+  },
+  "bilim_teknoloji:kulaklık": {
+    "category": "bilim_teknoloji",
+    "tr": "Kulaklık",
+    "slug": "kulaklik",
+    "rel_path": "assets/cards/bilim_teknoloji/kulaklik.jpg",
+    "source": "wikipedia:en:Headphones",
+    "ok": true,
+    "bytes": 17591
+  },
+  "bilim_teknoloji:hoparlör": {
+    "category": "bilim_teknoloji",
+    "tr": "Hoparlör",
+    "slug": "hoparlor",
+    "rel_path": "assets/cards/bilim_teknoloji/hoparlor.jpg",
+    "source": "wikipedia:en:Loudspeaker",
+    "ok": true,
+    "bytes": 12674
+  },
+  "bilim_teknoloji:robot": {
+    "category": "bilim_teknoloji",
+    "tr": "Robot",
+    "slug": "robot",
+    "rel_path": "assets/cards/bilim_teknoloji/robot.jpg",
+    "source": "wikipedia:en:Robot",
+    "ok": true,
+    "bytes": 21116
+  },
+  "bilim_teknoloji:internet": {
+    "category": "bilim_teknoloji",
+    "tr": "İnternet",
+    "slug": "internet",
+    "rel_path": "assets/cards/bilim_teknoloji/internet.jpg",
+    "source": "wikipedia:en:Internet",
+    "ok": true,
+    "bytes": 36922
+  },
+  "bilim_teknoloji:yazılım": {
+    "category": "bilim_teknoloji",
+    "tr": "Yazılım",
+    "slug": "yazilim",
+    "rel_path": "assets/cards/bilim_teknoloji/yazilim.jpg",
+    "source": "wikipedia:en:Software",
+    "ok": true,
+    "bytes": 18473
+  },
+  "bilim_teknoloji:donanım": {
+    "category": "bilim_teknoloji",
+    "tr": "Donanım",
+    "slug": "donanim",
+    "rel_path": "assets/cards/bilim_teknoloji/donanim.jpg",
+    "source": "wikipedia:en:Computer hardware",
+    "ok": true,
+    "bytes": 40415
+  },
+  "bilim_teknoloji:yapay zeka": {
+    "category": "bilim_teknoloji",
+    "tr": "Yapay Zeka",
+    "slug": "yapay_zeka",
+    "rel_path": "assets/cards/bilim_teknoloji/yapay_zeka.jpg",
+    "source": "wikipedia:tr:Yapay Zeka",
+    "ok": true,
+    "bytes": 33070
+  },
+  "bilim_teknoloji:drone": {
+    "category": "bilim_teknoloji",
+    "tr": "Drone",
+    "slug": "drone",
+    "rel_path": "assets/cards/bilim_teknoloji/drone.jpg",
+    "source": "wikipedia:en:Unmanned aerial vehicle",
+    "ok": true,
+    "bytes": 17390
+  },
+  "bilim_teknoloji:uydu": {
+    "category": "bilim_teknoloji",
+    "tr": "Uydu",
+    "slug": "uydu",
+    "rel_path": "assets/cards/bilim_teknoloji/uydu.jpg",
+    "source": "wikipedia:en:Satellite",
+    "ok": true,
+    "bytes": 12343
+  },
+  "bilim_teknoloji:lazer": {
+    "category": "bilim_teknoloji",
+    "tr": "Lazer",
+    "slug": "lazer",
+    "rel_path": "assets/cards/bilim_teknoloji/lazer.jpg",
+    "source": "wikipedia:en:Laser",
+    "ok": true,
+    "bytes": 30621
+  },
+  "bilim_teknoloji:batarya": {
+    "category": "bilim_teknoloji",
+    "tr": "Batarya",
+    "slug": "batarya",
+    "rel_path": "assets/cards/bilim_teknoloji/batarya.jpg",
+    "source": "wikipedia:en:Electric battery",
+    "ok": true,
+    "bytes": 16287
+  },
+  "bilim_teknoloji:kablo": {
+    "category": "bilim_teknoloji",
+    "tr": "Kablo",
+    "slug": "kablo",
+    "rel_path": "assets/cards/bilim_teknoloji/kablo.jpg",
+    "source": "wikipedia:tr:Kablo",
+    "ok": true,
+    "bytes": 53398
+  },
+  "bilim_teknoloji:ekran": {
+    "category": "bilim_teknoloji",
+    "tr": "Ekran",
+    "slug": "ekran",
+    "rel_path": "assets/cards/bilim_teknoloji/ekran.jpg",
+    "source": "wikipedia:en:Display device",
+    "ok": true,
+    "bytes": 21722
+  },
+  "bilim_teknoloji:fare": {
+    "category": "bilim_teknoloji",
+    "tr": "Fare",
+    "slug": "fare",
+    "rel_path": "assets/cards/bilim_teknoloji/fare.jpg",
+    "source": "wikipedia:en:Computer mouse",
+    "ok": true,
+    "bytes": 17860
+  },
+  "bilim_teknoloji:veri": {
+    "category": "bilim_teknoloji",
+    "tr": "Veri",
+    "slug": "veri",
+    "rel_path": "assets/cards/bilim_teknoloji/veri.jpg",
+    "source": "wikipedia:tr:Veri",
+    "ok": true,
+    "bytes": 30627
+  },
+  "bilim_teknoloji:sunucu": {
+    "category": "bilim_teknoloji",
+    "tr": "Sunucu",
+    "slug": "sunucu",
+    "rel_path": "assets/cards/bilim_teknoloji/sunucu.jpg",
+    "source": "commons:Server",
+    "ok": true,
+    "bytes": 20634
+  },
+  "bilim_teknoloji:ağ": {
+    "category": "bilim_teknoloji",
+    "tr": "Ağ",
+    "slug": "ag",
+    "rel_path": "assets/cards/bilim_teknoloji/ag.jpg",
+    "source": "wikipedia:en:Computer network",
+    "ok": true,
+    "bytes": 38557
+  },
+  "bilim_teknoloji:bulut": {
+    "category": "bilim_teknoloji",
+    "tr": "Bulut",
+    "slug": "bulut",
+    "rel_path": "assets/cards/bilim_teknoloji/bulut.jpg",
+    "source": "wikipedia:tr:Bulut",
+    "ok": true,
+    "bytes": 24378
+  },
+  "bilim_teknoloji:algoritma": {
+    "category": "bilim_teknoloji",
+    "tr": "Algoritma",
+    "slug": "algoritma",
+    "rel_path": "assets/cards/bilim_teknoloji/algoritma.jpg",
+    "source": "commons:Algorithm",
+    "ok": true,
+    "bytes": 14878
+  },
+  "bilim_teknoloji:kod": {
+    "category": "bilim_teknoloji",
+    "tr": "Kod",
+    "slug": "kod",
+    "rel_path": "assets/cards/bilim_teknoloji/kod.jpg",
+    "source": "wikipedia:tr:Kod",
+    "ok": true,
+    "bytes": 39356
+  },
+  "bilim_teknoloji:program": {
+    "category": "bilim_teknoloji",
+    "tr": "Program",
+    "slug": "program",
+    "rel_path": "assets/cards/bilim_teknoloji/program.jpg",
+    "source": "wikipedia:en:Computer program",
+    "ok": true,
+    "bytes": 18473
+  },
+  "bilim_teknoloji:uygulama": {
+    "category": "bilim_teknoloji",
+    "tr": "Uygulama",
+    "slug": "uygulama",
+    "rel_path": "assets/cards/bilim_teknoloji/uygulama.jpg",
+    "source": "wikipedia:en:Application software",
+    "ok": true,
+    "bytes": 21922
+  },
+  "bilim_teknoloji:tarayıcı": {
+    "category": "bilim_teknoloji",
+    "tr": "Tarayıcı",
+    "slug": "tarayici",
+    "rel_path": "assets/cards/bilim_teknoloji/tarayici.jpg",
+    "source": "wikipedia:en:Web browser",
+    "ok": true,
+    "bytes": 12085
+  },
+  "bilim_teknoloji:arama motoru": {
+    "category": "bilim_teknoloji",
+    "tr": "Arama Motoru",
+    "slug": "arama_motoru",
+    "rel_path": "assets/cards/bilim_teknoloji/arama_motoru.jpg",
+    "source": "wikipedia:en:Search engine",
+    "ok": true,
+    "bytes": 13927
+  },
+  "bilim_teknoloji:sosyal medya": {
+    "category": "bilim_teknoloji",
+    "tr": "Sosyal Medya",
+    "slug": "sosyal_medya",
+    "rel_path": "assets/cards/bilim_teknoloji/sosyal_medya.jpg",
+    "source": "wikipedia:tr:Sosyal Medya",
+    "ok": true,
+    "bytes": 18054
+  },
+  "bilim_teknoloji:e-posta": {
+    "category": "bilim_teknoloji",
+    "tr": "E-posta",
+    "slug": "e_posta",
+    "rel_path": "assets/cards/bilim_teknoloji/e_posta.jpg",
+    "source": "wikipedia:en:Email",
+    "ok": true,
+    "bytes": 24911
+  },
+  "bilim_teknoloji:şifre": {
+    "category": "bilim_teknoloji",
+    "tr": "Şifre",
+    "slug": "sifre",
+    "rel_path": "assets/cards/bilim_teknoloji/sifre.jpg",
+    "source": "wikipedia:en:Password",
+    "ok": true,
+    "bytes": 14041
+  },
+  "bilim_teknoloji:virüs": {
+    "category": "bilim_teknoloji",
+    "tr": "Virüs",
+    "slug": "virus",
+    "rel_path": "assets/cards/bilim_teknoloji/virus.jpg",
+    "source": "wikipedia:en:Computer virus",
+    "ok": true,
+    "bytes": 46488
+  },
+  "bilim_teknoloji:antivirüs": {
+    "category": "bilim_teknoloji",
+    "tr": "Antivirüs",
+    "slug": "antivirus",
+    "rel_path": "assets/cards/bilim_teknoloji/antivirus.jpg",
+    "source": "wikipedia:en:Antivirus software",
+    "ok": true,
+    "bytes": 18111
+  },
+  "bilim_teknoloji:hacker": {
+    "category": "bilim_teknoloji",
+    "tr": "Hacker",
+    "slug": "hacker",
+    "rel_path": "assets/cards/bilim_teknoloji/hacker.jpg",
+    "source": "wikipedia:tr:Hacker",
+    "ok": true,
+    "bytes": 35149
+  },
+  "bilim_teknoloji:şifreleme": {
+    "category": "bilim_teknoloji",
+    "tr": "Şifreleme",
+    "slug": "sifreleme",
+    "rel_path": "assets/cards/bilim_teknoloji/sifreleme.jpg",
+    "source": "wikipedia:en:Encryption",
+    "ok": true,
+    "bytes": 28514
+  },
+  "bilim_teknoloji:kripto": {
+    "category": "bilim_teknoloji",
+    "tr": "Kripto",
+    "slug": "kripto",
+    "rel_path": "assets/cards/bilim_teknoloji/kripto.jpg",
+    "source": "wikipedia:tr:Kripto",
+    "ok": true,
+    "bytes": 33006
+  },
+  "bilim_teknoloji:blockchain": {
+    "category": "bilim_teknoloji",
+    "tr": "Blockchain",
+    "slug": "blockchain",
+    "rel_path": "assets/cards/bilim_teknoloji/blockchain.jpg",
+    "source": "wikipedia:tr:Blockchain",
+    "ok": true,
+    "bytes": 35062
+  },
+  "bilim_teknoloji:sanal gerçeklik": {
+    "category": "bilim_teknoloji",
+    "tr": "Sanal Gerçeklik",
+    "slug": "sanal_gerceklik",
+    "rel_path": "assets/cards/bilim_teknoloji/sanal_gerceklik.jpg",
+    "source": "wikipedia:en:Virtual reality",
+    "ok": true,
+    "bytes": 25059
+  },
+  "bilim_teknoloji:artırılmış gerçeklik": {
+    "category": "bilim_teknoloji",
+    "tr": "Artırılmış Gerçeklik",
+    "slug": "artirilmis_gerceklik",
+    "rel_path": "assets/cards/bilim_teknoloji/artirilmis_gerceklik.jpg",
+    "source": "wikipedia:en:Augmented reality",
+    "ok": true,
+    "bytes": 20393
+  },
+  "bilim_teknoloji:metaverse": {
+    "category": "bilim_teknoloji",
+    "tr": "Metaverse",
+    "slug": "metaverse",
+    "rel_path": "assets/cards/bilim_teknoloji/metaverse.jpg",
+    "source": "wikipedia:en:Metaverse",
+    "ok": true,
+    "bytes": 26922
+  },
+  "bilim_teknoloji:3d yazıcı": {
+    "category": "bilim_teknoloji",
+    "tr": "3D Yazıcı",
+    "slug": "3d_yazici",
+    "rel_path": "assets/cards/bilim_teknoloji/3d_yazici.jpg",
+    "source": "commons:3D printing",
+    "ok": true,
+    "bytes": 24745
+  },
+  "bilim_teknoloji:nanoteknoloji": {
+    "category": "bilim_teknoloji",
+    "tr": "Nanoteknoloji",
+    "slug": "nanoteknoloji",
+    "rel_path": "assets/cards/bilim_teknoloji/nanoteknoloji.jpg",
+    "source": "wikipedia:en:Nanotechnology",
+    "ok": true,
+    "bytes": 21494
+  },
+  "bilim_teknoloji:biyoteknoloji": {
+    "category": "bilim_teknoloji",
+    "tr": "Biyoteknoloji",
+    "slug": "biyoteknoloji",
+    "rel_path": "assets/cards/bilim_teknoloji/biyoteknoloji.jpg",
+    "source": "wikipedia:en:Biotechnology",
+    "ok": true,
+    "bytes": 27468
+  },
+  "bilim_teknoloji:klonlama": {
+    "category": "bilim_teknoloji",
+    "tr": "Klonlama",
+    "slug": "klonlama",
+    "rel_path": "assets/cards/bilim_teknoloji/klonlama.jpg",
+    "source": "wikipedia:en:Cloning",
+    "ok": true,
+    "bytes": 33383
+  },
+  "bilim_teknoloji:kök hücre": {
+    "category": "bilim_teknoloji",
+    "tr": "Kök Hücre",
+    "slug": "kok_hucre",
+    "rel_path": "assets/cards/bilim_teknoloji/kok_hucre.jpg",
+    "source": "wikipedia:en:Stem cell",
+    "ok": true,
+    "bytes": 46203
+  },
+  "bilim_teknoloji:aşı": {
+    "category": "bilim_teknoloji",
+    "tr": "Aşı",
+    "slug": "asi",
+    "rel_path": "assets/cards/bilim_teknoloji/asi.jpg",
+    "source": "wikipedia:en:Vaccine",
+    "ok": true,
+    "bytes": 27300
+  },
+  "bilim_teknoloji:antibiyotik": {
+    "category": "bilim_teknoloji",
+    "tr": "Antibiyotik",
+    "slug": "antibiyotik",
+    "rel_path": "assets/cards/bilim_teknoloji/antibiyotik.jpg",
+    "source": "wikipedia:en:Antibiotic",
+    "ok": true,
+    "bytes": 17642
+  },
+  "bilim_teknoloji:röntgen": {
+    "category": "bilim_teknoloji",
+    "tr": "Röntgen",
+    "slug": "rontgen",
+    "rel_path": "assets/cards/bilim_teknoloji/rontgen.jpg",
+    "source": "wikipedia:en:X-ray",
+    "ok": true,
+    "bytes": 13905
+  },
+  "bilim_teknoloji:tomografi": {
+    "category": "bilim_teknoloji",
+    "tr": "Tomografi",
+    "slug": "tomografi",
+    "rel_path": "assets/cards/bilim_teknoloji/tomografi.jpg",
+    "source": "wikipedia:en:CT scan",
+    "ok": true,
+    "bytes": 16216
+  },
+  "bilim_teknoloji:ultrason": {
+    "category": "bilim_teknoloji",
+    "tr": "Ultrason",
+    "slug": "ultrason",
+    "rel_path": "assets/cards/bilim_teknoloji/ultrason.jpg",
+    "source": "wikipedia:en:Ultrasound",
+    "ok": true,
+    "bytes": 23005
+  },
+  "bilim_teknoloji:radar": {
+    "category": "bilim_teknoloji",
+    "tr": "Radar",
+    "slug": "radar",
+    "rel_path": "assets/cards/bilim_teknoloji/radar.jpg",
+    "source": "wikipedia:en:Radar",
+    "ok": true,
+    "bytes": 36017
+  },
+  "bilim_teknoloji:sonar": {
+    "category": "bilim_teknoloji",
+    "tr": "Sonar",
+    "slug": "sonar",
+    "rel_path": "assets/cards/bilim_teknoloji/sonar.jpg",
+    "source": "wikipedia:en:Sonar",
+    "ok": true,
+    "bytes": 35790
+  },
+  "bilim_teknoloji:gps": {
+    "category": "bilim_teknoloji",
+    "tr": "GPS",
+    "slug": "gps",
+    "rel_path": "assets/cards/bilim_teknoloji/gps.jpg",
+    "source": "wikipedia:en:Global Positioning System",
+    "ok": true,
+    "bytes": 17403
+  },
+  "bilim_teknoloji:pusula": {
+    "category": "bilim_teknoloji",
+    "tr": "Pusula",
+    "slug": "pusula",
+    "rel_path": "assets/cards/bilim_teknoloji/pusula.jpg",
+    "source": "wikipedia:en:Compass",
+    "ok": true,
+    "bytes": 16781
+  },
+  "bilim_teknoloji:harita": {
+    "category": "bilim_teknoloji",
+    "tr": "Harita",
+    "slug": "harita",
+    "rel_path": "assets/cards/bilim_teknoloji/harita.jpg",
+    "source": "wikipedia:en:Map",
+    "ok": true,
+    "bytes": 55248
+  },
+  "bilim_teknoloji:koordinat": {
+    "category": "bilim_teknoloji",
+    "tr": "Koordinat",
+    "slug": "koordinat",
+    "rel_path": "assets/cards/bilim_teknoloji/koordinat.jpg",
+    "source": "commons:Geographic coordinate system",
+    "ok": true,
+    "bytes": 27926
+  },
+  "bilim_teknoloji:boylam": {
+    "category": "bilim_teknoloji",
+    "tr": "Boylam",
+    "slug": "boylam",
+    "rel_path": "assets/cards/bilim_teknoloji/boylam.jpg",
+    "source": "commons:Longitude",
+    "ok": true,
+    "bytes": 39425
+  },
+  "bilim_teknoloji:ekvator": {
+    "category": "bilim_teknoloji",
+    "tr": "Ekvator",
+    "slug": "ekvator",
+    "rel_path": "assets/cards/bilim_teknoloji/ekvator.jpg",
+    "source": "wikipedia:en:Equator",
+    "ok": true,
+    "bytes": 10925
+  },
+  "bilim_teknoloji:kutup": {
+    "category": "bilim_teknoloji",
+    "tr": "Kutup",
+    "slug": "kutup",
+    "rel_path": "assets/cards/bilim_teknoloji/kutup.jpg",
+    "source": "wikipedia:en:Geographical pole",
+    "ok": true,
+    "bytes": 26613
+  },
+  "bilim_teknoloji:meridyen": {
+    "category": "bilim_teknoloji",
+    "tr": "Meridyen",
+    "slug": "meridyen",
+    "rel_path": "assets/cards/bilim_teknoloji/meridyen.jpg",
+    "source": "wikipedia:en:Meridian (geography)",
+    "ok": true,
+    "bytes": 24587
+  },
+  "bilim_teknoloji:saat": {
+    "category": "bilim_teknoloji",
+    "tr": "Saat",
+    "slug": "saat",
+    "rel_path": "assets/cards/bilim_teknoloji/saat.jpg",
+    "source": "wikipedia:en:Clock",
+    "ok": true,
+    "bytes": 34641
+  },
+  "bilim_teknoloji:takvim": {
+    "category": "bilim_teknoloji",
+    "tr": "Takvim",
+    "slug": "takvim",
+    "rel_path": "assets/cards/bilim_teknoloji/takvim.jpg",
+    "source": "wikipedia:en:Calendar",
+    "ok": true,
+    "bytes": 26551
+  },
+  "bilim_teknoloji:kronometre": {
+    "category": "bilim_teknoloji",
+    "tr": "Kronometre",
+    "slug": "kronometre",
+    "rel_path": "assets/cards/bilim_teknoloji/kronometre.jpg",
+    "source": "wikipedia:en:Stopwatch",
+    "ok": true,
+    "bytes": 20830
+  },
+  "bilim_teknoloji:termometre": {
+    "category": "bilim_teknoloji",
+    "tr": "Termometre",
+    "slug": "termometre",
+    "rel_path": "assets/cards/bilim_teknoloji/termometre.jpg",
+    "source": "wikipedia:en:Thermometer",
+    "ok": true,
+    "bytes": 28119
+  },
+  "bilim_teknoloji:barometre": {
+    "category": "bilim_teknoloji",
+    "tr": "Barometre",
+    "slug": "barometre",
+    "rel_path": "assets/cards/bilim_teknoloji/barometre.jpg",
+    "source": "wikipedia:en:Barometer",
+    "ok": true,
+    "bytes": 27387
+  },
+  "bilim_teknoloji:anemometre": {
+    "category": "bilim_teknoloji",
+    "tr": "Anemometre",
+    "slug": "anemometre",
+    "rel_path": "assets/cards/bilim_teknoloji/anemometre.jpg",
+    "source": "wikipedia:en:Anemometer",
+    "ok": true,
+    "bytes": 9919
+  },
+  "bilim_teknoloji:mikrometre": {
+    "category": "bilim_teknoloji",
+    "tr": "Mikrometre",
+    "slug": "mikrometre",
+    "rel_path": "assets/cards/bilim_teknoloji/mikrometre.jpg",
+    "source": "wikipedia:tr:Mikrometre",
+    "ok": true,
+    "bytes": 7380
+  },
+  "bilim_teknoloji:astronomi": {
+    "category": "bilim_teknoloji",
+    "tr": "Astronomi",
+    "slug": "astronomi",
+    "rel_path": "assets/cards/bilim_teknoloji/astronomi.jpg",
+    "source": "wikipedia:en:Astronomy",
+    "ok": true,
+    "bytes": 9251
+  },
+  "bilim_teknoloji:kimya": {
+    "category": "bilim_teknoloji",
+    "tr": "Kimya",
+    "slug": "kimya",
+    "rel_path": "assets/cards/bilim_teknoloji/kimya.jpg",
+    "source": "commons:Chemistry",
+    "ok": true,
+    "bytes": 27060
+  },
+  "bilim_teknoloji:biyoloji": {
+    "category": "bilim_teknoloji",
+    "tr": "Biyoloji",
+    "slug": "biyoloji",
+    "rel_path": "assets/cards/bilim_teknoloji/biyoloji.jpg",
+    "source": "wikipedia:tr:Biyoloji",
+    "ok": true,
+    "bytes": 38488
+  },
+  "bilim_teknoloji:matematik": {
+    "category": "bilim_teknoloji",
+    "tr": "Matematik",
+    "slug": "matematik",
+    "rel_path": "assets/cards/bilim_teknoloji/matematik.jpg",
+    "source": "wikipedia:en:Mathematics",
+    "ok": true,
+    "bytes": 58076
+  },
+  "bilim_teknoloji:mantık": {
+    "category": "bilim_teknoloji",
+    "tr": "Mantık",
+    "slug": "mantik",
+    "rel_path": "assets/cards/bilim_teknoloji/mantik.jpg",
+    "source": "wikipedia:en:Logic",
+    "ok": true,
+    "bytes": 5532
+  },
+  "bilim_teknoloji:felsefe": {
+    "category": "bilim_teknoloji",
+    "tr": "Felsefe",
+    "slug": "felsefe",
+    "rel_path": "assets/cards/bilim_teknoloji/felsefe.jpg",
+    "source": "wikipedia:en:Philosophy",
+    "ok": true,
+    "bytes": 28092
+  },
+  "bilim_teknoloji:diyot": {
+    "category": "bilim_teknoloji",
+    "tr": "Diyot",
+    "slug": "diyot",
+    "rel_path": "assets/cards/bilim_teknoloji/diyot.jpg",
+    "source": "wikipedia:en:Diode",
+    "ok": true,
+    "bytes": 10687
+  },
+  "bilim_teknoloji:transistör": {
+    "category": "bilim_teknoloji",
+    "tr": "Transistör",
+    "slug": "transistor",
+    "rel_path": "assets/cards/bilim_teknoloji/transistor.jpg",
+    "source": "wikipedia:en:Transistor",
+    "ok": true,
+    "bytes": 22140
+  },
+  "bilim_teknoloji:çip": {
+    "category": "bilim_teknoloji",
+    "tr": "Çip",
+    "slug": "cip",
+    "rel_path": "assets/cards/bilim_teknoloji/cip.jpg",
+    "source": "wikipedia:en:Integrated circuit",
+    "ok": true,
+    "bytes": 27139
+  },
+  "bilim_teknoloji:optik": {
+    "category": "bilim_teknoloji",
+    "tr": "Optik",
+    "slug": "optik",
+    "rel_path": "assets/cards/bilim_teknoloji/optik.jpg",
+    "source": "wikipedia:tr:Optik",
+    "ok": true,
+    "bytes": 8676
+  },
+  "legenderis:pegasus": {
+    "category": "legenderis",
+    "tr": "Pegasus",
+    "slug": "pegasus",
+    "rel_path": "assets/cards/legenderis/pegasus.jpg",
+    "source": "wikipedia:en:Pegasus",
+    "ok": true,
+    "bytes": 31329
+  },
+  "legenderis:medusa": {
+    "category": "legenderis",
+    "tr": "Medusa",
+    "slug": "medusa",
+    "rel_path": "assets/cards/legenderis/medusa.jpg",
+    "source": "wikipedia:en:Medusa",
+    "ok": true,
+    "bytes": 35776
+  },
+  "legenderis:ejderha": {
+    "category": "legenderis",
+    "tr": "Ejderha",
+    "slug": "ejderha",
+    "rel_path": "assets/cards/legenderis/ejderha.jpg",
+    "source": "wikipedia:en:Dragon",
+    "ok": true,
+    "bytes": 18104
+  },
+  "legenderis:minotor": {
+    "category": "legenderis",
+    "tr": "Minotor",
+    "slug": "minotor",
+    "rel_path": "assets/cards/legenderis/minotor.jpg",
+    "source": "wikipedia:en:Minotaur",
+    "ok": true,
+    "bytes": 30154
+  },
+  "legenderis:kiklops": {
+    "category": "legenderis",
+    "tr": "Kiklops",
+    "slug": "kiklops",
+    "rel_path": "assets/cards/legenderis/kiklops.jpg",
+    "source": "wikipedia:en:Cyclops",
+    "ok": true,
+    "bytes": 25181
+  },
+  "legenderis:elf": {
+    "category": "legenderis",
+    "tr": "Elf",
+    "slug": "elf",
+    "rel_path": "assets/cards/legenderis/elf.jpg",
+    "source": "wikipedia:en:Elf",
+    "ok": true,
+    "bytes": 24120
+  },
+  "legenderis:trol": {
+    "category": "legenderis",
+    "tr": "Trol",
+    "slug": "trol",
+    "rel_path": "assets/cards/legenderis/trol.jpg",
+    "source": "wikipedia:en:Troll",
+    "ok": true,
+    "bytes": 45270
+  },
+  "legenderis:deniz kızı": {
+    "category": "legenderis",
+    "tr": "Deniz Kızı",
+    "slug": "deniz_kizi",
+    "rel_path": "assets/cards/legenderis/deniz_kizi.jpg",
+    "source": "wikipedia:en:Mermaid",
+    "ok": true,
+    "bytes": 33115
+  },
+  "legenderis:kurt adam": {
+    "category": "legenderis",
+    "tr": "Kurt Adam",
+    "slug": "kurt_adam",
+    "rel_path": "assets/cards/legenderis/kurt_adam.jpg",
+    "source": "wikipedia:en:Werewolf",
+    "ok": true,
+    "bytes": 57413
+  },
+  "legenderis:vampir": {
+    "category": "legenderis",
+    "tr": "Vampir",
+    "slug": "vampir",
+    "rel_path": "assets/cards/legenderis/vampir.jpg",
+    "source": "wikipedia:en:Vampire",
+    "ok": true,
+    "bytes": 22309
+  },
+  "legenderis:golem": {
+    "category": "legenderis",
+    "tr": "Golem",
+    "slug": "golem",
+    "rel_path": "assets/cards/legenderis/golem.jpg",
+    "source": "wikipedia:en:Golem",
+    "ok": true,
+    "bytes": 56991
+  },
+  "legenderis:şahmeran": {
+    "category": "legenderis",
+    "tr": "Şahmeran",
+    "slug": "sahmeran",
+    "rel_path": "assets/cards/legenderis/sahmeran.jpg",
+    "source": "wikipedia:en:Shahmaran",
+    "ok": true,
+    "bytes": 32270
+  },
+  "legenderis:zümrüdüanka": {
+    "category": "legenderis",
+    "tr": "Zümrüdüanka",
+    "slug": "zumruduanka",
+    "rel_path": "assets/cards/legenderis/zumruduanka.jpg",
+    "source": "wikipedia:tr:Zümrüdüanka",
+    "ok": true,
+    "bytes": 34012
+  },
+  "legenderis:kentaur": {
+    "category": "legenderis",
+    "tr": "Kentaur",
+    "slug": "kentaur",
+    "rel_path": "assets/cards/legenderis/kentaur.jpg",
+    "source": "wikipedia:en:Centaur",
+    "ok": true,
+    "bytes": 16170
+  },
+  "legenderis:grifon": {
+    "category": "legenderis",
+    "tr": "Grifon",
+    "slug": "grifon",
+    "rel_path": "assets/cards/legenderis/grifon.jpg",
+    "source": "wikipedia:en:Griffin",
+    "ok": true,
+    "bytes": 31199
+  },
+  "legenderis:krakken": {
+    "category": "legenderis",
+    "tr": "Krakken",
+    "slug": "krakken",
+    "rel_path": "assets/cards/legenderis/krakken.jpg",
+    "source": "wikipedia:en:Kraken",
+    "ok": true,
+    "bytes": 61798
+  },
+  "legenderis:yeti": {
+    "category": "legenderis",
+    "tr": "Yeti",
+    "slug": "yeti",
+    "rel_path": "assets/cards/legenderis/yeti.jpg",
+    "source": "wikipedia:en:Yeti",
+    "ok": true,
+    "bytes": 36415
+  },
+  "legenderis:kocaayak": {
+    "category": "legenderis",
+    "tr": "Kocaayak",
+    "slug": "kocaayak",
+    "rel_path": "assets/cards/legenderis/kocaayak.jpg",
+    "source": "wikipedia:en:Bigfoot",
+    "ok": true,
+    "bytes": 32448
+  },
+  "legenderis:kelpie": {
+    "category": "legenderis",
+    "tr": "Kelpie",
+    "slug": "kelpie",
+    "rel_path": "assets/cards/legenderis/kelpie.jpg",
+    "source": "wikipedia:en:Kelpie",
+    "ok": true,
+    "bytes": 35940
+  },
+  "legenderis:gorgon": {
+    "category": "legenderis",
+    "tr": "Gorgon",
+    "slug": "gorgon",
+    "rel_path": "assets/cards/legenderis/gorgon.jpg",
+    "source": "wikipedia:en:Gorgon",
+    "ok": true,
+    "bytes": 23631
+  },
+  "legenderis:mantikore": {
+    "category": "legenderis",
+    "tr": "Mantikore",
+    "slug": "mantikore",
+    "rel_path": "assets/cards/legenderis/mantikore.jpg",
+    "source": "wikipedia:en:Manticore",
+    "ok": true,
+    "bytes": 36533
+  },
+  "legenderis:leviathan": {
+    "category": "legenderis",
+    "tr": "Leviathan",
+    "slug": "leviathan",
+    "rel_path": "assets/cards/legenderis/leviathan.jpg",
+    "source": "wikipedia:en:Leviathan",
+    "ok": true,
+    "bytes": 32917
+  },
+  "legenderis:peri": {
+    "category": "legenderis",
+    "tr": "Peri",
+    "slug": "peri",
+    "rel_path": "assets/cards/legenderis/peri.jpg",
+    "source": "wikipedia:en:Fairy",
+    "ok": true,
+    "bytes": 34368
+  },
+  "legenderis:cüce": {
+    "category": "legenderis",
+    "tr": "Cüce",
+    "slug": "cuce",
+    "rel_path": "assets/cards/legenderis/cuce.jpg",
+    "source": "wikipedia:en:Dwarf (folklore)",
+    "ok": true,
+    "bytes": 51011
+  },
+  "legenderis:ogre": {
+    "category": "legenderis",
+    "tr": "Ogre",
+    "slug": "ogre",
+    "rel_path": "assets/cards/legenderis/ogre.jpg",
+    "source": "wikipedia:en:Ogre",
+    "ok": true,
+    "bytes": 34869
+  },
+  "legenderis:dede korkut": {
+    "category": "legenderis",
+    "tr": "Dede Korkut",
+    "slug": "dede_korkut",
+    "rel_path": "assets/cards/legenderis/dede_korkut.jpg",
+    "source": "wikipedia:en:Book of Dede Korkut",
+    "ok": true,
+    "bytes": 24820
+  },
+  "legenderis:nasreddin hoca": {
+    "category": "legenderis",
+    "tr": "Nasreddin Hoca",
+    "slug": "nasreddin_hoca",
+    "rel_path": "assets/cards/legenderis/nasreddin_hoca.jpg",
+    "source": "wikipedia:en:Nasreddin",
+    "ok": true,
+    "bytes": 37255
+  },
+  "legenderis:keloğlan": {
+    "category": "legenderis",
+    "tr": "Keloğlan",
+    "slug": "keloglan",
+    "rel_path": "assets/cards/legenderis/keloglan.jpg",
+    "source": "wikipedia:en:Keloğlan",
+    "ok": true,
+    "bytes": 35525
+  },
+  "legenderis:tekboynuz": {
+    "category": "legenderis",
+    "tr": "Tekboynuz",
+    "slug": "tekboynuz",
+    "rel_path": "assets/cards/legenderis/tekboynuz.jpg",
+    "source": "wikipedia:en:Unicorn",
+    "ok": true,
+    "bytes": 34812
+  },
+  "legenderis:dev": {
+    "category": "legenderis",
+    "tr": "Dev",
+    "slug": "dev",
+    "rel_path": "assets/cards/legenderis/dev.jpg",
+    "source": "wikipedia:en:Giant (mythology)",
+    "ok": true,
+    "bytes": 51914
+  },
+  "legenderis:büyücü": {
+    "category": "legenderis",
+    "tr": "Büyücü",
+    "slug": "buyucu",
+    "rel_path": "assets/cards/legenderis/buyucu.jpg",
+    "source": "wikipedia:en:Magician (fantasy)",
+    "ok": true,
+    "bytes": 44527
+  },
+  "legenderis:pinokyo": {
+    "category": "legenderis",
+    "tr": "Pinokyo",
+    "slug": "pinokyo",
+    "rel_path": "assets/cards/legenderis/pinokyo.jpg",
+    "source": "wikipedia:en:Pinocchio",
+    "ok": true,
+    "bytes": 47472
+  },
+  "legenderis:maui": {
+    "category": "legenderis",
+    "tr": "Maui",
+    "slug": "maui",
+    "rel_path": "assets/cards/legenderis/maui.jpg",
+    "source": "wikipedia:tr:Maui",
+    "ok": true,
+    "bytes": 35552
+  },
+  "legenderis:gretel": {
+    "category": "legenderis",
+    "tr": "Gretel",
+    "slug": "gretel",
+    "rel_path": "assets/cards/legenderis/gretel.jpg",
+    "source": "wikipedia:en:Gretel",
+    "ok": true,
+    "bytes": 51995
+  },
+  "legenderis:sindirella": {
+    "category": "legenderis",
+    "tr": "Sindirella",
+    "slug": "sindirella",
+    "rel_path": "assets/cards/legenderis/sindirella.jpg",
+    "source": "wikipedia:en:Cinderella",
+    "ok": true,
+    "bytes": 30640
+  },
+  "legenderis:alaaddin": {
+    "category": "legenderis",
+    "tr": "Alaaddin",
+    "slug": "alaaddin",
+    "rel_path": "assets/cards/legenderis/alaaddin.jpg",
+    "source": "wikipedia:en:Aladdin",
+    "ok": true,
+    "bytes": 35522
+  },
+  "legenderis:pamuk prenses": {
+    "category": "legenderis",
+    "tr": "Pamuk Prenses",
+    "slug": "pamuk_prenses",
+    "rel_path": "assets/cards/legenderis/pamuk_prenses.jpg",
+    "source": "wikipedia:en:Snow White",
+    "ok": true,
+    "bytes": 32236
+  },
+  "legenderis:sinbad": {
+    "category": "legenderis",
+    "tr": "Sinbad",
+    "slug": "sinbad",
+    "rel_path": "assets/cards/legenderis/sinbad.jpg",
+    "source": "wikipedia:en:Sinbad the Sailor",
+    "ok": true,
+    "bytes": 41121
+  },
+  "legenderis:kırmızı başlıklı kız": {
+    "category": "legenderis",
+    "tr": "Kırmızı Başlıklı Kız",
+    "slug": "kirmizi_baslikli_kiz",
+    "rel_path": "assets/cards/legenderis/kirmizi_baslikli_kiz.jpg",
+    "source": "wikipedia:en:Little Red Riding Hood",
+    "ok": true,
+    "bytes": 31060
+  },
+  "legenderis:mulan": {
+    "category": "legenderis",
+    "tr": "Mulan",
+    "slug": "mulan",
+    "rel_path": "assets/cards/legenderis/mulan.jpg",
+    "source": "wikipedia:en:Hua Mulan",
+    "ok": true,
+    "bytes": 24306
+  },
+  "legenderis:kurbağa prens": {
+    "category": "legenderis",
+    "tr": "Kurbağa Prens",
+    "slug": "kurbaga_prens",
+    "rel_path": "assets/cards/legenderis/kurbaga_prens.jpg",
+    "source": "wikipedia:en:The Frog Prince",
+    "ok": true,
+    "bytes": 40065
+  },
+  "legenderis:güzel": {
+    "category": "legenderis",
+    "tr": "Güzel",
+    "slug": "guzel",
+    "rel_path": "assets/cards/legenderis/guzel.jpg",
+    "source": "wikipedia:tr:Güzel",
+    "ok": true,
+    "bytes": 18409
+  },
+  "legenderis:uyuyan güzel": {
+    "category": "legenderis",
+    "tr": "Uyuyan Güzel",
+    "slug": "uyuyan_guzel",
+    "rel_path": "assets/cards/legenderis/uyuyan_guzel.jpg",
+    "source": "wikipedia:en:Sleeping Beauty",
+    "ok": true,
+    "bytes": 28730
+  },
+  "legenderis:canavar": {
+    "category": "legenderis",
+    "tr": "Canavar",
+    "slug": "canavar",
+    "rel_path": "assets/cards/legenderis/canavar.jpg",
+    "source": "wikipedia:en:Beast (Beauty and the Beast)",
+    "ok": true,
+    "bytes": 60406
+  },
+  "legenderis:çizmeli kedi": {
+    "category": "legenderis",
+    "tr": "Çizmeli Kedi",
+    "slug": "cizmeli_kedi",
+    "rel_path": "assets/cards/legenderis/cizmeli_kedi.jpg",
+    "source": "wikipedia:en:Puss in Boots",
+    "ok": true,
+    "bytes": 46578
+  },
+  "legenderis:hansel": {
+    "category": "legenderis",
+    "tr": "Hansel",
+    "slug": "hansel",
+    "rel_path": "assets/cards/legenderis/hansel.jpg",
+    "source": "wikipedia:en:Hansel",
+    "ok": true,
+    "bytes": 58264
+  },
+  "duygular:mutlu": {
+    "category": "duygular",
+    "tr": "Mutlu",
+    "slug": "mutlu",
+    "rel_path": "assets/cards/duygular/mutlu.jpg",
+    "source": "wikipedia:en:Happy",
+    "ok": true,
+    "bytes": 21856
+  },
+  "duygular:üzgün": {
+    "category": "duygular",
+    "tr": "Üzgün",
+    "slug": "uzgun",
+    "rel_path": "assets/cards/duygular/uzgun.jpg",
+    "source": "wikipedia:en:Sad",
+    "ok": true,
+    "bytes": 32031
+  },
+  "duygular:kızgın": {
+    "category": "duygular",
+    "tr": "Kızgın",
+    "slug": "kizgin",
+    "rel_path": "assets/cards/duygular/kizgin.jpg",
+    "source": "wikipedia:en:Angry",
+    "ok": true,
+    "bytes": 14089
+  },
+  "duygular:korkmuş": {
+    "category": "duygular",
+    "tr": "Korkmuş",
+    "slug": "korkmus",
+    "rel_path": "assets/cards/duygular/korkmus.jpg",
+    "source": "wikipedia:en:Scared",
+    "ok": true,
+    "bytes": 29597
+  },
+  "duygular:şaşırmış": {
+    "category": "duygular",
+    "tr": "Şaşırmış",
+    "slug": "sasirmis",
+    "rel_path": "assets/cards/duygular/sasirmis.jpg",
+    "source": "wikipedia:en:Surprised",
+    "ok": true,
+    "bytes": 39351
+  },
+  "duygular:heyecanlı": {
+    "category": "duygular",
+    "tr": "Heyecanlı",
+    "slug": "heyecanli",
+    "rel_path": "assets/cards/duygular/heyecanli.jpg",
+    "source": "commons:Excited",
+    "ok": true,
+    "bytes": 31714
+  },
+  "duygular:meraklı": {
+    "category": "duygular",
+    "tr": "Meraklı",
+    "slug": "merakli",
+    "rel_path": "assets/cards/duygular/merakli.jpg",
+    "source": "wikipedia:en:Curious",
+    "ok": true,
+    "bytes": 18613
+  },
+  "duygular:cesur": {
+    "category": "duygular",
+    "tr": "Cesur",
+    "slug": "cesur",
+    "rel_path": "assets/cards/duygular/cesur.jpg",
+    "source": "wikipedia:tr:Cesur",
+    "ok": true,
+    "bytes": 35092
+  },
+  "duygular:umutlu": {
+    "category": "duygular",
+    "tr": "Umutlu",
+    "slug": "umutlu",
+    "rel_path": "assets/cards/duygular/umutlu.jpg",
+    "source": "commons:Hopeful",
+    "ok": true,
+    "bytes": 29775
+  },
+  "duygular:kıskanç": {
+    "category": "duygular",
+    "tr": "Kıskanç",
+    "slug": "kiskanc",
+    "rel_path": "assets/cards/duygular/kiskanc.jpg",
+    "source": "wikipedia:en:Jealous",
+    "ok": true,
+    "bytes": 44887
+  },
+  "duygular:utangaç": {
+    "category": "duygular",
+    "tr": "Utangaç",
+    "slug": "utangac",
+    "rel_path": "assets/cards/duygular/utangac.jpg",
+    "source": "wikipedia:tr:Utangaç",
+    "ok": true,
+    "bytes": 47555
+  },
+  "duygular:rahat": {
+    "category": "duygular",
+    "tr": "Rahat",
+    "slug": "rahat",
+    "rel_path": "assets/cards/duygular/rahat.jpg",
+    "source": "wikipedia:tr:Rahat",
+    "ok": true,
+    "bytes": 39525
+  },
+  "duygular:güvende": {
+    "category": "duygular",
+    "tr": "Güvende",
+    "slug": "guvende",
+    "rel_path": "assets/cards/duygular/guvende.jpg",
+    "source": "wikipedia:en:Safe",
+    "ok": true,
+    "bytes": 16322
+  },
+  "duygular:neşeli": {
+    "category": "duygular",
+    "tr": "Neşeli",
+    "slug": "neseli",
+    "rel_path": "assets/cards/duygular/neseli.jpg",
+    "source": "wikipedia:en:Cheerful",
+    "ok": true,
+    "bytes": 21856
+  },
+  "duygular:coşkulu": {
+    "category": "duygular",
+    "tr": "Coşkulu",
+    "slug": "coskulu",
+    "rel_path": "assets/cards/duygular/coskulu.jpg",
+    "source": "wikipedia:en:Enthusiastic",
+    "ok": true,
+    "bytes": 34185
+  },
+  "duygular:şefkatli": {
+    "category": "duygular",
+    "tr": "Şefkatli",
+    "slug": "sefkatli",
+    "rel_path": "assets/cards/duygular/sefkatli.jpg",
+    "source": "wikipedia:en:Compassionate",
+    "ok": true,
+    "bytes": 32044
+  },
+  "duygular:hoşgörülü": {
+    "category": "duygular",
+    "tr": "Hoşgörülü",
+    "slug": "hosgorulu",
+    "rel_path": "assets/cards/duygular/hosgorulu.jpg",
+    "source": "wikipedia:en:Tolerant",
+    "ok": true,
+    "bytes": 38416
+  },
+  "duygular:anlayışlı": {
+    "category": "duygular",
+    "tr": "Anlayışlı",
+    "slug": "anlayisli",
+    "rel_path": "assets/cards/duygular/anlayisli.jpg",
+    "source": "commons:Understanding",
+    "ok": true,
+    "bytes": 37021
+  },
+  "duygular:affedici": {
+    "category": "duygular",
+    "tr": "Affedici",
+    "slug": "affedici",
+    "rel_path": "assets/cards/duygular/affedici.jpg",
+    "source": "wikipedia:en:Forgiving",
+    "ok": true,
+    "bytes": 40134
+  },
+  "duygular:iyimser": {
+    "category": "duygular",
+    "tr": "İyimser",
+    "slug": "iyimser",
+    "rel_path": "assets/cards/duygular/iyimser.jpg",
+    "source": "wikipedia:en:Optimistic",
+    "ok": true,
+    "bytes": 9586
+  },
+  "duygular:başarılı": {
+    "category": "duygular",
+    "tr": "Başarılı",
+    "slug": "basarili",
+    "rel_path": "assets/cards/duygular/basarili.jpg",
+    "source": "wikipedia:en:Successful",
+    "ok": true,
+    "bytes": 27280
+  },
+  "duygular:özgüvenli": {
+    "category": "duygular",
+    "tr": "Özgüvenli",
+    "slug": "ozguvenli",
+    "rel_path": "assets/cards/duygular/ozguvenli.jpg",
+    "source": "wikipedia:en:Confident",
+    "ok": true,
+    "bytes": 33652
+  },
+  "duygular:afallamış": {
+    "category": "duygular",
+    "tr": "Afallamış",
+    "slug": "afallamis",
+    "rel_path": "assets/cards/duygular/afallamis.jpg",
+    "source": "wikipedia:en:Stunned",
+    "ok": true,
+    "bytes": 38618
+  },
+  "duygular:hayran": {
+    "category": "duygular",
+    "tr": "Hayran",
+    "slug": "hayran",
+    "rel_path": "assets/cards/duygular/hayran.jpg",
+    "source": "wikipedia:tr:Hayran",
+    "ok": true,
+    "bytes": 32705
+  },
+  "duygular:motive": {
+    "category": "duygular",
+    "tr": "Motive",
+    "slug": "motive",
+    "rel_path": "assets/cards/duygular/motive.jpg",
+    "source": "wikipedia:en:Motivated",
+    "ok": true,
+    "bytes": 47433
+  },
+  "duygular:istekli": {
+    "category": "duygular",
+    "tr": "İstekli",
+    "slug": "istekli",
+    "rel_path": "assets/cards/duygular/istekli.jpg",
+    "source": "commons:Willing",
+    "ok": true,
+    "bytes": 19966
+  },
+  "duygular:şüpheci": {
+    "category": "duygular",
+    "tr": "Şüpheci",
+    "slug": "supheci",
+    "rel_path": "assets/cards/duygular/supheci.jpg",
+    "source": "commons:Skeptical",
+    "ok": true,
+    "bytes": 21239
+  },
+  "duygular:endişeli": {
+    "category": "duygular",
+    "tr": "Endişeli",
+    "slug": "endiseli",
+    "rel_path": "assets/cards/duygular/endiseli.jpg",
+    "source": "wikipedia:en:Worried",
+    "ok": true,
+    "bytes": 29659
+  },
+  "duygular:kaygılı": {
+    "category": "duygular",
+    "tr": "Kaygılı",
+    "slug": "kaygili",
+    "rel_path": "assets/cards/duygular/kaygili.jpg",
+    "source": "wikipedia:en:Anxious",
+    "ok": true,
+    "bytes": 25101
+  },
+  "duygular:tedirgin": {
+    "category": "duygular",
+    "tr": "Tedirgin",
+    "slug": "tedirgin",
+    "rel_path": "assets/cards/duygular/tedirgin.jpg",
+    "source": "commons:Uneasy",
+    "ok": true,
+    "bytes": 31079
+  },
+  "duygular:öfkeli": {
+    "category": "duygular",
+    "tr": "Öfkeli",
+    "slug": "ofkeli",
+    "rel_path": "assets/cards/duygular/ofkeli.jpg",
+    "source": "commons:Furious",
+    "ok": true,
+    "bytes": 8883
+  },
+  "duygular:çılgın": {
+    "category": "duygular",
+    "tr": "Çılgın",
+    "slug": "cilgin",
+    "rel_path": "assets/cards/duygular/cilgin.jpg",
+    "source": "commons:Wild",
+    "ok": true,
+    "bytes": 51119
+  },
+  "duygular:iğrenmiş": {
+    "category": "duygular",
+    "tr": "İğrenmiş",
+    "slug": "igrenmis",
+    "rel_path": "assets/cards/duygular/igrenmis.jpg",
+    "source": "wikipedia:en:Disgusted",
+    "ok": true,
+    "bytes": 38863
+  },
+  "duygular:hayal kırıklığına uğramış": {
+    "category": "duygular",
+    "tr": "Hayal Kırıklığına Uğramış",
+    "slug": "hayal_kirikligina_ugramis",
+    "rel_path": "assets/cards/duygular/hayal_kirikligina_ugramis.jpg",
+    "source": "wikipedia:en:Disappointed",
+    "ok": true,
+    "bytes": 22975
+  },
+  "duygular:kederli": {
+    "category": "duygular",
+    "tr": "Kederli",
+    "slug": "kederli",
+    "rel_path": "assets/cards/duygular/kederli.jpg",
+    "source": "wikipedia:en:Sorrowful",
+    "ok": true,
+    "bytes": 37513
+  },
+  "duygular:yaslı": {
+    "category": "duygular",
+    "tr": "Yaslı",
+    "slug": "yasli",
+    "rel_path": "assets/cards/duygular/yasli.jpg",
+    "source": "wikipedia:en:Grieving",
+    "ok": true,
+    "bytes": 32082
+  },
+  "duygular:karamsar": {
+    "category": "duygular",
+    "tr": "Karamsar",
+    "slug": "karamsar",
+    "rel_path": "assets/cards/duygular/karamsar.jpg",
+    "source": "wikipedia:en:Pessimistic",
+    "ok": true,
+    "bytes": 31448
+  },
+  "duygular:kimsesiz": {
+    "category": "duygular",
+    "tr": "Kimsesiz",
+    "slug": "kimsesiz",
+    "rel_path": "assets/cards/duygular/kimsesiz.jpg",
+    "source": "commons:Friendless",
+    "ok": true,
+    "bytes": 35743
+  },
+  "duygular:pişman": {
+    "category": "duygular",
+    "tr": "Pişman",
+    "slug": "pisman",
+    "rel_path": "assets/cards/duygular/pisman.jpg",
+    "source": "wikipedia:tr:Pişman",
+    "ok": true,
+    "bytes": 23939
+  },
+  "duygular:mahcup": {
+    "category": "duygular",
+    "tr": "Mahcup",
+    "slug": "mahcup",
+    "rel_path": "assets/cards/duygular/mahcup.jpg",
+    "source": "wikipedia:en:Embarrassed",
+    "ok": true,
+    "bytes": 14199
+  },
+  "duygular:sıkılmış": {
+    "category": "duygular",
+    "tr": "Sıkılmış",
+    "slug": "sikilmis",
+    "rel_path": "assets/cards/duygular/sikilmis.jpg",
+    "source": "wikipedia:en:Bored",
+    "ok": true,
+    "bytes": 30811
+  },
+  "duygular:karışık": {
+    "category": "duygular",
+    "tr": "Karışık",
+    "slug": "karisik",
+    "rel_path": "assets/cards/duygular/karisik.jpg",
+    "source": "commons:Confused",
+    "ok": true,
+    "bytes": 9269
+  },
+  "duygular:tereddütlü": {
+    "category": "duygular",
+    "tr": "Tereddütlü",
+    "slug": "tereddutlu",
+    "rel_path": "assets/cards/duygular/tereddutlu.jpg",
+    "source": "wikipedia:en:Hesitant",
+    "ok": true,
+    "bytes": 25279
+  },
+  "duygular:bitkin": {
+    "category": "duygular",
+    "tr": "Bitkin",
+    "slug": "bitkin",
+    "rel_path": "assets/cards/duygular/bitkin.jpg",
+    "source": "wikipedia:en:Exhausted",
+    "ok": true,
+    "bytes": 22055
+  },
+  "duygular:merhametli": {
+    "category": "duygular",
+    "tr": "Merhametli",
+    "slug": "merhametli",
+    "rel_path": "assets/cards/duygular/merhametli.jpg",
+    "source": "wikipedia:en:Merciful",
+    "ok": true,
+    "bytes": 35856
+  },
+  "duygular:acımasız": {
+    "category": "duygular",
+    "tr": "Acımasız",
+    "slug": "acimasiz",
+    "rel_path": "assets/cards/duygular/acimasiz.jpg",
+    "source": "wikipedia:en:Cruel",
+    "ok": true,
+    "bytes": 57701
+  },
+  "duygular:empati": {
+    "category": "duygular",
+    "tr": "Empati",
+    "slug": "empati",
+    "rel_path": "assets/cards/duygular/empati.jpg",
+    "source": "wikipedia:en:Empathy",
+    "ok": true,
+    "bytes": 32044
+  },
+  "duygular:tutkulu": {
+    "category": "duygular",
+    "tr": "Tutkulu",
+    "slug": "tutkulu",
+    "rel_path": "assets/cards/duygular/tutkulu.jpg",
+    "source": "wikipedia:en:Passionate",
+    "ok": true,
+    "bytes": 23180
+  },
+  "duygular:coşku": {
+    "category": "duygular",
+    "tr": "Coşku",
+    "slug": "cosku",
+    "rel_path": "assets/cards/duygular/cosku.jpg",
+    "source": "wikipedia:en:Enthusiasm",
+    "ok": true,
+    "bytes": 34185
+  },
+  "duygular:şaşkınlık": {
+    "category": "duygular",
+    "tr": "Şaşkınlık",
+    "slug": "saskinlik",
+    "rel_path": "assets/cards/duygular/saskinlik.jpg",
+    "source": "wikipedia:tr:Şaşkınlık",
+    "ok": true,
+    "bytes": 32582
+  },
+  "duygular:utanç": {
+    "category": "duygular",
+    "tr": "Utanç",
+    "slug": "utanc",
+    "rel_path": "assets/cards/duygular/utanc.jpg",
+    "source": "wikipedia:en:Shame",
+    "ok": true,
+    "bytes": 16269
+  },
+  "duygular:minnet": {
+    "category": "duygular",
+    "tr": "Minnet",
+    "slug": "minnet",
+    "rel_path": "assets/cards/duygular/minnet.jpg",
+    "source": "wikipedia:en:Gratitude",
+    "ok": true,
+    "bytes": 23425
+  },
+  "duygular:özlem": {
+    "category": "duygular",
+    "tr": "Özlem",
+    "slug": "ozlem",
+    "rel_path": "assets/cards/duygular/ozlem.jpg",
+    "source": "wikipedia:tr:Özlem",
+    "ok": true,
+    "bytes": 18419
+  },
+  "esyalar:lamba": {
+    "category": "esyalar",
+    "tr": "Lamba",
+    "slug": "lamba",
+    "rel_path": "assets/cards/esyalar/lamba.jpg",
+    "source": "wikipedia:en:Lamp (electrical component)",
+    "ok": true,
+    "bytes": 35010
+  },
+  "esyalar:lambader": {
+    "category": "esyalar",
+    "tr": "Lambader",
+    "slug": "lambader",
+    "rel_path": "assets/cards/esyalar/lambader.jpg",
+    "source": "commons:Torchiere",
+    "ok": true,
+    "bytes": 30159
+  },
+  "esyalar:baharatlık": {
+    "category": "esyalar",
+    "tr": "Baharatlık",
+    "slug": "baharatlik",
+    "rel_path": "assets/cards/esyalar/baharatlik.jpg",
+    "source": "wikipedia:en:Spice",
+    "ok": true,
+    "bytes": 47566
+  },
+  "esyalar:sirkelik": {
+    "category": "esyalar",
+    "tr": "Sirkelik",
+    "slug": "sirkelik",
+    "rel_path": "assets/cards/esyalar/sirkelik.jpg",
+    "source": "wikipedia:en:Cruet",
+    "ok": true,
+    "bytes": 8329
+  },
+  "meslekler:akademisyen": {
+    "category": "meslekler",
+    "tr": "Akademisyen",
+    "slug": "akademisyen",
+    "rel_path": "assets/cards/meslekler/akademisyen.jpg",
+    "source": "wikipedia:en:University professor",
+    "ok": true,
+    "bytes": 20488
+  },
+  "meslekler:araştırmacı": {
+    "category": "meslekler",
+    "tr": "Araştırmacı",
+    "slug": "arastirmaci",
+    "rel_path": "assets/cards/meslekler/arastirmaci.jpg",
+    "source": "wikipedia:en:Laboratory",
+    "ok": true,
+    "bytes": 38915
+  },
+  "meslekler:vali": {
+    "category": "meslekler",
+    "tr": "Vali",
+    "slug": "vali",
+    "rel_path": "assets/cards/meslekler/vali.jpg",
+    "source": "wikipedia:en:City hall",
+    "ok": true,
+    "bytes": 28748
+  },
+  "meslekler:senarist": {
+    "category": "meslekler",
+    "tr": "Senarist",
+    "slug": "senarist",
+    "rel_path": "assets/cards/meslekler/senarist.jpg",
+    "source": "wikipedia:en:Typewriter",
+    "ok": true,
+    "bytes": 29039
+  },
+  "meslekler:muhasebeci": {
+    "category": "meslekler",
+    "tr": "Muhasebeci",
+    "slug": "muhasebeci",
+    "rel_path": "assets/cards/meslekler/muhasebeci.jpg",
+    "source": "wikipedia:en:Abacus",
+    "ok": true,
+    "bytes": 34745
+  },
+  "meslekler:asistan": {
+    "category": "meslekler",
+    "tr": "Asistan",
+    "slug": "asistan",
+    "rel_path": "assets/cards/meslekler/asistan.jpg",
+    "source": "wikipedia:en:Office",
+    "ok": true,
+    "bytes": 30624
+  },
+  "meslekler:boksör": {
+    "category": "meslekler",
+    "tr": "Boksör",
+    "slug": "boksor",
+    "rel_path": "assets/cards/meslekler/boksor.jpg",
+    "source": "wikipedia:en:Muhammad Ali",
+    "ok": true,
+    "bytes": 17595
+  },
+  "meslekler:gözlemci": {
+    "category": "meslekler",
+    "tr": "Gözlemci",
+    "slug": "gozlemci",
+    "rel_path": "assets/cards/meslekler/gozlemci.jpg",
+    "source": "wikipedia:en:Binoculars",
+    "ok": true,
+    "bytes": 15120
+  },
+  "meslekler:kapıcı": {
+    "category": "meslekler",
+    "tr": "Kapıcı",
+    "slug": "kapici",
+    "rel_path": "assets/cards/meslekler/kapici.jpg",
+    "source": "wikipedia:en:Concierge",
+    "ok": true,
+    "bytes": 23814
+  },
+  "vucudumuz:kılcal damar": {
+    "category": "vucudumuz",
+    "tr": "Kılcal Damar",
+    "slug": "kilcal_damar",
+    "rel_path": "assets/cards/vucudumuz/kilcal_damar.jpg",
+    "source": "wikipedia:en:Red blood cell",
+    "ok": true,
+    "bytes": 10218
+  },
+  "vucudumuz:eklem": {
+    "category": "vucudumuz",
+    "tr": "Eklem",
+    "slug": "eklem",
+    "rel_path": "assets/cards/vucudumuz/eklem.jpg",
+    "source": "wikipedia:en:Knee",
+    "ok": true,
+    "bytes": 12949
+  },
+  "vucudumuz:bağ": {
+    "category": "vucudumuz",
+    "tr": "Bağ",
+    "slug": "bag",
+    "rel_path": "assets/cards/vucudumuz/bag.jpg",
+    "source": "wikipedia:en:Tendon",
+    "ok": true,
+    "bytes": 24289
+  },
+  "vucudumuz:hücre": {
+    "category": "vucudumuz",
+    "tr": "Hücre",
+    "slug": "hucre",
+    "rel_path": "assets/cards/vucudumuz/hucre.jpg",
+    "source": "wikipedia:en:Eukaryote",
+    "ok": true,
+    "bytes": 9662
+  },
+  "vucudumuz:nabız": {
+    "category": "vucudumuz",
+    "tr": "Nabız",
+    "slug": "nabiz",
+    "rel_path": "assets/cards/vucudumuz/nabiz.jpg",
+    "source": "wikipedia:en:Stethoscope",
+    "ok": true,
+    "bytes": 10990
+  },
+  "bilim_teknoloji:klavye": {
+    "category": "bilim_teknoloji",
+    "tr": "Klavye",
+    "slug": "klavye",
+    "rel_path": "assets/cards/bilim_teknoloji/klavye.jpg",
+    "source": "wikipedia:en:IBM Model M",
+    "ok": true,
+    "bytes": 17059
+  },
+  "bilim_teknoloji:güvenlik": {
+    "category": "bilim_teknoloji",
+    "tr": "Güvenlik",
+    "slug": "guvenlik",
+    "rel_path": "assets/cards/bilim_teknoloji/guvenlik.jpg",
+    "source": "wikipedia:en:Padlock",
+    "ok": true,
+    "bytes": 15338
+  },
+  "bilim_teknoloji:genetik": {
+    "category": "bilim_teknoloji",
+    "tr": "Genetik",
+    "slug": "genetik",
+    "rel_path": "assets/cards/bilim_teknoloji/genetik.jpg",
+    "source": "wikipedia:en:DNA",
+    "ok": true,
+    "bytes": 33256
+  },
+  "bilim_teknoloji:enlem": {
+    "category": "bilim_teknoloji",
+    "tr": "Enlem",
+    "slug": "enlem",
+    "rel_path": "assets/cards/bilim_teknoloji/enlem.jpg",
+    "source": "wikipedia:en:Globe",
+    "ok": true,
+    "bytes": 23454
+  },
+  "bilim_teknoloji:ışık yılı": {
+    "category": "bilim_teknoloji",
+    "tr": "Işık Yılı",
+    "slug": "isik_yili",
+    "rel_path": "assets/cards/bilim_teknoloji/isik_yili.jpg",
+    "source": "wikipedia:en:Pillars of Creation",
+    "ok": true,
+    "bytes": 17666
+  },
+  "bilim_teknoloji:cebir": {
+    "category": "bilim_teknoloji",
+    "tr": "Cebir",
+    "slug": "cebir",
+    "rel_path": "assets/cards/bilim_teknoloji/cebir.jpg",
+    "source": "wikipedia:en:Chalkboard",
+    "ok": true,
+    "bytes": 28008
+  },
+  "bilim_teknoloji:istatistik": {
+    "category": "bilim_teknoloji",
+    "tr": "İstatistik",
+    "slug": "istatistik",
+    "rel_path": "assets/cards/bilim_teknoloji/istatistik.jpg",
+    "source": "wikipedia:en:Bar chart",
+    "ok": true,
+    "bytes": 22464
+  },
+  "bilim_teknoloji:olasılık": {
+    "category": "bilim_teknoloji",
+    "tr": "Olasılık",
+    "slug": "olasilik",
+    "rel_path": "assets/cards/bilim_teknoloji/olasilik.jpg",
+    "source": "wikipedia:en:Dice",
+    "ok": true,
+    "bytes": 20058
+  },
+  "legenderis:anka kuşu": {
+    "category": "legenderis",
+    "tr": "Anka Kuşu",
+    "slug": "anka_kusu",
+    "rel_path": "assets/cards/legenderis/anka_kusu.jpg",
+    "source": "wikipedia:en:Firebird (Slavic folklore)",
+    "ok": true,
+    "bytes": 44848
+  },
+  "legenderis:chupacabra": {
+    "category": "legenderis",
+    "tr": "Chupacabra",
+    "slug": "chupacabra",
+    "rel_path": "assets/cards/legenderis/chupacabra.jpg",
+    "source": "wikipedia:en:Coyote",
+    "ok": true,
+    "bytes": 21129
+  },
+  "duygular:yorgun": {
+    "category": "duygular",
+    "tr": "Yorgun",
+    "slug": "yorgun",
+    "rel_path": "assets/cards/duygular/yorgun.jpg",
+    "source": "cached",
+    "ok": true,
+    "bytes": 14603
+  },
+  "duygular:sakin": {
+    "category": "duygular",
+    "tr": "Sakin",
+    "slug": "sakin",
+    "rel_path": "assets/cards/duygular/sakin.jpg",
+    "source": "cached",
+    "ok": true,
+    "bytes": 13849
+  },
+  "duygular:aşık": {
+    "category": "duygular",
+    "tr": "Aşık",
+    "slug": "asik",
+    "rel_path": "assets/cards/duygular/asik.jpg",
+    "source": "cached",
+    "ok": true,
+    "bytes": 15663
+  },
+  "duygular:gururlu": {
+    "category": "duygular",
+    "tr": "Gururlu",
+    "slug": "gururlu",
+    "rel_path": "assets/cards/duygular/gururlu.jpg",
+    "source": "cached",
+    "ok": true,
+    "bytes": 14743
+  },
+  "duygular:şüpheli": {
+    "category": "duygular",
+    "tr": "Şüpheli",
+    "slug": "supheli",
+    "rel_path": "assets/cards/duygular/supheli.jpg",
+    "source": "cached",
+    "ok": true,
+    "bytes": 14632
+  },
+  "duygular:stresli": {
+    "category": "duygular",
+    "tr": "Stresli",
+    "slug": "stresli",
+    "rel_path": "assets/cards/duygular/stresli.jpg",
+    "source": "cached",
+    "ok": true,
+    "bytes": 16308
+  },
+  "duygular:yalnız": {
+    "category": "duygular",
+    "tr": "Yalnız",
+    "slug": "yalniz",
+    "rel_path": "assets/cards/duygular/yalniz.jpg",
+    "source": "cached",
+    "ok": true,
+    "bytes": 14640
+  },
+  "duygular:sevinçli": {
+    "category": "duygular",
+    "tr": "Sevinçli",
+    "slug": "sevincli",
+    "rel_path": "assets/cards/duygular/sevincli.jpg",
+    "source": "cached",
+    "ok": true,
+    "bytes": 17093
+  },
+  "duygular:huzurlu": {
+    "category": "duygular",
+    "tr": "Huzurlu",
+    "slug": "huzurlu",
+    "rel_path": "assets/cards/duygular/huzurlu.jpg",
+    "source": "cached",
+    "ok": true,
+    "bytes": 15853
+  },
+  "duygular:minnettar": {
+    "category": "duygular",
+    "tr": "Minnettar",
+    "slug": "minnettar",
+    "rel_path": "assets/cards/duygular/minnettar.jpg",
+    "source": "cached",
+    "ok": true,
+    "bytes": 13964
+  },
+  "duygular:sevgi dolu": {
+    "category": "duygular",
+    "tr": "Sevgi Dolu",
+    "slug": "sevgi_dolu",
+    "rel_path": "assets/cards/duygular/sevgi_dolu.jpg",
+    "source": "cached",
+    "ok": true,
+    "bytes": 16164
+  },
+  "duygular:sabırlı": {
+    "category": "duygular",
+    "tr": "Sabırlı",
+    "slug": "sabirli",
+    "rel_path": "assets/cards/duygular/sabirli.jpg",
+    "source": "cached",
+    "ok": true,
+    "bytes": 14178
+  },
+  "duygular:cömert": {
+    "category": "duygular",
+    "tr": "Cömert",
+    "slug": "comert",
+    "rel_path": "assets/cards/duygular/comert.jpg",
+    "source": "cached",
+    "ok": true,
+    "bytes": 14905
+  },
+  "duygular:kararlı": {
+    "category": "duygular",
+    "tr": "Kararlı",
+    "slug": "kararli",
+    "rel_path": "assets/cards/duygular/kararli.jpg",
+    "source": "cached",
+    "ok": true,
+    "bytes": 15757
+  },
+  "duygular:azimli": {
+    "category": "duygular",
+    "tr": "Azimli",
+    "slug": "azimli",
+    "rel_path": "assets/cards/duygular/azimli.jpg",
+    "source": "cached",
+    "ok": true,
+    "bytes": 14576
+  },
+  "duygular:çalışkan": {
+    "category": "duygular",
+    "tr": "Çalışkan",
+    "slug": "caliskan",
+    "rel_path": "assets/cards/duygular/caliskan.jpg",
+    "source": "cached",
+    "ok": true,
+    "bytes": 18039
+  },
+  "duygular:tatmin olmuş": {
+    "category": "duygular",
+    "tr": "Tatmin Olmuş",
+    "slug": "tatmin_olmus",
+    "rel_path": "assets/cards/duygular/tatmin_olmus.jpg",
+    "source": "cached",
+    "ok": true,
+    "bytes": 16042
+  },
+  "duygular:rahatlamış": {
+    "category": "duygular",
+    "tr": "Rahatlamış",
+    "slug": "rahatlamis",
+    "rel_path": "assets/cards/duygular/rahatlamis.jpg",
+    "source": "cached",
+    "ok": true,
+    "bytes": 15014
+  },
+  "duygular:şaşkın": {
+    "category": "duygular",
+    "tr": "Şaşkın",
+    "slug": "saskin",
+    "rel_path": "assets/cards/duygular/saskin.jpg",
+    "source": "cached",
+    "ok": true,
+    "bytes": 15854
+  },
+  "duygular:büyülenmiş": {
+    "category": "duygular",
+    "tr": "Büyülenmiş",
+    "slug": "buyulenmis",
+    "rel_path": "assets/cards/duygular/buyulenmis.jpg",
+    "source": "cached",
+    "ok": true,
+    "bytes": 15283
+  },
+  "duygular:hevesli": {
+    "category": "duygular",
+    "tr": "Hevesli",
+    "slug": "hevesli",
+    "rel_path": "assets/cards/duygular/hevesli.jpg",
+    "source": "cached",
+    "ok": true,
+    "bytes": 15928
+  },
+  "duygular:gergin": {
+    "category": "duygular",
+    "tr": "Gergin",
+    "slug": "gergin",
+    "rel_path": "assets/cards/duygular/gergin.jpg",
+    "source": "cached",
+    "ok": true,
+    "bytes": 14993
+  },
+  "duygular:sinirli": {
+    "category": "duygular",
+    "tr": "Sinirli",
+    "slug": "sinirli",
+    "rel_path": "assets/cards/duygular/sinirli.jpg",
+    "source": "cached",
+    "ok": true,
+    "bytes": 14047
+  },
+  "duygular:nefret dolu": {
+    "category": "duygular",
+    "tr": "Nefret Dolu",
+    "slug": "nefret_dolu",
+    "rel_path": "assets/cards/duygular/nefret_dolu.jpg",
+    "source": "cached",
+    "ok": true,
+    "bytes": 15682
+  },
+  "duygular:umutsuz": {
+    "category": "duygular",
+    "tr": "Umutsuz",
+    "slug": "umutsuz",
+    "rel_path": "assets/cards/duygular/umutsuz.jpg",
+    "source": "cached",
+    "ok": true,
+    "bytes": 13301
+  },
+  "duygular:çaresiz": {
+    "category": "duygular",
+    "tr": "Çaresiz",
+    "slug": "caresiz",
+    "rel_path": "assets/cards/duygular/caresiz.jpg",
+    "source": "cached",
+    "ok": true,
+    "bytes": 16257
+  },
+  "duygular:dışlanmış": {
+    "category": "duygular",
+    "tr": "Dışlanmış",
+    "slug": "dislanmis",
+    "rel_path": "assets/cards/duygular/dislanmis.jpg",
+    "source": "cached",
+    "ok": true,
+    "bytes": 13687
+  },
+  "esyalar:gardırop": {
+    "category": "esyalar",
+    "tr": "Gardırop",
+    "slug": "gardirop",
+    "rel_path": "assets/cards/esyalar/gardirop.jpg",
+    "source": "wikipedia:en:Closet",
+    "ok": true,
+    "bytes": 14037
+  },
+  "vucudumuz:ses teli": {
+    "category": "vucudumuz",
+    "tr": "Ses Teli",
+    "slug": "ses_teli",
+    "rel_path": "assets/cards/vucudumuz/ses_teli.jpg",
+    "source": "wikipedia:en:Singing",
+    "ok": true,
+    "bytes": 26483
+  },
+  "vucudumuz:kör bağırsak": {
+    "category": "vucudumuz",
+    "tr": "Kör Bağırsak",
+    "slug": "kor_bagirsak",
+    "rel_path": "assets/cards/vucudumuz/kor_bagirsak.jpg",
+    "source": "commons:Appendix (anatomy)",
+    "ok": true,
+    "bytes": 34068
+  },
+  "vucudumuz:atardamar": {
+    "category": "vucudumuz",
+    "tr": "Atardamar",
+    "slug": "atardamar",
+    "rel_path": "assets/cards/vucudumuz/atardamar.jpg",
+    "source": "wikipedia:en:Blood",
+    "ok": true,
+    "bytes": 22932
+  },
+  "vucudumuz:omur": {
+    "category": "vucudumuz",
+    "tr": "Omur",
+    "slug": "omur",
+    "rel_path": "assets/cards/vucudumuz/omur.jpg",
+    "source": "wikipedia:en:Human skeleton",
+    "ok": true,
+    "bytes": 24945
+  },
+  "vucudumuz:kürek kemiği": {
+    "category": "vucudumuz",
+    "tr": "Kürek Kemiği",
+    "slug": "kurek_kemigi",
+    "rel_path": "assets/cards/vucudumuz/kurek_kemigi.jpg",
+    "source": "wikipedia:en:Shoulder",
+    "ok": true,
+    "bytes": 12738
+  },
+  "vucudumuz:hıçkırık": {
+    "category": "vucudumuz",
+    "tr": "Hıçkırık",
+    "slug": "hickirik",
+    "rel_path": "assets/cards/vucudumuz/hickirik.jpg",
+    "source": "wikipedia:en:Chest",
+    "ok": true,
+    "bytes": 18739
+  },
+  "bilim_teknoloji:işletim sistemi": {
+    "category": "bilim_teknoloji",
+    "tr": "İşletim Sistemi",
+    "slug": "isletim_sistemi",
+    "rel_path": "assets/cards/bilim_teknoloji/isletim_sistemi.jpg",
+    "source": "wikipedia:en:Personal computer",
+    "ok": true,
+    "bytes": 24220
+  },
+  "bilim_teknoloji:fizik": {
+    "category": "bilim_teknoloji",
+    "tr": "Fizik",
+    "slug": "fizik",
+    "rel_path": "assets/cards/bilim_teknoloji/fizik.jpg",
+    "source": "wikipedia:en:Newton's cradle",
+    "ok": true,
+    "bytes": 19407
+  },
+  "bilim_teknoloji:geometri": {
+    "category": "bilim_teknoloji",
+    "tr": "Geometri",
+    "slug": "geometri",
+    "rel_path": "assets/cards/bilim_teknoloji/geometri.jpg",
+    "source": "wikipedia:en:Compass (drawing tool)",
+    "ok": true,
+    "bytes": 20941
+  },
+  "duygular:terk edilmiş": {
+    "category": "duygular",
+    "tr": "Terk Edilmiş",
+    "slug": "terk_edilmis",
+    "rel_path": "assets/cards/duygular/terk_edilmis.jpg",
+    "source": "wikipedia:en:Loneliness",
+    "ok": true,
+    "bytes": 55668
+  },
+  "duygular:bıkkın": {
+    "category": "duygular",
+    "tr": "Bıkkın",
+    "slug": "bikkin",
+    "rel_path": "assets/cards/duygular/bikkin.jpg",
+    "source": "wikipedia:en:Boredom",
+    "ok": true,
+    "bytes": 30811
+  },
+  "duygular:kayıtsız": {
+    "category": "duygular",
+    "tr": "Kayıtsız",
+    "slug": "kayitsiz",
+    "rel_path": "assets/cards/duygular/kayitsiz.jpg",
+    "source": "wikipedia:en:Shrug",
+    "ok": true,
+    "bytes": 25763
+  },
+  "duygular:kararsız": {
+    "category": "duygular",
+    "tr": "Kararsız",
+    "slug": "kararsiz",
+    "rel_path": "assets/cards/duygular/kararsiz.jpg",
+    "source": "wikipedia:en:The Thinker",
+    "ok": true,
+    "bytes": 28092
+  },
+  "duygular:acılı": {
+    "category": "duygular",
+    "tr": "Acılı",
+    "slug": "acili",
+    "rel_path": "assets/cards/duygular/acili.jpg",
+    "source": "wikipedia:en:Pain",
+    "ok": true,
+    "bytes": 8156
+  },
+  "duygular:gıpta": {
+    "category": "duygular",
+    "tr": "Gıpta",
+    "slug": "gipta",
+    "rel_path": "assets/cards/duygular/gipta.jpg",
+    "source": "wikipedia:en:Envy",
+    "ok": true,
+    "bytes": 20995
+  },
+  "duygular:sempati": {
+    "category": "duygular",
+    "tr": "Sempati",
+    "slug": "sempati",
+    "rel_path": "assets/cards/duygular/sempati.jpg",
+    "source": "wikipedia:en:Compassion",
+    "ok": true,
+    "bytes": 32044
+  },
+  "duygular:suçlu": {
+    "category": "duygular",
+    "tr": "Suçlu",
+    "slug": "suclu",
+    "rel_path": "assets/cards/duygular/suclu.jpg",
+    "source": "wikipedia:en:Shame",
+    "ok": true,
+    "bytes": 16269
+  },
+  "duygular:ilgisiz": {
+    "category": "duygular",
+    "tr": "İlgisiz",
+    "slug": "ilgisiz",
+    "rel_path": "assets/cards/duygular/ilgisiz.jpg",
+    "source": "wikipedia:en:Daydreaming",
+    "ok": true,
+    "bytes": 14325
+  },
+  "vucudumuz:yemek borusu": {
+    "category": "vucudumuz",
+    "tr": "Yemek Borusu",
+    "slug": "yemek_borusu",
+    "rel_path": "assets/cards/vucudumuz/yemek_borusu.jpg",
+    "source": "wikipedia:en:Gastroscopy",
+    "ok": true,
+    "bytes": 16158
+  },
+  "vucudumuz:nefes": {
+    "category": "vucudumuz",
+    "tr": "Nefes",
+    "slug": "nefes",
+    "rel_path": "assets/cards/vucudumuz/nefes.jpg",
+    "source": "wikipedia:en:Pranayama",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Nadishodhana_Pranayama_-_International_Day_of_Yoga_Celebration_-_NCSM_-_Kolkata_2017-06-21_2455.JPG/500px-Nadishodhana_Pranayama_-_International_Day_of_Yoga_Celebration_-_NCSM_-_Kolkata_2017-06-21_2455.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "ok": true,
+    "bytes": 26185
   }
 }
