@@ -1,19 +1,17 @@
 import { LinearGradient } from 'expo-linear-gradient';
 import { RefreshCw, Sparkles } from 'lucide-react-native';
-import React, { useEffect, useRef, useState } from 'react';
+import React, { useEffect, useRef } from 'react';
 import {
   Animated,
-  Image,
   Pressable,
   StyleSheet,
   Text,
   View,
 } from 'react-native';
 import { COLORS, SHADOWS } from '../constants/theme';
-import { getBundledCardImage } from '../data/catalog/localImages';
-import { buildFallbackImageUrl } from '../services/imageService';
 import { DiscoveryCard, NewDiscoveryCard } from '../types';
 import { hapticLight } from '../utils/haptics';
+import { CardImage } from './CardImage';
 
 interface ReversibleCardProps {
   card: DiscoveryCard | NewDiscoveryCard;
@@ -32,13 +30,8 @@ export const ReversibleCard: React.FC<ReversibleCardProps> = ({
   extraTopRight,
   disableFlipBack = false,
 }) => {
-  const [imgError, setImgError] = useState(false);
   const fadeAnim = useRef(new Animated.Value(1)).current;
   const scaleAnim = useRef(new Animated.Value(1)).current;
-
-  useEffect(() => {
-    setImgError(false);
-  }, [card.imageUrl, card.name]);
 
   useEffect(() => {
     fadeAnim.setValue(0.85);
@@ -57,13 +50,6 @@ export const ReversibleCard: React.FC<ReversibleCardProps> = ({
       }),
     ]).start();
   }, [isFlipped, fadeAnim, scaleAnim]);
-
-  const bundledSource = getBundledCardImage(card.category, card.name);
-  const resolvedUri =
-    !imgError && card.imageUrl && !card.imageUrl.startsWith('bundled://')
-      ? card.imageUrl
-      : buildFallbackImageUrl(card.name);
-  const imageSource = bundledSource ?? { uri: resolvedUri };
 
   if (!isFlipped) {
     return (
@@ -85,11 +71,11 @@ export const ReversibleCard: React.FC<ReversibleCardProps> = ({
             pressed && styles.pressedCard,
           ]}
         >
-          <Image
-            source={imageSource}
+          <CardImage
+            category={card.category}
+            name={card.name}
+            imageUrl={card.imageUrl}
             style={styles.frontImage}
-            resizeMode="cover"
-            onError={() => setImgError(true)}
             accessibilityLabel="Keşif Görseli"
           />
 
@@ -137,11 +123,11 @@ export const ReversibleCard: React.FC<ReversibleCardProps> = ({
       {extraTopRight}
 
       <View style={styles.backImageBox}>
-        <Image
-          source={imageSource}
+        <CardImage
+          category={card.category}
+          name={card.name}
+          imageUrl={card.imageUrl}
           style={styles.backImage}
-          resizeMode="cover"
-          onError={() => setImgError(true)}
           accessibilityLabel={card.name}
         />
       </View>

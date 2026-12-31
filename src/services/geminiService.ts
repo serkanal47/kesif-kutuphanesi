@@ -1,6 +1,6 @@
 import { CATEGORIES, getCategoryById } from '../constants/categories';
 import { findOfflineCardByName, getOfflineCard } from '../data/catalog';
-import { getBundledCardImage } from '../data/catalog/localImages';
+import { hasBundledCardImage } from '../data/catalog/localImages';
 import { Category, CategoryId, DiscoveryCard, NewDiscoveryCard, WordSeed } from '../types';
 import { maskNameInText } from '../utils/text';
 import {
@@ -156,8 +156,8 @@ export const resolveCardImage = async (params: {
   imagePromptEn?: string;
   preferAiFirst?: boolean;
 }): Promise<string> => {
-  // 1. If statically bundled offline image exists, ReversibleCard renders it directly (0ms!)
-  if (getBundledCardImage(params.categoryId, params.nameTr)) {
+  // 1. If statically bundled offline image exists, CardImage renders it directly (0ms!)
+  if (hasBundledCardImage(params.categoryId, params.nameTr)) {
     return `bundled://${params.categoryId}/${encodeURIComponent(params.nameTr)}`;
   }
 

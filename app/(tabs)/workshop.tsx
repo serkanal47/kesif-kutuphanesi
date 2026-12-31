@@ -15,20 +15,19 @@ import {
 import React, { useEffect, useRef, useState } from 'react';
 import {
   ActivityIndicator,
-  Image,
   Pressable,
   ScrollView,
   StyleSheet,
   Text,
   View,
 } from 'react-native';
+import { CardImage } from '../../src/components/CardImage';
 import { DetailedCardInfo } from '../../src/components/DetailedCardInfo';
 import { ReversibleCard } from '../../src/components/ReversibleCard';
 import { COLORS, LAYOUT, SHADOWS } from '../../src/constants/theme';
 import { useApp } from '../../src/context/AppContext';
-import { getBundledCardImage } from '../../src/data/catalog/localImages';
 import { generateRiddleText } from '../../src/services/geminiService';
-import { CategoryId, MagicMode, QuizQuestion, QuizType, RiddleData } from '../../src/types';
+import { MagicMode, QuizQuestion, QuizType, RiddleData } from '../../src/types';
 import { hapticError, hapticSelection, hapticSuccess } from '../../src/utils/haptics';
 import { maskNameInText } from '../../src/utils/text';
 
@@ -381,17 +380,6 @@ export default function WorkshopScreen() {
                       const isCorrectOpt = opt === activeQuestion.answer;
                       const showStatus = selectedAnswer !== null;
 
-                      const bundledOpt = opt.startsWith('bundled://')
-                        ? (() => {
-                            const stripped = opt.replace('bundled://', '');
-                            const slashIdx = stripped.indexOf('/');
-                            if (slashIdx === -1) return null;
-                            const catId = stripped.slice(0, slashIdx) as CategoryId;
-                            const trName = decodeURIComponent(stripped.slice(slashIdx + 1));
-                            return getBundledCardImage(catId, trName);
-                          })()
-                        : null;
-
                       return (
                         <Pressable
                           key={idx}
@@ -409,10 +397,10 @@ export default function WorkshopScreen() {
                             pressed && styles.pressed,
                           ]}
                         >
-                          <Image
-                            source={bundledOpt ?? { uri: opt }}
+                          <CardImage
+                            imageUrl={opt}
                             style={styles.imgOptionPhoto}
-                            resizeMode="cover"
+                            accessibilityLabel={`Görsel seçenek ${idx + 1}`}
                           />
                           {showStatus && isCorrectOpt && (
                             <View style={styles.imgOverlayCorrect}>

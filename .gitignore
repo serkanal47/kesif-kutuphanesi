@@ -41,3 +41,7 @@ yarn-error.*
 # generated native folders
 /ios
 /android
+
+# raw individual card images (packed into assets/sheets/)
+assets/cards/
+
