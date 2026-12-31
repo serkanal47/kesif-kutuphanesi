@@ -51,7 +51,7 @@ const fetchWikipediaSummaryPhoto = async (
     if (data.type === 'disambiguation') return null;
     const thumb = data.thumbnail?.source;
     if (isUsablePhotoUrl(thumb)) {
-      return upscaleWikimediaThumb(thumb, 640);
+      return thumb;
     }
     const orig = data.originalimage?.source;
     if (isUsablePhotoUrl(orig)) {

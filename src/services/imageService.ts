@@ -22,7 +22,7 @@ export const compressImageToDataUri = async (
   maxWidth = 440,
   quality = 0.68,
 ): Promise<string> => {
-  if (!sourceUri) return sourceUri;
+  if (!sourceUri || sourceUri.startsWith('bundled://')) return sourceUri;
   if (Platform.OS === 'web') return sourceUri;
 
   let tempInputFile: File | null = null;
@@ -72,7 +72,9 @@ export const persistImageLocally = async (
   sourceUri: string,
   cardId?: string,
 ): Promise<string> => {
-  if (!sourceUri || Platform.OS === 'web') return sourceUri;
+  if (!sourceUri || sourceUri.startsWith('bundled://') || Platform.OS === 'web') {
+    return sourceUri;
+  }
   if (sourceUri.startsWith('file://') && sourceUri.includes(CARD_IMAGES_DIR_NAME)) {
     return sourceUri;
   }

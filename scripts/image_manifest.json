@@ -1,0 +1,1442 @@
+{
+  "meyveler:muz": {
+    "category": "meyveler",
+    "tr": "Muz",
+    "slug": "muz",
+    "rel_path": "assets/cards/meyveler/muz.jpg",
+    "source": "commons:Banana",
+    "ok": true,
+    "bytes": 32268
+  },
+  "meyveler:armut": {
+    "category": "meyveler",
+    "tr": "Armut",
+    "slug": "armut",
+    "rel_path": "assets/cards/meyveler/armut.jpg",
+    "source": "commons:Pear",
+    "ok": true,
+    "bytes": 40401
+  },
+  "meyveler:şeftali": {
+    "category": "meyveler",
+    "tr": "Şeftali",
+    "slug": "seftali",
+    "rel_path": "assets/cards/meyveler/seftali.jpg",
+    "source": "commons:Peach",
+    "ok": true,
+    "bytes": 21691
+  },
+  "meyveler:kavun": {
+    "category": "meyveler",
+    "tr": "Kavun",
+    "slug": "kavun",
+    "rel_path": "assets/cards/meyveler/kavun.jpg",
+    "source": "commons:Melon",
+    "ok": true,
+    "bytes": 22105
+  },
+  "meyveler:kayısı": {
+    "category": "meyveler",
+    "tr": "Kayısı",
+    "slug": "kayisi",
+    "rel_path": "assets/cards/meyveler/kayisi.jpg",
+    "source": "commons:Apricot",
+    "ok": true,
+    "bytes": 32429
+  },
+  "meyveler:limon": {
+    "category": "meyveler",
+    "tr": "Limon",
+    "slug": "limon",
+    "rel_path": "assets/cards/meyveler/limon.jpg",
+    "source": "commons:Lemon",
+    "ok": true,
+    "bytes": 18476
+  },
+  "meyveler:ananas": {
+    "category": "meyveler",
+    "tr": "Ananas",
+    "slug": "ananas",
+    "rel_path": "assets/cards/meyveler/ananas.jpg",
+    "source": "commons:Pineapple",
+    "ok": true,
+    "bytes": 39665
+  },
+  "meyveler:hindistan cevizi": {
+    "category": "meyveler",
+    "tr": "Hindistan Cevizi",
+    "slug": "hindistan_cevizi",
+    "rel_path": "assets/cards/meyveler/hindistan_cevizi.jpg",
+    "source": "commons:Hindistan Cevizi",
+    "ok": true,
+    "bytes": 23996
+  },
+  "meyveler:avokado": {
+    "category": "meyveler",
+    "tr": "Avokado",
+    "slug": "avokado",
+    "rel_path": "assets/cards/meyveler/avokado.jpg",
+    "source": "commons:Avocado",
+    "ok": true,
+    "bytes": 11760
+  },
+  "meyveler:böğürtlen": {
+    "category": "meyveler",
+    "tr": "Böğürtlen",
+    "slug": "bogurtlen",
+    "rel_path": "assets/cards/meyveler/bogurtlen.jpg",
+    "source": "commons:Blackberry",
+    "ok": true,
+    "bytes": 11613
+  },
+  "meyveler:yaban mersini": {
+    "category": "meyveler",
+    "tr": "Yaban Mersini",
+    "slug": "yaban_mersini",
+    "rel_path": "assets/cards/meyveler/yaban_mersini.jpg",
+    "source": "commons:Blueberry",
+    "ok": true,
+    "bytes": 34291
+  },
+  "meyveler:dut": {
+    "category": "meyveler",
+    "tr": "Dut",
+    "slug": "dut",
+    "rel_path": "assets/cards/meyveler/dut.jpg",
+    "source": "commons:Morus",
+    "ok": true,
+    "bytes": 37111
+  },
+  "meyveler:ayva": {
+    "category": "meyveler",
+    "tr": "Ayva",
+    "slug": "ayva",
+    "rel_path": "assets/cards/meyveler/ayva.jpg",
+    "source": "commons:Quince",
+    "ok": true,
+    "bytes": 23706
+  },
+  "meyveler:karadut": {
+    "category": "meyveler",
+    "tr": "Karadut",
+    "slug": "karadut",
+    "rel_path": "assets/cards/meyveler/karadut.jpg",
+    "source": "commons:Karadut",
+    "ok": true,
+    "bytes": 32064
+  },
+  "meyveler:kızılcık": {
+    "category": "meyveler",
+    "tr": "Kızılcık",
+    "slug": "kizilcik",
+    "rel_path": "assets/cards/meyveler/kizilcik.jpg",
+    "source": "commons:Cornus mas",
+    "ok": true,
+    "bytes": 45749
+  },
+  "meyveler:trabzon hurması": {
+    "category": "meyveler",
+    "tr": "Trabzon Hurması",
+    "slug": "trabzon_hurmasi",
+    "rel_path": "assets/cards/meyveler/trabzon_hurmasi.jpg",
+    "source": "commons:Persimmon fruit",
+    "ok": true,
+    "bytes": 13620
+  },
+  "meyveler:hurma": {
+    "category": "meyveler",
+    "tr": "Hurma",
+    "slug": "hurma",
+    "rel_path": "assets/cards/meyveler/hurma.jpg",
+    "source": "commons:Date",
+    "ok": true,
+    "bytes": 30980
+  },
+  "meyveler:fıstık": {
+    "category": "meyveler",
+    "tr": "Fıstık",
+    "slug": "fistik",
+    "rel_path": "assets/cards/meyveler/fistik.jpg",
+    "source": "commons:Peanut",
+    "ok": true,
+    "bytes": 40981
+  },
+  "meyveler:yıldız meyvesi": {
+    "category": "meyveler",
+    "tr": "Yıldız Meyvesi",
+    "slug": "yildiz_meyvesi",
+    "rel_path": "assets/cards/meyveler/yildiz_meyvesi.jpg",
+    "source": "commons:Yıldız Meyvesi",
+    "ok": true,
+    "bytes": 38864
+  },
+  "meyveler:malta eriği": {
+    "category": "meyveler",
+    "tr": "Malta Eriği",
+    "slug": "malta_erigi",
+    "rel_path": "assets/cards/meyveler/malta_erigi.jpg",
+    "source": "commons:Malta Eriği",
+    "ok": true,
+    "bytes": 24686
+  },
+  "meyveler:antep fıstığı": {
+    "category": "meyveler",
+    "tr": "Antep Fıstığı",
+    "slug": "antep_fistigi",
+    "rel_path": "assets/cards/meyveler/antep_fistigi.jpg",
+    "source": "commons:Pistachio",
+    "ok": true,
+    "bytes": 22912
+  },
+  "meyveler:fındık": {
+    "category": "meyveler",
+    "tr": "Fındık",
+    "slug": "findik",
+    "rel_path": "assets/cards/meyveler/findik.jpg",
+    "source": "commons:Hazelnut",
+    "ok": true,
+    "bytes": 27062
+  },
+  "meyveler:çam fıstığı": {
+    "category": "meyveler",
+    "tr": "Çam Fıstığı",
+    "slug": "cam_fistigi",
+    "rel_path": "assets/cards/meyveler/cam_fistigi.jpg",
+    "source": "commons:Pine nut",
+    "ok": true,
+    "bytes": 25347
+  },
+  "uzay:uydu (doğal)": {
+    "category": "uzay",
+    "tr": "Uydu (Doğal)",
+    "slug": "uydu_dogal",
+    "rel_path": "assets/cards/uzay/uydu_dogal.jpg",
+    "source": "wikipedia:en:Natural satellite",
+    "ok": true,
+    "bytes": 20083
+  },
+  "uzay:exoplanet": {
+    "category": "uzay",
+    "tr": "Exoplanet",
+    "slug": "exoplanet",
+    "rel_path": "assets/cards/uzay/exoplanet.jpg",
+    "source": "wikipedia:en:Exoplanet",
+    "ok": true,
+    "bytes": 4506
+  },
+  "meyveler:elma": {
+    "category": "meyveler",
+    "tr": "Elma",
+    "slug": "elma",
+    "rel_path": "assets/cards/meyveler/elma.jpg",
+    "source": "wikipedia:en:Apple",
+    "ok": true,
+    "bytes": 12866
+  },
+  "meyveler:çilek": {
+    "category": "meyveler",
+    "tr": "Çilek",
+    "slug": "cilek",
+    "rel_path": "assets/cards/meyveler/cilek.jpg",
+    "source": "wikipedia:en:Strawberry",
+    "ok": true,
+    "bytes": 23025
+  },
+  "meyveler:karpuz": {
+    "category": "meyveler",
+    "tr": "Karpuz",
+    "slug": "karpuz",
+    "rel_path": "assets/cards/meyveler/karpuz.jpg",
+    "source": "wikipedia:en:Watermelon",
+    "ok": true,
+    "bytes": 44965
+  },
+  "meyveler:kiraz": {
+    "category": "meyveler",
+    "tr": "Kiraz",
+    "slug": "kiraz",
+    "rel_path": "assets/cards/meyveler/kiraz.jpg",
+    "source": "wikipedia:en:Cherry",
+    "ok": true,
+    "bytes": 13656
+  },
+  "meyveler:vişne": {
+    "category": "meyveler",
+    "tr": "Vişne",
+    "slug": "visne",
+    "rel_path": "assets/cards/meyveler/visne.jpg",
+    "source": "wikipedia:en:Prunus cerasus",
+    "ok": true,
+    "bytes": 28398
+  },
+  "meyveler:erik": {
+    "category": "meyveler",
+    "tr": "Erik",
+    "slug": "erik",
+    "rel_path": "assets/cards/meyveler/erik.jpg",
+    "source": "wikipedia:en:Plum",
+    "ok": true,
+    "bytes": 20051
+  },
+  "meyveler:incir": {
+    "category": "meyveler",
+    "tr": "İncir",
+    "slug": "incir",
+    "rel_path": "assets/cards/meyveler/incir.jpg",
+    "source": "wikipedia:en:Fig",
+    "ok": true,
+    "bytes": 38947
+  },
+  "meyveler:üzüm": {
+    "category": "meyveler",
+    "tr": "Üzüm",
+    "slug": "uzum",
+    "rel_path": "assets/cards/meyveler/uzum.jpg",
+    "source": "wikipedia:en:Grape",
+    "ok": true,
+    "bytes": 27480
+  },
+  "meyveler:nar": {
+    "category": "meyveler",
+    "tr": "Nar",
+    "slug": "nar",
+    "rel_path": "assets/cards/meyveler/nar.jpg",
+    "source": "wikipedia:en:Pomegranate",
+    "ok": true,
+    "bytes": 25428
+  },
+  "meyveler:portakal": {
+    "category": "meyveler",
+    "tr": "Portakal",
+    "slug": "portakal",
+    "rel_path": "assets/cards/meyveler/portakal.jpg",
+    "source": "wikipedia:en:Orange (fruit)",
+    "ok": true,
+    "bytes": 20052
+  },
+  "meyveler:mandalina": {
+    "category": "meyveler",
+    "tr": "Mandalina",
+    "slug": "mandalina",
+    "rel_path": "assets/cards/meyveler/mandalina.jpg",
+    "source": "wikipedia:en:Mandarin orange",
+    "ok": true,
+    "bytes": 25747
+  },
+  "meyveler:greyfurt": {
+    "category": "meyveler",
+    "tr": "Greyfurt",
+    "slug": "greyfurt",
+    "rel_path": "assets/cards/meyveler/greyfurt.jpg",
+    "source": "wikipedia:en:Grapefruit",
+    "ok": true,
+    "bytes": 23622
+  },
+  "meyveler:kivi": {
+    "category": "meyveler",
+    "tr": "Kivi",
+    "slug": "kivi",
+    "rel_path": "assets/cards/meyveler/kivi.jpg",
+    "source": "wikipedia:en:Kiwifruit",
+    "ok": true,
+    "bytes": 37375
+  },
+  "meyveler:mango": {
+    "category": "meyveler",
+    "tr": "Mango",
+    "slug": "mango",
+    "rel_path": "assets/cards/meyveler/mango.jpg",
+    "source": "wikipedia:en:Mango",
+    "ok": true,
+    "bytes": 14570
+  },
+  "meyveler:papaya": {
+    "category": "meyveler",
+    "tr": "Papaya",
+    "slug": "papaya",
+    "rel_path": "assets/cards/meyveler/papaya.jpg",
+    "source": "wikipedia:en:Papaya",
+    "ok": true,
+    "bytes": 44596
+  },
+  "meyveler:ejder meyvesi": {
+    "category": "meyveler",
+    "tr": "Ejder Meyvesi",
+    "slug": "ejder_meyvesi",
+    "rel_path": "assets/cards/meyveler/ejder_meyvesi.jpg",
+    "source": "wikipedia:en:Pitaya",
+    "ok": true,
+    "bytes": 22247
+  },
+  "meyveler:ahududu": {
+    "category": "meyveler",
+    "tr": "Ahududu",
+    "slug": "ahududu",
+    "rel_path": "assets/cards/meyveler/ahududu.jpg",
+    "source": "wikipedia:en:Raspberry",
+    "ok": true,
+    "bytes": 40572
+  },
+  "meyveler:kestane": {
+    "category": "meyveler",
+    "tr": "Kestane",
+    "slug": "kestane",
+    "rel_path": "assets/cards/meyveler/kestane.jpg",
+    "source": "wikipedia:en:Chestnut",
+    "ok": true,
+    "bytes": 32250
+  },
+  "meyveler:cennet hurması": {
+    "category": "meyveler",
+    "tr": "Cennet Hurması",
+    "slug": "cennet_hurmasi",
+    "rel_path": "assets/cards/meyveler/cennet_hurmasi.jpg",
+    "source": "wikipedia:en:Diospyros kaki",
+    "ok": true,
+    "bytes": 34400
+  },
+  "meyveler:kuşburnu": {
+    "category": "meyveler",
+    "tr": "Kuşburnu",
+    "slug": "kusburnu",
+    "rel_path": "assets/cards/meyveler/kusburnu.jpg",
+    "source": "wikipedia:en:Rose hip",
+    "ok": true,
+    "bytes": 34862
+  },
+  "meyveler:nektarin": {
+    "category": "meyveler",
+    "tr": "Nektarin",
+    "slug": "nektarin",
+    "rel_path": "assets/cards/meyveler/nektarin.jpg",
+    "source": "wikipedia:en:Peach",
+    "ok": true,
+    "bytes": 37763
+  },
+  "meyveler:kaju": {
+    "category": "meyveler",
+    "tr": "Kaju",
+    "slug": "kaju",
+    "rel_path": "assets/cards/meyveler/kaju.jpg",
+    "source": "wikipedia:en:Cashew",
+    "ok": true,
+    "bytes": 30377
+  },
+  "meyveler:badem": {
+    "category": "meyveler",
+    "tr": "Badem",
+    "slug": "badem",
+    "rel_path": "assets/cards/meyveler/badem.jpg",
+    "source": "wikipedia:en:Almond",
+    "ok": true,
+    "bytes": 23835
+  },
+  "meyveler:ceviz": {
+    "category": "meyveler",
+    "tr": "Ceviz",
+    "slug": "ceviz",
+    "rel_path": "assets/cards/meyveler/ceviz.jpg",
+    "source": "wikipedia:en:Walnut",
+    "ok": true,
+    "bytes": 22154
+  },
+  "meyveler:goji berry": {
+    "category": "meyveler",
+    "tr": "Goji Berry",
+    "slug": "goji_berry",
+    "rel_path": "assets/cards/meyveler/goji_berry.jpg",
+    "source": "wikipedia:en:Goji",
+    "ok": true,
+    "bytes": 53763
+  },
+  "meyveler:altın çilek": {
+    "category": "meyveler",
+    "tr": "Altın Çilek",
+    "slug": "altin_cilek",
+    "rel_path": "assets/cards/meyveler/altin_cilek.jpg",
+    "source": "wikipedia:en:Physalis peruviana",
+    "ok": true,
+    "bytes": 37762
+  },
+  "meyveler:karayemiş": {
+    "category": "meyveler",
+    "tr": "Karayemiş",
+    "slug": "karayemis",
+    "rel_path": "assets/cards/meyveler/karayemis.jpg",
+    "source": "wikipedia:en:Prunus laurocerasus",
+    "ok": true,
+    "bytes": 45292
+  },
+  "meyveler:alıç": {
+    "category": "meyveler",
+    "tr": "Alıç",
+    "slug": "alic",
+    "rel_path": "assets/cards/meyveler/alic.jpg",
+    "source": "wikipedia:en:Crataegus",
+    "ok": true,
+    "bytes": 40536
+  },
+  "meyveler:iğde": {
+    "category": "meyveler",
+    "tr": "İğde",
+    "slug": "igde",
+    "rel_path": "assets/cards/meyveler/igde.jpg",
+    "source": "wikipedia:en:Elaeagnus angustifolia",
+    "ok": true,
+    "bytes": 48178
+  },
+  "meyveler:keçiboynuzu": {
+    "category": "meyveler",
+    "tr": "Keçiboynuzu",
+    "slug": "keciboynuzu",
+    "rel_path": "assets/cards/meyveler/keciboynuzu.jpg",
+    "source": "wikipedia:en:Carob",
+    "ok": true,
+    "bytes": 38809
+  },
+  "meyveler:muşmula": {
+    "category": "meyveler",
+    "tr": "Muşmula",
+    "slug": "musmula",
+    "rel_path": "assets/cards/meyveler/musmula.jpg",
+    "source": "wikipedia:en:Mespilus germanica",
+    "ok": true,
+    "bytes": 38735
+  },
+  "meyveler:demirhindi": {
+    "category": "meyveler",
+    "tr": "Demirhindi",
+    "slug": "demirhindi",
+    "rel_path": "assets/cards/meyveler/demirhindi.jpg",
+    "source": "wikipedia:en:Tamarind",
+    "ok": true,
+    "bytes": 48543
+  },
+  "meyveler:bal kabağı": {
+    "category": "meyveler",
+    "tr": "Bal Kabağı",
+    "slug": "bal_kabagi",
+    "rel_path": "assets/cards/meyveler/bal_kabagi.jpg",
+    "source": "wikipedia:en:Pumpkin",
+    "ok": true,
+    "bytes": 31560
+  },
+  "meyveler:yaban çileği": {
+    "category": "meyveler",
+    "tr": "Yaban Çileği",
+    "slug": "yaban_cilegi",
+    "rel_path": "assets/cards/meyveler/yaban_cilegi.jpg",
+    "source": "wikipedia:en:Fragaria vesca",
+    "ok": true,
+    "bytes": 36123
+  },
+  "meyveler:bektaşi üzümü": {
+    "category": "meyveler",
+    "tr": "Bektaşi Üzümü",
+    "slug": "bektasi_uzumu",
+    "rel_path": "assets/cards/meyveler/bektasi_uzumu.jpg",
+    "source": "wikipedia:en:Gooseberry",
+    "ok": true,
+    "bytes": 32555
+  },
+  "meyveler:kuş kirazı": {
+    "category": "meyveler",
+    "tr": "Kuş Kirazı",
+    "slug": "kus_kirazi",
+    "rel_path": "assets/cards/meyveler/kus_kirazi.jpg",
+    "source": "wikipedia:en:Prunus avium",
+    "ok": true,
+    "bytes": 48318
+  },
+  "meyveler:menengiç": {
+    "category": "meyveler",
+    "tr": "Menengiç",
+    "slug": "menengic",
+    "rel_path": "assets/cards/meyveler/menengic.jpg",
+    "source": "wikipedia:en:Pistacia terebinthus",
+    "ok": true,
+    "bytes": 35166
+  },
+  "meyveler:frenk üzümü": {
+    "category": "meyveler",
+    "tr": "Frenk Üzümü",
+    "slug": "frenk_uzumu",
+    "rel_path": "assets/cards/meyveler/frenk_uzumu.jpg",
+    "source": "wikipedia:en:Redcurrant",
+    "ok": true,
+    "bytes": 54942
+  },
+  "meyveler:mürver": {
+    "category": "meyveler",
+    "tr": "Mürver",
+    "slug": "murver",
+    "rel_path": "assets/cards/meyveler/murver.jpg",
+    "source": "wikipedia:en:Sambucus nigra",
+    "ok": true,
+    "bytes": 50130
+  },
+  "meyveler:çitlembik": {
+    "category": "meyveler",
+    "tr": "Çitlembik",
+    "slug": "citlembik",
+    "rel_path": "assets/cards/meyveler/citlembik.jpg",
+    "source": "wikipedia:en:Celtis australis",
+    "ok": true,
+    "bytes": 34091
+  },
+  "meyveler:kudret narı": {
+    "category": "meyveler",
+    "tr": "Kudret Narı",
+    "slug": "kudret_nari",
+    "rel_path": "assets/cards/meyveler/kudret_nari.jpg",
+    "source": "wikipedia:en:Momordica charantia",
+    "ok": true,
+    "bytes": 24648
+  },
+  "meyveler:guava": {
+    "category": "meyveler",
+    "tr": "Guava",
+    "slug": "guava",
+    "rel_path": "assets/cards/meyveler/guava.jpg",
+    "source": "wikipedia:en:Guava",
+    "ok": true,
+    "bytes": 15761
+  },
+  "sebzeler:domates": {
+    "category": "sebzeler",
+    "tr": "Domates",
+    "slug": "domates",
+    "rel_path": "assets/cards/sebzeler/domates.jpg",
+    "source": "wikipedia:en:Tomato",
+    "ok": true,
+    "bytes": 14979
+  },
+  "sebzeler:salatalık": {
+    "category": "sebzeler",
+    "tr": "Salatalık",
+    "slug": "salatalik",
+    "rel_path": "assets/cards/sebzeler/salatalik.jpg",
+    "source": "wikipedia:en:Cucumber",
+    "ok": true,
+    "bytes": 43077
+  },
+  "sebzeler:havuç": {
+    "category": "sebzeler",
+    "tr": "Havuç",
+    "slug": "havuc",
+    "rel_path": "assets/cards/sebzeler/havuc.jpg",
+    "source": "wikipedia:en:Carrot",
+    "ok": true,
+    "bytes": 26428
+  },
+  "sebzeler:patates": {
+    "category": "sebzeler",
+    "tr": "Patates",
+    "slug": "patates",
+    "rel_path": "assets/cards/sebzeler/patates.jpg",
+    "source": "wikipedia:en:Potato",
+    "ok": true,
+    "bytes": 31957
+  },
+  "sebzeler:soğan": {
+    "category": "sebzeler",
+    "tr": "Soğan",
+    "slug": "sogan",
+    "rel_path": "assets/cards/sebzeler/sogan.jpg",
+    "source": "wikipedia:en:Onion",
+    "ok": true,
+    "bytes": 18266
+  },
+  "sebzeler:biber": {
+    "category": "sebzeler",
+    "tr": "Biber",
+    "slug": "biber",
+    "rel_path": "assets/cards/sebzeler/biber.jpg",
+    "source": "wikipedia:en:Bell pepper",
+    "ok": true,
+    "bytes": 13007
+  },
+  "sebzeler:patlıcan": {
+    "category": "sebzeler",
+    "tr": "Patlıcan",
+    "slug": "patlican",
+    "rel_path": "assets/cards/sebzeler/patlican.jpg",
+    "source": "wikipedia:en:Eggplant",
+    "ok": true,
+    "bytes": 28309
+  },
+  "sebzeler:sarımsak": {
+    "category": "sebzeler",
+    "tr": "Sarımsak",
+    "slug": "sarimsak",
+    "rel_path": "assets/cards/sebzeler/sarimsak.jpg",
+    "source": "wikipedia:en:Garlic",
+    "ok": true,
+    "bytes": 15352
+  },
+  "sebzeler:pırasa": {
+    "category": "sebzeler",
+    "tr": "Pırasa",
+    "slug": "pirasa",
+    "rel_path": "assets/cards/sebzeler/pirasa.jpg",
+    "source": "wikipedia:en:Leek",
+    "ok": true,
+    "bytes": 13024
+  },
+  "sebzeler:ıspanak": {
+    "category": "sebzeler",
+    "tr": "Ispanak",
+    "slug": "ispanak",
+    "rel_path": "assets/cards/sebzeler/ispanak.jpg",
+    "source": "wikipedia:en:Spinach",
+    "ok": true,
+    "bytes": 25569
+  },
+  "sebzeler:lahana": {
+    "category": "sebzeler",
+    "tr": "Lahana",
+    "slug": "lahana",
+    "rel_path": "assets/cards/sebzeler/lahana.jpg",
+    "source": "wikipedia:en:Cabbage",
+    "ok": true,
+    "bytes": 26265
+  },
+  "sebzeler:karnabahar": {
+    "category": "sebzeler",
+    "tr": "Karnabahar",
+    "slug": "karnabahar",
+    "rel_path": "assets/cards/sebzeler/karnabahar.jpg",
+    "source": "wikipedia:en:Cauliflower",
+    "ok": true,
+    "bytes": 15913
+  },
+  "sebzeler:brokoli": {
+    "category": "sebzeler",
+    "tr": "Brokoli",
+    "slug": "brokoli",
+    "rel_path": "assets/cards/sebzeler/brokoli.jpg",
+    "source": "wikipedia:en:Broccoli",
+    "ok": true,
+    "bytes": 27781
+  },
+  "sebzeler:fasulye": {
+    "category": "sebzeler",
+    "tr": "Fasulye",
+    "slug": "fasulye",
+    "rel_path": "assets/cards/sebzeler/fasulye.jpg",
+    "source": "wikipedia:en:Green bean",
+    "ok": true,
+    "bytes": 42647
+  },
+  "sebzeler:bezelye": {
+    "category": "sebzeler",
+    "tr": "Bezelye",
+    "slug": "bezelye",
+    "rel_path": "assets/cards/sebzeler/bezelye.jpg",
+    "source": "wikipedia:en:Pea",
+    "ok": true,
+    "bytes": 30820
+  },
+  "sebzeler:mercimek": {
+    "category": "sebzeler",
+    "tr": "Mercimek",
+    "slug": "mercimek",
+    "rel_path": "assets/cards/sebzeler/mercimek.jpg",
+    "source": "wikipedia:en:Lentil",
+    "ok": true,
+    "bytes": 38570
+  },
+  "sebzeler:nohut": {
+    "category": "sebzeler",
+    "tr": "Nohut",
+    "slug": "nohut",
+    "rel_path": "assets/cards/sebzeler/nohut.jpg",
+    "source": "wikipedia:en:Chickpea",
+    "ok": true,
+    "bytes": 8658
+  },
+  "sebzeler:turp": {
+    "category": "sebzeler",
+    "tr": "Turp",
+    "slug": "turp",
+    "rel_path": "assets/cards/sebzeler/turp.jpg",
+    "source": "wikipedia:en:Radish",
+    "ok": true,
+    "bytes": 40081
+  },
+  "sebzeler:pancar": {
+    "category": "sebzeler",
+    "tr": "Pancar",
+    "slug": "pancar",
+    "rel_path": "assets/cards/sebzeler/pancar.jpg",
+    "source": "wikipedia:en:Beetroot",
+    "ok": true,
+    "bytes": 26432
+  },
+  "sebzeler:kereviz": {
+    "category": "sebzeler",
+    "tr": "Kereviz",
+    "slug": "kereviz",
+    "rel_path": "assets/cards/sebzeler/kereviz.jpg",
+    "source": "wikipedia:en:Celery",
+    "ok": true,
+    "bytes": 43527
+  },
+  "sebzeler:enginar": {
+    "category": "sebzeler",
+    "tr": "Enginar",
+    "slug": "enginar",
+    "rel_path": "assets/cards/sebzeler/enginar.jpg",
+    "source": "wikipedia:en:Artichoke",
+    "ok": true,
+    "bytes": 26556
+  },
+  "sebzeler:kuşkonmaz": {
+    "category": "sebzeler",
+    "tr": "Kuşkonmaz",
+    "slug": "kuskonmaz",
+    "rel_path": "assets/cards/sebzeler/kuskonmaz.jpg",
+    "source": "wikipedia:tr:Kuşkonmaz",
+    "ok": true,
+    "bytes": 25240
+  },
+  "sebzeler:bamya": {
+    "category": "sebzeler",
+    "tr": "Bamya",
+    "slug": "bamya",
+    "rel_path": "assets/cards/sebzeler/bamya.jpg",
+    "source": "wikipedia:en:Okra",
+    "ok": true,
+    "bytes": 27194
+  },
+  "sebzeler:marul": {
+    "category": "sebzeler",
+    "tr": "Marul",
+    "slug": "marul",
+    "rel_path": "assets/cards/sebzeler/marul.jpg",
+    "source": "wikipedia:en:Lettuce",
+    "ok": true,
+    "bytes": 56259
+  },
+  "sebzeler:roka": {
+    "category": "sebzeler",
+    "tr": "Roka",
+    "slug": "roka",
+    "rel_path": "assets/cards/sebzeler/roka.jpg",
+    "source": "wikipedia:en:Eruca vesicaria",
+    "ok": true,
+    "bytes": 23118
+  },
+  "sebzeler:tere": {
+    "category": "sebzeler",
+    "tr": "Tere",
+    "slug": "tere",
+    "rel_path": "assets/cards/sebzeler/tere.jpg",
+    "source": "wikipedia:en:Garden cress",
+    "ok": true,
+    "bytes": 50037
+  },
+  "sebzeler:maydanoz": {
+    "category": "sebzeler",
+    "tr": "Maydanoz",
+    "slug": "maydanoz",
+    "rel_path": "assets/cards/sebzeler/maydanoz.jpg",
+    "source": "wikipedia:en:Parsley",
+    "ok": true,
+    "bytes": 21635
+  },
+  "sebzeler:dereotu": {
+    "category": "sebzeler",
+    "tr": "Dereotu",
+    "slug": "dereotu",
+    "rel_path": "assets/cards/sebzeler/dereotu.jpg",
+    "source": "wikipedia:en:Dill",
+    "ok": true,
+    "bytes": 37302
+  },
+  "sebzeler:nane": {
+    "category": "sebzeler",
+    "tr": "Nane",
+    "slug": "nane",
+    "rel_path": "assets/cards/sebzeler/nane.jpg",
+    "source": "wikipedia:en:Mentha",
+    "ok": true,
+    "bytes": 24178
+  },
+  "sebzeler:fesleğen": {
+    "category": "sebzeler",
+    "tr": "Fesleğen",
+    "slug": "feslegen",
+    "rel_path": "assets/cards/sebzeler/feslegen.jpg",
+    "source": "wikipedia:en:Basil",
+    "ok": true,
+    "bytes": 32246
+  },
+  "sebzeler:kekik": {
+    "category": "sebzeler",
+    "tr": "Kekik",
+    "slug": "kekik",
+    "rel_path": "assets/cards/sebzeler/kekik.jpg",
+    "source": "wikipedia:en:Thyme",
+    "ok": true,
+    "bytes": 33488
+  },
+  "sebzeler:biberiye": {
+    "category": "sebzeler",
+    "tr": "Biberiye",
+    "slug": "biberiye",
+    "rel_path": "assets/cards/sebzeler/biberiye.jpg",
+    "source": "wikipedia:en:Rosemary",
+    "ok": true,
+    "bytes": 25658
+  },
+  "sebzeler:semizotu": {
+    "category": "sebzeler",
+    "tr": "Semizotu",
+    "slug": "semizotu",
+    "rel_path": "assets/cards/sebzeler/semizotu.jpg",
+    "source": "wikipedia:en:Portulaca oleracea",
+    "ok": true,
+    "bytes": 58248
+  },
+  "sebzeler:pazı": {
+    "category": "sebzeler",
+    "tr": "Pazı",
+    "slug": "pazi",
+    "rel_path": "assets/cards/sebzeler/pazi.jpg",
+    "source": "wikipedia:en:Chard",
+    "ok": true,
+    "bytes": 58846
+  },
+  "sebzeler:hardal": {
+    "category": "sebzeler",
+    "tr": "Hardal",
+    "slug": "hardal",
+    "rel_path": "assets/cards/sebzeler/hardal.jpg",
+    "source": "wikipedia:en:Sinapis alba",
+    "ok": true,
+    "bytes": 32409
+  },
+  "sebzeler:zencefil": {
+    "category": "sebzeler",
+    "tr": "Zencefil",
+    "slug": "zencefil",
+    "rel_path": "assets/cards/sebzeler/zencefil.jpg",
+    "source": "wikipedia:en:Ginger",
+    "ok": true,
+    "bytes": 35462
+  },
+  "sebzeler:zerdeçal": {
+    "category": "sebzeler",
+    "tr": "Zerdeçal",
+    "slug": "zerdecal",
+    "rel_path": "assets/cards/sebzeler/zerdecal.jpg",
+    "source": "wikipedia:en:Turmeric",
+    "ok": true,
+    "bytes": 21474
+  },
+  "sebzeler:yerelması": {
+    "category": "sebzeler",
+    "tr": "Yerelması",
+    "slug": "yerelmasi",
+    "rel_path": "assets/cards/sebzeler/yerelmasi.jpg",
+    "source": "wikipedia:en:Jerusalem artichoke",
+    "ok": true,
+    "bytes": 18780
+  },
+  "sebzeler:kırmızı biber": {
+    "category": "sebzeler",
+    "tr": "Kırmızı Biber",
+    "slug": "kirmizi_biber",
+    "rel_path": "assets/cards/sebzeler/kirmizi_biber.jpg",
+    "source": "wikipedia:en:Chili pepper",
+    "ok": true,
+    "bytes": 19529
+  },
+  "sebzeler:yeşil biber": {
+    "category": "sebzeler",
+    "tr": "Yeşil Biber",
+    "slug": "yesil_biber",
+    "rel_path": "assets/cards/sebzeler/yesil_biber.jpg",
+    "source": "wikipedia:en:Capsicum annuum",
+    "ok": true,
+    "bytes": 40943
+  },
+  "sebzeler:göbek marul": {
+    "category": "sebzeler",
+    "tr": "Göbek Marul",
+    "slug": "gobek_marul",
+    "rel_path": "assets/cards/sebzeler/gobek_marul.jpg",
+    "source": "wikipedia:en:Lettuce",
+    "ok": true,
+    "bytes": 56259
+  },
+  "sebzeler:bakla": {
+    "category": "sebzeler",
+    "tr": "Bakla",
+    "slug": "bakla",
+    "rel_path": "assets/cards/sebzeler/bakla.jpg",
+    "source": "wikipedia:en:Vicia faba",
+    "ok": true,
+    "bytes": 34393
+  },
+  "uzay:güneş": {
+    "category": "uzay",
+    "tr": "Güneş",
+    "slug": "gunes",
+    "rel_path": "assets/cards/uzay/gunes.jpg",
+    "source": "wikipedia:en:Sun",
+    "ok": true,
+    "bytes": 9539
+  },
+  "uzay:dünya": {
+    "category": "uzay",
+    "tr": "Dünya",
+    "slug": "dunya",
+    "rel_path": "assets/cards/uzay/dunya.jpg",
+    "source": "wikipedia:en:Earth",
+    "ok": true,
+    "bytes": 33450
+  },
+  "uzay:ay": {
+    "category": "uzay",
+    "tr": "Ay",
+    "slug": "ay",
+    "rel_path": "assets/cards/uzay/ay.jpg",
+    "source": "wikipedia:en:Moon",
+    "ok": true,
+    "bytes": 21982
+  },
+  "uzay:mars": {
+    "category": "uzay",
+    "tr": "Mars",
+    "slug": "mars",
+    "rel_path": "assets/cards/uzay/mars.jpg",
+    "source": "wikipedia:en:Mars",
+    "ok": true,
+    "bytes": 10161
+  },
+  "uzay:jüpiter": {
+    "category": "uzay",
+    "tr": "Jüpiter",
+    "slug": "jupiter",
+    "rel_path": "assets/cards/uzay/jupiter.jpg",
+    "source": "wikipedia:en:Jupiter",
+    "ok": true,
+    "bytes": 14092
+  },
+  "uzay:satürn": {
+    "category": "uzay",
+    "tr": "Satürn",
+    "slug": "saturn",
+    "rel_path": "assets/cards/uzay/saturn.jpg",
+    "source": "wikipedia:en:Saturn",
+    "ok": true,
+    "bytes": 8915
+  },
+  "uzay:yıldız": {
+    "category": "uzay",
+    "tr": "Yıldız",
+    "slug": "yildiz",
+    "rel_path": "assets/cards/uzay/yildiz.jpg",
+    "source": "wikipedia:en:Star",
+    "ok": true,
+    "bytes": 9539
+  },
+  "uzay:galaksi": {
+    "category": "uzay",
+    "tr": "Galaksi",
+    "slug": "galaksi",
+    "rel_path": "assets/cards/uzay/galaksi.jpg",
+    "source": "wikipedia:en:Galaxy",
+    "ok": true,
+    "bytes": 21849
+  },
+  "uzay:samanyolu": {
+    "category": "uzay",
+    "tr": "Samanyolu",
+    "slug": "samanyolu",
+    "rel_path": "assets/cards/uzay/samanyolu.jpg",
+    "source": "wikipedia:en:Milky Way",
+    "ok": true,
+    "bytes": 26566
+  },
+  "uzay:kara delik": {
+    "category": "uzay",
+    "tr": "Kara Delik",
+    "slug": "kara_delik",
+    "rel_path": "assets/cards/uzay/kara_delik.jpg",
+    "source": "wikipedia:en:Black hole",
+    "ok": true,
+    "bytes": 4930
+  },
+  "uzay:meteor": {
+    "category": "uzay",
+    "tr": "Meteor",
+    "slug": "meteor",
+    "rel_path": "assets/cards/uzay/meteor.jpg",
+    "source": "commons:Meteoroid",
+    "ok": true,
+    "bytes": 14942
+  },
+  "uzay:kuyruklu yıldız": {
+    "category": "uzay",
+    "tr": "Kuyruklu Yıldız",
+    "slug": "kuyruklu_yildiz",
+    "rel_path": "assets/cards/uzay/kuyruklu_yildiz.jpg",
+    "source": "wikipedia:en:Comet",
+    "ok": true,
+    "bytes": 45518
+  },
+  "uzay:venüs": {
+    "category": "uzay",
+    "tr": "Venüs",
+    "slug": "venus",
+    "rel_path": "assets/cards/uzay/venus.jpg",
+    "source": "wikipedia:en:Venus",
+    "ok": true,
+    "bytes": 7233
+  },
+  "uzay:merkür": {
+    "category": "uzay",
+    "tr": "Merkür",
+    "slug": "merkur",
+    "rel_path": "assets/cards/uzay/merkur.jpg",
+    "source": "wikipedia:en:Mercury (planet)",
+    "ok": true,
+    "bytes": 20297
+  },
+  "uzay:uranüs": {
+    "category": "uzay",
+    "tr": "Uranüs",
+    "slug": "uranus",
+    "rel_path": "assets/cards/uzay/uranus.jpg",
+    "source": "wikipedia:en:Uranus",
+    "ok": true,
+    "bytes": 6189
+  },
+  "uzay:neptün": {
+    "category": "uzay",
+    "tr": "Neptün",
+    "slug": "neptun",
+    "rel_path": "assets/cards/uzay/neptun.jpg",
+    "source": "wikipedia:en:Neptune",
+    "ok": true,
+    "bytes": 6272
+  },
+  "uzay:plüton": {
+    "category": "uzay",
+    "tr": "Plüton",
+    "slug": "pluton",
+    "rel_path": "assets/cards/uzay/pluton.jpg",
+    "source": "wikipedia:en:Pluto",
+    "ok": true,
+    "bytes": 16235
+  },
+  "uzay:göktaşı": {
+    "category": "uzay",
+    "tr": "Göktaşı",
+    "slug": "goktasi",
+    "rel_path": "assets/cards/uzay/goktasi.jpg",
+    "source": "wikipedia:en:Meteorite",
+    "ok": true,
+    "bytes": 34564
+  },
+  "uzay:güneş sistemi": {
+    "category": "uzay",
+    "tr": "Güneş Sistemi",
+    "slug": "gunes_sistemi",
+    "rel_path": "assets/cards/uzay/gunes_sistemi.jpg",
+    "source": "wikipedia:en:Solar System",
+    "ok": true,
+    "bytes": 8928
+  },
+  "uzay:evren": {
+    "category": "uzay",
+    "tr": "Evren",
+    "slug": "evren",
+    "rel_path": "assets/cards/uzay/evren.jpg",
+    "source": "wikipedia:en:Observable universe",
+    "ok": true,
+    "bytes": 24410
+  },
+  "uzay:kozmos": {
+    "category": "uzay",
+    "tr": "Kozmos",
+    "slug": "kozmos",
+    "rel_path": "assets/cards/uzay/kozmos.jpg",
+    "source": "wikipedia:en:Hubble Ultra-Deep Field",
+    "ok": true,
+    "bytes": 25798
+  },
+  "uzay:uzay istasyonu": {
+    "category": "uzay",
+    "tr": "Uzay İstasyonu",
+    "slug": "uzay_istasyonu",
+    "rel_path": "assets/cards/uzay/uzay_istasyonu.jpg",
+    "source": "wikipedia:en:International Space Station",
+    "ok": true,
+    "bytes": 18090
+  },
+  "uzay:astronot": {
+    "category": "uzay",
+    "tr": "Astronot",
+    "slug": "astronot",
+    "rel_path": "assets/cards/uzay/astronot.jpg",
+    "source": "wikipedia:en:Astronaut",
+    "ok": true,
+    "bytes": 38914
+  },
+  "uzay:uzay mekiği": {
+    "category": "uzay",
+    "tr": "Uzay Mekiği",
+    "slug": "uzay_mekigi",
+    "rel_path": "assets/cards/uzay/uzay_mekigi.jpg",
+    "source": "wikipedia:en:Space Shuttle",
+    "ok": true,
+    "bytes": 28558
+  },
+  "uzay:roket": {
+    "category": "uzay",
+    "tr": "Roket",
+    "slug": "roket",
+    "rel_path": "assets/cards/uzay/roket.jpg",
+    "source": "wikipedia:en:Saturn V",
+    "ok": true,
+    "bytes": 19721
+  },
+  "uzay:teleskop": {
+    "category": "uzay",
+    "tr": "Teleskop",
+    "slug": "teleskop",
+    "rel_path": "assets/cards/uzay/teleskop.jpg",
+    "source": "wikipedia:en:Hubble Space Telescope",
+    "ok": true,
+    "bytes": 21995
+  },
+  "uzay:gözlemevi": {
+    "category": "uzay",
+    "tr": "Gözlemevi",
+    "slug": "gozlemevi",
+    "rel_path": "assets/cards/uzay/gozlemevi.jpg",
+    "source": "wikipedia:en:Paranal Observatory",
+    "ok": true,
+    "bytes": 43018
+  },
+  "uzay:ışık yılı": {
+    "category": "uzay",
+    "tr": "Işık Yılı",
+    "slug": "isik_yili",
+    "rel_path": "assets/cards/uzay/isik_yili.jpg",
+    "source": "wikipedia:en:Pillars of Creation",
+    "ok": true,
+    "bytes": 17666
+  },
+  "uzay:süpernova": {
+    "category": "uzay",
+    "tr": "Süpernova",
+    "slug": "supernova",
+    "rel_path": "assets/cards/uzay/supernova.jpg",
+    "source": "wikipedia:en:Crab Nebula",
+    "ok": true,
+    "bytes": 34138
+  },
+  "uzay:nebula": {
+    "category": "uzay",
+    "tr": "Nebula",
+    "slug": "nebula",
+    "rel_path": "assets/cards/uzay/nebula.jpg",
+    "source": "wikipedia:en:Orion Nebula",
+    "ok": true,
+    "bytes": 18086
+  },
+  "uzay:pulsar": {
+    "category": "uzay",
+    "tr": "Pulsar",
+    "slug": "pulsar",
+    "rel_path": "assets/cards/uzay/pulsar.jpg",
+    "source": "wikipedia:en:Crab Pulsar",
+    "ok": true,
+    "bytes": 16793
+  },
+  "uzay:kuasar": {
+    "category": "uzay",
+    "tr": "Kuasar",
+    "slug": "kuasar",
+    "rel_path": "assets/cards/uzay/kuasar.jpg",
+    "source": "wikipedia:en:Quasar",
+    "ok": true,
+    "bytes": 15567
+  },
+  "uzay:karanlık madde": {
+    "category": "uzay",
+    "tr": "Karanlık Madde",
+    "slug": "karanlik_madde",
+    "rel_path": "assets/cards/uzay/karanlik_madde.jpg",
+    "source": "wikipedia:en:Bullet Cluster",
+    "ok": true,
+    "bytes": 14841
+  },
+  "uzay:yerçekimi": {
+    "category": "uzay",
+    "tr": "Yerçekimi",
+    "slug": "yercekimi",
+    "rel_path": "assets/cards/uzay/yercekimi.jpg",
+    "source": "wikipedia:en:Earthrise",
+    "ok": true,
+    "bytes": 8095
+  },
+  "uzay:atmosfer": {
+    "category": "uzay",
+    "tr": "Atmosfer",
+    "slug": "atmosfer",
+    "rel_path": "assets/cards/uzay/atmosfer.jpg",
+    "source": "wikipedia:en:Atmosphere of Earth",
+    "ok": true,
+    "bytes": 12514
+  },
+  "uzay:ozon tabakası": {
+    "category": "uzay",
+    "tr": "Ozon Tabakası",
+    "slug": "ozon_tabakasi",
+    "rel_path": "assets/cards/uzay/ozon_tabakasi.jpg",
+    "source": "wikipedia:en:Ozone layer",
+    "ok": true,
+    "bytes": 8482
+  },
+  "uzay:gündönümü": {
+    "category": "uzay",
+    "tr": "Gündönümü",
+    "slug": "gundonumu",
+    "rel_path": "assets/cards/uzay/gundonumu.jpg",
+    "source": "wikipedia:en:Midnight sun",
+    "ok": true,
+    "bytes": 12586
+  },
+  "uzay:ekinoks": {
+    "category": "uzay",
+    "tr": "Ekinoks",
+    "slug": "ekinoks",
+    "rel_path": "assets/cards/uzay/ekinoks.jpg",
+    "source": "wikipedia:tr:Ekinoks",
+    "ok": true,
+    "bytes": 13739
+  },
+  "uzay:güneş tutulması": {
+    "category": "uzay",
+    "tr": "Güneş Tutulması",
+    "slug": "gunes_tutulmasi",
+    "rel_path": "assets/cards/uzay/gunes_tutulmasi.jpg",
+    "source": "wikipedia:en:Solar eclipse",
+    "ok": true,
+    "bytes": 8916
+  },
+  "uzay:ay tutulması": {
+    "category": "uzay",
+    "tr": "Ay Tutulması",
+    "slug": "ay_tutulmasi",
+    "rel_path": "assets/cards/uzay/ay_tutulmasi.jpg",
+    "source": "wikipedia:en:Lunar eclipse",
+    "ok": true,
+    "bytes": 18297
+  },
+  "uzay:kutup ışıkları": {
+    "category": "uzay",
+    "tr": "Kutup Işıkları",
+    "slug": "kutup_isiklari",
+    "rel_path": "assets/cards/uzay/kutup_isiklari.jpg",
+    "source": "wikipedia:en:Aurora",
+    "ok": true,
+    "bytes": 14570
+  },
+  "uzay:takımyıldız": {
+    "category": "uzay",
+    "tr": "Takımyıldız",
+    "slug": "takimyildiz",
+    "rel_path": "assets/cards/uzay/takimyildiz.jpg",
+    "source": "wikipedia:en:Constellation",
+    "ok": true,
+    "bytes": 38864
+  },
+  "uzay:orion": {
+    "category": "uzay",
+    "tr": "Orion",
+    "slug": "orion",
+    "rel_path": "assets/cards/uzay/orion.jpg",
+    "source": "commons:Orion (constellation)",
+    "ok": true,
+    "bytes": 15334
+  },
+  "uzay:kutup yıldızı": {
+    "category": "uzay",
+    "tr": "Kutup Yıldızı",
+    "slug": "kutup_yildizi",
+    "rel_path": "assets/cards/uzay/kutup_yildizi.jpg",
+    "source": "wikipedia:tr:Kutup Yıldızı",
+    "ok": true,
+    "bytes": 15468
+  },
+  "uzay:yıldız tozu": {
+    "category": "uzay",
+    "tr": "Yıldız Tozu",
+    "slug": "yildiz_tozu",
+    "rel_path": "assets/cards/uzay/yildiz_tozu.jpg",
+    "source": "wikipedia:en:Horsehead Nebula",
+    "ok": true,
+    "bytes": 16009
+  },
+  "uzay:gökadası kümesi": {
+    "category": "uzay",
+    "tr": "Gökadası Kümesi",
+    "slug": "gokadasi_kumesi",
+    "rel_path": "assets/cards/uzay/gokadasi_kumesi.jpg",
+    "source": "wikipedia:en:Abell 2744",
+    "ok": true,
+    "bytes": 25145
+  },
+  "uzay:uzay yürüyüşü": {
+    "category": "uzay",
+    "tr": "Uzay Yürüyüşü",
+    "slug": "uzay_yuruyusu",
+    "rel_path": "assets/cards/uzay/uzay_yuruyusu.jpg",
+    "source": "wikipedia:en:Extravehicular activity",
+    "ok": true,
+    "bytes": 43194
+  },
+  "uzay:ışık hızı": {
+    "category": "uzay",
+    "tr": "Işık Hızı",
+    "slug": "isik_hizi",
+    "rel_path": "assets/cards/uzay/isik_hizi.jpg",
+    "source": "wikipedia:en:Speed of light",
+    "ok": true,
+    "bytes": 8398
+  },
+  "uzay:yörünge": {
+    "category": "uzay",
+    "tr": "Yörünge",
+    "slug": "yorunge",
+    "rel_path": "assets/cards/uzay/yorunge.jpg",
+    "source": "cached",
+    "ok": true,
+    "bytes": 20730
+  },
+  "uzay:büyük ayı": {
+    "category": "uzay",
+    "tr": "Büyük Ayı",
+    "slug": "buyuk_ayi",
+    "rel_path": "assets/cards/uzay/buyuk_ayi.jpg",
+    "source": "cached",
+    "ok": true,
+    "bytes": 21610
+  },
+  "uzay:küçük ayı": {
+    "category": "uzay",
+    "tr": "Küçük Ayı",
+    "slug": "kucuk_ayi",
+    "rel_path": "assets/cards/uzay/kucuk_ayi.jpg",
+    "source": "cached",
+    "ok": true,
+    "bytes": 18515
+  }
+}
