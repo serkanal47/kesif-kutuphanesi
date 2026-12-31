@@ -77,8 +77,22 @@ export const persistImageLocally = async (
     return sourceUri;
   }
 
+  let tempDownloadedFile: File | null = null;
   try {
-    const compressedDataUri = await compressImageToDataUri(sourceUri, 480, 0.72);
+    let localOrDataSource = sourceUri;
+
+    if (sourceUri.startsWith('http://') || sourceUri.startsWith('https://')) {
+      const targetTemp = new File(Paths.cache, `dl_${createId()}.jpg`);
+      tempDownloadedFile = await File.downloadFileAsync(sourceUri, targetTemp, {
+        idempotent: true,
+        headers: {
+          'User-Agent': 'KesifKutuphanesi/1.0 (iOS Educational App)',
+        },
+      });
+      localOrDataSource = tempDownloadedFile.uri;
+    }
+
+    const compressedDataUri = await compressImageToDataUri(localOrDataSource, 480, 0.72);
     const base64Match = compressedDataUri.match(/^data:image\/\w+;base64,(.+)$/);
     if (!base64Match) return compressedDataUri;
 
@@ -89,6 +103,14 @@ export const persistImageLocally = async (
     return targetFile.uri;
   } catch {
     return sourceUri;
+  } finally {
+    if (tempDownloadedFile && tempDownloadedFile.exists) {
+      try {
+        tempDownloadedFile.delete();
+      } catch {
+        // Ignore cleanup failure
+      }
+    }
   }
 };
 

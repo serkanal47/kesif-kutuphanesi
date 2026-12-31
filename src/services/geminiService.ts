@@ -1,18 +1,29 @@
 import { CATEGORIES, getCategoryById } from '../constants/categories';
+import { findOfflineCardByName, getOfflineCard } from '../data/catalog';
+import { getBundledCardImage } from '../data/catalog/localImages';
 import { Category, CategoryId, DiscoveryCard, NewDiscoveryCard, WordSeed } from '../types';
+import { maskNameInText } from '../utils/text';
 import {
   DEFAULT_IMAGE_MODEL,
   DEFAULT_TEXT_MODEL,
   getGeminiApiKey,
   getGeminiProxyUrl,
+  isAiConfigured,
 } from './configService';
 import { buildFallbackImageUrl } from './imageService';
+import { fetchEncyclopediaPhoto } from './wikimediaService';
 
 const CHILD_SAFETY_SETTINGS = [
   { category: 'HARM_CATEGORY_HARASSMENT', threshold: 'BLOCK_LOW_AND_ABOVE' },
   { category: 'HARM_CATEGORY_HATE_SPEECH', threshold: 'BLOCK_LOW_AND_ABOVE' },
   { category: 'HARM_CATEGORY_SEXUALLY_EXPLICIT', threshold: 'BLOCK_LOW_AND_ABOVE' },
   { category: 'HARM_CATEGORY_DANGEROUS_CONTENT', threshold: 'BLOCK_LOW_AND_ABOVE' },
+];
+
+const IMAGE_MODEL_FALLBACKS = [
+  DEFAULT_IMAGE_MODEL,
+  'gemini-3.1-flash-lite-image',
+  'gemini-2.5-flash-image',
 ];
 
 interface GeminiCandidateResponse {
@@ -44,10 +55,10 @@ const buildEndpoint = async (model: string): Promise<string> => {
 const fetchWithBackoff = async (
   url: string,
   payload: Record<string, unknown>,
-  retries = 3,
-  timeoutMs = 28000,
+  retries = 2,
+  timeoutMs = 26000,
 ): Promise<GeminiCandidateResponse> => {
-  const delays = [1000, 2500, 5000];
+  const delays = [1000, 2500];
   for (let i = 0; i < retries; i++) {
     const controller = new AbortController();
     const timeoutId = setTimeout(() => controller.abort(), timeoutMs);
@@ -60,56 +71,114 @@ const fetchWithBackoff = async (
       });
       clearTimeout(timeoutId);
       if (!response.ok) {
-        throw new Error(`HTTP hatası: ${response.status}`);
+        let errDetail = '';
+        try {
+          const errJson = (await response.json()) as { error?: { message?: string } };
+          errDetail = errJson?.error?.message || '';
+        } catch {
+          // Ignore non-JSON error body
+        }
+        const err = new Error(`HTTP ${response.status}${errDetail ? `: ${errDetail}` : ''}`);
+        // Don't waste retries on hard client/quota/billing errors
+        if (response.status === 400 || response.status === 403 || response.status === 404 || response.status === 429) {
+          throw err;
+        }
+        throw err;
       }
       return (await response.json()) as GeminiCandidateResponse;
     } catch (error) {
       clearTimeout(timeoutId);
-      if (i === retries - 1) throw error;
-      await new Promise((resolve) => setTimeout(resolve, delays[i]));
+      const msg = error instanceof Error ? error.message : '';
+      const isNonRetryable =
+        msg.includes('HTTP 400') ||
+        msg.includes('HTTP 403') ||
+        msg.includes('HTTP 404') ||
+        msg.includes('HTTP 429');
+      if (isNonRetryable || i === retries - 1) throw error;
+      await new Promise((resolve) => setTimeout(resolve, delays[i] ?? 2000));
     }
   }
   throw new Error('İstek zaman aşımına uğradı.');
 };
 
-export const generateImageWithRetry = async (
+/**
+ * Attempts Gemini native image generation across fallback models.
+ * Returns null gracefully when API key is missing, free-tier quota is 0 (HTTP 429),
+ * or network is offline, allowing immediate Wikimedia real-photo fallback.
+ */
+export const generateImageWithGemini = async (
   prompt: string,
-  fallbackLabel: string,
-  maxRetries = 3,
-): Promise<string> => {
-  const sanitizedPrompt = `A high quality, vibrant, ultra-realistic centered photograph of: ${prompt}. Child-friendly, centered composition, high detail, completely isolated or clean natural background, ABSOLUTELY NO TEXT, NO LETTERS, NO LABELS, NO WATERMARKS.`;
+): Promise<string | null> => {
+  const aiReady = await isAiConfigured();
+  if (!aiReady) return null;
 
-  for (let i = 0; i < maxRetries; i++) {
+  const sanitizedPrompt = `A high quality, vibrant, realistic centered photograph of: ${prompt}. Child-friendly, centered composition, high detail, clean natural background, NO TEXT, NO LETTERS, NO LABELS, NO WATERMARKS.`;
+  const models = [...new Set(IMAGE_MODEL_FALLBACKS.filter(Boolean))];
+
+  for (const model of models) {
     try {
-      const endpoint = await buildEndpoint(DEFAULT_IMAGE_MODEL);
+      const endpoint = await buildEndpoint(model);
       const payload = {
         contents: [{ parts: [{ text: sanitizedPrompt }] }],
-        safetySettings: CHILD_SAFETY_SETTINGS,
         generationConfig: {
-          responseModalities: ['IMAGE'],
-          imageConfig: { aspectRatio: '1:1' },
+          responseModalities: ['TEXT', 'IMAGE'],
         },
       };
 
-      const res = await fetchWithBackoff(endpoint, payload, 2, 32000);
+      const res = await fetchWithBackoff(endpoint, payload, 1, 24000);
       const part = res?.candidates?.[0]?.content?.parts?.find((p) => p.inlineData?.data);
       if (part?.inlineData?.data) {
         const mime = part.inlineData.mimeType || 'image/png';
         return `data:${mime};base64,${part.inlineData.data}`;
       }
-      throw new Error('Görsel verisi boş döndü.');
-    } catch (error) {
-      if (error instanceof Error && error.message === 'MISSING_API_KEY') {
-        return buildFallbackImageUrl(fallbackLabel);
-      }
-      if (i === maxRetries - 1) {
-        throw error;
-      }
-      await new Promise((resolve) => setTimeout(resolve, 1500 * (i + 1)));
+    } catch (err) {
+      console.warn(
+        `Gemini görsel modeli (${model}) kullanılamadı, yedek kaynağa geçiliyor:`,
+        err instanceof Error ? err.message : err,
+      );
     }
   }
 
-  return buildFallbackImageUrl(fallbackLabel);
+  return null;
+};
+
+/**
+ * Resolves the best image for a card in strict offline-first priority:
+ * 1. Bundled local image asset (0ms, 100% offline)
+ * 2. Real open-license encyclopedia photo from Wikipedia/Wikimedia Commons (fast, free, crisp)
+ * 3. Gemini AI image generation (when API key has image billing enabled)
+ * 4. Clean fallback placeholder if completely offline without a bundled image
+ */
+export const resolveCardImage = async (params: {
+  categoryId: CategoryId;
+  nameTr: string;
+  nameEn?: string;
+  imagePromptEn?: string;
+  preferAiFirst?: boolean;
+}): Promise<string> => {
+  // 1. If statically bundled offline image exists, ReversibleCard renders it directly (0ms!)
+  if (getBundledCardImage(params.categoryId, params.nameTr)) {
+    return `bundled://${params.categoryId}/${encodeURIComponent(params.nameTr)}`;
+  }
+
+  const prompt =
+    params.imagePromptEn ||
+    `${params.nameEn || params.nameTr}, high quality educational photograph`;
+
+  if (params.preferAiFirst) {
+    const aiImage = await generateImageWithGemini(prompt);
+    if (aiImage) return aiImage;
+    const wikiPhoto = await fetchEncyclopediaPhoto(params.nameTr, params.nameEn);
+    if (wikiPhoto) return wikiPhoto;
+  } else {
+    // Fast & free real encyclopedia photo first, then Gemini AI if not found
+    const wikiPhoto = await fetchEncyclopediaPhoto(params.nameTr, params.nameEn);
+    if (wikiPhoto) return wikiPhoto;
+    const aiImage = await generateImageWithGemini(prompt);
+    if (aiImage) return aiImage;
+  }
+
+  return buildFallbackImageUrl(params.nameTr);
 };
 
 interface GeneratedCardPayload {
@@ -129,6 +198,32 @@ export const generateDiscoveryCard = async (
   seed: WordSeed,
   targetCategory: Category,
 ): Promise<NewDiscoveryCard> => {
+  // 1. OFFLINE-FIRST: Check built-in 1,593-card trilingual encyclopedia catalog (0ms!)
+  const offlineEntry = getOfflineCard(targetCategory.id, seed.tr);
+  if (offlineEntry) {
+    const imageUrl = await resolveCardImage({
+      categoryId: targetCategory.id,
+      nameTr: offlineEntry.tr,
+      nameEn: offlineEntry.en,
+      imagePromptEn: offlineEntry.image_prompt_en,
+      preferAiFirst: false,
+    });
+
+    return {
+      name: offlineEntry.tr,
+      name_en: seed.en || offlineEntry.en,
+      name_ku: seed.ku || offlineEntry.ku,
+      description: offlineEntry.description,
+      classification_or_origin: offlineEntry.classification_or_origin,
+      location_or_function: offlineEntry.location_or_function,
+      distinctive_feature: offlineEntry.distinctive_feature,
+      fascinating_detail: offlineEntry.fascinating_detail,
+      imageUrl,
+      category: targetCategory.id,
+    };
+  }
+
+  // 2. Fallback to Gemini AI for user-added custom words not in the built-in catalog
   let generatedData: GeneratedCardPayload;
 
   try {
@@ -141,7 +236,7 @@ KATEGORİ: ${targetCategory.name}
 1. Kullanıcı sadece Türkçe adını (${seed.tr}) verir. Sen İngilizce (name_en) ve Kürtçe/Kurmanci (name_ku) karşılıklarını bulacaksın.
 2. Açıklamalar (description, classification_or_origin vb.) kesinlikle anlaşılır, Türkçe ve çocuklar için eğitici olacak.
 3. "distinctive_feature" ve "fascinating_detail" kısımlarında asla kelimenin kendi ismini ipucu olarak doğrudan yazma.
-4. "image_prompt_en": Görsel üretici için İngilizce açıklama: Tamamen net, ortalanmış, 8k gerçekçi fotoğraf. ASLA METİN VEYA YAZI İÇERMEYECEK.`;
+4. "image_prompt_en": Görsel üretici için İngilizce açıklama: Tamamen net, ortalanmış, gerçekçi fotoğraf. ASLA METİN VEYA YAZI İÇERMEYECEK.`;
 
     const data = await fetchWithBackoff(endpoint, {
       contents: [
@@ -208,16 +303,13 @@ KATEGORİ: ${targetCategory.name}
     };
   }
 
-  const imgPrompt =
-    generatedData.image_prompt_en ||
-    `${generatedData.name_en || generatedData.name_tr}, high quality, realistic`;
-
-  let finalImageUrl: string;
-  try {
-    finalImageUrl = await generateImageWithRetry(imgPrompt, generatedData.name_tr);
-  } catch {
-    finalImageUrl = buildFallbackImageUrl(generatedData.name_tr);
-  }
+  const finalImageUrl = await resolveCardImage({
+    categoryId: targetCategory.id,
+    nameTr: generatedData.name_tr,
+    nameEn: generatedData.name_en,
+    imagePromptEn: generatedData.image_prompt_en,
+    preferAiFirst: false,
+  });
 
   return {
     name: generatedData.name_tr,
@@ -237,6 +329,40 @@ export const generateCustomCardData = async (
   targetName: string,
   preferredCategoryId: CategoryId | null = null,
 ): Promise<NewDiscoveryCard> => {
+  // Check built-in offline catalog first so known words resolve instantly even offline!
+  const matchedOffline = preferredCategoryId
+    ? getOfflineCard(preferredCategoryId, targetName)
+      ? {
+          categoryId: preferredCategoryId,
+          entry: getOfflineCard(preferredCategoryId, targetName)!,
+        }
+      : findOfflineCardByName(targetName)
+    : findOfflineCardByName(targetName);
+
+  if (matchedOffline) {
+    const { categoryId, entry } = matchedOffline;
+    const finalCatId = preferredCategoryId || categoryId;
+    const imageUrl = await resolveCardImage({
+      categoryId: finalCatId,
+      nameTr: entry.tr,
+      nameEn: entry.en,
+      imagePromptEn: entry.image_prompt_en,
+      preferAiFirst: false,
+    });
+    return {
+      name: entry.tr,
+      name_en: entry.en,
+      name_ku: entry.ku,
+      description: entry.description,
+      classification_or_origin: entry.classification_or_origin,
+      location_or_function: entry.location_or_function,
+      distinctive_feature: entry.distinctive_feature,
+      fascinating_detail: entry.fascinating_detail,
+      imageUrl,
+      category: finalCatId,
+    };
+  }
+
   const endpoint = await buildEndpoint(DEFAULT_TEXT_MODEL);
   const categoryIds = CATEGORIES.map((c) => c.id).join(', ');
 
@@ -244,7 +370,7 @@ export const generateCustomCardData = async (
 GÖREV: Kullanıcının girdiği "${targetName}" girdisini analiz et ve somut nesneyi, canlıyı veya kavramı tam olarak tespit et.
 1. İSİMLENDİRME: Kartın başlığı (name_tr), en bilinen ve yalın Türkçe adıdır. Doğru İngilizce (name_en) ve Kürtçe (name_ku) karşılıklarını ekle.
 2. İÇERİK: "distinctive_feature" ve "fascinating_detail" alanlarında nesnenin kendi adını asla geçirme.
-3. image_prompt_en: Tamamen ortalanmış, 8k gerçekçi fotoğraf istemi. ASLA METİN İÇERMEZ.
+3. image_prompt_en: Tamamen ortalanmış, gerçekçi fotoğraf istemi. ASLA METİN İÇERMEZ.
 Uygun Kategori listesi: ${categoryIds}.`;
 
   const data = await fetchWithBackoff(endpoint, {
@@ -294,16 +420,13 @@ Uygun Kategori listesi: ${categoryIds}.`;
     ? getCategoryById(preferredCategoryId)
     : getCategoryById(generatedData.category_id);
 
-  const imgPrompt =
-    generatedData.image_prompt_en ||
-    `${generatedData.name_en || generatedData.name_tr}, high quality`;
-
-  let finalImageUrl: string;
-  try {
-    finalImageUrl = await generateImageWithRetry(imgPrompt, generatedData.name_tr);
-  } catch {
-    finalImageUrl = buildFallbackImageUrl(generatedData.name_tr);
-  }
+  const finalImageUrl = await resolveCardImage({
+    categoryId: targetCategory.id,
+    nameTr: generatedData.name_tr,
+    nameEn: generatedData.name_en,
+    imagePromptEn: generatedData.image_prompt_en,
+    preferAiFirst: true,
+  });
 
   return {
     name: generatedData.name_tr,
@@ -320,22 +443,52 @@ Uygun Kategori listesi: ${categoryIds}.`;
   };
 };
 
+export const getOfflineCharacterReply = (
+  card: Pick<
+    DiscoveryCard,
+    'name' | 'location_or_function' | 'distinctive_feature' | 'fascinating_detail'
+  >,
+  question: string,
+): string => {
+  const q = question.toLocaleLowerCase('tr-TR');
+  if (q.includes('katkı') || q.includes('doğa')) {
+    return `Merhaba küçük kaşif! Benim en önemli görevim şu: ${card.location_or_function} 🌟`;
+  }
+  if (q.includes('sır') || q.includes('gizli')) {
+    return `Sana çok özel bir sırrımı fısıldayayım: ${card.fascinating_detail} ✨`;
+  }
+  return `Merakını hiç kaybetme! Beni tanımak için şunu unutma: ${card.distinctive_feature} 😊`;
+};
+
 export const askCharacterQuestion = async (
-  card: Pick<DiscoveryCard, 'name'>,
+  card: Pick<
+    DiscoveryCard,
+    'name' | 'location_or_function' | 'distinctive_feature' | 'fascinating_detail'
+  >,
   question: string,
 ): Promise<string> => {
-  const endpoint = await buildEndpoint(DEFAULT_TEXT_MODEL);
-  const systemInstruction = `Sen bilgili, sevimli ve çocukların çok sevdiği bir "${card.name}" karakterisin. Bir çocuk sana merakla soru soruyor. Kendi karakterinin samimi diliyle, çocukların ufkunu açacak, eğlenceli, 1-2 cümlelik öğretici ve sıcak bir cevap ver. Sadece Türkçe yanıt ver.`;
+  const aiReady = await isAiConfigured();
+  if (!aiReady) {
+    return getOfflineCharacterReply(card, question);
+  }
 
-  const data = await fetchWithBackoff(endpoint, {
-    contents: [{ parts: [{ text: question }] }],
-    systemInstruction: { parts: [{ text: systemInstruction }] },
-    safetySettings: CHILD_SAFETY_SETTINGS,
-  });
+  try {
+    const endpoint = await buildEndpoint(DEFAULT_TEXT_MODEL);
+    const systemInstruction = `Sen bilgili, sevimli ve çocukların çok sevdiği bir "${card.name}" karakterisin. Bir çocuk sana merakla soru soruyor. Kendi karakterinin samimi diliyle, çocukların ufkunu açacak, eğlenceli, 1-2 cümlelik öğretici ve sıcak bir cevap ver. Sadece Türkçe yanıt ver.`;
 
-  const ansText = data.candidates?.[0]?.content?.parts?.[0]?.text;
-  if (ansText) return ansText.trim();
-  return 'Şu an biraz dinleniyorum, daha sonra tekrar sormaya ne dersin? 🌟';
+    const data = await fetchWithBackoff(endpoint, {
+      contents: [{ parts: [{ text: question }] }],
+      systemInstruction: { parts: [{ text: systemInstruction }] },
+      safetySettings: CHILD_SAFETY_SETTINGS,
+    });
+
+    const ansText = data.candidates?.[0]?.content?.parts?.[0]?.text;
+    if (ansText) return ansText.trim();
+  } catch {
+    // Graceful offline fallback so kids always get a warm educational answer
+  }
+
+  return getOfflineCharacterReply(card, question);
 };
 
 export const generateBulkCustomWords = async (
@@ -377,18 +530,36 @@ Tüm kelimeler TR, EN ve KU dillerinde karşılıklarıyla gelmelidir.`;
   return JSON.parse(responseText) as Required<WordSeed>[];
 };
 
+export const buildOfflineRiddle = (targetCard: DiscoveryCard): string => {
+  const maskedFeature = maskNameInText(targetCard.distinctive_feature, targetCard);
+  const maskedDetail = maskNameInText(targetCard.fascinating_detail, targetCard);
+  const maskedLoc = maskNameInText(targetCard.location_or_function, targetCard);
+
+  return `İpucu 1: ${maskedFeature}\nİpucu 2: ${maskedDetail}\nGörevim / Yerim: ${maskedLoc}\n\nBil bakalım ben kimim veya neyim?`;
+};
+
 export const generateRiddleText = async (
   targetCard: DiscoveryCard,
 ): Promise<string> => {
-  const endpoint = await buildEndpoint(DEFAULT_TEXT_MODEL);
-  const prompt = `Cevabı "${targetCard.name}" olan, çocukların zihnini geliştiren kısa Türkçe bir bilmece yaz. Sadece Türkçe bilmece metnini yaz, cevabı metnin sonunda veya içinde ASLA açıkça yazma!`;
+  const aiReady = await isAiConfigured();
+  if (!aiReady) {
+    return buildOfflineRiddle(targetCard);
+  }
 
-  const data = await fetchWithBackoff(endpoint, {
-    contents: [{ parts: [{ text: prompt }] }],
-    safetySettings: CHILD_SAFETY_SETTINGS,
-  });
+  try {
+    const endpoint = await buildEndpoint(DEFAULT_TEXT_MODEL);
+    const prompt = `Cevabı "${targetCard.name}" olan, çocukların zihnini geliştiren kısa Türkçe bir bilmece yaz. Sadece Türkçe bilmece metnini yaz, cevabı metnin sonunda veya içinde ASLA açıkça yazma!`;
 
-  const textAns = data.candidates?.[0]?.content?.parts?.[0]?.text;
-  if (!textAns) throw new Error('API boş döndü.');
-  return textAns.trim();
+    const data = await fetchWithBackoff(endpoint, {
+      contents: [{ parts: [{ text: prompt }] }],
+      safetySettings: CHILD_SAFETY_SETTINGS,
+    });
+
+    const textAns = data.candidates?.[0]?.content?.parts?.[0]?.text;
+    if (textAns) return textAns.trim();
+  } catch {
+    // Seamless offline riddle fallback
+  }
+
+  return buildOfflineRiddle(targetCard);
 };

@@ -1,0 +1,652 @@
+[
+  {
+    "tr": "Elma",
+    "en": "Apple",
+    "ku": "Sêv",
+    "description": "Elma, kırmızı, yeşil veya sarı kabuklu, kütür kütür ısırılan çok sağlıklı bir ağaç meyvesidir. Dünyanın neredeyse her yerinde yetişir ve taze yenmesinin yanı sıra tatlılarda da kullanılır.",
+    "classification_or_origin": "Gülgiller ailesinden yumuşak çekirdekli meyve",
+    "location_or_function": "Ilıman iklimlerde ağaçta yetişir; atıştırmalık, meyve suyu ve tatlı yapımında kullanılır",
+    "distinctive_feature": "Ortadaki çekirdek yuvasını saran sulu ve gevrek eti, parlak pürüzsüz bir kabukla kaplıdır.",
+    "fascinating_detail": "İç hacminin yaklaşık dörtte biri havadan oluştuğu için su dolu bir kaba bırakıldığında batmadan yüzer."
+  },
+  {
+    "tr": "Armut",
+    "en": "Pear",
+    "ku": "Hirmî",
+    "description": "Armut, üst kısmı ince, alt kısmı geniş çan biçimindeki sulu ve tatlı bir meyvedir. Yumuşacık dokusu ve hoş kokusuyla sonbahar sofralarının vazgeçilmezlerindendir.",
+    "classification_or_origin": "Gülgiller ailesinden yumuşak çekirdekli meyve",
+    "location_or_function": "Ilıman bölgelerde yetişir; taze tüketilir, komposto ve kurutulmuş atıştırmalık yapılır",
+    "distinctive_feature": "Altı yuvarlak üstü daralan damla şekline ve hafif kumlu, çok sulu bir iç dokuya sahiptir.",
+    "fascinating_detail": "Pek çok meyvenin aksine dalında değil, toplandıktan sonra oda sıcaklığında dıştan içe doğru değil içten dışa doğru olgunlaşır."
+  },
+  {
+    "tr": "Muz",
+    "en": "Banana",
+    "ku": "Mûz",
+    "description": "Muz, kolayca soyulan sarı kabuğunun altında yumuşak, tatlı ve enerji dolu bir meyve saklar. Sporcuların ve çocukların en sevdiği hızlı enerji kaynaklarından biridir.",
+    "classification_or_origin": "Tropikal otsu bitki meyvesi",
+    "location_or_function": "Sıcak ve nemli tropikal bölgelerde salkım halinde yetişir; besleyici ara öğün olarak yenir",
+    "distinctive_feature": "Hafifçe hilal gibi kıvrık biçimi vardır ve hiç bıçak kullanmadan elle kolayca soyulabilir.",
+    "fascinating_detail": "Uzun bir ağaca benzese de yetiştiği bitki aslında odunsu gövdesi olmayan dünyanın en büyük dev otlarından biridir."
+  },
+  {
+    "tr": "Çilek",
+    "en": "Strawberry",
+    "ku": "Tûfirengî",
+    "description": "Çilek, mis gibi kokusu ve parlak kırmızı rengiyle ilkbaharın geldiğini müjdeleyen nefis bir meyvedir. Reçeli, dondurması ve pastası çocuklar tarafından çok sevilir.",
+    "classification_or_origin": "Gülgiller ailesinden bahar meyvesi",
+    "location_or_function": "Bahçelerde ve seralarda alçak bitkilerde yetişir; taze, reçel ve tatlılarda kullanılır",
+    "distinctive_feature": "Kalp biçimindeki parlak kırmızı gövdesinin üstünde yeşil yapraklı küçük bir taç bulunur.",
+    "fascinating_detail": "Tohumlarını içinde saklamak yerine dış yüzeyinde taşıyan tek yaygın meyvedir ve her birinde ortalama iki yüz minik tohum bulunur."
+  },
+  {
+    "tr": "Karpuz",
+    "en": "Watermelon",
+    "ku": "Zebeş",
+    "description": "Karpuz, kalın yeşil kabuğunun içinde buz gibi serinletici kıpkırmızı etiyle yaz sıcaklarının en sevilen dev meyvesidir. Dilim dilim kesilip ailece paylaşılması yaz akşamlarına neşe katar.",
+    "classification_or_origin": "Kabakgiller ailesinden yaz meyvesi",
+    "location_or_function": "Güneşli tarlalarda toprağa yayılarak büyür; sıcak günlerde serinlemek için yenir",
+    "distinctive_feature": "Dışı koyu ve açık yeşil çizgili sert kabuklu, içi ise siyah çekirdekli sulu kırmızı renklidir.",
+    "fascinating_detail": "Ağırlığının yüzde doksan ikisi sudan oluşur; ayrıca Japonya'da bazı çiftçiler buzdolabına sığması için onu küp kalıplarda yetiştirir."
+  },
+  {
+    "tr": "Kavun",
+    "en": "Melon",
+    "ku": "Gindor",
+    "description": "Kavun, mis gibi bal kokusu ve sarı-turuncu tatlı içiyle yaz sofralarının en gözde meyvelerinden biridir. Serinletici tadıyla sıcak günlerde hem su hem vitamin verir.",
+    "classification_or_origin": "Kabakgiller ailesinden yaz meyvesi",
+    "location_or_function": "Sıcak ve güneşli ovalarda yetişir; yazın dilimlenerek taze tüketilir",
+    "distinctive_feature": "Ortadaki boşlukta ağsı liflerle tutulan yüzlerce açık renkli çekirdek ve etrafında bal gibi etli kısım bulunur.",
+    "fascinating_detail": "Anadolu'da Kırkağaç gibi yörelerde yetiştirilen kalın kabuklu türleri serin yerlerde askıda saklanırsa kış ortasına kadar taze kalabilir."
+  },
+  {
+    "tr": "Kiraz",
+    "en": "Sweet cherry",
+    "ku": "Gêlaz",
+    "description": "Kiraz, ince yeşil saplarıyla ikiz gibi yan yana sarkan parlak kırmızı ve tatlı bir yaz meyvesidir. Çocuklar genellikle saplarını kulaklarına küpe gibi takarak eğlenirler.",
+    "classification_or_origin": "Gülgiller ailesinden sert çekirdekli meyve",
+    "location_or_function": "Bahar başında çiçek açan ağaçlarda yetişir; taze yenir ve tatlıları süsler",
+    "distinctive_feature": "Küçük, yuvarlak, parlak kırmızı gövdesinin tam ortasında tek bir sert ve pürüzsüz çekirdek saklıdır.",
+    "fascinating_detail": "İngilizce adı bile antik çağda dünyaya bu meyvenin yayıldığı Karadeniz'deki Giresun kentinin eski ismi Kerasus'tan gelir."
+  },
+  {
+    "tr": "Vişne",
+    "en": "Sour cherry",
+    "ku": "Alûbalû",
+    "description": "Vişne, görünüşüyle kiraza çok benzeyen ancak ondan daha koyu renkli ve mayhoş ekşi tadıyla ferahlatan bir yaz meyvesidir. Kompostosu, meyve suyu ve reçeli çok sevilir.",
+    "classification_or_origin": "Gülgiller ailesinden ekşi çekirdekli meyve",
+    "location_or_function": "Ilıman bölgelerdeki meyve bahçelerinde yetişir; şurup, reçel, pasta ve meyve suyunda kullanılır",
+    "distinctive_feature": "Yumuşak dokulu, koyu yakut kırmızısı renginde olup ağızda tatlı değil belirgin ekşi bir ferahlık bırakır.",
+    "fascinating_detail": "İçerdiği doğal melatonin maddesi sayesinde akşamları düzenli uykuya yardımcı olan nadir bitkisel besinlerden biridir."
+  },
+  {
+    "tr": "Şeftali",
+    "en": "Peach",
+    "ku": "Xox",
+    "description": "Şeftali, kadife gibi yumuşacık tüylü kabuğu ve bol sulu mis kokulu etiyle yaz mevsiminin en sevilen meyvelerindendir. Sarı ve pembe tonlarındaki rengiyle güneşin sıcaklığını taşır.",
+    "classification_or_origin": "Gülgiller ailesinden sert çekirdekli meyve",
+    "location_or_function": "Güneşli meyve bahçelerinde ağaçta yetişir; taze yenir, meyve suyu ve tatlı yapılır",
+    "distinctive_feature": "Dış kabuğu ince kadifemsi tüylerle kaplıdır ve ortasında girintili çıkıntılı büyük sert bir çekirdeği vardır.",
+    "fascinating_detail": "Anavatanı dört bin yıl önceki eski Çin'dir ve orada uzun ömür ile iyi şansın sembolü olarak kabul edilirdi."
+  },
+  {
+    "tr": "Kayısı",
+    "en": "Apricot",
+    "ku": "Mişmiş",
+    "description": "Kayısı, altın sarısı ve turuncu rengiyle göz kamaştıran, hem taze hem de kurutulmuş olarak yenen çok faydalı bir meyvedir. Göz ve cilt sağlığı için önemli vitaminler barındırır.",
+    "classification_or_origin": "Gülgiller ailesinden sert çekirdekli meyve",
+    "location_or_function": "Özellikle Malatya gibi güneşli bölgelerde yetişir; taze, kuru meyve ve reçel olarak tüketilir",
+    "distinctive_feature": "Küçük yuvarlak şekli, hafif tüylü turuncu kabuğu ve ikiye kolayca ayrılabilen tatlı etiyle tanınır.",
+    "fascinating_detail": "Türkiye, özellikle Malatya yöresindeki bereketli bahçeleriyle dünya kuru üretiminin çok büyük bir bölümünü tek başına karşılar."
+  },
+  {
+    "tr": "Erik",
+    "en": "Plum",
+    "ku": "Alûçe",
+    "description": "Erik, ilkbaharda kütür kütür ekşi yeşil haliyle, yaz sonunda ise mor, kırmızı ve sarı tatlı türleriyle karşımıza çıkan harika bir meyvedir. Taze, kurutulmuş ya da pestil olarak tüketilir.",
+    "classification_or_origin": "Gülgiller ailesinden sert çekirdekli meyve",
+    "location_or_function": "Ilıman iklim bahçelerinde yetişir; taze, kurutulmuş veya marmelat olarak değerlendirilir",
+    "distinctive_feature": "Pürüzsüz ince kabuğunun üzerinde bazen ince beyazımsı doğal bir pus tabakası bulunur.",
+    "fascinating_detail": "Dünya genelinde yeşil, sarı, kırmızı ve koyu mor renklere sahip iki binden fazla farklı çeşidi vardır."
+  },
+  {
+    "tr": "İncir",
+    "en": "Fig",
+    "ku": "Hêjîr",
+    "description": "İncir, yumuşacık mor veya yeşil kabuğunun içinde bal gibi tatlı pembe eti ve yüzlerce minik çıtır çekirdeği olan çok eski bir meyvedir. Hem tazesi hem kurusu enerji deposudur.",
+    "classification_or_origin": "Dutgiller ailesinden Akdeniz meyvesi",
+    "location_or_function": "Ege ve Akdeniz gibi sıcak bölgelerde yetişir; taze ve kuru olarak tüketilir",
+    "distinctive_feature": "Armuda benzeyen yumuşak gövdesi ikiye bölündüğünde içi bal kıvamında kıpkırmızı ve minik çekirdekli görünür.",
+    "fascinating_detail": "Botanik olarak sıradan bir meyve değil, yüzlerce minicik çiçeğin dışa değil içeriye doğru açtığı tersine dönmüş bir çiçek demetidir."
+  },
+  {
+    "tr": "Üzüm",
+    "en": "Grape",
+    "ku": "Tirî",
+    "description": "Üzüm, asma bitkisinin kollarında onlarca sulu tanenin bir araya gelmesiyle salkım salkım büyüyen çok lezzetli bir meyvedir. Yeşil, sarı, kırmızı ve koyu mor çeşitleri bulunur.",
+    "classification_or_origin": "Asmagiller ailesinden salkım meyvesi",
+    "location_or_function": "Güneşli bağlarda tırmanıcı asmalarda yetişir; taze, kuru, pekmez ve meyve suyu yapılır",
+    "distinctive_feature": "İnce dallara tutunmuş çok sayıda yuvarlak veya oval sulu tanenin oluşturduğu büyük salkımlar halinde bulunur.",
+    "fascinating_detail": "İnsanlar sekiz bin yıldan uzun süredir bu bitkiyi yetiştiriyor ve kurutulduğunda doğal tatlılığını aylarca koruyabiliyor."
+  },
+  {
+    "tr": "Nar",
+    "en": "Pomegranate",
+    "ku": "Hinar",
+    "description": "Nar, sert kırmızı-pembe kabuğunun içinde yakut taşları gibi parlayan yüzlerce sulu kırmızı tane saklayan sonbahar meyvesidir. C vitamini bakımından zengin olduğundan kışın bağışıklığımızı güçlendirir.",
+    "classification_or_origin": "Kınagiller ailesinden çok taneli meyve",
+    "location_or_function": "Sıcak ve ılıman iklimlerde yetişir; taze taneleri yenir, suyu ve ekşisi yapılır",
+    "distinctive_feature": "Tepesinde küçük bir kral tacına benzeyen çıkıntısı vardır ve içindeki taneler ince beyaz zarlarla odacıklara ayrılır.",
+    "fascinating_detail": "Tek bir orta boy meyvenin içinde genellikle altı yüz ile bin arasında parıldayan sulu kırmızı tane bulunur."
+  },
+  {
+    "tr": "Portakal",
+    "en": "Orange",
+    "ku": "Pirteqal",
+    "description": "Portakal, parlak turuncu rengi, ferahlatıcı kokusu ve bol C vitaminiyle kış aylarının en sevilen narenciye meyvesidir. Sabah kahvaltılarında taze sıkılmış suyu güne enerjiyle başlamamızı sağlar.",
+    "classification_or_origin": "Turunçgiller ailesinden kış meyvesi",
+    "location_or_function": "Akdeniz ikliminde ağaçlarda yetişir; taze yenir, suyu sıkılır ve kabuğu pastalarda kullanılır",
+    "distinctive_feature": "Kalın gözenekli turuncu kabuğu soyulduğunda içi kolayca ayrılabilen sulu dilimlerden oluşur.",
+    "fascinating_detail": "Bazı dillerde turuncu renginin adı bile bu meyve Avrupa'ya ulaştıktan sonra doğrudan onun adından türetilmiştir."
+  },
+  {
+    "tr": "Mandalina",
+    "en": "Mandarin orange",
+    "ku": "Mandalîn",
+    "description": "Mandalina, portakalın daha küçük, daha tatlı ve parmaklarla saniyeler içinde kolayca soyulabilen sevimli kardeşidir. Kabuğu soyulurken etrafa yayılan mis kokusu kış günlerini güzelleştirir.",
+    "classification_or_origin": "Turunçgiller ailesinden kış meyvesi",
+    "location_or_function": "Ilık kıyı bölgelerinde yetişir; çocukların kolayca soyup yiyebildiği kış meyvesidir",
+    "distinctive_feature": "Hafif basık yuvarlak şekilli, gevşek ve ince turuncu kabuklu, tatlı sulu dilimlere sahiptir.",
+    "fascinating_detail": "Kabuğunu sıktığında havaya fışkıran minik kokulu damlacıklar, bitkiyi böceklerden korumak için ürettiği doğal yağlardır."
+  },
+  {
+    "tr": "Limon",
+    "en": "Lemon",
+    "ku": "Lîmon",
+    "description": "Limon, parlak sarı rengi ve keskin ekşi tadıyla yemeklere, salatalara ve içeceklere müthiş bir ferahlık katan narenciye meyvesidir. C vitamini deposu olduğu için özellikle kışın sıkça kullanılır.",
+    "classification_or_origin": "Turunçgiller ailesinden ekşi meyve",
+    "location_or_function": "Ilıman kıyı bahçelerinde yetişir; salata, çorba, çay ve ferah içeceklerde kullanılır",
+    "distinctive_feature": "İki ucu hafifçe sivri oval sarı bir kabuğu ve yüzümüzü ekşiten yoğun asidik suyu vardır.",
+    "fascinating_detail": "Suyu beyaz kağıda pamuklu çubukla yazıldığında kuruyunca görünmez olur, kağıt dikkatlice ısıtıldığında yazı yeniden belirir."
+  },
+  {
+    "tr": "Greyfurt",
+    "en": "Grapefruit",
+    "ku": "Greyfûrt",
+    "description": "Greyfurt, portakaldan daha büyük, içi pembe, kırmızı veya sarı olabilen, hem ekşi hem de hafif buruk tatlı narenciye meyvesidir. Sabahları ferahlatıcı ve vitamin dolu bir seçenektir.",
+    "classification_or_origin": "Turunçgiller ailesinden iri narenciye meyvesi",
+    "location_or_function": "Sıcak ve subtropikal iklimlerde ağaçta yetişir; taze dilimlenerek veya suyu sıkılarak tüketilir",
+    "distinctive_feature": "Sarımsı pembe iri kabuğunun altında yakut pembesi ya da açık sarı renkli hafif acımsı sulu dilimler yer alır.",
+    "fascinating_detail": "Ağaç dallarında tıpkı dev üzüm salkımları gibi küme halinde büyüdüğü için İngilizce ismini buradan almıştır."
+  },
+  {
+    "tr": "Kivi",
+    "en": "Kiwifruit",
+    "ku": "Kîwî",
+    "description": "Kivi, kahverengi ince tüylü kabuğunun altında zümrüt yeşili parlak eti ve minik siyah çekirdekleri bulunan nefis bir meyvedir. Tatlı ile ekşinin dengeli birleşimi ona özel bir lezzet verir.",
+    "classification_or_origin": "Tırmanıcı asma türünde egzotik meyve",
+    "location_or_function": "Nemli ve ılıman iklimlerde asmalarda yetişir; kaşıkla oyularak veya dilimlenerek yenir",
+    "distinctive_feature": "Dışı tüylü kahverengi, ortası beyaz damarlı ve etrafı halka biçiminde siyah çekirdeklerle çevrili parlak yeşildir.",
+    "fascinating_detail": "İsmini Yeni Zelanda'da yaşayan küçük, tüylü ve uçamayan kahverengi bir kuşa çok benzediği için almıştır."
+  },
+  {
+    "tr": "Ananas",
+    "en": "Pineapple",
+    "ku": "Ananas",
+    "description": "Ananas, tepesindeki yeşil dikenli tacı ve kalın pullu kabuğuyla tropikal adaların kralı gibi görünen sulu sarı bir meyvedir. Ferahlatıcı tropikal tadıyla meyve salatalarına harika yakışır.",
+    "classification_or_origin": "Bromeliad ailesinden tropikal meyve",
+    "location_or_function": "Tropikal bölgelerde yerde büyüyen bitkilerde yetişir; taze, meyve suyu ve tatlılarda kullanılır",
+    "distinctive_feature": "Çam kozalağını andıran sert desenli kabuğunun üstünde sivri yeşil yapraklardan oluşan bir taç bulunur.",
+    "fascinating_detail": "Tek bir meyve gibi görünse de aslında yüze yakın küçük çiçeğin birleşip kaynaşmasıyla oluşur ve olgunlaşması neredeyse iki yıl sürer."
+  },
+  {
+    "tr": "Hindistan Cevizi",
+    "en": "Coconut",
+    "ku": "Gwîza Hindê",
+    "description": "Hindistan Cevizi, uzun tropikal palmiye ağaçlarının tepesinde büyüyen, kalın lifli kabuğunun içinde bembeyaz lezzetli et ve ferahlatıcı su barındıran dev bir tropikal meyvedir. Sütü, yağı ve rendesi pek çok tatlıda kullanılır.",
+    "classification_or_origin": "Palmiyegiller ailesinden tropikal sert kabuklu meyve",
+    "location_or_function": "Tropikal kumsallardaki palmiyelerde yetişir; suyu içilir, beyaz eti ve yağı mutfakta kullanılır",
+    "distinctive_feature": "Sert kahverengi iç kabuğunun bir ucunda yüz ifadesine benzeyen üç küçük koyu nokta bulunur.",
+    "fascinating_detail": "Su geçirmez kalın kabuğu sayesinde okyanus dalgalarında aylarca yüzüp binlerce kilometre uzaktaki adalarda yeniden filizlenebilir."
+  },
+  {
+    "tr": "Mango",
+    "en": "Mango",
+    "ku": "Mango",
+    "description": "Mango, altın sarısı yumuşak eti ve egzotik tatlı aromasıyla pek çok ülkede meyvelerin kralı olarak anılan tropikal meyvedir. Tek başına yenebileceği gibi smoothie ve dondurmalarda da nefis olur.",
+    "classification_or_origin": "Antepfıstığıgiller ailesinden tropikal meyve",
+    "location_or_function": "Sıcak tropikal iklim ağaçlarında yetişir; taze tüketilir, içecek ve tatlı yapımında kullanılır",
+    "distinctive_feature": "Yeşil, sarı ve kırmızı geçişli kabuğunun tam ortasında yassı, büyük ve lifli tek bir çekirdek vardır.",
+    "fascinating_detail": "Bazı yaşlı ağaçları üç yüz yaşına kadar yaşayabilir ve hâlâ her yıl lezzetli meyveler vermeye devam edebilir."
+  },
+  {
+    "tr": "Avokado",
+    "en": "Avocado",
+    "ku": "Avokado",
+    "description": "Avokado, tatlı değil tereyağı gibi kremamsı ve besleyici dokusuyla tanınan yeşil bir tropikal meyvedir. Kahvaltılarda ekmeğe sürülerek ya da salatalara eklenerek tüketilir.",
+    "classification_or_origin": "Defnegiller ailesinden yağlı tropikal meyve",
+    "location_or_function": "Ilık ve tropikal iklimlerde ağaçta yetişir; salata, sos ve kahvaltılarda sağlıklı yağ kaynağı olarak yenir",
+    "distinctive_feature": "Pütürlü koyu yeşil kabuğu kesildiğinde ortasında bilyeden büyük, yuvarlak ve pürüzsüz dev bir çekirdek çıkar.",
+    "fascinating_detail": "Ağaç dalında asılıyken hiç yumuşamaz; ancak dalından koparıldıktan birkaç gün sonra olgunlaşıp yenilecek kıvama gelir."
+  },
+  {
+    "tr": "Papaya",
+    "en": "Papaya",
+    "ku": "Papaya",
+    "description": "Papaya, kavunu andıran yumuşak turuncu eti ve hafif tatlı tropikal lezzetiyle sıcak ülkelerde çok sevilen bir meyvedir. Sindirime yardımcı doğal enzimler ve bol vitamin içerir.",
+    "classification_or_origin": "Tropikal ağaç benzeri bitki meyvesi",
+    "location_or_function": "Orta Amerika kökenli olup tropikal bölgelerde yetişir; taze dilimlenerek ve içeceklerde tüketilir",
+    "distinctive_feature": "İkiye kesildiğinde turuncu etinin ortasındaki boşluk parlak siyah, yuvarlak ve jöle kaplı çekirdeklerle doludur.",
+    "fascinating_detail": "İçinde bulunan papain adlı özel doğal enzim, yemeklerdeki proteinleri parçalayarak sindirimi kolaylaştırır."
+  },
+  {
+    "tr": "Ejder Meyvesi",
+    "en": "Pitaya",
+    "ku": "Fêkiya ejderhayê",
+    "description": "Ejder Meyvesi, parlak pembe pullu kabuğu ve yeşil uçlarıyla masalsı bir görünüme sahip tropikal kaktüs meyvesidir. İçi bembeyaz ya da koyu pembe olup çıtır siyah minik çekirdeklerle doludur.",
+    "classification_or_origin": "Kaktüsgiller ailesinden tropikal meyve",
+    "location_or_function": "Sıcak iklimlerde tırmanıcı kaktüslerde yetişir; kaşıkla yenir veya meyve kaselerini süsler",
+    "distinctive_feature": "Alev gibi kıvrılan yeşil uçlu parlak fuşya kabuğunun altında çilli beyaz veya morumsu ferah bir et yer alır.",
+    "fascinating_detail": "Yetiştiği kaktüsün dev beyaz çiçekleri sadece geceleri açar ve güneş doğduğunda tek bir gecenin ardından solar."
+  },
+  {
+    "tr": "Yaban Mersini",
+    "en": "Blueberry",
+    "ku": "Şînkê çiyayî",
+    "description": "Yaban Mersini, koyu mavi-mor rengindeki minik yuvarlak taneleriyle hem çok lezzetli hem de hafıza ve göz sağlığı için süper faydalı bir orman meyvesidir. Keklere, yoğurda ve kahvaltılara çok yakışır.",
+    "classification_or_origin": "Fundagiller ailesinden küçük orman meyvesi",
+    "location_or_function": "Serin orman kenarlarında ve çalılarda yetişir; taze, kurutulmuş veya hamur işlerinde yenir",
+    "distinctive_feature": "Alt kısmında beş köşeli yıldızı andıran küçük bir taç izi ve üzerinde mat mavi doğal bir pus tabakası bulunur.",
+    "fascinating_detail": "Doğada gerçekten mavi pigment taşıyan çok nadir yiyeceklerden biridir; eski zamanlarda kumaşları maviye boyamak için de kullanılmıştır."
+  },
+  {
+    "tr": "Böğürtlen",
+    "en": "Blackberry",
+    "ku": "Tûreşk",
+    "description": "Böğürtlen, kırlarda ve orman yollarında dikenli çalılarda büyüyen, olgunlaştıkça yeşilden kırmızıya ve sonunda parlak siyaha dönen nefis bir meyvedir. Reçeli ve tatlıları harika olur.",
+    "classification_or_origin": "Gülgiller ailesinden dikenli çalı meyvesi",
+    "location_or_function": "Orman kenarlarında ve bahçelerde çalılarda yetişir; taze tüketilir ve reçel yapılır",
+    "distinctive_feature": "Çok sayıda minik parlak siyah boncuğun bir araya gelip küme oluşturduğu sulu bir yapıya sahiptir.",
+    "fascinating_detail": "Aynı dalda henüz ham yeşil, yarı olgun kırmızı ve yemeye hazır simsiyah taneleri bir arada görmek mümkündür."
+  },
+  {
+    "tr": "Ahududu",
+    "en": "Raspberry",
+    "ku": "Tûya sor",
+    "description": "Ahududu, narin pembe-kırmızı rengi, hoş kokusu ve ağızda eriyen tatlı-ekşi lezzetiyle çok sevilen bir orman meyvesidir. Pasta süslemelerinde ve dondurmalarda harika bir renk verir.",
+    "classification_or_origin": "Gülgiller ailesinden narin çalı meyvesi",
+    "location_or_function": "Serin ve güneşli bahçelerde çalılarda yetişir; taze, sos, reçel ve tatlılarda kullanılır",
+    "distinctive_feature": "Dalından koparıldığında tam ortasında minik bir şapka veya yüksük gibi boşluk kalır.",
+    "fascinating_detail": "Sadece kırmızı değil doğada sarı, turuncu, mor ve hatta siyah renkte yetişen nadir çeşitleri de vardır."
+  },
+  {
+    "tr": "Karadut",
+    "en": "Black mulberry",
+    "ku": "Tûya reş",
+    "description": "Karadut, koyu mor-siyah rengi ve yoğun tatlı-ekşi aromasıyla yiyenlerin parmaklarını bile mora boyayan şifalı bir ağaç meyvesidir. Özellikle soğuk şurubu ve özü çok meşhurdur.",
+    "classification_or_origin": "Dutgiller ailesinden koyu renkli ağaç meyvesi",
+    "location_or_function": "Anadolu ve Akdeniz bahçelerinde ağaçta yetişir; taze yenir, özü ve şurubu hazırlanır",
+    "distinctive_feature": "Çok yumuşak, bol sulu ve koyu mor renklidir; ezildiğinde yoğun bir doğal boya bırakır.",
+    "fascinating_detail": "Doğal rengi o kadar güçlüdür ki elindeki mor lekeyi çıkarmanın en eski sırrı yine aynı ağacın taze yeşil yaprağını elde ovuşturmaktır."
+  },
+  {
+    "tr": "Dut",
+    "en": "Mulberry",
+    "ku": "Tû",
+    "description": "Dut, yaz başında dalları bembeyaz ya da pembe tatlı meyvelerle dolan cömert bir ağacın meyvesidir. Taze yenmesinin yanı sıra kurutulup kışın çerez olarak tüketilir ve pekmezi yapılır.",
+    "classification_or_origin": "Dutgiller ailesinden ağaç meyvesi",
+    "location_or_function": "Bahçelerde ve köy yollarında yetişir; taze, kuru, pestil ve pekmez olarak tüketilir",
+    "distinctive_feature": "Küçük uzun kümeler halinde birleşmiş, çekirdeksiz hissi veren bal gibi tatlı yumuşak taneciklerden oluşur.",
+    "fascinating_detail": "Bu ağacın yaprakları, parlak ipek iplikleri üreten ipekböceklerinin hayatta kalmak için yediği tek ana besindir."
+  },
+  {
+    "tr": "Ayva",
+    "en": "Quince",
+    "ku": "Bih",
+    "description": "Ayva, parlak altın sarısı rengi, sert çıtır dokusu ve tüm odayı saran eşsiz parfüm kokusuyla sonbaharın en özel meyvelerindendir. Reçeli, tatlısı ve kompostosu mis gibi kokar.",
+    "classification_or_origin": "Gülgiller ailesinden sert sonbahar meyvesi",
+    "location_or_function": "Anadolu ve Kafkasya kökenli ağaçlarda yetişir; taze yenir, tatlı ve reçel yapılır",
+    "distinctive_feature": "İri armuda benzeyen altın sarısı kabuğunun üzerinde silinince çıkan ince beyazımsı tüy tabakası vardır.",
+    "fascinating_detail": "İçerdiği doğal pektin maddesi o kadar yüksektir ki marmelat kelimesinin kökeni bile Portekizcede bu meyvenin adından gelmiştir."
+  },
+  {
+    "tr": "Kestane",
+    "en": "Chestnut",
+    "ku": "Şahbelût",
+    "description": "Kestane, soğuk kış akşamlarında sobada veya fırında pişirilip sıcacık yenilen, parlak kahverengi kabuklu tatlı bir ağaç yemişidir. Şekeri ve unu da tatlı yapımında kullanılır.",
+    "classification_or_origin": "Kayıngiller ailesinden kabuklu sonbahar yemişi",
+    "location_or_function": "Serin dağ ormanlarında dev ağaçlarda yetişir; közlenerek, haşlanarak veya şekerleme yapılarak yenir",
+    "distinctive_feature": "Ağaçtayken kirpi gibi dikenli yeşil bir topun içinde saklanır, olgunlaşınca parlayan kahverengi kabuğuyla yere düşer.",
+    "fascinating_detail": "Diğer kuruyemişlerin aksine yağ oranı çok düşüktür ve yüksek C vitamini içeren nadir kabuklu yemişlerden biridir."
+  },
+  {
+    "tr": "Hurma",
+    "en": "Date",
+    "ku": "Xurme",
+    "description": "Hurma, sıcak çöl vahalarındaki uzun palmiyelerde salkım salkım yetişen, karamel gibi tatlı ve besleyici bir meyvedir. Doğal şekeri ve lifleri sayesinde vücuda hızlıca güç verir.",
+    "classification_or_origin": "Palmiyegiller ailesinden sıcak iklim meyvesi",
+    "location_or_function": "Orta Doğu ve Kuzey Afrika vahalarında yetişir; enerji veren doğal tatlı olarak yenir",
+    "distinctive_feature": "Yumuşak kahverengi buruşuk kabuğunun ortasında tek bir uzun, ince ve oluklu sert çekirdek bulunur.",
+    "fascinating_detail": "Arkeologların iki bin yıllık antik bir çömlekte bulduğu çekirdeği dikildiğinde yeniden filizlenip dev bir ağaca dönüşmeyi başarmıştır."
+  },
+  {
+    "tr": "Cennet Hurması",
+    "en": "Persimmon",
+    "ku": "Xurmeya bihuştê",
+    "description": "Cennet Hurması, sonbaharda yapraklar döküldükten sonra bile ağaç dallarında parlak turuncu fenerler gibi asılı kalan bal tadında bir meyvedir. Olgunlaştığında jöle gibi yumuşacık olur.",
+    "classification_or_origin": "Abanozgiller ailesinden sonbahar meyvesi",
+    "location_or_function": "Ilıman ve sıcak bölgelerde yetişir; olgunlaştığında kaşıkla yenir veya kurutulur",
+    "distinctive_feature": "Parlak domatese benzeyen turuncu gövdesinin üstünde dört yapraklı kalın yeşil bir kapağı vardır.",
+    "fascinating_detail": "Ham iken ağızda garip bir burulma hissi yaratır ama tamamen olgunlaştığında doğanın en tatlı bal kıvamlı meyvelerinden birine dönüşür."
+  },
+  {
+    "tr": "Trabzon Hurması",
+    "en": "Japanese persimmon",
+    "ku": "Xurmeya Trabzonê",
+    "description": "Trabzon Hurması, özellikle Karadeniz ve Akdeniz kıyılarımızda bolca yetişen, sonbahar ve kış sofralarına turuncu renk katan vitamin deposu bir meyvedir. Dilimlenip kurutulduğunda lokum gibi lezzetli bir atıştırmalık olur.",
+    "classification_or_origin": "Abanozgiller ailesinden Karadeniz yöresi meyvesi",
+    "location_or_function": "Türkiye'nin kıyı bölgelerinde yetişir; taze, kurutulmuş cips ve tatlı yapımında kullanılır",
+    "distinctive_feature": "Bazı çeşitleri elma gibi kütür kütür yenirken bazı çeşitleri iyice yumuşayınca bal kıvamına ulaşır.",
+    "fascinating_detail": "Bilimsel adının anlamı eski Yunancada tanrıların yiyeceği demektir ve kışın yapraksız dallarda donmuş turuncu süsler gibi görünür."
+  },
+  {
+    "tr": "Kızılcık",
+    "en": "Cornelian cherry",
+    "ku": "Şîlan",
+    "description": "Kızılcık, parlak kırmızı ve küçük zeytine benzeyen şekliyle ekşi-mayhoş tadı çok sevilen şifalı bir meyvedir. Marmelatı, şerbeti ve tarhanası Anadolu mutfağının çok eski lezzetlerindendir.",
+    "classification_or_origin": "Kızılcıkgiller ailesinden ekşi orman meyvesi",
+    "location_or_function": "Ormanlarda ve bahçelerde çalı veya küçük ağaçlarda yetişir; şerbet, marmelat ve komposto yapılır",
+    "distinctive_feature": "Parlak kıpkırmızı küçük oval şeklinin içinde silindirik sert tek bir çekirdek vardır.",
+    "fascinating_detail": "Ağacının odunu o kadar sert ve yoğundur ki diğer ağaçların aksine suya atıldığında yüzmek yerine batar."
+  },
+  {
+    "tr": "Kuşburnu",
+    "en": "Rose hip",
+    "ku": "Şîlanê gulan",
+    "description": "Kuşburnu, yabani gül çiçeklerinin sonbaharda dönüşmesiyle oluşan küçük, parlak turuncu-kırmızı bir meyvedir. Kışın sıcacık çayı ve marmelatı soğuk algınlığına karşı bağışıklığı destekler.",
+    "classification_or_origin": "Gülgiller ailesinden yabani gül meyvesi",
+    "location_or_function": "Dağ yamaçlarında ve kırlarda yabani çalılarda yetişir; bitki çayı ve marmelat yapılır",
+    "distinctive_feature": "Küçük oval kırmızı kabuğunun içinde ince tüycüklerle çevrili çok sayıda sert çekirdek bulunur.",
+    "fascinating_detail": "Aynı ağırlıktaki bir portakala göre kat kat daha fazla C vitamini barındıran doğanın en güçlü kış meyvelerindendir."
+  },
+  {
+    "tr": "Nektarin",
+    "en": "Nectarine",
+    "ku": "Nektarîn",
+    "description": "Nektarin, şeftalinin tüysüz, pürüzsüz ve parlak kabuklu ikiz kardeşi sayılan çıtır ve sulu yaz meyvesidir. Tüylü kabuktan hoşlanmayan çocuklar için harika bir yaz atıştırmalığıdır.",
+    "classification_or_origin": "Gülgiller ailesinden sert çekirdekli yaz meyvesi",
+    "location_or_function": "Güneşli meyve bahçelerinde yetişir; yıkanıp kabuğuyla taze olarak yenir",
+    "distinctive_feature": "Kırmızı ve sarı renkli kabuğu tıpkı bir erik gibi tamamen tüysüz ve cilalanmışçasına parlaktır.",
+    "fascinating_detail": "Aslında şeftaliyle genetik olarak neredeyse tamamen aynıdır; sadece kabuğunun tüysüz olmasını sağlayan tek bir doğal gen farkı vardır."
+  },
+  {
+    "tr": "Malta Eriği",
+    "en": "Loquat",
+    "ku": "Alûçeya Maltayê",
+    "description": "Malta Eriği, ilkbaharın en erken çıkan, sarı-turuncu renkli, hafif ekşi ve bol sulu mis gibi bir meyvedir. Yeni dünya adıyla da bilinir ve sıcak kıyı şehirlerinde bahçeleri süsler.",
+    "classification_or_origin": "Gülgiller ailesinden ilkbahar meyvesi",
+    "location_or_function": "Akdeniz ve Ege bahçelerinde her dem yeşil ağaçlarda yetişir; taze tüketilir",
+    "distinctive_feature": "İnce ve kolay soyulan turuncu kabuğunun içinde parlak kahverengi iri birkaç pürüzsüz çekirdek saklıdır.",
+    "fascinating_detail": "Pek çok meyve ağacı ilkbaharda çiçek açarken bu ağaç çiçeklerini sonbahar ve kışın açıp meyvesini baharda verir."
+  },
+  {
+    "tr": "Yıldız Meyvesi",
+    "en": "Star fruit",
+    "ku": "Fêkiya stêrkê",
+    "description": "Yıldız Meyvesi, enine dilimlendiğinde her parçası kusursuz bir beş köşeli yıldız şeklini alan çok eğlenceli bir tropikal meyvedir. Sarı-yeşil çıtır dokusuyla hem ekşi hem tatlı bir ferahlık verir.",
+    "classification_or_origin": "Tropikal egzotik ağaç meyvesi",
+    "location_or_function": "Güneydoğu Asya kökenli sıcak bölgelerde yetişir; salata ve tatlıları süslemek için dilimlenir",
+    "distinctive_feature": "Uzunlamasına beş belirgin çıkıntılı kenarı vardır ve mumsu ince kabuğu soyulmadan yenilebilir.",
+    "fascinating_detail": "Tabakları gökyüzü gibi süsleyen bu egzotik meyve, elma, üzüm ve narenciye karışımına benzeyen eşsiz bir aromaya sahiptir."
+  },
+  {
+    "tr": "Fıstık",
+    "en": "Peanut",
+    "ku": "Fistiq",
+    "description": "Fıstık, genellikle yer altında büyüyen açık kahverengi pütürlü kabukların içinde ikişer üçer saklanan çıtır ve besleyici bir yemiştir. Kavrulmuş olarak yenir ve nefis ezmesi yapılır.",
+    "classification_or_origin": "Baklagiller ailesinden yer altı yemişi",
+    "location_or_function": "Sıcak iklim tarlalarında toprak altında yetişir; kuruyemiş, ezme ve yağ üretiminde kullanılır",
+    "distinctive_feature": "Parmakla kolayca kırılabilen ağ desenli kabuğun içinde kırmızımsı ince zarla kaplı iki yağlı tohum bulunur.",
+    "fascinating_detail": "Ağaçta yetişen kuruyemişlerden farklı olarak aslında bezelye ve fasulyeyle akrabadır; çiçekleri toprağa doğru eğilip yerin altında büyür."
+  },
+  {
+    "tr": "Antep Fıstığı",
+    "en": "Pistachio",
+    "ku": "Fistiqa Dîlokê",
+    "description": "Antep Fıstığı, krem renkli sert kabuğunun içinde zümrüt yeşili eşsiz lezzette tohum saklayan değerli bir ağaç yemişidir. Baklavadan dondurmaya kadar pek çok tatlıya muhteşem renk ve tat verir.",
+    "classification_or_origin": "Sakızgiller ailesinden sert kabuklu ağaç yemişi",
+    "location_or_function": "Güneydoğu Anadolu'nun güneşli topraklarında yetişir; kuruyemiş ve tatlılarda kullanılır",
+    "distinctive_feature": "Olgunlaştığında sert kabuğu bir ucu aralık kalacak şekilde kendiliğinden çatlar ve içindeki yeşil taneyi gösterir.",
+    "fascinating_detail": "Olgunlaşma zamanında ağaçların altından geçerken kabukların güneşin ısısıyla çıt diye kendiliğinden açılma sesi duyulabilir."
+  },
+  {
+    "tr": "Kaju",
+    "en": "Cashew",
+    "ku": "Kajû",
+    "description": "Kaju, hilal veya virgül biçimindeki krem rengi, yumuşak çıtırlıkta ve hafif tatlı tropikal bir kuruyemiştir. Sağlıklı yağlar ve mineraller açısından oldukça zengindir.",
+    "classification_or_origin": "Sakızgiller ailesinden tropikal ağaç yemişi",
+    "location_or_function": "Brezilya kökenli tropikal bölgelerde yetişir; kavrulmuş kuruyemiş ve bitki sütünde kullanılır",
+    "distinctive_feature": "Böbrek veya hilal biçimli kıvrık tanesi, hafif tatlımsı ve tereyağlı bir çıtırlığa sahiptir.",
+    "fascinating_detail": "Çok ilginç bir büyüme şekli vardır: elmaya benzeyen sulu bir yalancı meyvenin altında dışarı sarkan küçük bir uzantı içinde tek başına büyür."
+  },
+  {
+    "tr": "Badem",
+    "en": "Almond",
+    "ku": "Behîv",
+    "description": "Badem, bahar başında pembe-beyaz çiçekler açan ağaçlarda yetişen, ilkbaharda yeşil çağla halinde, sonbaharda ise çıtır kuruyemiş olarak tüketilen çok faydalı bir yemiştir. Beyin gelişimi için önemli besinler içerir.",
+    "classification_or_origin": "Gülgiller ailesinden sert kabuklu ağaç yemişi",
+    "location_or_function": "Akdeniz iklimli bahçelerde yetişir; kuruyemiş, ezme, süt ve tatlı yapımında kullanılır",
+    "distinctive_feature": "Gözyaşı damlası şeklindeki ince kahverengi kabuklu tohumu, delikli sert bir dış kabuğun içinde korunur.",
+    "fascinating_detail": "Aslında şeftali ve kayısıyla yakın akrabadır; diğerlerinin dışındaki sulu eti yerken bunun içindeki besleyici çekirdeği yeriz."
+  },
+  {
+    "tr": "Fındık",
+    "en": "Hazelnut",
+    "ku": "Bindeq",
+    "description": "Fındık, yuvarlak sert kahverengi kabuğunun içinden çıkan mis kokulu ve çıtır tanesiyle özellikle Karadeniz kıyılarımızın gururu olan harika bir yemiştir. Çikolatayla birleştiğinde eşsiz bir tat oluşturur.",
+    "classification_or_origin": "Huşgiller ailesinden sert kabuklu ağaç yemişi",
+    "location_or_function": "Karadeniz'in yağışlı yamaçlarında yetişir; kuruyemiş, çikolata ve pasta yapımında kullanılır",
+    "distinctive_feature": "Dalında yeşil yapraklı püsküllü bir kılıf içinde büyür ve olgunlaşınca pürüzsüz yuvarlak kabuğuyla çıkar.",
+    "fascinating_detail": "Türkiye tek başına tüm dünyada yetiştirilen ürünün yaklaşık yüzde yetmişini üreterek dünya lideridir."
+  },
+  {
+    "tr": "Ceviz",
+    "en": "Walnut",
+    "ku": "Gwîz",
+    "description": "Ceviz, kalın yeşil dış kabuğunun ardından gelen sert ahşap kabuk içinde saklanan çok besleyici bir yemiştir. Sağlıklı yağları sayesinde özellikle çocukların zihin gelişimi için çok yararlıdır.",
+    "classification_or_origin": "Cevizgiller ailesinden sert kabuklu ağaç yemişi",
+    "location_or_function": "Ilıman bölgelerdeki büyük ağaçlarda yetişir; kahvaltıda, tatlılarda ve hamur işlerinde yenir",
+    "distinctive_feature": "Sert kabuğu ortadan ikiye kırıldığında kıvrımlı yapısı tıpkı minik bir insan beynini andırır.",
+    "fascinating_detail": "İnsanların yediği bilinen en eski ağaç yemişlerinden biridir ve arkeolojik kazılarda dokuz bin yıllık kabukları bulunmuştur."
+  },
+  {
+    "tr": "Çam Fıstığı",
+    "en": "Pine nut",
+    "ku": "Fistiqa çamê",
+    "description": "Çam Fıstığı, fıstık çamı ağaçlarının büyük kozalaklarının içinden büyük emekle çıkarılan minik, krem rengi ve tereyağlı lezzetli tohumlardır. Pilavlara, dolmalara ve helvalara enfes bir aroma katar.",
+    "classification_or_origin": "Çamgiller ailesinden kozalak tohumu",
+    "location_or_function": "Akdeniz ve Ege ormanlarındaki dev şemsiye çamlarından elde edilir; yemek ve tatlılarda kullanılır",
+    "distinctive_feature": "İnce, uzun, fildişi renkli minik taneleri ağızda yumuşak ve hafif reçinemsi hoş bir tat bırakır.",
+    "fascinating_detail": "İçindeki minik tohumların olgunlaşması için bir kozalağın ağaç dalında tam üç yıl boyunca beklemesi gerekir."
+  },
+  {
+    "tr": "Goji Berry",
+    "en": "Goji berry",
+    "ku": "Tûya gojî",
+    "description": "Goji Berry, kurt üzümü olarak da bilinen, parlak kırmızı küçük uzun taneleriyle enerji ve antioksidan deposu bir çalı meyvesidir. Genellikle kurutulmuş olarak yoğurt ve yulaflara eklenir.",
+    "classification_or_origin": "Patlıcangiller ailesinden Asya çalı meyvesi",
+    "location_or_function": "Asya'nın yüksek ve güneşli bölgelerinde yetişir; kuru meyve ve bitki çayı olarak tüketilir",
+    "distinctive_feature": "Küçük parlak kırmızımsı turuncu taneleri kuruduğunda minik kırmızı kuru üzümlere benzer.",
+    "fascinating_detail": "Himalaya eteklerinde iki bin yılı aşkın süredir geleneksel mutfaklarda sağlık ve zindelik meyvesi olarak kullanılır."
+  },
+  {
+    "tr": "Altın Çilek",
+    "en": "Physalis",
+    "ku": "Fêkiya zêrîn",
+    "description": "Altın Çilek, ince kâğıdımsı bir fener zarfının içinde saklanan parlak turuncu-sarı, mayhoş ve mis kokulu egzotik bir meyvedir. Tatlıları süslemede ve taze atıştırmalık olarak çok sevilir.",
+    "classification_or_origin": "Patlıcangiller ailesinden Güney Amerika meyvesi",
+    "location_or_function": "And Dağları kökenli olup ılık bahçelerde yetişir; taze, kurutulmuş ve tatlı süslemelerinde yenir",
+    "distinctive_feature": "Kendisini böceklerden koruyan kuru, kağıt gibi hışırdayan doğal bir fener kılıfının tam ortasında büyür.",
+    "fascinating_detail": "Doğal kılıfı açılmadan serin bir yerde saklandığında buzdolabına bile girmeden haftalarca tazeliğini koruyabilir."
+  },
+  {
+    "tr": "Karayemiş",
+    "en": "Cherry laurel",
+    "ku": "Gêlaza reş a behra reş",
+    "description": "Karayemiş, Karadeniz bölgesinde taflan adıyla da bilinen, parlak siyah salkımlar halinde büyüyen hafif buruk tatlı bir meyvedir. Taze yenmesinin yanı sıra pekmezi ve turşusu bile yapılır.",
+    "classification_or_origin": "Gülgiller ailesinden Karadeniz ağaç meyvesi",
+    "location_or_function": "Karadeniz'in nemli ve yeşil yamaçlarında her dem yeşil ağaçlarda yetişir; taze ve kuru tüketilir",
+    "distinctive_feature": "Büyük parlak koyu yeşil yaprakların arasından zeytin iriliğinde siyah parlak salkımlar halinde sarkar.",
+    "fascinating_detail": "Kışın bile yapraklarını hiç dökmediği için Karadeniz köylerinde bahçeleri rüzgardan koruyan canlı yeşil duvarlar oluşturur."
+  },
+  {
+    "tr": "Alıç",
+    "en": "Hawthorn",
+    "ku": "Guhîjk",
+    "description": "Alıç, sonbaharda dağ yamaçlarında sarı, turuncu veya kırmızı küçük elmacıklar gibi dalları süsleyen mayhoş ve çok sağlıklı bir kır meyvesidir. Genellikle ipe dizilerek pazarlarda satılır.",
+    "classification_or_origin": "Gülgiller ailesinden yabani ağaç meyvesi",
+    "location_or_function": "Anadolu'nun yüksek yaylalarında ve kırlarında yetişir; taze yenir, sirkesi ve çayı yapılır",
+    "distinctive_feature": "Küçük yuvarlak sarı veya kırmızı meyvelerinin içi unlu yumuşak kıvamlıdır ve birkaç sert çekirdeği vardır.",
+    "fascinating_detail": "Yüzyıllardır doğada kalp dostu bir bitki olarak bilinir ve geleneksel pazarlarda uzun iplere kolye gibi dizilerek sunulur."
+  },
+  {
+    "tr": "İğde",
+    "en": "Oleaster",
+    "ku": "Sinc",
+    "description": "İğde, gümüş rengi yapraklı ağaçlarda yetişen, kahverengi ince kabuğunun altında un gibi yumuşak ve tatlı bir dokuya sahip sonbahar meyvesidir. Çiçekleri baharda tüm sokakları harika kokutur.",
+    "classification_or_origin": "İğdegiller ailesinden kuraklığa dayanıklı ağaç meyvesi",
+    "location_or_function": "Anadolu'nun güneşli kırlarında ve yol kenarlarında yetişir; taze ve kurutulmuş olarak yenir",
+    "distinctive_feature": "Sulu değildir; ince kızıl kahverengi kabuğu soyulduğunda ağızda hafif kekremsi, pamuksu ve tatlı bir doku bırakır.",
+    "fascinating_detail": "Kökleri havadaki azotu toprağa bağlayabildiği için en kurak ve taşlı topraklarda bile susuzluğa direnerek büyüyebilir."
+  },
+  {
+    "tr": "Keçiboynuzu",
+    "en": "Carob",
+    "ku": "Xernûb",
+    "description": "Keçiboynuzu, harnup adıyla da bilinen, koyu kahverengi kavisli kabukları içinde çikolatayı andıran doğal tatlılık taşıyan şifalı bir Akdeniz meyvesidir. Pekmezi ve unu çocukların severek tükettiği sağlıklı besinlerdir.",
+    "classification_or_origin": "Baklagiller ailesinden Akdeniz ağaç meyvesi",
+    "location_or_function": "Akdeniz kıyılarındaki dayanıklı ağaçlarda yetişir; çiğnenerek, pekmez veya un olarak tüketilir",
+    "distinctive_feature": "Kalın, sert ve koyu kahverengi uzun bir bakla görünümündedir; kırıldığında içinden bal kokulu et ve sert çekirdekler çıkar.",
+    "fascinating_detail": "İçindeki çekirdeklerin ağırlığı o kadar eşit ve sabittir ki antik çağda kuyumcular elmas ve altın tartarken bu çekirdekleri ölçü birimi yapmıştır; 'karat' sözcüğü buradan gelir."
+  },
+  {
+    "tr": "Muşmula",
+    "en": "Medlar",
+    "ku": "Ezgil",
+    "description": "Muşmula, döngel adıyla da tanınan, ağaçtan toplandığında sert olup bir süre bekletilince yumuşayıp marmelat gibi tatlı bir lezzete bürünen ilginç bir sonbahar meyvesidir. Kışın başında sofralara gelir.",
+    "classification_or_origin": "Gülgiller ailesinden geç sonbahar meyvesi",
+    "location_or_function": "Karadeniz ve Marmara bölgelerinde ağaçta yetişir; yumuşadıktan sonra taze yenir ve marmelat yapılır",
+    "distinctive_feature": "Alt kısmı çanak şeklinde açık, kahverengi kabuklu küçük yuvarlak gövdesi olgunlaşınca koyulaşıp yumuşar.",
+    "fascinating_detail": "Diğer meyveler çürümeye yakın yenmezken bu meyve ancak soğuk vurup iyice koyulaştıktan sonra en tatlı ve lezzetli haline ulaşır."
+  },
+  {
+    "tr": "Demirhindi",
+    "en": "Tamarind",
+    "ku": "Temirhindî",
+    "description": "Demirhindi, sert kahverengi kabuklu uzun baklaların içinde koyu renkli, hem ekşi hem karamelimsi tatlı bir macun barındıran tropikal ağaç meyvesidir. Osmanlı mutfağının meşhur serinletici şerbetlerinde kullanılmıştır.",
+    "classification_or_origin": "Baklagiller ailesinden tropikal ağaç meyvesi",
+    "location_or_function": "Afrika ve Asya'nın sıcak bölgelerinde yetişir; şerbet, sos ve şekerleme yapımında kullanılır",
+    "distinctive_feature": "Yer fıstığına benzeyen kırılgan kabuğunun içinde parlak çekirdekleri saran yapışkan, ekşi-tatlı koyu bir öz bulunur.",
+    "fascinating_detail": "İsmi Arapçada Hint hurması anlamına gelen ifadeden gelir ve yüzlerce yıl önce dünyanın en ünlü ferahlatıcı şerbetlerinin ana malzemesi olmuştur."
+  },
+  {
+    "tr": "Bal Kabağı",
+    "en": "Pumpkin",
+    "ku": "Kundirê şîrîn",
+    "description": "Bal Kabağı, parlak turuncu içi ve kocaman yuvarlak gövdesiyle sonbaharın simgesi olan tatlı ve besleyici bir meyvedir. Tatlısı, çorbası ve keki kış sofralarına sıcaklık katar.",
+    "classification_or_origin": "Kabakgiller ailesinden iri sonbahar meyvesi",
+    "location_or_function": "Tarlalarda yerde uzayan sarmaşık gövdelerde yetişir; tatlı, çorba ve kek yapımında kullanılır",
+    "distinctive_feature": "Kalın dilimli kabuğu kesildiğinde içi canlı turuncu renklidir ve ortasında kavrulup yenebilen bolca beyaz çekirdek vardır.",
+    "fascinating_detail": "Botanik olarak içinde tohum taşıdığı için bir meyvedir ve yarışmalarda yetiştirilen dev örnekleri bir küçük otomobil kadar ağır olabilir."
+  },
+  {
+    "tr": "Yaban Çileği",
+    "en": "Wild strawberry",
+    "ku": "Tûfirengiya çiyayî",
+    "description": "Yaban Çileği, orman açıklıklarında ve dağ çayırlarında kendiliğinden yetişen, parmak ucu kadar minicik ama kokusu dünyalara bedel bir doğa harikasıdır. Küçük boyutuna rağmen inanılmaz yoğun bir tadı vardır.",
+    "classification_or_origin": "Gülgiller ailesinden yabani orman meyvesi",
+    "location_or_function": "Serin orman tabanlarında ve dağ yamaçlarında kendiliğinden yetişir; taze ve reçel olarak tüketilir",
+    "distinctive_feature": "Bahçe çeşitlerine göre çok daha minik, parlak kırmızı ve birkaç metre öteden bile hissedilen baş döndürücü bir aromaya sahiptir.",
+    "fascinating_detail": "Bahçelerdeki büyük çeşitler ancak 18. yüzyılda iki farklı kıtanın doğal orman türlerinin buluşmasıyla ortaya çıkmıştır; ondan önce insanlar hep bu minik türü yerdi."
+  },
+  {
+    "tr": "Bektaşi Üzümü",
+    "en": "Gooseberry",
+    "ku": "Tiriyê dirî",
+    "description": "Bektaşi Üzümü, yarı saydam yeşil, sarı veya kırmızı kabuğunun içinden ince damarları bile görülebilen, ekşi-tatlı ferah bir çalı meyvesidir. Pasta, reçel ve soslara harika bir lezzet verir.",
+    "classification_or_origin": "Frenküzümügiller ailesinden dikenli çalı meyvesi",
+    "location_or_function": "Serin Avrupa ve Anadolu bahçelerinde dikenli çalılarda yetişir; taze, reçel ve tartlarda kullanılır",
+    "distinctive_feature": "Küçük bilye büyüklüğündeki yarı şeffaf tanelerinin üzerinde boylamasına uzanan ince çizgiler kolayca seçilir.",
+    "fascinating_detail": "Yarı saydam kabuğu ışığa tutulduğunda tıpkı küçük yeşil cam misketler gibi içindeki çekirdeklerin gölgesini gösterir."
+  },
+  {
+    "tr": "Kuş Kirazı",
+    "en": "Wild cherry",
+    "ku": "Gêlaza çûkan",
+    "description": "Kuş Kirazı, ormanlarda yüksek ağaçlarda yetişen, normal bahçe çeşitlerinden daha küçük ama oldukça tatlı ve aromalı yabani bir meyvedir. Adından da anlaşılacağı gibi orman kuşlarının en sevdiği ziyafettir.",
+    "classification_or_origin": "Gülgiller ailesinden yabani orman meyvesi",
+    "location_or_function": "Doğal ormanlarda yüksek ağaçlarda yetişir; kuşlara besin olur, reçel ve şuruplarda kullanılır",
+    "distinctive_feature": "İnce saplı küçük parlak kırmızı-siyah meyveleri etine göre biraz daha iri bir çekirdeğe sahiptir.",
+    "fascinating_detail": "Bugün manavlarda gördüğümüz tüm iri tatlı çeşitlerin binlerce yıl önceki doğal atası işte bu yabani orman ağacıdır."
+  },
+  {
+    "tr": "Menengiç",
+    "en": "Terebinth fruit",
+    "ku": "Qizwan",
+    "description": "Menengiç, Anadolu'nun güneşli dağlarında kendiliğinden büyüyen yabani fıstık ağaçlarının minik yeşil-mavi taneli meyvesidir. Kavrulup öğütüldüğünde sütle pişirilen çok meşhur kafeinsiz bir sıcak içecek yapılır.",
+    "classification_or_origin": "Sakızgiller ailesinden yabani Anadolu yemişi",
+    "location_or_function": "Güneydoğu ve Akdeniz dağlarında yetişir; kavrularak içecek, sabun ve yöresel ekmeklerde kullanılır",
+    "distinctive_feature": "Salkımlar halinde büyüyen mercimek iriliğindeki taneleri olgunlaştığında koyu mavi-yeşil bir renk alır.",
+    "fascinating_detail": "Yabani ağaçlarına aşı yapıldığında zamanla ünlü yeşil kabuklu Antep yemişi verebilecek kadar yakın bir doğa akrabasıdır."
+  },
+  {
+    "tr": "Frenk Üzümü",
+    "en": "Redcurrant",
+    "ku": "Tiriyê frengî",
+    "description": "Frenk Üzümü, incecik dallardan parlak kırmızı, siyah veya beyaz inci boncuklar gibi salkım halinde sarkan çok şık bir orman meyvesidir. Canlı ekşi tadı ve yüksek C vitaminiyle tatlılara ferahlık katar.",
+    "classification_or_origin": "Frenküzümügiller ailesinden salkım çalı meyvesi",
+    "location_or_function": "Serin bölgelerdeki çalılarda yetişir; jöle, reçel, pasta süsü ve içeceklerde kullanılır",
+    "distinctive_feature": "Yarı şeffaf, parlak yakut kırmızısı küçük taneleri tek bir ince dalcık üzerinde düzenli diziler oluşturur.",
+    "fascinating_detail": "Özellikle siyah renkli türü o kadar bol C vitamini içerir ki soğuk ülkelerde kışın güneş azken en önemli vitamin kaynağı olmuştur."
+  },
+  {
+    "tr": "Mürver",
+    "en": "Elderberry",
+    "ku": "Mûrver",
+    "description": "Mürver, baharda şemsiye gibi bembeyaz kokulu çiçekler açan, yaz sonunda ise koyu mor-siyah minik meyve salkımlarına dönüşen şifalı bir çalı bitkisidir. Meyveleri pişirilerek şurup ve reçel yapılır.",
+    "classification_or_origin": "Hanımeligiller ailesinden koyu mor çalı meyvesi",
+    "location_or_function": "Dere kenarlarında ve orman açıklıklarında yetişir; pişirilerek şurup, reçel ve çay yapılır",
+    "distinctive_feature": "Şemsiye şeklindeki kırmızı saplı geniş salkımların ucunda yüzlerce minik parlak siyah-mor tane bir arada durur.",
+    "fascinating_detail": "Meyveleri çiğ yenmez ancak pişirildiğinde kış aylarında bağışıklığı destekleyen nefis mor şuruplara dönüşür; dallarının içi boş olduğu için eskiden flüt yapılırdı."
+  },
+  {
+    "tr": "Çitlembik",
+    "en": "Hackberry",
+    "ku": "Teew",
+    "description": "Çitlembik, büyük gölgeli ağaçlarda büyüyen, karabiber tanesi kadar küçük ama tatlımsı aromalı geleneksel bir Anadolu meyvesidir. Eskiden çocukların ceplerinde taşıdığı en doğal çıtır atıştırmalıktı.",
+    "classification_or_origin": "Kenevirgiller ailesinden küçük ağaç meyvesi",
+    "location_or_function": "Anadolu ve Akdeniz'de uzun ömürlü ağaçlarda yetişir; kuruyemiş ve yöresel lezzetlerde kullanılır",
+    "distinctive_feature": "Olgunlaştığında koyu kahverengi-mor renge dönen bezelye küçüklüğündeki tanenin içinde sert çıtır bir çekirdek vardır.",
+    "fascinating_detail": "Anadolu'da yüzyıllardır köy meydanlarına gölge versin diye dikilen bu dayanıklı ağaçların bazıları beş yüz yıldan fazla yaşar."
+  },
+  {
+    "tr": "Kudret Narı",
+    "en": "Bitter melon",
+    "ku": "Hinara qudretê",
+    "description": "Kudret Narı, timsah sırtını andıran pütürlü parlak turuncu kabuğuyla çok dikkat çeken, tropikal kökenli şifalı bir sarmaşık meyvesidir. Olgunlaştığında açılarak içindeki kıpkırmızı kaplı çekirdeklerini gösterir.",
+    "classification_or_origin": "Kabakgiller ailesinden şifalı sarmaşık meyvesi",
+    "location_or_function": "Sıcak ve ılıman bahçelerde sarmaşık olarak yetişir; zeytinyağı veya balla geleneksel karışımlarda kullanılır",
+    "distinctive_feature": "Dışı tamamen kabarcıklı ve girintili çıkıntılıdır; hamken yeşil, olgunlaşınca canlı sarı-turuncu olur.",
+    "fascinating_detail": "Tam olgunluğa ulaştığında kendi kendine üç parçaya ayrılarak geriye kıvrılır ve içindeki parlak kırmızı çekirdeklerini kuşlara sunar."
+  },
+  {
+    "tr": "Guava",
+    "en": "Guava",
+    "ku": "Gûava",
+    "description": "Guava, dışı yeşil veya sarı, içi ise genellikle canlı pembe renkte olan, çilek ile armut arası harika kokulu tropikal bir meyvedir. Çok yüksek C vitamini ve lif içeriğiyle tropikal ülkelerde çok sevilir.",
+    "classification_or_origin": "Mersingiller ailesinden tropikal ağaç meyvesi",
+    "location_or_function": "Orta Amerika kökenli tropikal bölgelerde yetişir; taze yenir, meyve suyu ve reçel yapılır",
+    "distinctive_feature": "İnce yeşil kabuğu kesildiğinde hoş kokulu pembe veya beyaz eti ve ortada yenilebilen küçük çekirdekleri görünür.",
+    "fascinating_detail": "Tek bir orta boy meyvesi, bir portakalın içerdiği C vitamininin neredeyse dört katını tek başına barındırabilir."
+  }
+]

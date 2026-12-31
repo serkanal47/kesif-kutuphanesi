@@ -1,0 +1,482 @@
+[
+  {
+    "tr": "Pegasus",
+    "en": "Pegasus",
+    "ku": "Pegasûs",
+    "description": "Pegasus, Antik Yunan mitolojisinde bulutların arasında süzülen bembeyaz, görkemli kanatlı attır. Özgürlüğün, hayal gücünün ve şiirsel ilhamın efsanevi sembolüdür.",
+    "classification_or_origin": "Antik Yunan mitolojisi, kanatlı efsanevi varlık",
+    "location_or_function": "Olimpos Dağı ve gökyüzü; kahramanlara yardım eden uçan binek",
+    "distinctive_feature": "Güçlü beyaz bir at gövdesine ve sırtında kartalınkini andıran dev tüylü kanatlara sahiptir.",
+    "fascinating_detail": "Efsaneye göre toynağını Helikon Dağı'na vurduğunda sanatçılara ilham veren kutsal bir su pınarı fışkırmıştır."
+  },
+  {
+    "tr": "Medusa",
+    "en": "Medusa",
+    "ku": "Medûsa",
+    "description": "Medusa, Antik Yunan mitolojisinde saçları kıvrılan canlı yılanlardan oluşan en ünlü efsanevi figürdür. Eski anlatılarda bakışıyla karşısındakileri taşa çevirebilen gizemli bir güce sahip olduğu anlatılır.",
+    "classification_or_origin": "Antik Yunan mitolojisi, efsanevi varlık",
+    "location_or_function": "Mitolojik hikayeler ve antik sanat; özellikle kalkan ve tapınak süslemelerinde koruyucu simge",
+    "distinctive_feature": "Başındaki saç buklelerinin her biri kıvrılıp tıslayan canlı yılanlardan oluşur.",
+    "fascinating_detail": "Kahraman Perseus, gözlerine doğrudan bakmamak için parlak bronz kalkanını ayna gibi kullanarak onunla karşılaşmıştır."
+  },
+  {
+    "tr": "Ejderha",
+    "en": "Dragon",
+    "ku": "Ejdeha",
+    "description": "Ejderha, dünyanın dört bir yanındaki masal ve efsanelerde dev kanatları, parlak pulları ve ateş nefesiyle yer alan görkemli mitolojik yaratıktır. Batı masallarında hazine korurken Doğu kültüründe bilgelik ve yağmur getirir.",
+    "classification_or_origin": "Dünya mitolojileri, Avrupa ve Doğu Asya efsaneleri",
+    "location_or_function": "Masallarda dağ mağaralarında hazine bekler veya gökyüzünde bulutları yönetir",
+    "distinctive_feature": "Zırh gibi sert pullu dev sürüngen gövdesi, uzun kuyruğu ve ağzından çıkan alevleriyle tanınır.",
+    "fascinating_detail": "Çin geleneğinde korkulacak bir yaratık değil, şans, bereket ve iyilik getirdiğine inanılan kutlu bir varlıktır."
+  },
+  {
+    "tr": "Anka Kuşu",
+    "en": "Phoenix (mythology)",
+    "ku": "Teyrê Enqa",
+    "description": "Anka Kuşu, parlak altın ve ateş kırmızısı tüyleriyle parlayan ve ömrünün sonunda küllerinden yeniden doğan efsanevi ölümsüz kuştur. Umut, yenilenme ve pes etmemenin en güçlü simgesidir.",
+    "classification_or_origin": "Antik Mısır ve Yunan mitolojisi, güneş kuşu efsanesi",
+    "location_or_function": "Efsanelerde güneşin doğduğu uzak diyarlarda yaşar ve yeniden doğuşu simgeler",
+    "distinctive_feature": "Alev gibi parıldayan kırmızı-altın tüylere ve gözyaşlarıyla yaraları iyileştirme gücüne sahiptir.",
+    "fascinating_detail": "Efsaneye göre beş yüz yılda bir tarçın dallarından kendine yuva kurar ve eski tüylerini bırakıp yepyeni bir yavru olarak doğar."
+  },
+  {
+    "tr": "Minotor",
+    "en": "Minotaur",
+    "ku": "Mînotor",
+    "description": "Minotor, Antik Yunan mitolojisinde boğa başlı ve insan gövdeli dev efsanevi yaratıktır. Girit Adası'nda usta mimar Daidalos'un inşa ettiği çıkışı olmayan dev bir labirentin tam ortasında yaşardı.",
+    "classification_or_origin": "Antik Yunan ve Girit mitolojisi",
+    "location_or_function": "Girit'teki Knossos Labirenti'nin gizemli bekçisi",
+    "distinctive_feature": "Güçlü bir insan bedeninin üzerinde kıvrık boynuzlu kocaman bir boğa başı taşır.",
+    "fascinating_detail": "Kahraman Theseus, Prenses Ariadne'nin verdiği bir yumak kırmızı ipi yürürken açarak onun labirentinden yolunu kaybetmeden çıkmayı başarmıştır."
+  },
+  {
+    "tr": "Kiklops",
+    "en": "Cyclops",
+    "ku": "Kîklops",
+    "description": "Kiklops, Antik Yunan mitolojisinde alınlarının tam ortasında kocaman tek bir gözü bulunan dev işçiler ve çobanlardır. Yanardağların içindeki demirci ocaklarında inanılmaz aletler yaptıkları anlatılır.",
+    "classification_or_origin": "Antik Yunan mitolojisi, tek gözlü devler",
+    "location_or_function": "Uzak adalar ve yanardağ demircileri; efsanevi ustalar",
+    "distinctive_feature": "İki göz yerine alnının tam ortasında parlayan tek ve yuvarlak dev bir gözü vardır.",
+    "fascinating_detail": "Efsaneye göre gök gürültüsü tanrısı Zeus'un şimşeklerini bu usta devler yanardağ ateşinde döverek yapmışlardır."
+  },
+  {
+    "tr": "Elf",
+    "en": "Elf",
+    "ku": "Elf",
+    "description": "Elf, Kuzey Avrupa halk hikayelerinde ve fantastik edebiyatta doğayla uyum içinde yaşayan, zarif, çevik ve uzun ömürlü efsanevi varlıktır. Genellikle kadim ormanları ve yıldız ışığını çok severler.",
+    "classification_or_origin": "İskandinav ve Cermen mitolojisi ile modern fantastik masallar",
+    "location_or_function": "Sık yeşil ormanlarda yaşar, müzik, okçuluk ve ince el sanatlarında ustadır",
+    "distinctive_feature": "Hafifçe sivri kulakları, keskin görme yeteneği ve karın üzerinde iz bırakmadan yürüyebilecek kadar hafif adımları vardır.",
+    "fascinating_detail": "Eski İskandinav masallarında ışık saçan ve gökyüzünde yaşayan türlerin yanı sıra ağaç kovuklarını koruyan doğa dostu türleri de anlatılır."
+  },
+  {
+    "tr": "Trol",
+    "en": "Troll",
+    "ku": "Trol",
+    "description": "Trol, İskandinav masallarında kayalık dağlarda, mağaralarda ve taş köprülerin altında yaşayan kaba ama çoğu zaman saf ve komik dev yaratıktır. Genellikle gürültülü ve yosun tutmuş taş görünümündedir.",
+    "classification_or_origin": "İskandinav halk masalları ve mitolojisi",
+    "location_or_function": "Kuzey ormanları, mağaralar ve köprü altları; masal bekçisi",
+    "distinctive_feature": "Kocaman burnu, dağınık saçları ve kaya gibi pürüzlü görünümüyle doğanın parçası gibi gizlenir.",
+    "fascinating_detail": "Kuzey Avrupa efsanelerine göre sabah güneşinin ilk ışıkları üzerine değdiği anda kaskatı bir taş kayaya dönüşür."
+  },
+  {
+    "tr": "Deniz Kızı",
+    "en": "Mermaid",
+    "ku": "Keça Deryayê",
+    "description": "Deniz Kızı, belinden yukarısı insan, belinden aşağısı ise parlak pullu balık kuyruğu olan masalsı okyanus varlığıdır. Büyüleyici şarkıları ve su altındaki mercan saraylarıyla çocuk hikayelerinin en sevilen kahramanlarındandır.",
+    "classification_or_origin": "Dünya denizcilik folkloru, antik Asur ve Yunan efsaneleri",
+    "location_or_function": "Okyanus derinlikleri ve kayalık kıyılar; denizlerin gizemli koruyucusu",
+    "distinctive_feature": "Uzun dalgalı saçları, insan gövdesi ve su altında hızla yüzmesini sağlayan ışıltılı dev bir balık kuyruğu vardır.",
+    "fascinating_detail": "Bilim insanları eski denizcilerin uzaktan gördüğü bu efsanevi varlıkların aslında manati ve dugong adlı nazik deniz inekleri olabileceğini düşünür."
+  },
+  {
+    "tr": "Kurt Adam",
+    "en": "Werewolf",
+    "ku": "Gurmirov",
+    "description": "Kurt Adam, eski Avrupa halk efsanelerinde normal zamanlarda sıradan bir insan gibi yaşarken dolunay gecelerinde kurda dönüşen mitolojik karakterdir. Doğa ile insan arasındaki bağı anlatan hikayelerde yer alır.",
+    "classification_or_origin": "Avrupa folkloru ve Antik Yunan şekil değiştirme mitleri",
+    "location_or_function": "Kuzey ormanları ve ay ışıklı gece hikayeleri",
+    "distinctive_feature": "Gökyüzünde dolunay tam yuvarlak göründüğünde tüylü ve güçlü bir orman hayvanına dönüşür.",
+    "fascinating_detail": "En eski anlatılardan biri iki bin yıl önce Antik Yunan'da Arkadya Kralı Lykaon hakkında yazılmıştır."
+  },
+  {
+    "tr": "Vampir",
+    "en": "Vampire",
+    "ku": "Vampîr",
+    "description": "Vampir, Doğu Avrupa halk hikayelerinden doğan, gece yaşayan, uzun pelerinli ve güneş ışığından kaçınan gizemli bir efsanevi karakterdir. Günümüzde çocuk çizgi filmlerinde genellikle sevimli ve komik yönleriyle de yer alır.",
+    "classification_or_origin": "Doğu Avrupa ve Balkan folkloru, 19. yüzyıl edebiyatıyla ünlendi",
+    "location_or_function": "Eski şatolar ve gece hikayeleri; gizemli masal figürü",
+    "distinctive_feature": "İki sivri köpek dişi vardır, aynalarda yansıması görünmez ve yarasaya dönüşüp uçabilir.",
+    "fascinating_detail": "Eski masallara göre sarımsak kokusundan hiç hoşlanmaz ve davet edilmeden kimsenin evinden içeri adım atamaz."
+  },
+  {
+    "tr": "Golem",
+    "en": "Golem",
+    "ku": "Golem",
+    "description": "Golem, Orta Çağ Prag efsanelerinde nehir kenarından toplanan kilden şekillendirilip sihirli sözlerle canlandırılan dev toprak koruyucudur. Hiç konuşmaz ama kendisine verilen koruma görevini sadakatle yerine getirir.",
+    "classification_or_origin": "Orta Çağ Yahudi folkloru, özellikle 16. yüzyıl Prag efsanesi",
+    "location_or_function": "Eski Prag şehri; halkı tehlikelerden korumak için yapılan kil dev",
+    "distinctive_feature": "Tamamen yumuşak çamur ve kilden şekillendirildiği için çok güçlü ama sessiz bir dev heykeldir.",
+    "fascinating_detail": "İnsan yapımı ve verilen komutları harfiyen yerine getiren bir varlık olduğu için modern robot hikayelerinin en eski öncüsü sayılır."
+  },
+  {
+    "tr": "Şahmeran",
+    "en": "Shahmaran",
+    "ku": "Şahmaran",
+    "description": "Şahmeran, Anadolu, Mezopotamya ve Kürt halk hikayelerinin en sevilen, belinden yukarısı bilge bir kadın, aşağısı ise yılan gövdeli efsanevi kraliçesidir. Şifa bilgisi, iyilik ve dostluğun koruyucusu olarak anlatılır.",
+    "classification_or_origin": "Anadolu, İran ve Mezopotamya mitolojisi",
+    "location_or_function": "Tarsus ve Mardin efsaneleri; yeraltındaki bahçede yaşayan şifa ve bilgelik kraliçesi",
+    "distinctive_feature": "İnsan üst gövdesi, süslü tacı ve uzun kıvrımlı yılan kuyruğuyla geleneksel cam altı resimlerinin yıldızıdır.",
+    "fascinating_detail": "Adı Farsça ve Kürtçede 'yılanların şahı' anlamına gelir ve Anadolu'da pek çok evde bereket ile iyilik getirmesi için resmi asılır."
+  },
+  {
+    "tr": "Zümrüdüanka",
+    "en": "Simurgh",
+    "ku": "Sîmir",
+    "description": "Zümrüdüanka, Doğu ve Anadolu masallarında Kaf Dağı'nın erişilmez zirvesinde yaşayan, tüm sırları bilen rengarenk dev bilgelik kuşudur. Keloğlan ve masal kahramanlarını kanatlarına alıp uzak diyarlara uçurur.",
+    "classification_or_origin": "Türk, İran ve Doğu masal geleneği, Kaf Dağı efsanesi",
+    "location_or_function": "Efsanevi Kaf Dağı; masallarda iyi kalpli kahramanlara yardım eden bilge kuş",
+    "distinctive_feature": "Zümrüt yeşili başta olmak üzere gökkuşağının tüm renklerinde parlayan dev kanatlara sahiptir.",
+    "fascinating_detail": "Masallarda tek bir tüyünü bıraktığı dostları dara düştüğünde o tüyü yakarak kendisini hemen yardıma çağırabilir."
+  },
+  {
+    "tr": "Kentaur",
+    "en": "Centaur",
+    "ku": "Kentawr",
+    "description": "Kentaur, Antik Yunan mitolojisinde başı ve gövdesi insan, beliyle birlikte dört bacaklı alt kısmı ise güçlü bir at olan efsanevi varlıktır. Aralarında en ünlüsü, kahramanlara tıp ve müzik öğreten bilge Kheiron'dur.",
+    "classification_or_origin": "Antik Yunan mitolojisi, Teselya dağları efsanesi",
+    "location_or_function": "Dağlık ormanlar ve yıldızlı gökyüzü; okçuluk ve doğa bilgeliği figürü",
+    "distinctive_feature": "İki kolu, insan gövdesi ve hızla dörtnala koşmasını sağlayan dört güçlü at bacağı vardır.",
+    "fascinating_detail": "Gökyüzündeki ünlü Yay takımyıldızı, elinde ok ve yay tutan bu yarı insan yarı at figüründen esinlenerek adlandırılmıştır."
+  },
+  {
+    "tr": "Grifon",
+    "en": "Griffin",
+    "ku": "Grîfon",
+    "description": "Grifon, kartalın başı ve kanatları ile aslanın güçlü gövdesini tek bedende birleştiren görkemli mitolojik koruyucudur. Hem gökyüzünün hem de yeryüzünün krallarının gücünü taşıdığına inanılır.",
+    "classification_or_origin": "Antik Mezopotamya, İran ve Yunan mitolojisi",
+    "location_or_function": "Altın hazinelerin, kalelerin ve kadim kütüphanelerin koruyucusu",
+    "distinctive_feature": "Keskin kartal gagası, geniş kanatları, aslan gövdesi ve uzun püsküllü kuyruğuyla hemen tanınır.",
+    "fascinating_detail": "Bazı paleontologlar bu efsanenin, Orta Asya çöllerinde gagalı ve dört bacaklı Protoceratops dinozor fosillerini bulan eski gezginlerden doğduğunu düşünür."
+  },
+  {
+    "tr": "Krakken",
+    "en": "Kraken",
+    "ku": "Kraken",
+    "description": "Krakken, Norveç ve İzlanda denizcilerinin anlattığı, soğuk kuzey okyanuslarının derinliklerinde uyuyan ada büyüklüğündeki dev dokunaçlı deniz canavarıdır. Gemilerin etrafında dev girdaplar oluşturduğu söylenir.",
+    "classification_or_origin": "İskandinav denizcilik efsanesi, 18. yüzyıl kayıtları",
+    "location_or_function": "Kuzey Atlantik ve Norveç Denizi derinlikleri",
+    "distinctive_feature": "Kocaman ahtapot veya kalamar gibi dev vantuzlu kollarıyla suyun üstüne uzanır.",
+    "fascinating_detail": "Bilim insanları bu denizci efsanesinin aslında derin sularda yaşayan on sekiz metrelik gerçek dev kalamarlardan ilham aldığını keşfetmiştir."
+  },
+  {
+    "tr": "Yeti",
+    "en": "Yeti",
+    "ku": "Yetî",
+    "description": "Yeti, Nepal ve Tibet'teki karlı Himalaya Dağları'nda yaşadığı söylenen, beyaz uzun tüylü ve dev ayak izleri bırakan gizemli dağ efsanesidir. Halk arasında 'Kar Adamı' olarak da bilinir.",
+    "classification_or_origin": "Himalaya, Tibet ve Nepal halk efsaneleri",
+    "location_or_function": "Yüksek karlı Himalaya zirveleri ve buzulları",
+    "distinctive_feature": "Bembeyaz kalın kürküyle karların içinde kolayca gizlenir ve karda dev çıplak ayak izleri bırakır.",
+    "fascinating_detail": "Modern DNA testleri, bu efsaneye ait olduğu düşünülen kıl ve kemik örneklerinin çoğunun nadir Himalaya bozayılarına ait olduğunu göstermiştir."
+  },
+  {
+    "tr": "Kocaayak",
+    "en": "Bigfoot",
+    "ku": "Pêmezîn",
+    "description": "Kocaayak, Kuzey Amerika'nın sık ve sisli çam ormanlarında dolaştığı anlatılan, iki ayak üzerinde yürüyen iri, kahverengi tüylü gizemli orman efsanesidir. Yerli halklar ona 'Sasquatch' adını verir.",
+    "classification_or_origin": "Kuzey Amerika yerli halk hikayeleri ve modern folklor",
+    "location_or_function": "Pasifik Kuzeybatı'nın yoğun ve derin ormanları",
+    "distinctive_feature": "Boyu iki metreyi aşan uzun kahverengi tüylü bir gövdeye ve devasa çamur izleri bırakan büyük ayaklara sahiptir.",
+    "fascinating_detail": "Yarım yüzyılı aşkın süredir binlerce kişi izini aramış olsa da şimdiye kadar varlığını kanıtlayan kesin bir bilimsel bulguya rastlanmamıştır."
+  },
+  {
+    "tr": "Chupacabra",
+    "en": "Chupacabra",
+    "ku": "Çûpakabra",
+    "description": "Chupacabra, ilk kez 1995 yılında Porto Riko'da anlatılmaya başlanan ve Latin Amerika köylerinde geceleri görüldüğü söylenen modern bir gizemli yaratık efsanesidir. Kısa sürede tüm dünyada merak uyandıran bir şehir efsanesine dönüşmüştür.",
+    "classification_or_origin": "Modern Latin Amerika folkloru, 1995 Porto Riko kökenli",
+    "location_or_function": "Porto Riko, Meksika ve Güney Amerika kırsalı gece hikayeleri",
+    "distinctive_feature": "Hikayelerde iri parlak gözleri ve sırtı boyunca dizili küçük dikenimsi çıkıntılarıyla betimlenir.",
+    "fascinating_detail": "Biyologlar, bu efsanevi yaratık sanılan tuhaf görünümlü hayvanların aslında tüyleri dökülmüş yaban çakalları olduğunu tespit etmiştir."
+  },
+  {
+    "tr": "Kelpie",
+    "en": "Kelpie",
+    "ku": "Kelpî",
+    "description": "Kelpie, İskoçya'nın derin göllerinde ve sisli nehir kıyılarında yaşadığı anlatılan, şekil değiştirebilen gizemli su atı efsanesidir. Eski İskoç aileleri çocukları tehlikeli derin sulardan uzak tutmak için onun hikayelerini anlatırdı.",
+    "classification_or_origin": "İskoç ve Kelt halk mitolojisi",
+    "location_or_function": "İskoç gölleri ve akarsuları; suların gizemli ruhu",
+    "distinctive_feature": "Genellikle yelesinden su damlayan ve toynağı ters durabilen siyah veya gri bir at görünümündedir.",
+    "fascinating_detail": "İskoçya'nın Falkirk kentinde bu efsanenin onuruna yapılmış, otuz metre yüksekliğinde iki muhteşem çelik at başı heykeli bulunur."
+  },
+  {
+    "tr": "Gorgon",
+    "en": "Gorgon",
+    "ku": "Gorgon",
+    "description": "Gorgon, Antik Yunan mitolojisinde altın kanatları, bronz elleri ve yılan saçları bulunan üç gizemli kız kardeşin ortak adıdır. Antik çağda kötü şansı uzaklaştırmak için binaların kapılarına resimleri yapılırdı.",
+    "classification_or_origin": "Antik Yunan mitolojisi, üç mitolojik kardeş topluluğu",
+    "location_or_function": "Batı denizlerinin uzak kıyıları ve antik tapınak alınlıkları",
+    "distinctive_feature": "Üç kız kardeşin de yılanlı saçları ve keskin bakışları vardır; ikisi ölümsüz, biri ise ölümlüdür.",
+    "fascinating_detail": "Antik dönemde evleri ve çömlek fırınlarını koruduğuna inanıldığı için çatı kiremitlerine ve kalkanlara figürleri işlenirdi."
+  },
+  {
+    "tr": "Mantikore",
+    "en": "Manticore",
+    "ku": "Mantîkor",
+    "description": "Mantikore, eski İran efsanelerinden Yunan tarihçilerin kitaplarına geçmiş, üç farklı canlının özelliğini birleştiren hayal ürünü bir masal yaratığıdır. Kırmızı kürkü ve trompeti andıran güçlü sesiyle eski el yazmalarında sıkça çizilmiştir.",
+    "classification_or_origin": "Antik İran mitolojisi, Orta Çağ efsane kitapları",
+    "location_or_function": "Eski seyahatnamelerde anlatılan uzak doğu ormanları",
+    "distinctive_feature": "Kızıl bir aslan gövdesi, insan yüzü ve ucunda dikenler bulunan uzun bir akrep kuyruğu taşır.",
+    "fascinating_detail": "Tarihçiler bu masalsı figürün, antik gezginlerin Hindistan'da ilk kez gördükleri kaplanları abartarak anlatmasından doğmuş olabileceğini söyler."
+  },
+  {
+    "tr": "Leviathan",
+    "en": "Leviathan",
+    "ku": "Lewyatan",
+    "description": "Leviathan, antik Orta Doğu efsanelerinde okyanusların en derin sularında yüzen, dev pullu ve devasa deniz ejderhasıdır. Denizlerin sınırsız gücünü ve gizemini temsil eden kadim bir semboldür.",
+    "classification_or_origin": "Antik Orta Doğu ve Doğu Akdeniz mitolojisi",
+    "location_or_function": "Derin okyanuslar; suların en büyük efsanevi canlısı",
+    "distinctive_feature": "Kalkan gibi birbirine kenetlenmiş aşılmaz pulları ve yüzerken denizde parlayan dev izi vardır.",
+    "fascinating_detail": "Günümüzde bilim insanları nesli tükenmiş en büyük tarih öncesi balina türlerinden birine bu dev deniz efsanesinden esinlenerek ad vermişlerdir."
+  },
+  {
+    "tr": "Peri",
+    "en": "Fairy",
+    "ku": "Perî",
+    "description": "Peri, masallarda kelebek gibi ince parıldayan kanatlarla uçan, sihirli değneğiyle iyilikler yapan minik ve neşeli doğa varlığıdır. Çiçeklerin, ormanların ve çocukların rüyalarının koruyucusudur.",
+    "classification_or_origin": "Avrupa ve Doğu masal gelenekleri",
+    "location_or_function": "Çiçek bahçeleri, büyülü ormanlar ve masal diyarları; iyilik dağıtan sihirli dost",
+    "distinctive_feature": "Avuç içi kadar küçük boyu, şeffaf parıltılı kanatları ve uçarken arkasında bıraktığı ışıltılı toz vardır.",
+    "fascinating_detail": "Külkedisi'nin balkabağını sihirli bir at arabasına dönüştürerek baloya yetişmesini sağlayan gizli kahraman da bu sihirli varlıklardan biridir."
+  },
+  {
+    "tr": "Cüce",
+    "en": "Dwarf (folklore)",
+    "ku": "Bejinkurt",
+    "description": "Cüce, masallarda ve kuzey efsanelerinde kısa boylu, uzun sakallı, çok çalışkan ve usta zanaatkar olarak anlatılan efsanevi topluluktur. Dağların içindeki madenlerden altın ve değerli taşlar çıkarıp harika eserler yaparlar.",
+    "classification_or_origin": "İskandinav ve Cermen mitolojisi ile klasik Avrupa masalları",
+    "location_or_function": "Dağ içi atölyeleri ve orman kulübeleri; usta demirci ve madenciler",
+    "distinctive_feature": "Kısa ama son derece güçlü yapıları, uzun örülü sakalları ve eşsiz taş işçiliği ustalıkları vardır.",
+    "fascinating_detail": "İskandinav mitolojisinde şimşek tanrısı Thor'un ünlü çekici Mjölnir'i dağ ocaklarında döven ustalar bu çalışkan halktır."
+  },
+  {
+    "tr": "Ogre",
+    "en": "Ogre",
+    "ku": "Ogre",
+    "description": "Ogre, Avrupa masallarında kocaman cüsseli, kalın sesli ve başlangıçta huysuz görünse de bazen altın gibi kalbi çıkabilen dev masal yaratığıdır. Eski masallarda şatolarda, modern hikayelerde ise bataklıklarda yaşar.",
+    "classification_or_origin": "Fransız ve Avrupa masal geleneği, 17. yüzyıl masalları",
+    "location_or_function": "Masal ormanları, eski kaleler ve bataklık kulübeleri",
+    "distinctive_feature": "Sıradan insanlardan çok daha iri yapılı, kaba görünümlü ve bazen yeşil tenli komik bir masal devidir.",
+    "fascinating_detail": "Çizmeli Kedi masalında zeki kedi, bu kibirli devi önce aslana sonra küçük bir fareye dönüşmeye ikna ederek kolayca alt eder."
+  },
+  {
+    "tr": "Dede Korkut",
+    "en": "Book of Dede Korkut",
+    "ku": "Dede Qorqût",
+    "description": "Dede Korkut, Türk halk kültürünün en saygın bilge ozanı, hikaye anlatıcısı ve akıl hocasıdır. Elindeki kopuzuyla boydan boya gezerek kahramanlık, dostluk, dürüstlük ve aile sevgisi dolu on iki büyük hikaye anlatmıştır.",
+    "classification_or_origin": "Oğuz Türkleri sözlü destan geleneği, 15. yüzyılda yazıya geçirildi",
+    "location_or_function": "Anadolu ve Orta Asya kültürü; çocuklara ad veren bilge ozan ve rehber",
+    "distinctive_feature": "Uzun ak sakalı, sırtında taşıdığı telli kopuz sazı ve her hikayenin sonunda ettiği güzel dualarla tanınır.",
+    "fascinating_detail": "Anlattığı destansı hikayeler 2018 yılında UNESCO tarafından İnsanlığın Somut Olmayan Kültürel Mirası listesine alınmıştır."
+  },
+  {
+    "tr": "Nasreddin Hoca",
+    "en": "Nasreddin",
+    "ku": "Mele Nesredîn",
+    "description": "Nasreddin Hoca, 13. yüzyılda Anadolu'da yaşamış, hem güldüren hem düşündüren kıvrak zekalı fıkralarıyla tüm dünyada tanınan bilge halk kahramanıdır. İnce mizahıyla insanlara doğruluk, hoşgörü ve paylaşmayı öğretir.",
+    "classification_or_origin": "Anadolu Türk mizah ve halk bilgeliği geleneği, 13. yüzyıl",
+    "location_or_function": "Eskişehir (Sivrihisar) ve Akşehir; tüm dünyaya yayılan mizah ustası",
+    "distinctive_feature": "Başında kocaman beyaz kavuğu, gülen gözleri ve eşeğine ters binerek insanlarla yüz yüze sohbet etmesiyle ünlüdür.",
+    "fascinating_detail": "Bir gün Akşehir Gölü'ne yoğurt mayası çalarken kendisine gülenlere verdiği 'Ya tutarsa!' cevabı umudun en ünlü sözü olmuştur."
+  },
+  {
+    "tr": "Keloğlan",
+    "en": "Keloğlan",
+    "ku": "Keçelo",
+    "description": "Keloğlan, Türk halk masallarının saçsız, neşeli, iyi kalpli ve pratik zekalı en sevilen çocuk kahramanıdır. En zorlu devleri, kurnaz vezirleri ve imkansız bilmeceleri kaba güçle değil akıl ve dürüstlükle yener.",
+    "classification_or_origin": "Geleneksel Türk halk masalları kahramanı",
+    "location_or_function": "Anadolu masal köyleri; annesiyle yaşayan zeki ve cesur halk kahramanı",
+    "distinctive_feature": "Saçsız başı, mütevazı köy kıyafeti, bitmeyen neşesi ve her zorluğa bulduğu akıllıca çözümlerle tanınır.",
+    "fascinating_detail": "Benzer akıllı ve mütevazı 'kel çocuk' masal kahramanlarına Kafkasya'dan Orta Asya'ya kadar pek çok kardeş kültürde rastlanır."
+  },
+  {
+    "tr": "Tekboynuz",
+    "en": "Unicorn",
+    "ku": "Yekqiloç",
+    "description": "Tekboynuz, alnının tam ortasından gökyüzüne doğru uzanan burgu biçimli parlak bir boynuza sahip, bembeyaz ve zarif efsanevi attır. Saflığın, büyünün ve iyileştirici iyiliğin evrensel masal sembolüdür.",
+    "classification_or_origin": "Antik İndus, Yunan ve Orta Çağ Avrupa efsaneleri",
+    "location_or_function": "Büyülü ormanlar ve gökkuşağı masalları; yalnızca iyi kalplilerin görebildiği varlık",
+    "distinctive_feature": "İpek gibi parlak yelesi ve alnının tam ortasında sedef gibi parıldayan sarmal tek bir boynuzu vardır.",
+    "fascinating_detail": "İskoçya ülkesinin resmi ulusal hayvanı olarak seçilmiştir ve yüzyıllardır İskoç kraliyet armasında gururla yer alır."
+  },
+  {
+    "tr": "Dev",
+    "en": "Giant (mythology)",
+    "ku": "Dêw",
+    "description": "Dev, dünyanın hemen her kültüründeki masallarda ağaçlardan bile uzun, adımları yeri titreten kocaman insan biçimli efsanevi varlıktır. Bazı masallarda korkutucu engeller, bazılarında ise şefkatli ve komik dostlar olarak çıkarlar.",
+    "classification_or_origin": "Evrensel dünya mitolojisi ve halk masalları",
+    "location_or_function": "Bulutların üstündeki kaleler, dağ zirveleri ve masal ormanları",
+    "distinctive_feature": "Sıradan bir insandan onlarca kat büyük bedeni, gök gürültüsünü andıran sesi ve kilometrelerce süren adımları vardır.",
+    "fascinating_detail": "Fasulye Sırığı masalında Jack, gökyüzüne kadar uzanan fasulyeye tırmanıp bulutların üstünde altın yumurtlayan kazı koruyan bu devasa varlıkla karşılaşır."
+  },
+  {
+    "tr": "Büyücü",
+    "en": "Magician (fantasy)",
+    "ku": "Sêrbaz",
+    "description": "Büyücü, masallarda ve fantastik hikayelerde yıldızlı pelerini, sivri şapkası ve gizemli kitaplarıyla doğa güçlerini yönlendiren bilge karakterdir. Genellikle genç kahramanlara doğru yolu gösteren akıl hocasıdır.",
+    "classification_or_origin": "Antik efsaneler, Kral Arthur hikayeleri ve fantastik edebiyat",
+    "location_or_function": "Taş kuleler, büyülü kütüphaneler ve masal krallıkları",
+    "distinctive_feature": "Elinde ışıklı bir asa, başında sivri bir şapka ve yanında eski parşömenlerle dolu büyük bir bilgi kitabı taşır.",
+    "fascinating_detail": "Efsanelerin en ünlü örneği olan Merlin, Kral Arthur'un taş içindeki kılıcı çıkarıp adil bir kral olmasına rehberlik etmiştir."
+  },
+  {
+    "tr": "Pinokyo",
+    "en": "Pinocchio",
+    "ku": "Pînokyo",
+    "description": "Pinokyo, yaşlı marangoz Geppetto Usta'nın çam ağacından oyduğu ve gerçek bir çocuk olmayı hayal eden canlı tahta kukladır. Maceraları boyunca dürüstlüğün, cesaretin ve sevginin değerini öğrenir.",
+    "classification_or_origin": "İtalyan çocuk edebiyatı, 1883'te Carlo Collodi tarafından yazıldı",
+    "location_or_function": "İtalya'daki marangoz atölyesi; dürüstlüğü öğreten klasik çocuk hikayesi",
+    "distinctive_feature": "Tamamen ahşaptan oyulmuş bir kukladır ve ne zaman doğruyu söylemese burnu gözle görülür şekilde uzar.",
+    "fascinating_detail": "Adı İtalyancada 'çam fıstığı' anlamına gelen sözcükten gelir çünkü yaratıcısı onu konuşan sihirli bir çam kütüğünden yontmuştur."
+  },
+  {
+    "tr": "Maui",
+    "en": "Māui (mythology)",
+    "ku": "Maûî",
+    "description": "Maui, Pasifik Okyanusu'ndaki Polinezya ve Hawaii mitolojilerinin çok zeki, neşeli ve şekil değiştirebilen yarı tanrı kahramanıdır. İnsanlara ateşi getirmesi ve okyanustan adalar çekmesiyle tüm Pasifik'te çok sevilir.",
+    "classification_or_origin": "Polinezya, Maori ve Hawaii mitolojisi",
+    "location_or_function": "Pasifik adaları; insanlığa yardım eden cesur kültür kahramanı",
+    "distinctive_feature": "Sihirli dev bir olta kancası taşır ve istediğinde dev bir şahine veya başka hayvanlara dönüşebilir.",
+    "fascinating_detail": "Efsaneye göre günler çok çabuk bitip çamaşırlar kurumadığı için gökyüzündeki güneşi kementle yakalayıp daha yavaş yürümesi için ikna etmiştir."
+  },
+  {
+    "tr": "Gretel",
+    "en": "Gretel",
+    "ku": "Gretel",
+    "description": "Gretel, Grimm Kardeşler'in ünlü orman masalında ağabeyiyle birlikte şekerden yapılmış eve giren, zor anlarda paniklemek yerine zekasıyla ikisini de kurtaran cesur kız kardeş kahramandır.",
+    "classification_or_origin": "Alman halk masalı, 1812'de Grimm Kardeşler tarafından derlendi",
+    "location_or_function": "Büyülü orman ve kurabiye evi; kardeş sevgisi ve cesaretin simgesi",
+    "distinctive_feature": "Kardeşine sadıktır ve kurabiye evindeki kurnaz cadıyı kendi fırın oyununda alt ederek özgürlüklerini kazanır.",
+    "fascinating_detail": "Masalın sonunda iki kardeş, dev bir beyaz ördeğin sırtında geniş gölü geçerek babalarına sağ salim kavuşurlar."
+  },
+  {
+    "tr": "Sindirella",
+    "en": "Cinderella",
+    "ku": "Sînderela",
+    "description": "Sindirella, tüm zorluklara rağmen nezaketini ve iyi kalpliliğini hiç kaybetmeyen, iyilik perisinin yardımıyla saray balosuna katılan dünyaca ünlü masal prensesidir. Külkedisi adıyla da bilinir.",
+    "classification_or_origin": "Dünya halk masalı, Charles Perrault ve Grimm Kardeşler klasikleri",
+    "location_or_function": "Masal krallığı sarayı; sabır ve nezaketin ödüllendirildiği klasik öykü",
+    "distinctive_feature": "Gece yarısı saat on ikiyi vurduğunda sihir bozulurken saray merdivenlerinde yalnızca tek bir cam ayakkabı bırakır.",
+    "fascinating_detail": "Bu masalın bilinen en eski benzeri, Antik Mısır'da bir kartalın sandaletini firavunun kucağına düşürdüğü iki bin yıllık Rhodopis hikayesidir."
+  },
+  {
+    "tr": "Alaaddin",
+    "en": "Aladdin",
+    "ku": "Eladîn",
+    "description": "Alaaddin, Binbir Gece Masalları'nın en ünlü kahramanlarından biri olup gizemli bir mağarada eski bir yağ lambası bulan zeki ve iyi yürekli gençtir. Lambayı ovuşturduğunda dileklerini gerçekleştiren neşeli bir cin ortaya çıkar.",
+    "classification_or_origin": "Binbir Gece Masalları geleneği, Doğu masal edebiyatı",
+    "location_or_function": "Agrabah ve kadim Doğu şehirleri; macera, dürüstlük ve özgürlük hikayesi",
+    "distinctive_feature": "Eski bakır bir lambayı ovalayarak içindeki güçlü cini çağırır ve gökyüzünde uçan halıyla yolculuk yapar.",
+    "fascinating_detail": "Orijinal klasik masalda kahramanın yanında yalnızca lambanın cini değil, parmağına taktığı sihirli yüzüğün de ayrı bir cini vardı."
+  },
+  {
+    "tr": "Pamuk Prenses",
+    "en": "Snow White",
+    "ku": "Prensesa Berfîn",
+    "description": "Pamuk Prenses, kardan beyaz teni, siyah saçları ve doğadaki tüm hayvanlarla arkadaş olabilen tertemiz kalbiyle sevilen klasik masal prensesidir. Ormanda yedi çalışkan cücenin sevimli kulübesinde dostluk içinde yaşar.",
+    "classification_or_origin": "Alman halk masalı, 1812 Grimm Kardeşler derlemesi",
+    "location_or_function": "Orman kulübesi ve krallık şatosu; iyilik ve dostluk masalı",
+    "distinctive_feature": "Kıskanç kraliçenin sihirli aynasını kızdırır ve parlak kırmızı zehirli bir elmadan ısırık alınca derin bir uykuya dalar.",
+    "fascinating_detail": "1937 yılında çekilen animasyon uyarlaması, sinema tarihinin ilk uzun metrajlı ve sesli renkli çizgi filmi olmuştur."
+  },
+  {
+    "tr": "Sinbad",
+    "en": "Sinbad the Sailor",
+    "ku": "Sîndbad",
+    "description": "Sinbad, Bağdat'tan yelken açarak yedi büyük okyanus yolculuğuna çıkan ve her seferinde dev kuşlar, elmas vadileri ve gizemli adalar keşfeden efsanevi denizcidir. Cesareti ve merakıyla tüm engelleri aşar.",
+    "classification_or_origin": "Binbir Gece Masalları, Orta Çağ Orta Doğu denizcilik öyküleri",
+    "location_or_function": "Hint Okyanusu ve keşfedilmemiş adalar; yedi deniz yolculuğu kahramanı",
+    "distinctive_feature": "Yedi ayrı deniz seferinde devasa Rukh kuşu ve gizemli ada yaratıklarıyla karşılaşıp akıllı planlarla kurtulur.",
+    "fascinating_detail": "İlk yolculuğunda mürettebatıyla birlikte yemyeşil küçük bir adaya çıktıklarını sanırlar, ancak ateş yakınca o adanın aslında uyuyan dev bir balina olduğunu anlarlar."
+  },
+  {
+    "tr": "Kırmızı Başlıklı Kız",
+    "en": "Little Red Riding Hood",
+    "ku": "Keçika Kumsor",
+    "description": "Kırmızı Başlıklı Kız, hasta olan büyükannesine sepet dolusu yiyecek götürmek için orman yoluna çıkan, dikkatli olmanın ve yabancılara hemen güvenmemenin önemini öğreten sevilen masal kahramanıdır.",
+    "classification_or_origin": "Avrupa halk masalı, Charles Perrault ve Grimm Kardeşler",
+    "location_or_function": "Orman patikası ve büyükannenin kulübesi; çocuklara güvenlik dersi veren masal",
+    "distinctive_feature": "Büyükannesinin diktiği parlak renkli kapüşonlu peleriniyle orman yolunda kurnaz kurtla karşılaşır.",
+    "fascinating_detail": "Masaldaki 'Gözlerin neden bu kadar büyük?' diye başlayan ünlü karşılıklı konuşma, yüzyıllardır dünyanın her dilinde çocukların en sevdiği tekerleme gibidir."
+  },
+  {
+    "tr": "Mulan",
+    "en": "Hua Mulan",
+    "ku": "Mûlan",
+    "description": "Mulan, antik Çin efsanelerinde yaşlı ve hasta babasını korumak için kendi saçlarını kesip onun yerine orduya katılan çok cesur ve zeki genç kadındır. Aile sevgisi, cesaret ve eşitliğin ilham verici simgesidir.",
+    "classification_or_origin": "Antik Çin halk şiiri (Mulan Baladı), MS 5.-6. yüzyıl",
+    "location_or_function": "Antik Çin; ailesi ve ülkesi için fedakarlık yapan efsanevi kahraman",
+    "distinctive_feature": "On iki yıl boyunca kimliğini gizleyerek orduda büyük başarılar kazanır ve sonunda imparatorun ödülü yerine evine dönmeyi seçer.",
+    "fascinating_detail": "Soyadı olan 'Hua' Çincede çiçek anlamına gelir ve onun kahramanlığı bin beş yüz yıldır Çin'de okul kitaplarında şiir olarak okutulur."
+  },
+  {
+    "tr": "Kurbağa Prens",
+    "en": "The Frog Prince",
+    "ku": "Mîrzayê Beq",
+    "description": "Kurbağa Prens, kötü bir büyü yüzünden yeşil bir su hayvanına dönüştürülen ve bir prensesin altın topunu derin kuyudan çıkardıktan sonra gerçek haline kavuşan ünlü masal kahramanıdır. Verilen sözleri tutmanın önemini öğretir.",
+    "classification_or_origin": "Alman halk masalı, Grimm Kardeşler derlemesinin ilk hikayesi",
+    "location_or_function": "Saray bahçesindeki derin su kuyusu; dostluk ve sözünde durma masalı",
+    "distinctive_feature": "Başında küçük altın bir taçla su kenarında bekler ve prensesin düşürdüğü altın topu geri getirme karşılığında dostluk ister.",
+    "fascinating_detail": "Grimm Kardeşler 1812 yılında ünlü masal kitaplarını yayımladıklarında, kitabın en ilk sırasına koydukları masal tam olarak bu hikayedir."
+  },
+  {
+    "tr": "Güzel",
+    "en": "Belle (Beauty and the Beast)",
+    "ku": "Bedew (Bedew û Cinawir)",
+    "description": "Güzel, kitap okumayı çok seven, meraklı, cesur ve başkalarını dış görünüşüne göre değil kalbine göre yargılayan ünlü masal kahramanıdır. Babasını kurtarmak için büyülü şatoya gitmeyi gönüllü olarak kabul eder.",
+    "classification_or_origin": "Fransız klasik masalı, 1740'ta Gabrielle-Suzanne de Villeneuve yazdı",
+    "location_or_function": "Büyülü şato ve dev kütüphane; kitap sevgisi ve iç güzelliğin sembolü",
+    "distinctive_feature": "Sürekli yeni hikayeler okur ve gösterişli hediyeler yerine babasından yalnızca tek bir taze gül ister.",
+    "fascinating_detail": "Şatodaki en sevdiği oda hazine dairesi değil, tavanına kadar binlerce kitapla dolu görkemli kütüphanedir."
+  },
+  {
+    "tr": "Uyuyan Güzel",
+    "en": "Sleeping Beauty",
+    "ku": "Bedewa Razayî",
+    "description": "Uyuyan Güzel, bebekken üzerine konulan bir büyü yüzünden on altı yaşında iğneye parmağını batırınca yüz yıllık derin bir rüyaya dalan masal prensesidir. Onunla birlikte tüm saray ve gül bahçeleri de uykuya dalar.",
+    "classification_or_origin": "Klasik Avrupa masalı, Charles Perrault ve Grimm Kardeşler",
+    "location_or_function": "Dikenli güllerle sarılmış büyülü şato; sabır ve umut masalı",
+    "distinctive_feature": "Yüz yıl boyunca şatosunun etrafını dev dikenli gül çalıları sarar ve tüm saray halkı zaman durmuş gibi bekler.",
+    "fascinating_detail": "Ünlü Rus besteci Çaykovski bu masal için dünyanın en sevilen ve en zarif klasik bale müziklerinden birini bestelemiştir."
+  },
+  {
+    "tr": "Canavar",
+    "en": "Beast (Beauty and the Beast)",
+    "ku": "Cinawir (Bedew û Cinawir)",
+    "description": "Canavar, bencilliği yüzünden bir büyüyle iri ve tüylü bir varlığa dönüştürülen ancak sevgiyi, sabrı ve nezaketi öğrendikçe kalbi yumuşayan klasik masal prensidir. Dış görünüşün ötesine bakmanın önemini anlatır.",
+    "classification_or_origin": "Fransız klasik masalı, 18. yüzyıl edebiyatı",
+    "location_or_function": "Büyülü şato; dönüşüm, empati ve gerçek sevgi hikayesinin kahramanı",
+    "distinctive_feature": "Korkutucu görünümüne rağmen şatosundaki büyülü cam fanusun içindeki son gül yaprağı düşmeden gerçek dostluğu bulması gerekir.",
+    "fascinating_detail": "Hikayesi gerçek sevgi ve empatiyle insanın en kaba huyunu bile iyiliğe dönüştürebileceğini tüm çocuklara hatırlatır."
+  },
+  {
+    "tr": "Çizmeli Kedi",
+    "en": "Puss in Boots",
+    "ku": "Pisîka bi Cizme",
+    "description": "Çizmeli Kedi, bir değirmencinin en küçük oğluna miras kalan, konuşabilen, çok zeki ve kendine güvenen masal kahramanıdır. İki ayağı üstünde yürüyerek ve kıvrak planlar kurarak fakir sahibini zengin bir soyluya dönüştürür.",
+    "classification_or_origin": "İtalyan ve Fransız halk masalı, 1697'de Charles Perrault ünlendirdi",
+    "location_or_function": "Kraliyet sarayı ve masal köyleri; zekanın güçten üstün olduğunu gösteren kahraman",
+    "distinctive_feature": "Tüylü şapkası, kırmızı deri ayakkabıları ve her zorluktan çıkmasını sağlayan keskin espri anlayışıyla tanınır.",
+    "fascinating_detail": "Sahibine büyük bir şato kazandırmak için şekil değiştirebilen dev bir ogreyi fareye dönüştürüp bir anda yakalamasıyla ün kazanmıştır."
+  },
+  {
+    "tr": "Hansel",
+    "en": "Hansel",
+    "ku": "Hansel",
+    "description": "Hansel, Grimm Kardeşler'in ünlü orman masalında kız kardeşiyle birlikte eve dönüş yolunu bulmak için parlak çakıl taşları ve ekmek kırıntıları bırakan akıllı ve koruyucu ağabeydir.",
+    "classification_or_origin": "Alman halk masalı, 1812 Grimm Kardeşler derlemesi",
+    "location_or_function": "Karanlık masal ormanı ve şekerden ev; pratik zeka ve kardeş bağlılığı",
+    "distinctive_feature": "Ay ışığında parlayan beyaz çakıl taşlarını cebinde toplayıp patikaya dizerek yolunu işaretlemeye çalışır.",
+    "fascinating_detail": "İkinci gidişinde taş yerine ekmek kırıntıları dökünce orman kuşları hepsini yemiş ve bu fikir bilgisayar dünyasında 'ekmek kırıntısı navigasyonu' terimine adını vermiştir."
+  }
+]

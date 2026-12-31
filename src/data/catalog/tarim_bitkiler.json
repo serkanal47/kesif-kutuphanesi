@@ -1,0 +1,502 @@
+[
+  {
+    "tr": "Buğday",
+    "en": "Wheat",
+    "ku": "Genim",
+    "description": "Buğday, altın sarısı başaklarıyla tarlaları kaplayan ve ekmeğin ana ham maddesi olan en önemli tahıl bitkisidir. Öğütülen tanelerinden un, makarna ve bulgur yapılır.",
+    "classification_or_origin": "Buğdaygiller familyası, Bereketli Hilal ve Anadolu kökenli tahıl",
+    "location_or_function": "Ekmek, makarna, bulgur ve hamur işlerinin temel kaynağıdır",
+    "distinctive_feature": "İnce uzun saplarının tepesinde sıralı taneler taşıyan altın renkli başakları rüzgarla dalgalanır.",
+    "fascinating_detail": "İnsanların yaklaşık on bin yıl önce yerleşik hayata geçip tarım yapmasını başlatan ilk tahıllardandır."
+  },
+  {
+    "tr": "Arpa",
+    "en": "Barley",
+    "ku": "Ceh",
+    "description": "Arpa, kurak ve soğuk iklimlere bile dayanabilen çok eski bir tahıl bitkisidir. Hem ekmek ve çorba yapımında hem de çiftlik hayvanlarının beslenmesinde kullanılır.",
+    "classification_or_origin": "Buğdaygiller familyası, Yakın Doğu kökenli tahıl",
+    "location_or_function": "Hayvan yemi, tahıl çorbaları ve malt üretiminde kullanılır",
+    "distinctive_feature": "Başaklarının ucunda uzun ve ince kılçıklar fırça gibi yukarı doğru uzanır.",
+    "fascinating_detail": "Antik Roma'da gladyatörler güçlü olmak için bu tahıldan yapılan yemekleri çok yediği için onlara 'tahıl yiyiciler' denirdi."
+  },
+  {
+    "tr": "Pamuk",
+    "en": "Cotton",
+    "ku": "Pembû",
+    "description": "Pamuk, kozalarının içinde bembeyaz ve yumuşacık lifler üreten çok değerli bir tarım bitkisidir. Giydiğimiz tişörtlerin, havluların ve çarşafların çoğu bu liflerden dokunur.",
+    "classification_or_origin": "Ebegümecigiller familyası, sıcak iklim kültür bitkisi",
+    "location_or_function": "Tekstil, kumaş, iplik ve tıbbi malzeme üretiminde kullanılır",
+    "distinctive_feature": "Olgunlaşan meyve kapsülleri çatladığında içinden bulut gibi beyaz lif yumakları çıkar.",
+    "fascinating_detail": "Kağıt paraların çoğu normal ağaç kağıdından değil, yırtılmaya karşı dayanıklı olması için bu bitkinin liflerinden yapılır."
+  },
+  {
+    "tr": "Ayçiçeği",
+    "en": "Sunflower",
+    "ku": "Gulberoj",
+    "description": "Ayçiçeği, dev sarı taç yaprakları ve ortasındaki koyu renkli çekirdek tablasıyla güneş gibi parlayan bir bitkidir. Hem çıtlatılan çekirdeği hem de yemeklik yağı için yetiştirilir.",
+    "classification_or_origin": "Papatyagiller familyası, Kuzey Amerika kökenli yağ bitkisi",
+    "location_or_function": "Bitkisel yağ üretimi ve kuruyemiş çekirdek elde etmek için tarlalarda ekilir",
+    "distinctive_feature": "Boyu bir insanı aşabilen uzun gövdesinin tepesinde yüzlerce çekirdek taşıyan iri yuvarlak bir başı vardır.",
+    "fascinating_detail": "Henüz gençken sabah doğudan akşam batıya doğru güneşi takip ederek başını yavaşça döndürür."
+  },
+  {
+    "tr": "Pirinç",
+    "en": "Rice",
+    "ku": "Birinc",
+    "description": "Pirinç, suyla dolu tarlalarda yetişen ve dünya nüfusunun yarısından fazlasının temel besini olan bir tahıldır. Pilavdan sütlaca kadar pek çok yemekte kullanılır.",
+    "classification_or_origin": "Buğdaygiller familyası, Doğu Asya kökenli tahıl",
+    "location_or_function": "Dünya genelinde pilav, çorba ve tatlıların temel besin kaynağıdır",
+    "distinctive_feature": "Sığ su göletlerini andıran çeltik tarlalarında yetişir ve kabuğu soyulunca beyaz ince taneler çıkar.",
+    "fascinating_detail": "Dünyada kırk binden fazla çeşidi vardır; aralarında siyah, kırmızı ve mor renkli türler bile bulunur."
+  },
+  {
+    "tr": "Gül",
+    "en": "Rose",
+    "ku": "Gul",
+    "description": "Gül, kat kat kadifemsi taç yaprakları ve büyüleyici kokusuyla bahçelerin en ünlü çiçeğidir. Süs bitkisi olmasının yanı sıra reçel, parfüm ve su yapımında da kullanılır.",
+    "classification_or_origin": "Gülgiller familyası, Asya ve Avrupa kökenli çalı bitkisi",
+    "location_or_function": "Bahçe süsü, parfüm esansı, lokum ve reçel yapımında değerlendirilir",
+    "distinctive_feature": "Gövdesindeki sivri dikenler, zarif kokulu ve çok katmanlı çiçeklerini hayvanlardan korur.",
+    "fascinating_detail": "Dünyanın en eski canlı çalılarından biri Almanya'da bir kilise duvarında bin yıldan uzun süredir çiçek açmaktadır."
+  },
+  {
+    "tr": "Mısır",
+    "en": "Maize",
+    "ku": "Genimê şamî",
+    "description": "Mısır, uzun yapraklı koçanların içinde inci gibi dizilmiş sarı taneleriyle sevilen bir tarım bitkisidir. Haşlanarak, közlenerek, patlatılarak ve un yapılarak tüketilir.",
+    "classification_or_origin": "Buğdaygiller familyası, Orta Amerika kökenli tahıl",
+    "location_or_function": "Gıda, un, nişasta, yağ ve patlamış atıştırmalık üretiminde kullanılır",
+    "distinctive_feature": "Kalın koçanları yeşil kabuklarla sarılıdır ve ucundan ipek gibi ince püsküller sarkar.",
+    "fascinating_detail": "Bir koçandaki her ipek tel, içindeki tek bir taneye bağlıdır ve sıradaki tane sayısı neredeyse her zaman çifttir."
+  },
+  {
+    "tr": "Yulaf",
+    "en": "Oat",
+    "ku": "Cewê hirçê",
+    "description": "Yulaf, serin ve yağışlı bölgelerde kolayca yetişen çok lifli ve besleyici bir tahıldır. Kahvaltılık gevreklerde, ekmeklerde ve kurabiyelerde sağlıklı bir enerji kaynağı olarak kullanılır.",
+    "classification_or_origin": "Buğdaygiller familyası, Avrupa ve Yakın Doğu kökenli tahıl",
+    "location_or_function": "Kahvaltılık ezme, un, süt alternatifi ve hayvan yemi olarak değerlendirilir",
+    "distinctive_feature": "Sıkı bir başak yerine dallanmış salkımlar halinde sarkan ince uzun taneler taşır.",
+    "fascinating_detail": "İçindeki özel çözünür lifler sayesinde sıcak sütle karıştırıldığında kremamsı ve uzun süre tok tutan bir kıvam alır."
+  },
+  {
+    "tr": "Çavdar",
+    "en": "Rye",
+    "ku": "Çewder",
+    "description": "Çavdar, sert kış soğuklarına ve verimsiz topraklara bile dayanabilen güçlü bir tahıl bitkisidir. Koyu renkli, yoğun aromalı ve besleyici ekmeklerin yapımında kullanılır.",
+    "classification_or_origin": "Buğdaygiller familyası, Anadolu ve Doğu Avrupa kökenli tahıl",
+    "location_or_function": "Koyu tam tahıllı ekmek ve kraker üretiminde kullanılır",
+    "distinctive_feature": "Diğer tahıllardan daha uzun boylu büyür ve hafif mavimsi yeşil saplara sahiptir.",
+    "fascinating_detail": "Başlangıçta buğday tarlalarında istenmeyen bir yabani ot olarak ortaya çıkmış, sonra soğuğa dayanıklılığıyla değerli bir ekin olmuştur."
+  },
+  {
+    "tr": "Çay",
+    "en": "Tea plant",
+    "ku": "Çay",
+    "description": "Çay, yağışlı ve ılıman yamaçlarda yetişen, taze yeşil yaprakları toplanıp işlenen bir bitkidir. Kurutulan yaprakları sıcak suyla demlenerek dünyanın en yaygın içeceğine dönüşür.",
+    "classification_or_origin": "Çaygiller familyası, Doğu Asya kökenli herdem yeşil çalı",
+    "location_or_function": "Türkiye'de Doğu Karadeniz'de ve Asya'da içecek üretimi için yetiştirilir",
+    "distinctive_feature": "Parlak koyu yeşil ve kenarları ince dişli yapraklarının en taze üst sürgünleri elle toplanır.",
+    "fascinating_detail": "Siyah, yeşil ve beyaz içecek türlerinin tamamı aslında aynı bitkinin yapraklarının farklı şekillerde kurutulmasıyla elde edilir."
+  },
+  {
+    "tr": "Kahve",
+    "en": "Coffee plant",
+    "ku": "Qehwe",
+    "description": "Kahve, sıcak tropikal bölgelerde yetişen ve kırmızı kiraza benzeyen meyveler veren bir ağaççıktır. Meyvelerinin içindeki çekirdekler kurutulup kavrularak kokulu bir içecek elde edilir.",
+    "classification_or_origin": "Kökboyasıgiller familyası, Etiyopya kökenli tropikal bitki",
+    "location_or_function": "Ekvator kuşağındaki yüksek yamaçlarda çekirdek üretimi için yetiştirilir",
+    "distinctive_feature": "Yasemin gibi hoş kokan beyaz çiçekleri olgunlaşınca içinde iki çekirdek barındıran kırmızı meyvelere dönüşür.",
+    "fascinating_detail": "Bir efsaneye göre Etiyopyalı bir çoban, keçilerinin bu bitkinin kırmızı meyvelerini yedikten sonra çok enerjik zıpladığını görünce onu keşfetmiştir."
+  },
+  {
+    "tr": "Papatya",
+    "en": "Daisy",
+    "ku": "Beybûn",
+    "description": "Papatya, ortası güneş gibi sarı ve çevresi bembeyaz taç yapraklarla süslü neşeli bir kır çiçeğidir. İlkbaharda çayırları kaplar ve bazı türlerinden sakinleştirici bitki çayı yapılır.",
+    "classification_or_origin": "Papatyagiller familyası, Avrupa ve Asya kökenli kır çiçeği",
+    "location_or_function": "Çayırlarda yetişir, süsleme ve rahatlatıcı çay yapımında kullanılır",
+    "distinctive_feature": "Parlak sarı orta diskinin etrafına dizilmiş ince uzun beyaz yaprakları vardır.",
+    "fascinating_detail": "Güneş doğduğunda taç yapraklarını açar, hava karardığında ise uykuya dalar gibi yapraklarını kapatır."
+  },
+  {
+    "tr": "Lale",
+    "en": "Tulip",
+    "ku": "Lale",
+    "description": "Lale, kadeh biçimindeki zarif çiçeği ve canlı renkleriyle ilkbaharın en göz alıcı soğanlı bitkisidir. Anadolu'dan dünyaya yayılarak parkları ve bahçeleri süslemiştir.",
+    "classification_or_origin": "Zambakgiller familyası, Orta Asya ve Anadolu kökenli soğanlı bitki",
+    "location_or_function": "Bahçelerde, parklarda ve festivallerde ilkbahar süs çiçeği olarak yetiştirilir",
+    "distinctive_feature": "Düz yeşil bir sapın tepesinde altı taç yapraktan oluşan tek bir kadeh çiçek yükselir.",
+    "fascinating_detail": "17. yüzyılda Hollanda'da nadir bir soğanı o kadar değerliydi ki neredeyse güzel bir ev fiyatına satılabiliyordu."
+  },
+  {
+    "tr": "Zambak",
+    "en": "Lily",
+    "ku": "Sosîn",
+    "description": "Zambak, borazanı andıran büyük, zarif çiçekleri ve güçlü güzel kokusuyla tanınan soğanlı bir süs bitkisidir. Beyaz, pembe, sarı ve turuncu gibi birçok renkte açar.",
+    "classification_or_origin": "Zambakgiller familyası, Kuzey Yarımküre kökenli soğanlı bitki",
+    "location_or_function": "Bahçe peyzajında ve çiçek buketlerinde süs bitkisi olarak kullanılır",
+    "distinctive_feature": "Geniş ve geriye doğru kıvrılan altı taç yaprağının ortasında uzun polenli organlar uzanır.",
+    "fascinating_detail": "Antik Girit saraylarının duvar resimlerinde üç bin beş yüz yıl önce bile bu zarif çiçeğin resimleri çizilmiştir."
+  },
+  {
+    "tr": "Orkide",
+    "en": "Orchid",
+    "ku": "Orkîde",
+    "description": "Orkide, kelebek kanatlarını andıran simetrik ve uzun ömürlü çiçekleriyle dünyanın en zarif bitkilerindendir. Bazı türleri toprağa değil, tropikal ağaçların dallarına tutunarak büyür.",
+    "classification_or_origin": "Salepgiller familyası, dünyanın en geniş çiçekli bitki ailesi",
+    "location_or_function": "Evlerde süs bitkisi olarak yetiştirilir, yabani türleri salep kaynağıdır",
+    "distinctive_feature": "Farklı şekilli alt taç yaprağı, arı ve kelebekler için özel bir iniş pisti görevi görür.",
+    "fascinating_detail": "Yeryüzünde yirmi beş binden fazla türü bulunur ve vanilya baharatı da bu aileden bir bitkinin meyvesinden elde edilir."
+  },
+  {
+    "tr": "Kaktüs",
+    "en": "Cactus",
+    "ku": "Kaktûs",
+    "description": "Kaktüs, susuz çöllerde bile hayatta kalabilen, kalın gövdeli ve dikenli bir bitkidir. Yağmur yağdığında sünger gibi su emer ve aylarca bu suyla yaşayabilir.",
+    "classification_or_origin": "Kaktüsgiller familyası, Amerika kıtası kökenli sukulent bitki",
+    "location_or_function": "Çöllerde doğal olarak yetişir, evlerde ise az bakım isteyen saksı bitkisidir",
+    "distinctive_feature": "Su kaybını önlemek için yaprak yerine keskin dikenleri ve su depolayan etli yeşil gövdesi vardır.",
+    "fascinating_detail": "Çölde yaşayan dev saguaro türleri iki yüz yıl yaşayabilir ve gövdelerinde binlerce litre su saklayabilir."
+  },
+  {
+    "tr": "Soya Fasulyesi",
+    "en": "Soybean",
+    "ku": "Fasûliya soyayê",
+    "description": "Soya Fasulyesi, protein açısından son derece zengin küçük taneleriyle dünya tarımında çok önemli bir baklagildir. Ondan süt, tofu, sos ve bitkisel yağ gibi pek çok ürün elde edilir.",
+    "classification_or_origin": "Baklagiller familyası, Doğu Asya kökenli tarım bitkisi",
+    "location_or_function": "Bitkisel protein, gıda sosu, yağ ve süt alternatifi üretiminde kullanılır",
+    "distinctive_feature": "Tüylü küçük kabuklarının içinde genellikle iki ile dört arasında yuvarlak krem renkli tohum bulunur.",
+    "fascinating_detail": "Tek bir tarım ürününden hem bitkisel süt hem sos hem de çevre dostu mürekkep üretilebilir."
+  },
+  {
+    "tr": "Mercimek",
+    "en": "Lentil",
+    "ku": "Nîsk",
+    "description": "Mercimek, kuraklığa dayanıklı yapısıyla Anadolu tarımında binlerce yıldır yetiştirilen değerli bir baklagil bitkisidir. Toprağı doğal olarak azotla beslediği için tarlalar için de faydalıdır.",
+    "classification_or_origin": "Baklagiller familyası, Yakın Doğu kökenli kültür bitkisi",
+    "location_or_function": "Kuru tarım alanlarında yetişir, besleyici çorba ve yemeklerin ham maddesidir",
+    "distinctive_feature": "Kısa ve narin gövdesinde oluşan küçük baklaların içinde yassı ikişer tohum gelişir.",
+    "fascinating_detail": "Arkeolojik kazılarda antik yerleşimlerde dokuz bin yıllık kömürleşmiş taneleri bulunmuştur."
+  },
+  {
+    "tr": "Nohut",
+    "en": "Chickpea",
+    "ku": "Nok",
+    "description": "Nohut, az suya ihtiyaç duyan ve güneşli bozkır tarlalarında bereketle büyüyen bir tarım bitkisidir. Küçük beyaz veya mor çiçekleri olgunlaştığında tohum dolu keselere dönüşür.",
+    "classification_or_origin": "Baklagiller familyası, Güneydoğu Anadolu kökenli tarım bitkisi",
+    "location_or_function": "Kuru tarım arazilerinde yüksek proteinli gıda ve leblebi üretimi için ekilir",
+    "distinctive_feature": "Küçük tüylü yaprakları ve şişkin minik kılıfların içinde bir iki adet yuvarlak tohumu bulunur.",
+    "fascinating_detail": "Yapraklarının üzerindeki ince tüyler hafif ekşi bir sıvı salgılayarak zararlı böcekleri bitkiden uzak tutar."
+  },
+  {
+    "tr": "Susam",
+    "en": "Sesame",
+    "ku": "Kuncî",
+    "description": "Susam, simitlerin üzerini süsleyen ve ezildiğinde lezzetli tahine dönüşen minik tohumların yetiştiği bir bitkidir. Sıcak ve güneşli iklimlerde kolayca büyür.",
+    "classification_or_origin": "Susamgiller familyası, Afrika ve Hindistan kökenli yağ bitkisi",
+    "location_or_function": "Tahin, helva, bitkisel yağ ve fırıncılık ürünlerinde kullanılır",
+    "distinctive_feature": "Olgunlaşan kapsülleri kuruduğunda kendiliğinden çıt diye açılarak içindeki minik tohumları saçar.",
+    "fascinating_detail": "Ali Baba ve Kırk Haramiler masalındaki ünlü 'Açıl ... açıl!' sözü, bu bitkinin kapsüllerinin aniden patlayıp açılmasından esinlenmiştir."
+  },
+  {
+    "tr": "Keten",
+    "en": "Flax",
+    "ku": "Ketan",
+    "description": "Keten, hem serin tutan kumaşların dokunduğu sağlam lifleriyle hem de sağlıklı tohumlarıyla tanınan çok yönlü bir tarım bitkisidir. Tarlaları çiçek açtığında gökyüzü gibi maviye bürünür.",
+    "classification_or_origin": "Ketengiller familyası, Yakın Doğu kökenli lif ve yağ bitkisi",
+    "location_or_function": "Yazlık kumaş dokumacılığı, besleyici tohum ve doğal yağ üretiminde kullanılır",
+    "distinctive_feature": "İnce uzun gövdelerinin ucunda yalnızca bir gün boyunca açık kalan gök mavisi çiçekler açar.",
+    "fascinating_detail": "Antik Mısır'da firavunların sarıldığı ince kumaşların neredeyse tamamı bu bitkinin gövde liflerinden dokunmuştur."
+  },
+  {
+    "tr": "Kenevir",
+    "en": "Hemp",
+    "ku": "Kinif",
+    "description": "Kenevir, çok hızlı büyüyen ve gövdesinden son derece sağlam lifler elde edilen eski bir endüstriyel tarım bitkisidir. Lifleri halat, çuval, kağıt ve çevre dostu kumaş yapımında kullanılır.",
+    "classification_or_origin": "Kendirgiller familyası, Orta Asya kökenli lif bitkisi",
+    "location_or_function": "Dayanıklı halat, yelken bezi, kağıt ve ekolojik yapı malzemesi üretiminde kullanılır",
+    "distinctive_feature": "El parmaklarını andıran tırtıklı yaprakları ve birkaç ayda iki metreyi aşan lifli uzun gövdesi vardır.",
+    "fascinating_detail": "Tarihteki ilk gemi yelkenlerinin, denizci halatlarının ve bazı eski kağıtların yapımında bu bitkinin güçlü lifleri kullanılmıştır."
+  },
+  {
+    "tr": "Tütün",
+    "en": "Tobacco plant",
+    "ku": "Titûn",
+    "description": "Tütün, sıcak iklimlerde tarımı yapılan, geniş ve yapışkan yapraklı bir bitkidir. Yapraklarında bulunan nikotin maddesi insan sağlığına, özellikle de akciğerlere ve kalbe ciddi zarar verir.",
+    "classification_or_origin": "Patlıcangiller familyası, Amerika kıtası kökenli bitki",
+    "location_or_function": "Geniş yaprakları kurutularak sanayide işlenir ancak tüketimi sağlığa zararlıdır",
+    "distinctive_feature": "İri, geniş ve hafif tüylü yeşil yaprakları ile borazan biçimli pembe-beyaz çiçekleri vardır.",
+    "fascinating_detail": "Doğada kendi yapraklarını böceklerin yemesinden korumak için acı ve zehirli bir savunma maddesi olan nikotini üretir."
+  },
+  {
+    "tr": "Şeker Pancarı",
+    "en": "Sugar beet",
+    "ku": "Silqê şekir",
+    "description": "Şeker Pancarı, toprağın altında büyüyen iri ve beyaz kökü sayesinde tatlılık kaynağı olan önemli bir tarım bitkisidir. Fabrikalarda işlenerek sofralarımızdaki beyaz kristal şeker elde edilir.",
+    "classification_or_origin": "Horozibiğigiller familyası, Avrupa'da geliştirilmiş kök bitkisi",
+    "location_or_function": "Ilıman iklim tarlalarında yetişir, gıda şekeri üretiminin ana kaynaklarındandır",
+    "distinctive_feature": "Kırmızı akrabalarının aksine iri, koni biçimli ve bembeyaz bir köke sahiptir.",
+    "fascinating_detail": "Tek bir büyük kök yumrusunun neredeyse beşte biri doğrudan doğal sakkaroz yani tatlı kristallerden oluşur."
+  },
+  {
+    "tr": "Şeker Kamışı",
+    "en": "Sugarcane",
+    "ku": "Qamişê şekir",
+    "description": "Şeker Kamışı, sıcak tropikal bölgelerde dev bir ot gibi boy atan ve içi tatlı özsuyla dolu boğumlu bir bitkidir. Gövdeleri ezilerek elde edilen sudan şeker ve pekmez üretilir.",
+    "classification_or_origin": "Buğdaygiller familyası, Yeni Gine ve Güney Asya kökenli",
+    "location_or_function": "Tropikal tarlalarda şeker, melas ve biyoyakıt üretimi için yetiştirilir",
+    "distinctive_feature": "Bambuyu andıran boğumlu ve kalın saplarının içi tatlı, lifli bir suyla doludur.",
+    "fascinating_detail": "Dünyada üretilen toplam şekerin yaklaşık yüzde seksenini bu dev tropikal ot sağlar."
+  },
+  {
+    "tr": "Bambu",
+    "en": "Bamboo",
+    "ku": "Bambû",
+    "description": "Bambu, ağaç gibi görünse de aslında dünyanın en büyük ve en hızlı büyüyen ot ailesine ait boğumlu bir bitkidir. Dev pandaların en sevdiği besin olmasının yanında sağlam yapılar için de kullanılır.",
+    "classification_or_origin": "Buğdaygiller familyası, Asya kökenli dev otsu bitki",
+    "location_or_function": "Pandaların besini, mobilya, müzik aleti ve çevreci inşaat malzemesidir",
+    "distinctive_feature": "İçi boş, boğumlu ve hem çok hafif hem de çelik kadar esnek sağlam yeşil gövdeleri vardır.",
+    "fascinating_detail": "Bazı türleri tek bir günde neredeyse doksan santimetre uzayarak yeryüzünün en hızlı büyüyen bitkisi rekorunu kırar."
+  },
+  {
+    "tr": "Karanfil",
+    "en": "Carnation",
+    "ku": "Qerenfîl",
+    "description": "Karanfil, fırfırlı kenarlara sahip canlı renkli yaprakları ve hoş kokusuyla sevilen bir süs çiçeğidir. Kesildikten sonra vazoda günlerce taze kalabildiği için buketlerin gözdesidir.",
+    "classification_or_origin": "Karanfilgiller familyası, Akdeniz kökenli süs çiçeği",
+    "location_or_function": "Seralarda ve bahçelerde kesme çiçek ve süsleme amacıyla yetiştirilir",
+    "distinctive_feature": "Kat kat dizilmiş taç yapraklarının uçları makasla kesilmiş gibi ince tırtıklıdır.",
+    "fascinating_detail": "Bilimsel adı Yunancada 'tanrısal çiçek' anlamına gelir ve iki bin yıldan uzun süredir bahçelerde yetiştirilmektedir."
+  },
+  {
+    "tr": "Menekşe",
+    "en": "Violet",
+    "ku": "Binefş",
+    "description": "Menekşe, kadife gibi yumuşacık mor, mavi, sarı ya da beyaz çiçekleriyle pencere önlerini süsleyen sevimli bir bitkidir. Küçük boyutuyla hem saksılara hem bahçe kenarlarına neşe katar.",
+    "classification_or_origin": "Menekşegiller familyası, ılıman bölgeler kökenli çiçek",
+    "location_or_function": "Ev saksılarında, balkonlarda ve park çiçek tarhlarında yetiştirilir",
+    "distinctive_feature": "Kalp biçimli yeşil yapraklarının arasında beş yapraklı zarif ve kadifemsi çiçekler açar.",
+    "fascinating_detail": "Bazı kır türlerinin olgunlaşan tohum keseleri kuruyup patladığında tohumları bir metre uzağa fırlatabilir."
+  },
+  {
+    "tr": "Sümbül",
+    "en": "Hyacinth",
+    "ku": "Simbil",
+    "description": "Sümbül, kalın bir sapın etrafında salkım gibi dizilmiş onlarca minik çiçekten oluşan çok güzel kokulu bir bahar bitkisidir. Mor, pembe, mavi ve beyaz renkleriyle baharı müjdeler.",
+    "classification_or_origin": "Kuşkonmazgiller familyası, Doğu Akdeniz ve Anadolu kökenli soğanlı bitki",
+    "location_or_function": "Parklarda, bahçelerde ve parfüm yapımında kokulu bahar çiçeği olarak kullanılır",
+    "distinctive_feature": "Yıldız biçimli onlarca küçük çiçek tek bir dik gövde etrafında yoğun bir salkım oluşturur.",
+    "fascinating_detail": "Soğanı toprak olmadan, yalnızca özel cam bir vazodaki suyun üstünde bile kök salıp çiçek açabilir."
+  },
+  {
+    "tr": "Nergis",
+    "en": "Daffodil",
+    "ku": "Nêrgiz",
+    "description": "Nergis, kış sonunda karlar erir erimez açan, mis kokulu sarı ve beyaz çiçekli bir bahar müjdecisidir. Ortasındaki küçük kadeh biçimli taç kısmıyla diğer çiçeklerden hemen ayrılır.",
+    "classification_or_origin": "Nergisgiller familyası, Akdeniz kökenli soğanlı bitki",
+    "location_or_function": "Bahçelerde, tarlalarda ve kesme çiçek buketlerinde ilkbahar çiçeği olarak yetiştirilir",
+    "distinctive_feature": "Altı dış taç yaprağının ortasında borazan ya da minik fincan şeklinde renkli bir halka bulunur.",
+    "fascinating_detail": "Kesme çiçek olarak vazoya konulduğunda salgıladığı özsu nedeniyle diğer çiçeklerle aynı suya konulmaması gerekir."
+  },
+  {
+    "tr": "Ortanca",
+    "en": "Hydrangea",
+    "ku": "Ortanca",
+    "description": "Ortanca, onlarca küçük çiçeğin birleşerek kocaman bir top oluşturduğu göz alıcı bir bahçe çalısıdır. Gölgeyi ve suyu çok sever, yaz boyunca bahçelere renk katar.",
+    "classification_or_origin": "Ortancagiller familyası, Doğu Asya ve Amerika kökenli çalı",
+    "location_or_function": "Parklarda ve nemli bahçelerde gösterişli süs çalısı olarak yetiştirilir",
+    "distinctive_feature": "İri dişli yeşil yapraklarının arasında topu andıran kocaman çiçek kümeleri açar.",
+    "fascinating_detail": "Yetiştiği toprağın asitlik derecesine göre çiçeklerinin rengi doğal olarak maviden pembeye değişebilir."
+  },
+  {
+    "tr": "Kasımpatı",
+    "en": "Chrysanthemum",
+    "ku": "Gula payîzê",
+    "description": "Kasımpatı, diğer çiçeklerin solmaya başladığı sonbahar aylarında rengarenk açarak bahçeleri canlandıran dayanıklı bir çiçektir. Sarı, bordo, beyaz ve mor tonlarıyla sonbaharın yıldızıdır.",
+    "classification_or_origin": "Papatyagiller familyası, Çin ve Doğu Asya kökenli",
+    "location_or_function": "Sonbahar bahçe düzenlemelerinde ve saksı süslemesinde kullanılır",
+    "distinctive_feature": "Çok sayıda ince uzun taç yaprağı kat kat dizilerek ponpon ya da yıldız biçimi alır.",
+    "fascinating_detail": "Japonya'da uzun ömrün ve mutluluğun simgesidir; hatta pasaport kapaklarında bile bu çiçeğin arması yer alır."
+  },
+  {
+    "tr": "Sardunya",
+    "en": "Geranium",
+    "ku": "Sardûnya",
+    "description": "Sardunya, güneşli balkonların ve pencere kenarlarının en neşeli, bakımı kolay saksı çiçeğidir. İlkbahardan sonbahara kadar kırmızı, pembe ve beyaz çiçek kümeleri açar.",
+    "classification_or_origin": "Turnagagasıgiller familyası, Güney Afrika kökenli süs bitkisi",
+    "location_or_function": "Balkon saksılarında, teraslarda ve bahçelerde uzun süre çiçek açan süs bitkisidir",
+    "distinctive_feature": "Yuvarlak dalgalı yapraklarına dokunulduğunda kendine özgü hafif baharatlı bir koku yayılır.",
+    "fascinating_detail": "Kırılan tek bir dalı nemli toprağa dikildiğinde birkaç hafta içinde kolayca kök salıp yeni bir bitkiye dönüşür."
+  },
+  {
+    "tr": "Begonya",
+    "en": "Begonia",
+    "ku": "Begonya",
+    "description": "Begonya, parlak yaprakları ve gülleri andıran zarif çiçekleriyle gölge bahçeleri ve ev içlerini renklendiren bir süs bitkisidir. Yaprak desenleri bile çiçekleri kadar dikkat çekicidir.",
+    "classification_or_origin": "Begonyagiller familyası, tropikal ve subtropikal bölgeler kökenli",
+    "location_or_function": "Ev içi saksılarda ve yarı gölge park alanlarında süs bitkisi olarak yetiştirilir",
+    "distinctive_feature": "Yapraklarının iki yarısı birbirine tam eşit değildir, biri diğerinden biraz daha büyüktür.",
+    "fascinating_detail": "Doğada iki bine yakın farklı çeşidi vardır ve bazılarının yaprakları gümüş ya da mor desenlerle parlar."
+  },
+  {
+    "tr": "Glayöl",
+    "en": "Gladiolus",
+    "ku": "Glayol",
+    "description": "Glayöl, kılıç gibi dimdik uzanan yaprakları ve uzun sapı boyunca sıralanan gösterişli çiçekleriyle bilinen bir yaz bitkisidir. Canlı renkleriyle bahçelere zarafet katar.",
+    "classification_or_origin": "Süsengiller familyası, Afrika ve Akdeniz kökenli soğanlı bitki",
+    "location_or_function": "Yaz bahçelerinde ve uzun boylu çiçek aranjmanlarında kullanılır",
+    "distinctive_feature": "Uzun dik gövdesinin tek bir yanında alttan üste doğru sırayla açan büyük çiçekler dizilir.",
+    "fascinating_detail": "Adı Latincede 'küçük kılıç' anlamına gelir çünkü yaprakları tıpkı eski Romalıların kısa kılıçlarına benzer."
+  },
+  {
+    "tr": "Sarmaşık",
+    "en": "Ivy",
+    "ku": "Lavlavk",
+    "description": "Sarmaşık, duvarlara, çitlere ve ağaç gövdelerine tutunarak yukarı doğru tırmanan yeşil bir bitkidir. Yaz kış yapraklarını dökmeden yapıları yemyeşil bir örtü gibi kaplar.",
+    "classification_or_origin": "Sarmaşıkgiller familyası, Avrupa ve Asya kökenli tırmanıcı bitki",
+    "location_or_function": "Bahçe duvarlarını süsler, kuşlara ve böceklere doğal sığınak sağlar",
+    "distinctive_feature": "Gövdesinden çıkan minik tutunma kökleri sayesinde dik duvarlara bile kolayca yapışıp tırmanabilir.",
+    "fascinating_detail": "Binaların dış duvarlarını örttüğünde yazın serinlik, kışın ise yalıtım sağlayarak doğal bir battaniye görevi görür."
+  },
+  {
+    "tr": "Yosun",
+    "en": "Moss",
+    "ku": "Kevz",
+    "description": "Yosun, nemli ormanlarda taşların, toprağın ve ağaç gövdelerinin üzerini yumuşacık yeşil bir halı gibi kaplayan minik bir bitkidir. Çiçeği ve gerçek kökü olmadan sporlarla çoğalır.",
+    "classification_or_origin": "Karayosunları bölümü, dünyanın en eski kara bitkilerinden",
+    "location_or_function": "Nemli orman tabanlarında suyu tutar ve toprağın aşınmasını önler",
+    "distinctive_feature": "Kökleri yerine ince tutunma iplikçikleri bulunur ve suyunu doğrudan yaprakçıklarıyla emer.",
+    "fascinating_detail": "Kuzey Yarımküre'deki ormanlarda genellikle ağaçların daha nemli ve gölge olan kuzey yüzünde büyüyerek yön bulmaya yardım eder."
+  },
+  {
+    "tr": "Mantar",
+    "en": "Mushroom",
+    "ku": "Kuvark",
+    "description": "Mantar, yağmurlardan sonra nemli orman tabanlarında şemsiye gibi ortaya çıkan ve aslında bitki değil ayrı bir canlı alemine ait olan ilginç bir organizmadır. Kültür türleri yemeklerde kullanılır ama doğadaki yabani türler uzman olmadan asla yenmemelidir.",
+    "classification_or_origin": "Mantarlar alemi, sporla çoğalan ayrıştırıcı canlılar",
+    "location_or_function": "Doğada kuru yaprakları toprağa dönüştürür, güvenilir kültür türleri besin olarak tüketilir",
+    "distinctive_feature": "Klorofili olmadığı için güneş ışığıyla besin üretemez ve şapkalı gövdesinin altından sporlar yayar.",
+    "fascinating_detail": "Toprak altında uzanan ince ağları sayesinde bazı türler kilometrelerce genişliğe ulaşarak dünyanın en büyük canlılarını oluşturur."
+  },
+  {
+    "tr": "Eğrelti Otu",
+    "en": "Fern",
+    "ku": "Serxes",
+    "description": "Eğrelti Otu, tüy gibi bölünmüş zarif yeşil yapraklarıyla serin ve gölge ormanlarda yaşayan çok eski bir bitkidir. Çiçek veya tohum yerine yapraklarının altındaki sporlarla çoğalır.",
+    "classification_or_origin": "Eğreltiotları bölümü, dinozorlar çağından kalma damarlı bitki",
+    "location_or_function": "Gölge ormanlarda ve nemli ev köşelerinde süs bitkisi olarak büyür",
+    "distinctive_feature": "Genç yaprakları toprağın altından tıpkı bir keman sapının kıvrık ucu gibi sarılı halde çıkar.",
+    "fascinating_detail": "Dinozorlar dünyada yürürken bile orman zeminlerini kaplayan üç yüz milyon yıllık bir geçmişe sahiptir."
+  },
+  {
+    "tr": "Isırgan Otu",
+    "en": "Stinging nettle",
+    "ku": "Gezgezok",
+    "description": "Isırgan Otu, yapraklarındaki minik savunma tüyleriyle dokunulduğunda cildi hafifçe yakan yabani bir bitkidir. Pişirildiğinde yakıcı özelliği tamamen kaybolur ve çorbalarda ya da böreklerde kullanılır.",
+    "classification_or_origin": "Isırgangiller familyası, Avrupa ve Asya kökenli yabani ot",
+    "location_or_function": "Kırsal alanlarda yetişir, pişirilerek yemeklerde ve bitki çayı yapımında kullanılır",
+    "distinctive_feature": "Kenarları keskin dişli yaprakları, mikroskobik cam iğnecikleri andıran yakıcı tüylerle kaplıdır.",
+    "fascinating_detail": "Kelebek tırtılları için harika bir besin kaynağıdır ve pek çok kelebek türü yumurtasını bu bitkinin altına bırakır."
+  },
+  {
+    "tr": "Yonca",
+    "en": "Clover",
+    "ku": "Sêpel",
+    "description": "Yonca, genellikle üç küçük kalp biçimli yaprakçıktan oluşan ve çayırları yemyeşil yapan bereketli bir bitkidir. Hem arılar için harika bir bal kaynağı hem de çiftlik hayvanları için besleyici bir ottur.",
+    "classification_or_origin": "Baklagiller familyası, ılıman çayır bitkisi",
+    "location_or_function": "Meralarda hayvan yemi, arıcılıkta nektar kaynağı ve toprağı besleyici örtü olarak kullanılır",
+    "distinctive_feature": "Tek bir ince sapın ucunda neredeyse her zaman üç adet yuvarlak yaprakçık bir arada bulunur.",
+    "fascinating_detail": "Dört yapraklı nadir bir örneğini bulma olasılığı yaklaşık on binde bir olduğu için şans sembolü sayılır."
+  },
+  {
+    "tr": "Ağaç",
+    "en": "Tree",
+    "ku": "Dar",
+    "description": "Ağaç, güçlü kökleri, odunsu gövdesi ve gökyüzüne uzanan dallarıyla dünyamızın akciğerleri sayılan uzun ömürlü bitkidir. Havadaki karbondioksiti alıp bize oksijen, gölge ve meyve verir.",
+    "classification_or_origin": "Odunsu çok yıllık bitkiler, kara ekosistemlerinin temeli",
+    "location_or_function": "Oksijen üretir, toprağı korur, canlılara yuva ve insanlara gölge sağlar",
+    "distinctive_feature": "Kalın kabuklu tek bir ana gövdesi her yıl büyüyerek içinde yeni bir yaş halkası oluşturur.",
+    "fascinating_detail": "Ormandaki kökler mantar ağları aracılığıyla birbirine bağlanarak besin ve uyarı sinyalleri paylaşabilir."
+  },
+  {
+    "tr": "Çam Ağacı",
+    "en": "Pine",
+    "ku": "Dara çamê",
+    "description": "Çam Ağacı, kışın bile yapraklarını dökmeyen, reçine kokulu ve kozalaklı görkemli bir orman ağacıdır. Dağ yamaçlarından deniz kıyılarına kadar çok farklı iklimlere uyum sağlar.",
+    "classification_or_origin": "Çamgiller familyası, iğne yapraklı herdem yeşil ağaç",
+    "location_or_function": "Orman ekosistemini korur, kereste ve çam balı üretiminde büyük rol oynar",
+    "distinctive_feature": "İğne şeklindeki ince yeşil yaprakları demetler halinde büyür ve tohumlarını odunsu kozalaklarda saklar.",
+    "fascinating_detail": "Kozalakları hava nemliyken tohumları korumak için kapanır, kuru ve rüzgarlı havalarda ise tohumları uçurmak için açılır."
+  },
+  {
+    "tr": "Meşe",
+    "en": "Oak",
+    "ku": "Berû",
+    "description": "Meşe, çok sağlam odunu, geniş dalları ve palamut adı verilen meyveleriyle ormanların en güçlü ağaçlarından biridir. Sincaplar ve alakargalar için harika bir yiyecek ve yuva kaynağıdır.",
+    "classification_or_origin": "Kayıngiller familyası, Kuzey Yarımküre kökenli geniş yapraklı ağaç",
+    "location_or_function": "Ormanlarda yaban hayatına yuva sağlar, dayanıklı ahşap eşya yapımında kullanılır",
+    "distinctive_feature": "Dalgalı kenarlı yaprakları ve şapkalı küçük bir kadeh içinde oturan palamut meyveleri vardır.",
+    "fascinating_detail": "Sincaplar kış için gömdükleri palamutların bir kısmını unuttukları için farkında olmadan yeni ormanlar dikmiş olurlar."
+  },
+  {
+    "tr": "Kayın",
+    "en": "Beech",
+    "ku": "Narewan",
+    "description": "Kayın, pürüzsüz gümüşi gri gövdesi ve sık yapraklı serin gölgesiyle dağ ormanlarının en zarif ağaçlarındandır. Sonbaharda yaprakları altın sarısı ve bakır tonlarına bürünür.",
+    "classification_or_origin": "Kayıngiller familyası, ılıman orman ağacı",
+    "location_or_function": "Karadeniz ve Avrupa ormanlarında yetişir, sağlam mobilya üretiminde kullanılır",
+    "distinctive_feature": "Yaşlandığında bile çatlamadan pürüzsüz kalan açık gri gövde kabuğuyla kolayca tanınır.",
+    "fascinating_detail": "İngilizcedeki kitap anlamına gelen 'book' sözcüğünün kökeni, eskiden yazıların bu ağacın ince tahta levhalarına kazınmasından gelir."
+  },
+  {
+    "tr": "Kavak",
+    "en": "Poplar",
+    "ku": "Spîndar",
+    "description": "Kavak, su kenarlarında ve köy yollarında gökyüzüne doğru ok gibi yükselen hızlı büyüyen bir ağaçtır. En hafif meltemde bile yaprakları hışırdayarak huzurlu bir ses çıkarır.",
+    "classification_or_origin": "Söğütgiller familyası, Kuzey Yarımküre kökenli ağaç",
+    "location_or_function": "Rüzgar kesici, kağıt hamuru ve hafif ahşap üretiminde kullanılır",
+    "distinctive_feature": "İnce, uzun ve dik gövdesi ile yassı saplı üçgenimsi yaprakları en küçük esintide titrer.",
+    "fascinating_detail": "Bahar sonunda tohumlarını pamukçuk gibi beyaz tüylerle rüzgara bırakır ve ortalık kar yağmış gibi görünür."
+  },
+  {
+    "tr": "Söğüt",
+    "en": "Willow",
+    "ku": "Bî",
+    "description": "Söğüt, ince uzun yaprakları ve dere kenarlarına doğru zarifçe sarkan esnek dallarıyla tanınan su sever bir ağaçtır. Sıcak yaz günlerinde altında oturmak için serin bir gölge oluşturur.",
+    "classification_or_origin": "Söğütgiller familyası, nemli bölgeler ve akarsu kıyısı ağacı",
+    "location_or_function": "Dere kenarlarında toprağı tutar, esnek dallarından sepet örülür",
+    "distinctive_feature": "Sarkık ve çok esnek dalları rüzgarda kırılmadan kolayca eğilip dans edebilir.",
+    "fascinating_detail": "Kabuğunda bulunan doğal salisin maddesi, modern tıpta ağrı kesici aspirinin keşfedilmesine ilham vermiştir."
+  },
+  {
+    "tr": "Çınar",
+    "en": "Plane tree",
+    "ku": "Çinar",
+    "description": "Çınar, dev gövdesi, geniş yaprakları ve yüzlerce yıl süren uzun ömrüyle meydanların ve parkların ulu ağacıdır. Geniş dalları altında nesiller boyu insanlar serinleyip sohbet eder.",
+    "classification_or_origin": "Çınargiller familyası, Anadolu ve Akdeniz kökenli anıt ağaç",
+    "location_or_function": "Tarihi meydanlarda, parklarda ve su başlarında dev gölge ağacı olarak yer alır",
+    "distinctive_feature": "El biçimindeki büyük yaprakları ve yamalı kamuflaj desenini andıran soyulan gövde kabuğu vardır.",
+    "fascinating_detail": "Kabuğu parçalar halinde döküldüğü için şehir havasındaki tozu ve kiri üzerinden atarak sağlıklı kalabilir."
+  },
+  {
+    "tr": "Palmiye",
+    "en": "Palm tree",
+    "ku": "Darxurm",
+    "description": "Palmiye, sıcak kıyı şehirlerini ve tropikal adaları süsleyen, tepesinde kocaman yelpaze ya da tüy biçimli yapraklar taşıyan bir ağaçtır. Hurma ve Hindistan cevizi bu ailenin en bilinen üyelerindendir.",
+    "classification_or_origin": "Palmiyegiller familyası, tropikal ve sıcak kıyı bitkisi",
+    "location_or_function": "Sıcak sahillerde süs, gölge, meyve ve doğal lif kaynağı olarak değerlendirilir",
+    "distinctive_feature": "Yan dalları olmayan tek ve esnek gövdesinin en tepesinde dev yeşil yaprak tacı bulunur.",
+    "fascinating_detail": "Gövdesinde klasik ağaçlardaki gibi yaş halkaları oluşmaz ve fırtınalarda kırılmadan neredeyse yere kadar eğilebilir."
+  },
+  {
+    "tr": "Lavanta",
+    "en": "Lavender",
+    "ku": "Lavanta",
+    "description": "Lavanta, mor çiçek başakları ve huzur veren eşsiz kokusuyla yaz aylarında tarlaları tabloya dönüştüren aromatik bir bitkidir. Sabun, parfüm ve rahatlatıcı doğal yağ yapımında kullanılır.",
+    "classification_or_origin": "Ballıbabagiller familyası, Akdeniz kökenli kokulu çalı",
+    "location_or_function": "Kozmetik, doğal esans, bal üretimi ve bahçe peyzajında değerlendirilir",
+    "distinctive_feature": "Gümüşi yeşil ince yapraklarının üstünde mis kokulu mor çiçek başakları yükselir.",
+    "fascinating_detail": "Adı Latincede 'yıkanmak' anlamına gelen sözcükten gelir çünkü Romalılar banyo sularını onunla kokulandırırlardı."
+  }
+]

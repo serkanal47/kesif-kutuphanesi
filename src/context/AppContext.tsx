@@ -10,6 +10,7 @@ import React, {
 import { BASE_WORDS } from '../constants/baseWords';
 import { CATEGORIES, getCategoryById } from '../constants/categories';
 import { getLevelInfo } from '../constants/levels';
+import { getOfflineCard } from '../data/catalog';
 import { exportBackupFile, pickAndParseBackupFile } from '../services/backupService';
 import { isAiConfigured } from '../services/configService';
 import {
@@ -273,8 +274,11 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
       defs.forEach((d) => {
         const lowerName = normalizeName(d.tr);
         const uniqueKey = `${cat.id}_${lowerName}`;
+        const offline = getOfflineCard(cat.id, d.tr);
         poolMap.set(uniqueKey, {
           ...d,
+          en: d.en || offline?.en,
+          ku: d.ku || offline?.ku,
           categoryId: cat.id,
           categoryName: cat.name,
           isCustom: false,

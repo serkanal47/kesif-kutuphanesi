@@ -1,0 +1,892 @@
+[
+  {
+    "tr": "Mutlu",
+    "en": "Happy",
+    "ku": "Kêfxweş",
+    "description": "İçimizi sımsıcak yapan, yüzümüze geniş bir gülümseme konduran en güzel temel duygulardan biridir. Sevdiğimiz insanlarla vakit geçirdiğimizde veya güzel bir haber aldığımızda kalbimiz neşeyle dolar.",
+    "classification_or_origin": "Temel Olumlu Duygu",
+    "location_or_function": "Enerjimizi yükseltir, bağışıklık sistemimizi güçlendirir ve insanlarla güçlü bağlar kurmamıza yardımcı olur.",
+    "distinctive_feature": "Gözlerin parlamasına, dudakların yukarı kıvrılmasına ve bedenin hafiflemiş gibi hissedilmesine yol açar.",
+    "fascinating_detail": "Beynimiz bu hissi yaşadığında dopamin ve serotonin adı verilen özel kimyasal haberciler salgılar."
+  },
+  {
+    "tr": "Üzgün",
+    "en": "Sad",
+    "ku": "Xemgîn",
+    "description": "Sevdiğimiz bir şeyi kaybettiğimizde ya da işler istediğimiz gibi gitmediğinde içimizi kaplayan doğal bir duygudur. Bu hissi yaşamak, önem verdiğimiz şeyleri fark etmemizi ve destek istememizi sağlar.",
+    "classification_or_origin": "Temel Duygu",
+    "location_or_function": "Zor zamanlarda yavaşlamamızı, olan biteni sindirmemizi ve sevdiklerimizden şefkat görmemizi sağlar.",
+    "distinctive_feature": "Omuzların hafifçe düşmesine, ses tonunun alçalmasına ve gözlerin nemlenmesine neden olur.",
+    "fascinating_detail": "Duygusal anlarda dökülen gözyaşları, vücudumuzdaki stres maddelerinin bir kısmını dışarı atmaya yardımcı olur."
+  },
+  {
+    "tr": "Kızgın",
+    "en": "Angry",
+    "ku": "Hêrsbûyî",
+    "description": "Bir haksızlıkla karşılaştığımızda veya sınırlarımız aşıldığında içimizde yükselen güçlü bir tepkidir. Doğru ve nazik yollarla ifade edildiğinde sorunları çözmemize yardım edebilir.",
+    "classification_or_origin": "Temel Savunma Duygusu",
+    "location_or_function": "Kendimizi korumamız gereken durumları fark ettirir ve haklarımızı savunmak için enerji verir.",
+    "distinctive_feature": "Kaşların çatılmasına, kalp atışının hızlanmasına ve yanakların ısınmasına yol açar.",
+    "fascinating_detail": "Derin nefes alıp yavaşça ona kadar saymak, beyindeki bu yoğun dalgayı birkaç saniyede yatıştırabilir."
+  },
+  {
+    "tr": "Korkmuş",
+    "en": "Scared",
+    "ku": "Tirsyayî",
+    "description": "Tehlikeli ya da bilinmez bir durumla karşılaştığımızda bizi uyaran koruyucu bir duygudur. Canlıların tarih boyunca hayatta kalmasını sağlayan en eski içsel alarm sistemidir.",
+    "classification_or_origin": "Temel Koruyucu Duygu",
+    "location_or_function": "Vücudu tehlikeden uzaklaşmaya, saklanmaya veya yardım çağırmaya hazırlar.",
+    "distinctive_feature": "Göz bebeklerinin büyümesine, kalbin hızla çarpmasına ve kasların aniden tetikte olmasına neden olur.",
+    "fascinating_detail": "Beynimizin amigdala adlı badem büyüklüğündeki bölümü, tehlike sinyallerini göz açıp kapayıncaya kadar fark eder."
+  },
+  {
+    "tr": "Şaşırmış",
+    "en": "Surprised",
+    "ku": "Şaşmayî",
+    "description": "Hiç beklemediğimiz bir olayla veya sürprizle aniden karşılaştığımızda hissettiğimiz kısa ama güçlü duygudur. Yeni bilgiye hızla odaklanmamızı sağlar.",
+    "classification_or_origin": "Temel Ani Duygu",
+    "location_or_function": "Dikkati bir anda beklenmedik olaya çevirir ve beynin yeni durumu hızlıca değerlendirmesini sağlar.",
+    "distinctive_feature": "Kaşların yukarı kalkmasına, gözlerin iri iri açılmasına ve ağzın hafifçe aralanmasına sebep olur.",
+    "fascinating_detail": "İnsan yüzündeki en kısa süren temel ifadelerden biridir ve genellikle saniyeler içinde başka bir duyguya dönüşür."
+  },
+  {
+    "tr": "Heyecanlı",
+    "en": "Excited",
+    "ku": "Kelecanî",
+    "description": "Güzel bir maceraya, bir oyuna ya da beklenen bir kutlamaya yaklaşırken içimizde kıpır kıpır yükselen enerjik bir histir. Hayatımıza canlılık ve coşku katar.",
+    "classification_or_origin": "Yüksek Enerjili Olumlu Duygu",
+    "location_or_function": "Bizi harekete geçirir, öğrenmeye ve yeni deneyimler yaşamaya karşı büyük bir istek uyandırır.",
+    "distinctive_feature": "Karnın içinde kelebekler uçuşuyormuş gibi hissedilmesine ve yerinde duramamaya yol açar.",
+    "fascinating_detail": "Bu yüksek enerji sırasında kalbimiz hızlansa da beynimiz bunu tehlike yerine büyük bir keyif olarak yorumlar."
+  },
+  {
+    "tr": "Yorgun",
+    "en": "Tired",
+    "ku": "Westiyayî",
+    "description": "Uzun süre oyun oynadıktan, ders çalıştıktan ya da koştuktan sonra bedenimizin ve zihnimizin dinlenme ihtiyacı duyduğunu gösteren haldir. Vücudumuzun pilini yeniden doldurma zamanının geldiğini haber verir.",
+    "classification_or_origin": "Bedensel ve Zihinsel Hal",
+    "location_or_function": "Bizi uykuya, sakinleşmeye ve enerji toplamaya yönlendirerek sağlığımızı korur.",
+    "distinctive_feature": "Göz kapaklarının ağırlaşmasına, hareketlerin yavaşlamasına ve sık sık esnemeye neden olur.",
+    "fascinating_detail": "Uyku sırasında beynimiz gün boyu öğrendiği bilgileri düzenli bir kütüphane gibi hafızaya yerleştirir."
+  },
+  {
+    "tr": "Meraklı",
+    "en": "Curious",
+    "ku": "Meraqdar",
+    "description": "Çevremizdeki dünyanın nasıl işlediğini öğrenme, soru sorma ve keşfetme arzusudur. Bilim insanlarının, kaşiflerin ve sanatçıların en büyük süper gücüdür.",
+    "classification_or_origin": "Keşif ve Öğrenme Duygusu",
+    "location_or_function": "Yeni bilgiler araştırmamızı, kitaplar okumamızı ve yaratıcı çözümler üretmemizi destekler.",
+    "distinctive_feature": "Sürekli 'Neden?' ve 'Nasıl?' sorularını sormaya, gizemli şeyleri yakından incelemeye yönlendirir.",
+    "fascinating_detail": "Araştırmalar, bir konuyu gerçekten öğrenmek isteyen beyinlerin bilgileri çok daha kalıcı biçimde hatırladığını gösterir."
+  },
+  {
+    "tr": "Cesur",
+    "en": "Brave",
+    "ku": "Wêrek",
+    "description": "Korku ya da zorluk hissetsek bile doğru bildiğimiz şeyi yapmaktan vazgeçmeme tutumudur. Hiç çekinmemek değil, çekinmeye rağmen adım atabilmektir.",
+    "classification_or_origin": "Erdem ve İçsel Güç Hali",
+    "location_or_function": "Yeni beceriler denememizi, zorluklara göğüs germemizi ve haksızlık karşısında durmamızı sağlar.",
+    "distinctive_feature": "Kalp hızlı atarken bile dik durmayı, derin bir nefes alıp ileriye doğru adım atmayı gerektirir.",
+    "fascinating_detail": "Küçük korkuların üstüne güvenle gittikçe beynimiz yeni sinir bağlantıları kurar ve sonraki denemeler kolaylaşır."
+  },
+  {
+    "tr": "Sakin",
+    "en": "Calm",
+    "ku": "Aram",
+    "description": "Zihnimizin durgun bir göl gibi berrak, bedenimizin ise dingin olduğu rahatlatıcı bir ruh halidir. Bu durumdayken en doğru kararları kolayca verebiliriz.",
+    "classification_or_origin": "Dengeli Olumlu Duygu",
+    "location_or_function": "Kalp atışını düzenler, odaklanmayı kolaylaştırır ve sorunları telaşsızca çözmemize yardım eder.",
+    "distinctive_feature": "Nefesin yavaş ve düzenli akmasıyla birlikte sesin yumuşak, hareketlerin ölçülü olmasını sağlar.",
+    "fascinating_detail": "Doğa seslerini dinlemek veya ağaçların arasında yürümek, zihni birkaç dakika içinde bu dingin hale getirebilir."
+  },
+  {
+    "tr": "Aşık",
+    "en": "In Love",
+    "ku": "Evîndar",
+    "description": "Birine ya da bir şeye karşı çok derin, sıcak ve büyülü bir bağlılık duymaktır. İnsanlar birbirine, doğaya, müziğe veya sanata karşı da büyük bir tutku besleyebilir.",
+    "classification_or_origin": "Derin Bağlılık Duygusu",
+    "location_or_function": "İnsanlar arasında güçlü sevgi bağları kurar, şefkati ve paylaşma isteğini artırır.",
+    "distinctive_feature": "Sevilen kişiyi düşününce kalbin hızlı çarpmasına ve dünyanın olduğundan daha renkli görünmesine yol açar.",
+    "fascinating_detail": "Bu yoğun bağ sırasında beyin, güven ve yakınlık sağlayan oksitosin adlı hormonu bolca üretir."
+  },
+  {
+    "tr": "Umutlu",
+    "en": "Hopeful",
+    "ku": "Hêvîdar",
+    "description": "Gelecekte güzel şeylerin olacağına ve zorlukların aşılacağına dair içimizde yanan sıcak ışıktır. Zor günlerde bile yolumuza devam etmemiz için bize güç verir.",
+    "classification_or_origin": "Gelecek Odaklı Olumlu Duygu",
+    "location_or_function": "Çözüm yolları aramamızı, vazgeçmememizi ve geleceğe güvenle bakmamızı sağlar.",
+    "distinctive_feature": "Bulutlu bir günde güneşin yeniden açacağına inanmak gibi ileriye parlak gözlerle bakmayı getirir.",
+    "fascinating_detail": "Psikologlar, geleceğe aydınlık bakan çocukların okulda ve sporda yeni hedeflere daha kolay ulaştığını gözlemlemiştir."
+  },
+  {
+    "tr": "Kıskanç",
+    "en": "Jealous",
+    "ku": "Hesûd",
+    "description": "Başkasının sahip olduğu bir oyuncağa, ilgiye veya başarıya bakıp içimizde oluşan huzursuz bir duygudur. Bunu fark ettiğimizde aslında neye ihtiyaç duyduğumuzu anlayabiliriz.",
+    "classification_or_origin": "Sosyal Karşılaştırma Duygusu",
+    "location_or_function": "Kendi isteklerimizi ve değer verdiğimiz ilişkileri tanımamız için bize bir ipucu sunar.",
+    "distinctive_feature": "Başkasının elindekini görüp kendi payımızın azaldığını düşünmeye ve içten içe burkulmaya yol açar.",
+    "fascinating_detail": "Sadece insanlar değil, köpekler bile sahipleri başka bir hayvana daha fazla ilgi gösterdiğinde benzer tepkiler verebilir."
+  },
+  {
+    "tr": "Gururlu",
+    "en": "Proud",
+    "ku": "Serbilind",
+    "description": "Emek verip başardığımız bir işten ya da sevdiğimiz birinin güzel bir davranışından duyduğumuz onurlu sevinçtir. Çabamızın değerini görmemizi sağlar.",
+    "classification_or_origin": "Öz Değer Duygusu",
+    "location_or_function": "Çalışkanlığı ödüllendirir, kendi yeteneklerimize inanmamızı ve yeni hedefler koymamızı destekler.",
+    "distinctive_feature": "Başın dikleşmesine, omuzların açılmasına ve içten gelen özgüvenli bir gülümsemeye neden olur.",
+    "fascinating_detail": "Görme engelli sporcular bile yarış kazandıklarında hiç görmemiş olmalarına rağmen kollarını havaya kaldırarak aynı zafer duruşunu sergiler."
+  },
+  {
+    "tr": "Utangaç",
+    "en": "Shy",
+    "ku": "Şermok",
+    "description": "Yeni insanlarla tanışırken ya da kalabalık önünde konuşurken içimizde beliren çekingenlik halidir. Çoğu çocuk ve yetişkin yeni ortamlarda önce biraz gözlem yapmayı sever.",
+    "classification_or_origin": "Sosyal Duyarlılık Hali",
+    "location_or_function": "Yeni bir ortama alışana kadar çevreyi dikkatlice tanımamıza ve kendimizi güvende hissetmemize yardım eder.",
+    "distinctive_feature": "Göz temasından kaçınmaya, sessizleşmeye ve yanakların hafifçe pembeleşmesine yol açar.",
+    "fascinating_detail": "Dünyanın en ünlü yazarlarından ve bilim insanlarından pek çoğu çocukken yeni ortamlarda çok çekingen olduklarını anlatmıştır."
+  },
+  {
+    "tr": "Şüpheli",
+    "en": "Suspicious",
+    "ku": "Biguman",
+    "description": "Bir şeyin göründüğü gibi olmayabileceğini düşündüğümüzde ortaya çıkan temkinli histir. Gerçekleri araştırmadan hemen inanmamamızı sağlar.",
+    "classification_or_origin": "Tedbir ve Sorgulama Duygusu",
+    "location_or_function": "Bizi aldatıcı durumlara karşı dikkatli olmaya ve kanıt aramaya yönlendirir.",
+    "distinctive_feature": "Gözlerin hafifçe kısılmasına, kaşların birleşmesine ve ayrıntıları dikkatle incelemeye neden olur.",
+    "fascinating_detail": "İyi bir dedektif gibi ipuçlarını kontrol etme alışkanlığı, insanları yanlış bilgilerden korumada çok işe yarar."
+  },
+  {
+    "tr": "Rahat",
+    "en": "Relaxed",
+    "ku": "Rehet",
+    "description": "Hiçbir telaşın ve gerginliğin kalmadığı, kaslarımızın gevşediği keyifli bir haldir. Güzel bir oyunun ardından yumuşak bir koltukta dinlenmek gibi hissettirir.",
+    "classification_or_origin": "Dinginlik Hali",
+    "location_or_function": "Vücudun kendini onarmasına, kalbin dinlenmesine ve zihnin tazelenmesine imkan tanır.",
+    "distinctive_feature": "Omuzların serbestçe gevşemesi, derin nefesler alınması ve yüz hatlarının yumuşamasıyla anlaşılır.",
+    "fascinating_detail": "İnsanlar tam anlamıyla gevşediğinde sindirim sistemi ve büyüme hormonları çok daha verimli çalışır."
+  },
+  {
+    "tr": "Stresli",
+    "en": "Stressed",
+    "ku": "Bistres",
+    "description": "Yapmamız gereken işler çok biriktiğinde ya da zamanımız daraldığında hissettiğimiz baskı duygusudur. Az miktarda olduğunda dikkatimizi toplayabilir, ama fazlası dinlenmeyi gerektirir.",
+    "classification_or_origin": "Baskı ve Zorlanma Tepkisi",
+    "location_or_function": "Zorlu bir görev karşısında vücudu kısa süreliğine hızlı düşünmeye ve çözüm üretmeye hazırlar.",
+    "distinctive_feature": "Zihnin pek çok düşünceyle dolmasına, kasların gerilmesine ve nefesin sığlaşmasına sebep olur.",
+    "fascinating_detail": "Gülmek, oyun oynamak ve hareket etmek vücuttaki baskı hormonlarının seviyesini hızla düşürür."
+  },
+  {
+    "tr": "Yalnız",
+    "en": "Lonely",
+    "ku": "Tenê",
+    "description": "Çevremizde paylaşacak kimse yokmuş gibi hissettiğimizde içimizde doğan sessiz bir boşluk duygusudur. Kalabalık içinde olsak bile anlaşılmadığımızda bu hissi yaşayabiliriz.",
+    "classification_or_origin": "Sosyal Bağ İhtiyacı Duygusu",
+    "location_or_function": "İnsanlarla iletişim kurma, arkadaşlık geliştirme ve yakınlık arama ihtiyacımızı hatırlatır.",
+    "distinctive_feature": "Bir arkadaşla konuşma ya da sıcak bir sarılma özleminin içten içe büyümesiyle kendini belli eder.",
+    "fascinating_detail": "İnsan beyni sosyalleşmeyi öylesine önemser ki uzun süre kimseyle bağ kuramamak, tıpkı susamak gibi bir uyarı sinyali verir."
+  },
+  {
+    "tr": "Güvende",
+    "en": "Safe",
+    "ku": "Di ewlehiyê de",
+    "description": "Tehlikeden uzak, korunduğumuz ve sevildiğimiz bir ortamda hissettiğimiz sıcacık huzur duygusudur. Evimizde ya da güvendiğimiz büyüklerin yanında bu duyguyu yoğun hissederiz.",
+    "classification_or_origin": "Temel Korunma ve Huzur Hali",
+    "location_or_function": "Rahatça öğrenmemizi, yaratıcı oyunlar kurmamızı ve sağlıklı biçimde büyümemizi sağlar.",
+    "distinctive_feature": "İçsel bir korku olmadan serbestçe nefes alabilme ve çevreye açık kalabilme duygusudur.",
+    "fascinating_detail": "Kendini koruma altında hisseden beyin, savunma modunu kapatarak tüm enerjisini merak ve öğrenmeye ayırır."
+  },
+  {
+    "tr": "Neşeli",
+    "en": "Cheerful",
+    "ku": "Şad",
+    "description": "İçimizden şarkılar söylemek, zıplamak ve kahkahalar atmak geldiği aydınlık bir ruh halidir. Güneşli bir bahar sabahı gibi çevremizdeki herkese pozitif enerji yayar.",
+    "classification_or_origin": "Canlı Olumlu Duygu",
+    "location_or_function": "Günü renklendirir, arkadaşlıkları güçlendirir ve küçük sorunları büyütmeden aşmamıza yardım eder.",
+    "distinctive_feature": "Sık sık gülümsemek, canlı bir ses tonuyla konuşmak ve çevreyi keyiflendirmekle tanınır.",
+    "fascinating_detail": "Gülümsemek ve kahkaha atmak bulaşıcıdır; karşımızdaki kişi güldüğünde beynimizdeki ayna nöronlar bizim de yüzümüzü güldürür."
+  },
+  {
+    "tr": "Coşkulu",
+    "en": "Enthusiastic",
+    "ku": "Bicoş",
+    "description": "Büyük bir sevgi ve enerjiyle dolup taşma, bir etkinliğe tüm kalbiyle katılma halidir. Bayramlarda, kutlamalarda ya da çok sevilen bir maçta bu duygu dalga dalga yayılır.",
+    "classification_or_origin": "Yüksek Enerjili Olumlu Duygu",
+    "location_or_function": "Toplulukları birleştirir, motivasyonu zirveye taşır ve büyük projelere başlama gücü verir.",
+    "distinctive_feature": "Alkışlamak, yüksek sesle sevinç göstermek ve parlak gözlerle anı yaşamakla kendini gösterir.",
+    "fascinating_detail": "İnsanlar birlikte şarkı söylediğinde veya aynı sevinçte buluştuğunda kalp atış hızları bile birbirine yaklaşabilir."
+  },
+  {
+    "tr": "Sevinçli",
+    "en": "Joyful",
+    "ku": "Dilşad",
+    "description": "Güzel bir haber alındığında ya da uzun zamandır beklenen bir dilek gerçekleştiğinde kalbimizde açan parlak bir çiçek gibidir. Anlık ve saf bir mutluluk patlamasıdır.",
+    "classification_or_origin": "Olumlu Duygu",
+    "location_or_function": "Güzel anları kutlamamızı ve hayatın tatlı sürprizlerinin tadını çıkarmamızı sağlar.",
+    "distinctive_feature": "Gözlerin ışıldaması, ellerin çırpılması ve sevdiklerine sarılma isteğiyle hemen fark edilir.",
+    "fascinating_detail": "Paylaşılan güzel haberler, tek başına yaşananlara göre insan hafızasında çok daha canlı ve uzun süre kalır."
+  },
+  {
+    "tr": "Huzurlu",
+    "en": "Peaceful",
+    "ku": "Biaramî",
+    "description": "İçimizde hiçbir çatışmanın, öfkenin ya da endişenin bulunmadığı derin bir dinginlik halidir. Yağmur sesini sıcak bir odadan dinlemek gibi ruhu dinlendirir.",
+    "classification_or_origin": "Derin Olumlu Duygu",
+    "location_or_function": "İçsel dengeyi korur, uyku kalitesini artırır ve çevremize nezaketle yaklaşmamızı sağlar.",
+    "distinctive_feature": "Yüzde dingin bir ifade, yavaşlayan kalp ritmi ve içsel bir bütünlük hissiyle ortaya çıkar.",
+    "fascinating_detail": "Sevdiğimiz birine teşekkür etmek veya doğayı izlemek, kalp ritmini düzenli ve uyumlu hale getirebilir."
+  },
+  {
+    "tr": "Minnettar",
+    "en": "Grateful",
+    "ku": "Spasdar",
+    "description": "Bize yapılan bir iyiliğin, sahip olduğumuz nimetlerin ya da sevdiklerimizin değerini bilip içtenlikle teşekkür etme duygusudur. Kalbimizi zenginleştiren en zarif hislerden biridir.",
+    "classification_or_origin": "Sosyal ve Ahlaki Olumlu Duygu",
+    "location_or_function": "İlişkileri güzelleştirir, iyiliği çoğaltır ve elimizdekilerin kıymetini fark etmemizi sağlar.",
+    "distinctive_feature": "İçten bir 'Teşekkür ederim' deme arzusu ve yapılan desteği unutmama özeni taşır.",
+    "fascinating_detail": "Her akşam o gün güzel geçen üç şeyi hatırlamak, insanların kendini daha iyi hissetmesini ve daha rahat uyumasını sağlar."
+  },
+  {
+    "tr": "Şefkatli",
+    "en": "Compassionate",
+    "ku": "Dilovan",
+    "description": "Bir canlıya, bir arkadaşa ya da zor durumdaki birine yumuşacık bir sevgi ve koruma isteğiyle yaklaşmaktır. Kırılgan olanı incitmeden sarıp sarmalar.",
+    "classification_or_origin": "Korumacı Sevgi Duygusu",
+    "location_or_function": "Başkalarının acısını hafifletir, güven duygusu yaratır ve toplumsal dayanışmayı büyütür.",
+    "distinctive_feature": "Yumuşak bir ses tonu, nazik dokunuşlar ve incitmeden yardım etme isteğiyle kendini belli eder.",
+    "fascinating_detail": "Bir yavru kediye veya küçük bir çocuğa nazikçe bakım vermek, insanın kendi stres seviyesini de düşürür."
+  },
+  {
+    "tr": "Sevgi Dolu",
+    "en": "Loving",
+    "ku": "Tijî hezkirin",
+    "description": "Kalbinde insanlara, hayvanlara ve tüm doğaya karşı taşan sıcak bir yakınlık ve ilgi barındırmaktır. Çevresine iyilik ve sıcaklık dağıtan bir güneş gibidir.",
+    "classification_or_origin": "Bağlılık ve İyilik Hali",
+    "location_or_function": "Aile ve arkadaşlık bağlarını güçlendirir, çevremizdekilerin değerli hissetmesini sağlar.",
+    "distinctive_feature": "İçten sarılmalar, güzel sözler ve paylaşma arzusuyla her davranışta kendini hissettirir.",
+    "fascinating_detail": "Sadece 20 saniyelik sıcak bir kucaklaşma bile kalp atışlarını yatıştırıp güven hissini artırabilir."
+  },
+  {
+    "tr": "Hoşgörülü",
+    "en": "Tolerant",
+    "ku": "Bêhnfireh",
+    "description": "Farklı düşüncelere, kültürlere, alışkanlıklara ve küçük hatalara saygı ve geniş bir yürekle yaklaşmaktır. Birlikte barış içinde yaşamayı mümkün kılar.",
+    "classification_or_origin": "Sosyal Erdem",
+    "location_or_function": "Farklılıkların kavga yerine zenginlik olmasını sağlar ve barışçıl arkadaşlıklar kurar.",
+    "distinctive_feature": "Başkalarının farklı tercihlerini yargılamadan dinlemek ve küçük kusurları büyütmemekle tanınır.",
+    "fascinating_detail": "Farklı renklerden oluşan bir gökkuşağı gibi, değişik fikirlerin bir araya gelmesi grup çalışmalarında daha yaratıcı sonuçlar doğurur."
+  },
+  {
+    "tr": "Anlayışlı",
+    "en": "Understanding",
+    "ku": "Têgihiştî",
+    "description": "Bir kişinin neden öyle hissettiğini ya da davrandığını kavramaya çalışıp ona sabırla yaklaşmaktır. İletişimdeki düğümleri çözen sihirli bir anahtar gibidir.",
+    "classification_or_origin": "İletişim ve Empati Erdemi",
+    "location_or_function": "Yanlış anlaşılmaları azaltır, insanların kendini rahatça ifade edebilmesini sağlar.",
+    "distinctive_feature": "Sözü kesmeden dinlemek, yargılamak yerine sebebini sormak ve karşıdakinin penceresinden bakmaktır.",
+    "fascinating_detail": "İyi bir dinleyici olmak, beynin hem dil hem de duygu merkezlerinin aynı anda uyum içinde çalışmasını gerektirir."
+  },
+  {
+    "tr": "Sabırlı",
+    "en": "Patient",
+    "ku": "Bisebir",
+    "description": "Bir sonucun olgunlaşmasını, sıranın gelmesini ya da zor bir işin bitmesini telaşlanmadan ve öfkelenmeden bekleyebilmektir. Küçük bir tohumun ağaç olmasını beklemek gibidir.",
+    "classification_or_origin": "Öz Kontrol Erdemi",
+    "location_or_function": "Aceleci hataları önler, uzun süren öğrenme yolculuklarında başarıya ulaşmamızı sağlar.",
+    "distinctive_feature": "Beklerken sakin kalabilmek ve hemen pes etmeden doğru anı gözetebilmekle öne çıkar.",
+    "fascinating_detail": "Çocukken sırasını bekleyebilen ve acele etmeyen kişilerin büyüdüklerinde zor hedefleri başarma oranı çok daha yüksektir."
+  },
+  {
+    "tr": "Affedici",
+    "en": "Forgiving",
+    "ku": "Lêborînkar",
+    "description": "Bir hata yapıldığında ya da kalbimiz kırıldığında, kin tutmak yerine barışmayı ve yeni bir sayfa açmayı seçebilmektir. Hem karşımızdakini hem de kendi yüreğimizi hafifletir.",
+    "classification_or_origin": "Onarıcı Ahlaki Erdem",
+    "location_or_function": "İncinen arkadaşlıkları onarır ve geçmişteki kırgınlıkların bugünümüzü üzmesini engeller.",
+    "distinctive_feature": "Özür dilendiğinde öfkeyi bırakabilmek ve kırgınlık yükünü sırtında taşımamaktır.",
+    "fascinating_detail": "Bilimsel çalışmalar, kırgınlığı geride bırakabilen insanların tansiyonunun ve kalp sağlığının daha dengeli olduğunu gösterir."
+  },
+  {
+    "tr": "Cömert",
+    "en": "Generous",
+    "ku": "Merd",
+    "description": "Sahip olduğu eşyaları, zamanı, bilgiyi ya da güzel sözleri başkalarıyla gönülden paylaşmayı sevmektir. Paylaştıkça azalmayan, tersine büyüyen bir güzelliktir.",
+    "classification_or_origin": "Paylaşımcı Sosyal Erdem",
+    "location_or_function": "Topluluk içinde yardımlaşmayı büyütür ve hem verene hem alana derin bir mutluluk kazandırır.",
+    "distinctive_feature": "Karşılık beklemeden paylaşmaya gönüllü olmak ve başkalarının ihtiyacını fark etmekle bilinir.",
+    "fascinating_detail": "Araştırmalar, başkasını sevindirmek için küçük bir şey paylaşmanın bile insanı kendine bir şey almaktan daha mutlu ettiğini gösterir."
+  },
+  {
+    "tr": "İyimser",
+    "en": "Optimistic",
+    "ku": "Geşbîn",
+    "description": "Olayların iyi yanlarını görebilme ve gelecekte güzel gelişmeler yaşanacağına inanma bakış açısıdır. Bardağın dolu tarafına bakarak çözüm bulmayı kolaylaştırır.",
+    "classification_or_origin": "Olumlu Düşünce Tutumu",
+    "location_or_function": "Zorluklar karşısında morali yüksek tutar, pes etmeden yeni yollar aramamızı sağlar.",
+    "distinctive_feature": "Yağmur yağdığında ıslanmaktan yakınmak yerine doğanın canlanacağını fark etmek gibi parlak bir bakıştır.",
+    "fascinating_detail": "Olaylara aydınlık pencereden bakan kişilerin bağışıklık sistemi zorluklara karşı daha dirençli çalışabilir."
+  },
+  {
+    "tr": "Kararlı",
+    "en": "Determined",
+    "ku": "Bibiryar",
+    "description": "Ne yapmak istediğini net biçimde bilmek ve engeller çıksa bile seçtiği yoldan sapmadan ilerlemektir. Hedefe kilitlenmiş bir pusula gibi yönünü şaşırmaz.",
+    "classification_or_origin": "İrade ve Hedef Tutumu",
+    "location_or_function": "Dağılmadan hedefe odaklanmamızı ve başladığımız işleri tamamlamamızı sağlar.",
+    "distinctive_feature": "Net bir duruş, tereddüt etmeden adım atma ve sözünün arkasında durma özelliği taşır.",
+    "fascinating_detail": "Büyük bir hedefi küçük adımlara bölmek, beynimizin o yolda istikrarlı kalmasını çok daha kolay hale getirir."
+  },
+  {
+    "tr": "Azimli",
+    "en": "Persevering",
+    "ku": "Bixîret",
+    "description": "Bir hedefe ulaşmak için zorluklar karşısında yılmadan, düşse bile tekrar ayağa kalkarak çaba göstermektir. Bisiklet sürmeyi öğrenirken her seferinde yeniden denemek gibi güçlü bir inattır.",
+    "classification_or_origin": "Çaba ve Dayanıklılık Erdemi",
+    "location_or_function": "Zor becerileri kazanmamızı ve uzun soluklu hayallerimizi gerçeğe dönüştürmemizi sağlar.",
+    "distinctive_feature": "İlk denemede başarısız olunca vazgeçmemek ve yeni yöntemlerle yeniden denemektir.",
+    "fascinating_detail": "Ampulü geliştiren mucitler doğru malzemeyi bulana kadar binlerce kez deneme yapmış, her yanlışı bir öğrenme adımı saymıştır."
+  },
+  {
+    "tr": "Çalışkan",
+    "en": "Hardworking",
+    "ku": "Jêhatî",
+    "description": "Sorumluluklarını severek ve özenle yerine getirme, emek harcamaktan kaçınmama özelliğidir. Arılar ve karıncalar doğada bu özelliğin en ünlü sembolleridir.",
+    "classification_or_origin": "Emek ve Sorumluluk Tutumu",
+    "location_or_function": "Yeteneklerimizi geliştirir, bilgi birikimimizi artırır ve topluma faydalı işler üretmemizi sağlar.",
+    "distinctive_feature": "Görevi ertelemeden yapmak, özen göstermek ve her gün düzenli çaba harcamakla tanınır.",
+    "fascinating_detail": "Her gün sadece 15 dakika düzenli pratik yapmak bile bir yılın sonunda bir beceride şaşırtıcı ustalık kazandırır."
+  },
+  {
+    "tr": "Başarılı",
+    "en": "Successful",
+    "ku": "Serkeftî",
+    "description": "Koyduğu bir hedefe emek, öğrenme ve çaba sonucunda ulaşmış olma halidir. Sadece yarış kazanmak değil, dün yapamadığın bir şeyi bugün yapabilmek de bu duyguyu yaşatır.",
+    "classification_or_origin": "Hedefe Ulaşma Hali",
+    "location_or_function": "Emeklerin karşılığını görmemizi, özgüven kazanmamızı ve yeni hedeflere ilham bulmamızı sağlar.",
+    "distinctive_feature": "Planlı çabanın sonunda beklenen sonuca erişmek ve tatmin edici bir ilerleme kaydetmektir.",
+    "fascinating_detail": "Bilim insanları, zor bir problemi çözmenin verdiği zevkin beynin ödül merkezini çikolata yemek kadar canlandırdığını bulmuştur."
+  },
+  {
+    "tr": "Özgüvenli",
+    "en": "Confident",
+    "ku": "Xwebawer",
+    "description": "Kendi yeteneklerine, öğrenebilme gücüne ve değerine sağlıklı biçimde inanmaktır. Hata yapabileceğini bilse de kendini sevmeye ve denemeye devam eder.",
+    "classification_or_origin": "Öz Değer Tutumu",
+    "location_or_function": "Topluluk önünde konuşmayı, yeni arkadaşlar edinmeyi ve zorlu görevlere cesaretle başlamayı kolaylaştırır.",
+    "distinctive_feature": "Dik bir duruş, net bir konuşma ve 'Deneyebilirim, öğrenebilirim' düşüncesiyle öne çıkar.",
+    "fascinating_detail": "Kendi kendine cesaret verici cümleler kurmak, gerçekten performansımızı ve odaklanmamızı olumlu etkiler."
+  },
+  {
+    "tr": "Tatmin Olmuş",
+    "en": "Satisfied",
+    "ku": "Razî",
+    "description": "Bir işin güzelce tamamlanması ya da bir ihtiyacın tam olarak karşılanmasıyla içimizde oluşan doygunluk ve memnuniyet hissidir. Güzel bir yapbozun son parçasını takmak gibidir.",
+    "classification_or_origin": "Doygunluk ve Memnuniyet Duygusu",
+    "location_or_function": "Elde ettiğimiz sonuçların kıymetini bilmemizi ve sürekli eksiklik aramadan keyif almamızı sağlar.",
+    "distinctive_feature": "Eksik bir parça kalmamış gibi huzurlu bir baş sallama ve derin bir memnuniyet nefesiyle anlaşılır.",
+    "fascinating_detail": "Bir listeye yazdığımız küçük görevleri tek tek çizmek bile beynimizde güçlü bir tamamlanma keyfi oluşturur."
+  },
+  {
+    "tr": "Rahatlamış",
+    "en": "Relieved",
+    "ku": "Bêhnfirehbûyî",
+    "description": "Büyük bir endişe, korku ya da zor bir sınav geride kaldığında üzerimizden ağır bir yük kalkmış gibi hissettiğimiz andır. Fırtınadan sonra havanın açması gibidir.",
+    "classification_or_origin": "Gerginlik Sonrası Olumlu Duygu",
+    "location_or_function": "Alarm durumunda çalışan bedeni normale döndürür ve kalbin yeniden sakin atmasını sağlar.",
+    "distinctive_feature": "Derin bir 'Ohh!' nefesi vermek, omuzların düşmesi ve yüzün aniden gülümsemesiyle fark edilir.",
+    "fascinating_detail": "Derin bir nefes verişle birlikte akciğerlerdeki minik kesecikler yeniden açılır ve sinir sistemi gevşeme sinyali alır."
+  },
+  {
+    "tr": "Şaşkın",
+    "en": "Astonished",
+    "ku": "Matmayî",
+    "description": "Alışılmışın dışında, ilginç ya da beklenmedik bir durum karşısında bir anlığına ne diyeceğini bilememe halidir. Sihirbazlık gösterisi izlerken sıkça yaşanır.",
+    "classification_or_origin": "Ani Hayret Duygusu",
+    "location_or_function": "Alışkanlıklarımızın dışına çıkmamızı ve yeni gördüğümüz olayı dikkatle incelememizi sağlar.",
+    "distinctive_feature": "Gözlerin fal taşı gibi açılması ve birkaç saniyeliğine sessizce bakakalmakla belli olur.",
+    "fascinating_detail": "Beklenmedik olaylar beynin dikkat sistemini öylesine uyarır ki o anın ayrıntılarını yıllarca unutmadan saklayabiliriz."
+  },
+  {
+    "tr": "Afallamış",
+    "en": "Stunned",
+    "ku": "Hêbetmayî",
+    "description": "Hiç akla gelmeyecek kadar büyük ve ani bir olay karşısında zihnin bir süreliğine duraksaması, donakalma derecesinde hayrete düşmesidir.",
+    "classification_or_origin": "Yoğun Şaşkınlık Hali",
+    "location_or_function": "Zihne çok büyük ve yeni bir bilgiyi sindirmesi için kısa bir duraklama süresi tanır.",
+    "distinctive_feature": "Kısa süreli hareketsizlik, kelimeleri toparlayamama ve gözlerini olaydan ayıramama ile kendini gösterir.",
+    "fascinating_detail": "Beynimiz saniyede milyonlarca veri işler; hiç tahmin etmediği bir sahneyle karşılaşınca güncelleme yapmak için anlık bir mola verir."
+  },
+  {
+    "tr": "Büyülenmiş",
+    "en": "Fascinated",
+    "ku": "Efsûnîbûyî",
+    "description": "Çok güzel, gizemli ya da etkileyici bir manzara, hikaye veya sanat eseri karşısında tüm dikkatinin ona kapılıp gitmesidir. Yıldızlı gece gökyüzünü ilk kez izlemek gibidir.",
+    "classification_or_origin": "Estetik ve Hayranlık Duygusu",
+    "location_or_function": "Hayal gücünü besler, güzelliği fark etme yeteneğimizi ve öğrenme heyecanımızı büyütür.",
+    "distinctive_feature": "Zamanın nasıl geçtiğini unutarak gözlerini parıltıyla bir güzelliğe kilitlemektir.",
+    "fascinating_detail": "Doğa harikaları veya büyük sanat eserleri karşısında bu hissi yaşamak, insanların kendini daha paylaşımcı hissetmesini sağlar."
+  },
+  {
+    "tr": "Hayran",
+    "en": "Admiring",
+    "ku": "Heyran",
+    "description": "Bir kişinin yeteneğine, cesaretine ya da ortaya koyduğu güzel bir esere duyulan derin beğeni ve saygıdır. Bize örnek alabileceğimiz ilham kaynakları sunar.",
+    "classification_or_origin": "Beğeni ve Saygı Duygusu",
+    "location_or_function": "Başkalarının başarılarını takdir etmemizi ve kendi yeteneklerimizi geliştirmek için ilham almamızı sağlar.",
+    "distinctive_feature": "Gözlerde sıcak bir parıltı, içten övgüler ve o güzelliği örnek alma isteği taşır.",
+    "fascinating_detail": "Başkalarının iyi özelliklerini takdir edebilmek, kıskançlık yerine öğrenme ve gelişme motivasyonunu ateşler."
+  },
+  {
+    "tr": "Motive",
+    "en": "Motivated",
+    "ku": "Motîve",
+    "description": "Bir işi yapmak veya bir hedefe ulaşmak için içimizde güçlü bir istek ve harekete geçme enerjisi bulunmasıdır. Bir roketi fırlatan yakıt gibi bizi ileriye taşır.",
+    "classification_or_origin": "Harekete Geçirici Ruh Hali",
+    "location_or_function": "Başlamakta zorlandığımız görevlere enerji verir ve hedefe doğru düzenli ilerlememizi sağlar.",
+    "distinctive_feature": "İşe başlama hevesi, odaklanmış bakışlar ve çözüm üretmeye hazır yüksek enerji ile anlaşılır.",
+    "fascinating_detail": "Bir işi sadece ödül için değil, sevdiğimiz ve merak ettiğimiz için yaptığımızda içsel enerjimiz çok daha uzun sürer."
+  },
+  {
+    "tr": "İstekli",
+    "en": "Willing",
+    "ku": "Daxwazkar",
+    "description": "Bir etkinliğe katılmaya, yardım etmeye ya da yeni bir şey öğrenmeye gönüllü ve hazır olmaktır. Zorla değil, kendi içinden gelerek 'Ben varım!' diyebilmektir.",
+    "classification_or_origin": "Gönüllülük ve Katılım Hali",
+    "location_or_function": "Takım çalışmasını kolaylaştırır ve yeni fırsatları değerlendirmemize kapı aralar.",
+    "distinctive_feature": "Söylenen bir fikre açık fikirle yaklaşmak ve gönüllü biçimde el kaldırmakla öne çıkar.",
+    "fascinating_detail": "Bir çocuk bir etkinliğe kendi rızasıyla katıldığında öğrenme hızı ve oyundan aldığı keyif belirgin biçimde artar."
+  },
+  {
+    "tr": "Hevesli",
+    "en": "Eager",
+    "ku": "Bixwestek",
+    "description": "Yeni bir hobiye, oyuna ya da maceraya karşı sabırsız bir arzu ve canlı bir enerjiyle yaklaşmaktır. İlk kez resim defterini açan bir çocuk gibi gözleri parlar.",
+    "classification_or_origin": "Canlı Arzu Duygusu",
+    "location_or_function": "Yeni başlangıçlara renk katar, keşfetme ve üretme enerjisini canlı tutar.",
+    "distinctive_feature": "Bir an önce başlamak için kıpırdanmak ve konudan heyecanla söz etmekle kendini belli eder.",
+    "fascinating_detail": "Yeni bir beceriye duyulan taze ilgi, beyinde yeni yolların hızla oluşmasına yardımcı olan bir kıvılcım görevi görür."
+  },
+  {
+    "tr": "Şüpheci",
+    "en": "Skeptical",
+    "ku": "Gumanbar",
+    "description": "Duyduğu her bilgiye hemen inanmayıp önce kanıt, mantık ve doğrulama arayan sorgulayıcı tutumdur. Bilimsel düşüncenin temel taşlarından biridir.",
+    "classification_or_origin": "Eleştirel Düşünce Tutumu",
+    "location_or_function": "Yanlış haberleri ayıklamamıza, doğru bilgiye ulaşmamıza ve güvenli kararlar almamıza yardım eder.",
+    "distinctive_feature": "Bir iddiayı duyunca 'Bunu nereden biliyoruz, kanıtı var mı?' diye sormasıyla tanınır.",
+    "fascinating_detail": "Bilim insanları yeni bir keşif yaptıklarında dünyanın dört bir yanındaki meslektaşları sonucu tekrar deneyerek doğruluğunu test eder."
+  },
+  {
+    "tr": "Endişeli",
+    "en": "Worried",
+    "ku": "Nîgeran",
+    "description": "Gelecekte ters gidebilecek bir olay hakkında zihnin tekrar tekrar düşünmesiyle ortaya çıkan huzursuz histir. Bizi önceden hazırlık yapmaya yönlendirebilir.",
+    "classification_or_origin": "Tedbir ve Kaygı Duygusu",
+    "location_or_function": "Olası sorunlara karşı önlem almamızı, ancak büyüdüğünde güvendiğimiz biriyle konuşmamızı hatırlatır.",
+    "distinctive_feature": "Alnın hafifçe kırışması, düşüncelere dalmak ve 'Ya olmazsa?' sorularının zihinde dönmesidir.",
+    "fascinating_detail": "Kafamızdaki tasaları bir kağıda yazmak veya güvendiğimiz bir büyüğe anlatmak, onların zihindeki ağırlığını hızla azaltır."
+  },
+  {
+    "tr": "Kaygılı",
+    "en": "Anxious",
+    "ku": "Bifikar",
+    "description": "Henüz gerçekleşmemiş belirsiz durumlar karşısında içimizde yükselen yoğun tedirginlik ve gerilim duygusudur. Sınav öncesinde ya da yeni bir okula başlarken yaşanabilir.",
+    "classification_or_origin": "Belirsizlik Tepkisi",
+    "location_or_function": "Vücudu zorlu bir duruma karşı tetikte tutar; nefes ve güven egzersizleriyle dengelenebilir.",
+    "distinctive_feature": "Kalp atışının hızlanması, avuçların hafifçe terlemesi ve odaklanmakta zorlanmakla hissedilir.",
+    "fascinating_detail": "Etrafta gördüğümüz 5 nesneyi, duyduğumuz 4 sesi ve dokunduğumuz 3 şeyi saymak zihni anında bugüne geri getirir."
+  },
+  {
+    "tr": "Tedirgin",
+    "en": "Uneasy",
+    "ku": "Bêrehet",
+    "description": "Bir ortamda ya da durumda her şey tam yolunda değilmiş gibi hissedilen ince bir huzursuzluktur. Yerinde rahat oturamama ve etrafı kollama hissi verir.",
+    "classification_or_origin": "Hafif Uyarı Duygusu",
+    "location_or_function": "Çevredeki küçük değişiklikleri ve güvensiz olabilecek ipuçlarını erken fark etmemizi sağlar.",
+    "distinctive_feature": "Sık sık etrafa göz gezdirmek, kıpırdanmak ve tam olarak gevşeyememekle kendini belli eder.",
+    "fascinating_detail": "İnsan beyni farkında olmadan bile bir odadaki ses tonlarını ve yüz ifadelerini tarayıp bize sezgi sinyalleri gönderir."
+  },
+  {
+    "tr": "Gergin",
+    "en": "Tense",
+    "ku": "Aloz",
+    "description": "Hem kasların hem de zihnin yay gibi gerildiği, en ufak sese veya söze hassas hale gelinen bir ruh durumudur. Dinlenmeye ve nefes molasına ihtiyaç duyar.",
+    "classification_or_origin": "Yüksek Gerilim Hali",
+    "location_or_function": "Vücutta biriken baskıyı fark ettirerek gevşeme ve hareket etme ihtiyacını haber verir.",
+    "distinctive_feature": "Omuzların yukarı kalkması, çenenin sıkılması ve sesin keskinleşmesiyle kolayca anlaşılır.",
+    "fascinating_detail": "Omuzları birkaç saniye kulaklara doğru çekip sonra tamamen bırakmak, kaslardaki sertliği şaşırtıcı biçimde çözer."
+  },
+  {
+    "tr": "Sinirli",
+    "en": "Irritable",
+    "ku": "Bihêrs",
+    "description": "Sabrımızın azaldığı, küçük aksaklıklara bile çabucak tepki verdiğimiz huysuz ve hassas bir haldir. Çoğu zaman açlık, uykusuzluk ya da yorgunluk bu durumu tetikler.",
+    "classification_or_origin": "Düşük Sabır Hali",
+    "location_or_function": "Bedenimizin dinlenme, su içme, yemek yeme veya biraz yalnız kalma ihtiyacını işaret eder.",
+    "distinctive_feature": "Küçük seslerden çabuk rahatsız olmak ve sabırsız, kısa cevaplar vermekle ortaya çıkar.",
+    "fascinating_detail": "Kan şekerimiz düştüğünde beynimiz yeterince yakıt bulamadığı için sabrımız azalır; sağlıklı bir ara öğün ruh halimizi hızla düzeltebilir."
+  },
+  {
+    "tr": "Öfkeli",
+    "en": "Furious",
+    "ku": "Hêrsdar",
+    "description": "Kızgınlığın çok daha güçlü ve yoğun biçimidir; içimizde sanki bir yanardağ kaynıyormuş gibi hissedilir. Bu yoğun enerjiyi kimseyi incitmeden güvenli biçimde yatıştırmak çok önemlidir.",
+    "classification_or_origin": "Yoğun Savunma Duygusu",
+    "location_or_function": "Büyük bir haksızlığa veya incinmeye tepki verir; kontrollü yönetildiğinde sağlıklı sınırlar koymaya yarar.",
+    "distinctive_feature": "Yüzün kızarması, yumrukların sıkılması ve sesin yükselmesiyle çok belirgin hale gelir.",
+    "fascinating_detail": "Yoğun adrenalin dalgasının kandan temizlenmesi yaklaşık 20 dakika sürer; bu yüzden sakinleşmek için kısa bir ara vermek en akıllıca yoldur."
+  },
+  {
+    "tr": "Çılgın",
+    "en": "Wild",
+    "ku": "Dîn",
+    "description": "Çok neşeli, kuralların dışında, aşırı enerjik ve şaşırtıcı fikirlerle dolu olma halidir. Çocuk oyunlarında hayal gücünün sınırlarını zorlayan eğlenceli fikirler için de kullanılır.",
+    "classification_or_origin": "Taşkın Enerji ve Yaratıcılık Hali",
+    "location_or_function": "Sıradan kalıpların dışına çıkarak eğlenceli, yaratıcı ve cesur fikirler üretmeye ilham verir.",
+    "distinctive_feature": "Kahkahalarla dolu, beklenmedik ve sınırları zorlayan hareketli bir coşku taşır.",
+    "fascinating_detail": "Uçak, denizaltı ve uzay roketi gibi icatlar ilk kez hayal edildiğinde pek çok kişi bunları aşırı uçuk fikirler sanmıştı."
+  },
+  {
+    "tr": "Nefret Dolu",
+    "en": "Hateful",
+    "ku": "Tijî nefret",
+    "description": "Bir şeye ya da birine karşı çok sert, yoğun ve kalbi yoran bir uzaklaşma ile düşmanlık hissi taşımaktır. Bu ağır duyguyu tanıyıp konuşarak çözmek insanın içini ferahlatır.",
+    "classification_or_origin": "Ağır Olumsuz Duygu",
+    "location_or_function": "Çözülmemiş büyük kırgınlıkların veya korkuların bir işareti olarak yardım ve iyileşme ihtiyacını gösterir.",
+    "distinctive_feature": "İçte ağır bir karanlık, sert bakışlar ve empatiyi kapatan katı bir öfke duvarı oluşturur.",
+    "fascinating_detail": "İnsanlar birbirini yakından tanıyıp hikayelerini dinlediğinde önyargılar ve sert duygular büyük ölçüde eriyip yerini anlayışa bırakır."
+  },
+  {
+    "tr": "İğrenmiş",
+    "en": "Disgusted",
+    "ku": "Bêzarbûyî",
+    "description": "Bozulmuş bir yiyecek, kötü bir koku veya rahatsız edici bir görüntü karşısında vücudumuzun anında geri çekilmesini sağlayan koruyucu duygudur.",
+    "classification_or_origin": "Temel Biyolojik Koruma Duygusu",
+    "location_or_function": "Mikroplardan, bozuk gıdalardan ve sağlığımıza zarar verebilecek maddelerden uzak durmamızı sağlar.",
+    "distinctive_feature": "Burnun kırışması, üst dudağın yukarı kalkması ve başın istemsizce geri çekilmesiyle tanınır.",
+    "fascinating_detail": "Bebekler daha birkaç günlükken bile acı veya ekşi bir tat aldıklarında bu yüz ifadesini doğuştan yapabilirler."
+  },
+  {
+    "tr": "Hayal Kırıklığına Uğramış",
+    "en": "Disappointed",
+    "ku": "Bêhêvîmayî",
+    "description": "Çok istediğimiz bir şeyin gerçekleşmediğini ya da beklediğimiz gibi olmadığını gördüğümüzde içimizde oluşan buruk duygudur. Yağmur yüzünden iptal olan bir piknik gibi hissettirir.",
+    "classification_or_origin": "Beklenti Karşılanmama Duygusu",
+    "location_or_function": "Planlarımızı gözden geçirmemize, yeni çözümler bulmamıza ve duygusal dayanıklılık kazanmamıza yardım eder.",
+    "distinctive_feature": "Gözlerdeki ışıltının bir anlığına sönmesi, derin bir iç çekiş ve omuzların düşmesiyle belli olur.",
+    "fascinating_detail": "Beklentilerin her zaman gerçekleşmemesi çocuklara B planı kurma ve esnek düşünme becerisi kazandırır."
+  },
+  {
+    "tr": "Kederli",
+    "en": "Sorrowful",
+    "ku": "Bixem",
+    "description": "Basit bir üzüntüden daha derin, kalpte ağırlık yapan ve uzun sürebilen hüzün halidir. Böyle zamanlarda sevdiklerimizin yanında olması iyileşmemize büyük destek verir.",
+    "classification_or_origin": "Derin Hüzün Duygusu",
+    "location_or_function": "Büyük kayıpları veya derin üzüntüleri yaşayıp zamanla kalbin iyileşme sürecine girmesini sağlar.",
+    "distinctive_feature": "Sakin ama ağır bir sessizlik, dalgın bakışlar ve yürekte hissedilen derin bir sızıyla anlaşılır.",
+    "fascinating_detail": "Sanatçılar, müzisyenler ve şairler tarih boyunca en dokunaklı eserlerinin bir kısmını bu derin hüzün anlarından ilhamla yazmıştır."
+  },
+  {
+    "tr": "Yaslı",
+    "en": "Grieving",
+    "ku": "Şîndar",
+    "description": "Çok sevdiğimiz bir canlıyı ya da kişiyi kaybettiğimizde yaşanan, sevginin ve özlemin birleştiği özel bir vedalaşma sürecidir. Her kültürde birbirine destek olunarak geçirilir.",
+    "classification_or_origin": "Kayıp ve Veda Süreci",
+    "location_or_function": "Sevilen kişinin hatırasını yaşatmaya ve zamanla hayata yeniden uyum sağlamaya yardım eder.",
+    "distinctive_feature": "Anıları hatırlama, sessizce ağlama ve sevdiklerinin desteğine ihtiyaç duyma halidir.",
+    "fascinating_detail": "Filler ve yunuslar gibi bazı sosyal hayvanlar da sürülerinden bir üye ayrıldığında sessizce bir araya gelip vedalaşma davranışları gösterir."
+  },
+  {
+    "tr": "Karamsar",
+    "en": "Pessimistic",
+    "ku": "Reşbîn",
+    "description": "Olayların hep olumsuz yönüne odaklanma ve işlerin kötü gideceğini önceden varsayma düşüncesidir. Koyu renkli güneş gözlüğüyle aydınlık bir odaya bakmak gibidir.",
+    "classification_or_origin": "Olumsuz Bakış Açısı",
+    "location_or_function": "Bazen olası riskleri görmeye yarasa da dengelenmediğinde yeni şeyler deneme hevesimizi azaltır.",
+    "distinctive_feature": "Daha başlamadan 'Kesin bozulur' veya 'Zaten olmaz' gibi olumsuz tahminler yapmasıyla tanınır.",
+    "fascinating_detail": "Beynimiz tehlikeleri hatırlamaya doğuştan daha yatkındır; bu yüzden güzel anları bilinçli olarak fark etmek zihni dengeler."
+  },
+  {
+    "tr": "Umutsuz",
+    "en": "Hopeless",
+    "ku": "Bêhêvî",
+    "description": "Hiçbir çıkış yolu ya da güzel bir ihtimal kalmamış gibi hissedilen çok yorucu bir duygudur. Böyle anlarda tek başına kalmamak ve bir yetişkinden yardım istemek çok değerlidir.",
+    "classification_or_origin": "Ağır Olumsuz Duygu",
+    "location_or_function": "İnsanın tek başına taşıyamayacağı bir yük hissettiğini ve dışarıdan destek ile yeni bakış açısına ihtiyaç duyduğunu gösterir.",
+    "distinctive_feature": "Çaba göstermekten vazgeçme eğilimi ve ileriye dair hiçbir ışık görememe hissi taşır.",
+    "fascinating_detail": "Karanlık bir odada küçücük bir mum bile tüm ortamı aydınlatır; bir arkadaşın veya öğretmenin tek bir destek sözü bakış açısını değiştirebilir."
+  },
+  {
+    "tr": "Çaresiz",
+    "en": "Helpless",
+    "ku": "Bêçare",
+    "description": "Bir sorun karşısında elinden hiçbir şey gelmiyormuş gibi hissedilen zorlayıcı bir durumdur. Çoğu zaman durup nefes almak ve başkasıyla fikir alışverişi yapmak yeni kapılar açar.",
+    "classification_or_origin": "Kontrol Kaybı Duygusu",
+    "location_or_function": "Yardım istemenin bir zayıflık değil, aksine akıllıca bir çözüm yolu olduğunu hatırlatır.",
+    "distinctive_feature": "Ellerin iki yana düşmesi, ne yapacağını bilememe ve sıkışmışlık hissiyle ortaya çıkar.",
+    "fascinating_detail": "Bir sorunu iki kişi birlikte düşündüğünde, tek başına akla gelmeyen çözümler birkaç dakika içinde bulunabilir."
+  },
+  {
+    "tr": "Dışlanmış",
+    "en": "Excluded",
+    "ku": "Jiderxistî",
+    "description": "Bir oyuna, arkadaş grubuna veya etkinliğe kabul edilmediğini hissettiğinde insanın kalbinde oluşan kırıcı duygudur. Herkesi oyuna dahil etmek bu hissi önlemenin en güzel yoludur.",
+    "classification_or_origin": "Sosyal Kırılma Duygusu",
+    "location_or_function": "Aidiyet ihtiyacımızın ne kadar güçlü olduğunu ve başkalarını gruba davet etmenin değerini gösterir.",
+    "distinctive_feature": "Grubun kenarında tek başına kalmak ve görünmez olmuş gibi üzülmekle hissedilir.",
+    "fascinating_detail": "Beyin görüntüleme çalışmaları, bir oyundan çıkarılmanın beyinde küçük bir fiziksel acıyla benzer bölgeleri uyardığını göstermiştir."
+  },
+  {
+    "tr": "Terk Edilmiş",
+    "en": "Abandoned",
+    "ku": "Bêxwedîhiştî",
+    "description": "Güvendiği ve yanında olmasını beklediği kişiler tarafından geride bırakılmış hissetmenin yarattığı derin güvensizlik ve üzüntüdür.",
+    "classification_or_origin": "Ayrılık ve Güven Kaybı Duygusu",
+    "location_or_function": "Çocukların ve insanların sevgiye, sürekliliğe ve güvenilir bağlara duyduğu temel ihtiyacı vurgular.",
+    "distinctive_feature": "Boşluk hissi, yoğun ayrılık korkusu ve sıcak bir desteğe duyulan derin özlemle belirir.",
+    "fascinating_detail": "Bebekler ve küçük çocuklar, sevgi dolu bir bakım verenin geri döneceğini öğrendikçe dünyada kendilerini çok daha güçlü hissederler."
+  },
+  {
+    "tr": "Kimsesiz",
+    "en": "Friendless",
+    "ku": "Bêkes",
+    "description": "Zor gününde kapısını çalacak, derdini paylaşacak ya da yanında duracak kimsesi yokmuş gibi hissetmektir. Toplumsal dayanışma ve dostluk bu duygunun en güçlü ilacıdır.",
+    "classification_or_origin": "Derin Yalnızlık Hali",
+    "location_or_function": "İnsanların birbirine sahip çıkmasının, komşuluğun ve arkadaşlığın hayattaki önemini hatırlatır.",
+    "distinctive_feature": "Desteksiz ve korumasız kalmışlık hissiyle içe kapanma eğilimi gösterir.",
+    "fascinating_detail": "Tarih boyunca insanlar köyler, şehirler ve topluluklar kurarak birbirine destek olmayı en büyük güçleri haline getirmiştir."
+  },
+  {
+    "tr": "Suçlu",
+    "en": "Guilty",
+    "ku": "Sûcdar",
+    "description": "Yanlış bir davranışta bulunduğunu, bir kuralı çiğnediğini veya birini üzdüğünü fark ettiğinde vicdanın verdiği uyarı duygusudur. Hataları düzeltme ve özür dileme fırsatı sunar.",
+    "classification_or_origin": "Vicdani Duygu",
+    "location_or_function": "Doğru ile yanlışı ayırt etmemize, sorumluluk almamıza ve kırdığımız kalpleri onarmamıza yardım eder.",
+    "distinctive_feature": "İçte rahatsız edici bir ağırlık, gözleri kaçırma ve yapılan hatayı düzeltme ihtiyacı doğurur.",
+    "fascinating_detail": "Sağlıklı bir vicdan duygusu, çocuklarda empati ve adalet bilincinin gelişmesinde kilit rol oynar."
+  },
+  {
+    "tr": "Pişman",
+    "en": "Regretful",
+    "ku": "Poşman",
+    "description": "Geçmişte yaptığı bir seçimi ya da söylediği bir sözü keşke farklı yapsaydım diyerek düşünmektir. Hatalardan ders çıkarıp gelecekte daha iyi davranmamıza rehberlik eder.",
+    "classification_or_origin": "Öz Değerlendirme Duygusu",
+    "location_or_function": "Deneyimlerden öğrenmemizi ve bir dahaki sefere daha bilgece kararlar vermemizi sağlar.",
+    "distinctive_feature": "'Keşke şöyle yapsaydım' cümlesiyle birlikte gelen buruk bir farkındalık hissidir.",
+    "fascinating_detail": "Araştırmalar, bu duygunun aslında beynin geleceği daha iyi planlamak için kullandığı bir öğrenme mekanizması olduğunu gösterir."
+  },
+  {
+    "tr": "Mahcup",
+    "en": "Embarrassed",
+    "ku": "Şermezarkirî",
+    "description": "Başkalarının önünde küçük bir sakarlık yapınca veya övgü alınca yüzümüzün kızardığı, hafifçe çekindiğimiz nazik bir duygudur. Herkesin zaman zaman yaşadığı çok insani bir andır.",
+    "classification_or_origin": "Sosyal Duyarlılık Duygusu",
+    "location_or_function": "Toplum içindeki nezaket kurallarına önem verdiğimizi gösterir ve çoğu zaman başkalarının bize sempati duymasını sağlar.",
+    "distinctive_feature": "Yanakların aniden kızarması, başın hafifçe eğilmesi ve gülümseyerek durumu toparlama isteği taşır.",
+    "fascinating_detail": "İnsan, utandığında yanakları kızaran bilinen tek canlıdır; bu tepki karşı tarafa iyi niyetli olduğumuzu sessizce anlatır."
+  },
+  {
+    "tr": "Sıkılmış",
+    "en": "Bored",
+    "ku": "Bêzar",
+    "description": "Yapacak ilginç bir şey bulamadığımızda ya da aynı işi uzun süre tekrarladığımızda zamanın çok yavaş akıyormuş gibi hissedildiği durumdur. Yaratıcı oyunların gizli başlangıç noktasıdır.",
+    "classification_or_origin": "Uyaran Eksikliği Hali",
+    "location_or_function": "Zihni yeni fikirler, oyunlar ve hayaller icat etmeye teşvik eder.",
+    "distinctive_feature": "Çeneyi ele yaslamak, etrafa boş gözlerle bakmak ve zamanın geçmediğinden yakınmakla anlaşılır.",
+    "fascinating_detail": "Bilim insanları, zaman zaman boş kalıp bu hissi yaşayan çocukların çok daha yaratıcı hikayeler ve oyunlar uydurduğunu keşfetmiştir."
+  },
+  {
+    "tr": "Bıkkın",
+    "en": "Fed Up",
+    "ku": "Acizbûyî",
+    "description": "Aynı sorunla ya da aynı tekdüze işle çok uzun süre uğraştıktan sonra artık tahammülün azaldığı, yenilik ve mola aranan haldir.",
+    "classification_or_origin": "Tükenme ve Tekdüzelik Tepkisi",
+    "location_or_function": "Yöntem değiştirme, dinlenme veya farklı bir etkinliğe geçme zamanının geldiğini haber verir.",
+    "distinctive_feature": "Derin bir of çekme, omuzları düşürme ve artık aynı şeye devam etmek istememe tavrı gösterir.",
+    "fascinating_detail": "Çalışma sırasında her 25 dakikada bir kısa mola vermek ve farklı bir aktiviteye geçmek zihni taze tutar."
+  },
+  {
+    "tr": "İlgisiz",
+    "en": "Uninterested",
+    "ku": "Bêeleqe",
+    "description": "Bir konuya, oyuna ya da sohbete karşı merak ve dikkat duymama halidir. Herkesin sevdiği alanlar farklı olduğundan bazı konuların dikkatimizi çekmemesi doğaldır.",
+    "classification_or_origin": "Düşük Dikkat Hali",
+    "location_or_function": "Enerjimizi gerçekten merak ettiğimiz ve sevdiğimiz alanlara yönlendirmemize yardımcı olur.",
+    "distinctive_feature": "Bakışların başka yöne kayması ve anlatılanlara katılım göstermemesiyle fark edilir.",
+    "fascinating_detail": "Bir konu sıkıcı gelse bile onu sevdiğimiz bir oyunla veya resimle birleştirdiğimizde beynimiz anında dikkat kesilir."
+  },
+  {
+    "tr": "Kayıtsız",
+    "en": "Indifferent",
+    "ku": "Bêxem",
+    "description": "Çevrede olup bitenlere karşı olumlu ya da olumsuz hiçbir duygusal tepki göstermeme, umursamaz kalma durumudur.",
+    "classification_or_origin": "Duygusal Mesafe Hali",
+    "location_or_function": "Bazen zihnin aşırı yorgunluktan korunma biçimi olabilir; başkalarının ihtiyaçlarını fark etmek için yeniden bağlantı kurmayı gerektirir.",
+    "distinctive_feature": "Omuz silkme, sabit yüz ifadesi ve sonuç ne olursa olsun fark etmez tavrıyla öne çıkar.",
+    "fascinating_detail": "İnsanlar günde çok fazla uyarıcıya maruz kaldığında beyin kendini yormamak için geçici olarak tepkisizleşebilir."
+  },
+  {
+    "tr": "Karışık",
+    "en": "Confused",
+    "ku": "Tevlihev",
+    "description": "Zihinde pek çok bilginin ya da duygunun birbirine dolanıp netliğini kaybetmesi halidir. Yeni bir kuralı veya zor bir matematik problemini ilk duyduğumuzda sıkça yaşanır.",
+    "classification_or_origin": "Bilişsel Belirsizlik Hali",
+    "location_or_function": "Soru sormamız, konuyu adım adım yeniden incelememiz gerektiğini bize bildirir.",
+    "distinctive_feature": "Başın hafifçe yana eğilmesi, kaşların çatılması ve parçaları birleştirmeye çalışmakla anlaşılır.",
+    "fascinating_detail": "Eğitimciler, yeni bir konuyu öğrenirken kısa süreli bocalama yaşamanın derin öğrenmenin en normal basamağı olduğunu söyler."
+  },
+  {
+    "tr": "Tereddütlü",
+    "en": "Hesitant",
+    "ku": "Dudil",
+    "description": "Bir adımı atıp atmama konusunda emin olamayıp kısa bir süre duraksama halidir. Suya girmeden önce parmağın ucuyla sıcaklığını kontrol etmek gibidir.",
+    "classification_or_origin": "Temkinli Duraksama Hali",
+    "location_or_function": "Acele edip hata yapmadan önce iki kez düşünmemizi ve güvenliğimizi kontrol etmemizi sağlar.",
+    "distinctive_feature": "Bir ileri bir geri duraksayan hareketler ve cümleye başlarken kısa beklemelerle belli olur.",
+    "fascinating_detail": "Bazen birkaç saniyelik duraksama, beynin riskleri ve faydaları hızlıca tartması için çok faydalı bir fırsat sunar."
+  },
+  {
+    "tr": "Kararsız",
+    "en": "Indecisive",
+    "ku": "Bêbiryar",
+    "description": "İki veya daha fazla güzel seçenek arasında hangisini seçeceğine bir türlü hüküm verememe durumudur. Dondurmacıda çilekli mi yoksa çikolatalı mı alsam diye düşünmek gibidir.",
+    "classification_or_origin": "Seçim Zorluğu Hali",
+    "location_or_function": "Önceliklerimizi düşünmemizi sağlar; seçenekleri azaltmak ve artı-eksi listesi yapmak bu durumu çözer.",
+    "distinctive_feature": "Bir seçenekten diğerine sık sık fikir değiştirmek ve son sözü söylemekte zorlanmaktır.",
+    "fascinating_detail": "Psikologlar, insanlara çok fazla seçenek sunulduğunda seçim yapmanın zorlaştığını bulmuştur; bu duruma 'seçim paradoksu' denir."
+  },
+  {
+    "tr": "Bitkin",
+    "en": "Exhausted",
+    "ku": "Bêhal",
+    "description": "Bütün enerjinin tamamen tükendiği, en küçük hareketi bile yapmakta zorlanılan aşırı yorgunluk halidir. Uzun bir dağ yürüyüşünden sonra hemen uyumak istemek gibidir.",
+    "classification_or_origin": "Aşırı Yorgunluk Hali",
+    "location_or_function": "Vücudun acil olarak derin dinlenmeye, suya, besine ve uykuya ihtiyacı olduğunu güçlü biçimde bildirir.",
+    "distinctive_feature": "Kolların ve bacakların kurşun gibi ağırlaşması, konuşacak gücün bile azalmasıyla tanınır.",
+    "fascinating_detail": "Çocukların kasları ve beyni hızla büyüdüğü için gece boyunca 9 ila 11 saat kesintisiz uyku enerjilerini tamamen yeniler."
+  },
+  {
+    "tr": "Acılı",
+    "en": "In Pain",
+    "ku": "Biêş",
+    "description": "Hem fiziksel bir incinme hem de yüreği çok üzen bir olay sonucunda hissedilen derin sızı durumudur. Böyle anlarda şefkat, bakım ve destek büyük önem taşır.",
+    "classification_or_origin": "Fiziksel ve Duygusal Sızı Hali",
+    "location_or_function": "Bedenin ya da kalbin incinen bir bölgesine özen ve iyileşme gerektiğini haber verir.",
+    "distinctive_feature": "Yüzün buruşması, içten gelen derin bir sızı ve korunma ihtiyacıyla kendini gösterir.",
+    "fascinating_detail": "Sevilen birinin elini tutmak, beynin sızı algısını gerçekten azaltan doğal yatıştırıcı maddeler salgılamasını sağlar."
+  },
+  {
+    "tr": "Merhametli",
+    "en": "Merciful",
+    "ku": "Birehm",
+    "description": "Zor durumda olan, incinmiş veya hata yapmış bir canlıya sert davranmak yerine koruyucu bir iyilik ve yumuşaklıkla yaklaşmaktır. Güçlü olup da nazik kalabilmektir.",
+    "classification_or_origin": "Yüksek Ahlaki Erdem",
+    "location_or_function": "Dünyayı daha adil, güvenli ve yaşanabilir bir yer haline getirir; zayıf olanı korur.",
+    "distinctive_feature": "Başkasının zorluğunu görünce el uzatmak ve incitmekten özellikle sakınmakla bilinir.",
+    "fascinating_detail": "Dünyadaki tüm eski masallar ve kültürler, hayvanlara ve insanlara iyilikle yaklaşan kahramanları en büyük bilge olarak anlatır."
+  },
+  {
+    "tr": "Acımasız",
+    "en": "Cruel",
+    "ku": "Bêrehm",
+    "description": "Başkalarının duygularını ve canının yanmasını hiç umursamadan sert veya kırıcı davranma tutumudur. Empati ve şefkatin tam tersi olduğu için iyi ilişkilerde kaçınılması gereken bir davranıştır.",
+    "classification_or_origin": "Empati Yoksunu Davranış",
+    "location_or_function": "Bu kavramı tanımak, zorbalığı fark etmemize ve başkalarını incitmeye karşı durmamıza yardım eder.",
+    "distinctive_feature": "Karşıdakinin üzüntüsünü görmezden gelen katı, sert ve incitici tavırlarla tanınır.",
+    "fascinating_detail": "Hikayelerde ve masallarda sert kalpli karakterler bile çoğu zaman bir dostluk ya da sevgi gördüğünde yumuşayıp değişebilir."
+  },
+  {
+    "tr": "Gıpta",
+    "en": "Admiring Envy",
+    "ku": "Xwezî",
+    "description": "Bir başkasının sahip olduğu güzel bir başarıya ya da yeteneğe zarar vermeden, 'Ne güzel, ben de çalışıp böyle yapabilsem' diye imrenmektir. Kıskançlığın aksine yapıcı ve iyicildir.",
+    "classification_or_origin": "Yapıcı İmrenme Duygusu",
+    "location_or_function": "Başkasının başarısını kutlarken kendi gelişimimiz için de tatlı bir ilham kaynağı oluşturur.",
+    "distinctive_feature": "Kötülük dilemeden başkasının güzelliğini beğenmek ve kendini geliştirme arzusu duymaktır.",
+    "fascinating_detail": "İyi bir sporcuyu veya müzisyeni bu yapıcı gözle izlemek, çocukların kendi hedeflerine ulaşmak için daha hevesle çalışmasını sağlar."
+  },
+  {
+    "tr": "Sempati",
+    "en": "Sympathy",
+    "ku": "Sempatî",
+    "description": "Bir kişiye karşı duyulan sıcak yakınlık, sevimli bulma hissi ya da zor durumdaki birine duyulan üzüntü ve destek isteğidir. Dostlukların ilk sıcak adımıdır.",
+    "classification_or_origin": "Sıcak Yakınlık Duygusu",
+    "location_or_function": "İnsanlar arasında hızlıca dostça bir bağ ve karşılıklı güven oluşturur.",
+    "distinctive_feature": "Güler yüzlü bir ilgi, içten bir sıcaklık ve karşıdakini destekleme arzusu taşır.",
+    "fascinating_detail": "Kelime eski Yunancada 'birlikte hissetmek' anlamına gelen köklerden gelir ve yüzyıllardır pek çok dilde kullanılır."
+  },
+  {
+    "tr": "Empati",
+    "en": "Empathy",
+    "ku": "Empatî",
+    "description": "Kendimizi bir başkasının yerine koyup olayları onun gözünden görmeye ve onun hissettiklerini kalbimizde anlamaya çalışmaktır. Dünyayı iyileştiren en önemli sosyal beceridir.",
+    "classification_or_origin": "Sosyal Zeka ve Duygudaşlık Becerisi",
+    "location_or_function": "Kavgaları önler, derin arkadaşlıklar kurar ve başkalarına gerçekten ihtiyaç duydukları şekilde yardım etmemizi sağlar.",
+    "distinctive_feature": "Başkasının ayakkabılarını giymiş gibi onun sevincini ve üzüntüsünü içtenlikle kavrayabilmektir.",
+    "fascinating_detail": "Bol bol hikaye ve roman okumak, farklı karakterlerin dünyasını tanımamızı sağladığı için bu beceriyi güçlendirir."
+  },
+  {
+    "tr": "Tutkulu",
+    "en": "Passionate",
+    "ku": "Bicoş û evîn",
+    "description": "Sevdiği bir sanata, spora, bilime ya da amaca tüm kalbiyle bağlanıp büyük bir aşkla emek vermektir. İnsanın gözlerinde yanan sönmez bir merak ateşidir.",
+    "classification_or_origin": "Derin Bağlılık ve Enerji Hali",
+    "location_or_function": "Sıradan işleri harika eserlere dönüştürür ve uzun yolculuklarda bitmeyen bir enerji sunar.",
+    "distinctive_feature": "Sevdiği konudan bahsederken sesin canlanması ve saatlerce yorulmadan uğraşabilmektir.",
+    "fascinating_detail": "Dünyaca ünlü ressamlar, mucitler ve kaşifler büyük keşiflerini çoğunlukla çocuklukta başlayan bu güçlü ilgiye borçludur."
+  },
+  {
+    "tr": "Coşku",
+    "en": "Enthusiasm",
+    "ku": "Coş",
+    "description": "İçimizde dalga dalga yükselen çok güçlü bir sevinç, canlılık ve taşkın heyecan duygusudur. Bir zaferi kutlarken ya da müzik eşliğinde dans ederken doruğa ulaşır.",
+    "classification_or_origin": "Yüksek Enerjili Olumlu Duygu",
+    "location_or_function": "Grup ruhunu güçlendirir, unutulmaz anılar biriktirmemizi ve hayata neşeyle katılmamızı sağlar.",
+    "distinctive_feature": "Yüksek enerji, alkışlar, parlak gülümsemeler ve yerinde duramayan bir sevinç dalgasıdır.",
+    "fascinating_detail": "Stadyumlarda veya konserlerde binlerce kişi bu ortak duyguyu paylaştığında ortamdaki mutluluk hissi katlanarak büyür."
+  },
+  {
+    "tr": "Şaşkınlık",
+    "en": "Amazement",
+    "ku": "Matmayîn",
+    "description": "Olağanüstü, beklenmedik ya da harika bir olayla karşılaştığımızda içimizi kaplayan ani hayret duygusudur. Bilimsel keşiflerin çoğu bu hisle başlar.",
+    "classification_or_origin": "Temel Hayret Duygusu",
+    "location_or_function": "Zihni uyanık tutar, yeni ve sıradışı olayları hızla fark edip incelememizi sağlar.",
+    "distinctive_feature": "Kaşların yükselmesi, gözlerin kocaman açılması ve ani bir 'Vay canına!' tepkisiyle ortaya çıkar.",
+    "fascinating_detail": "Filozoflar yüzyıllar önce bilginin ve felsefenin bu hayret duygusuyla başladığını söylemiştir."
+  },
+  {
+    "tr": "Utanç",
+    "en": "Shame",
+    "ku": "Şerm",
+    "description": "Yapılan bir hatadan veya istenmeyen bir durumdan dolayı başkalarının bakışından saklanma isteği uyandıran ağır bir duygudur. Hata yapmanın insanı değersiz kılmadığını bilmek bu duyguyu hafifletir.",
+    "classification_or_origin": "Öz Bilinç Duygusu",
+    "location_or_function": "Kendi davranışlarımızı gözden geçirmemizi sağlar; şefkat ve anlayışla paylaşıldığında hızla iyileşir.",
+    "distinctive_feature": "Başın öne eğilmesi, saklanma isteği ve kendini küçülmüş hissetmeyle ortaya çıkar.",
+    "fascinating_detail": "Hatalarımızı güvendiğimiz biriyle açıkça paylaştığımızda bu ağır duygu gücünü kaybeder ve yerini öğrenme cesaretine bırakır."
+  },
+  {
+    "tr": "Minnet",
+    "en": "Gratitude",
+    "ku": "Spasî",
+    "description": "Yapılan bir iyiliği, verilen bir emeği ya da doğanın bize sunduğu güzellikleri kalpten takdir etme duygusudur. Teşekkür etmenin en derin ve samimi halidir.",
+    "classification_or_origin": "Takdir ve Teşekkür Duygusu",
+    "location_or_function": "İnsanlar arasındaki sevgi bağlarını besler ve yaşamdan aldığımız huzuru büyütür.",
+    "distinctive_feature": "İyiliği unutmamak, küçük destekleri bile fark etmek ve gönülden değer bilmekle tanınır.",
+    "fascinating_detail": "Birine içten bir teşekkür notu yazmak, hem yazan kişinin hem de okuyan kişinin mutluluğunu günlerce artırabilir."
+  },
+  {
+    "tr": "Özlem",
+    "en": "Longing",
+    "ku": "Bêrîkirin",
+    "description": "Uzakta olan bir sevdiğimize, eski güzel günlere ya da çok sevdiğimiz bir yere yeniden kavuşma arzusudur. Kalbimizin ne kadar güçlü sevdiğinin en tatlı kanıtıdır.",
+    "classification_or_origin": "Sevgi ve Hasret Duygusu",
+    "location_or_function": "Sevdiklerimizin değerini anlamamızı, anılarımızı canlı tutmamızı ve kavuşma anlarını unutulmaz kılmamızı sağlar.",
+    "distinctive_feature": "Uzaklara dalıp gitmek, eski fotoğraflara bakmak ve yeniden buluşma hayalleri kurmakla hissedilir.",
+    "fascinating_detail": "Tanıdık bir yemek kokusu veya eski bir şarkı, beynin hafıza merkezini anında uyararak bu duyguyu canlandırabilir."
+  }
+]

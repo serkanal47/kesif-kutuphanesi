@@ -1,0 +1,2122 @@
+[
+  {
+    "tr": "Aslan",
+    "en": "Lion",
+    "ku": "Şêr",
+    "description": "Savanların güçlü ve sosyal kedilerinden biri olan aslan, genellikle kalabalık sürüler halinde yaşar. Erkekleri görkemli yeleleriyle tanınır, dişileri ise sürünün usta avcılarıdır.",
+    "classification_or_origin": "Memeli Hayvan / Kedigiller",
+    "location_or_function": "Afrika savanları ve Hindistan'daki koruma alanları; besin zincirinin tepe avcısı",
+    "distinctive_feature": "Erkek bireylerinin başını çevreleyen gür ve koyu renkli bir yelesi vardır.",
+    "fascinating_detail": "Güçlü kükremesi sakin gecelerde yaklaşık 8 kilometre uzaklıktan bile duyulabilir."
+  },
+  {
+    "tr": "Kaplan",
+    "en": "Tiger",
+    "ku": "Piling",
+    "description": "Dünyanın en büyük yabani kedisi olan kaplan, turuncu postundaki siyah çizgilerle ormanlarda kolayca gizlenir. Diğer birçok kedinin aksine suyu çok sever ve harika bir yüzücüdür.",
+    "classification_or_origin": "Memeli Hayvan / Kedigiller",
+    "location_or_function": "Asya'nın tropikal ormanları, sazlıkları ve tayga bölgeleri; orman ekosisteminin dengesini koruyan avcı",
+    "distinctive_feature": "Her bireyin turuncu kürkündeki siyah çizgi deseni insan parmak izi gibi benzersizdir.",
+    "fascinating_detail": "Sıcak günlerde serinlemek için saatlerce nehir ve göllerde yüzebilir."
+  },
+  {
+    "tr": "Kedi",
+    "en": "Cat",
+    "ku": "Pisîk",
+    "description": "İnsanların binlerce yıldır en yakın dostlarından biri olan kedi, çevik ve meraklı bir evcil memelidir. Yumuşak patileri sayesinde neredeyse hiç ses çıkarmadan yürüyebilir.",
+    "classification_or_origin": "Memeli Hayvan / Kedigiller",
+    "location_or_function": "Dünyanın dört bir yanındaki evler ve şehirler; insanlara arkadaşlık eden ve kemirgenleri kontrol altında tutan canlı",
+    "distinctive_feature": "Geri çekilebilen keskin tırnakları ve karanlıkta çok iyi görebilen iri gözleri vardır.",
+    "fascinating_detail": "Mutlu olduğunda ya da kendini sakinleştirmek istediğinde boğazından titreşimli bir mırlama sesi çıkarır."
+  },
+  {
+    "tr": "Köpek",
+    "en": "Dog",
+    "ku": "Kûçik",
+    "description": "Sadakati ve zekâsıyla bilinen köpek, insanların tarih boyunca evcilleştirdiği ilk hayvanlardan biridir. Çobanlıktan arama kurtarmaya kadar pek çok görevde insanlara yardım eder.",
+    "classification_or_origin": "Memeli Hayvan / Köpekgiller",
+    "location_or_function": "Dünya genelinde evler, çiftlikler ve şehirler; dost, rehber ve koruyucu canlı",
+    "distinctive_feature": "İnsanlardan binlerce kat daha hassas koku alabilen nemli bir burna sahiptir.",
+    "fascinating_detail": "Burun izleri tıpkı insanların parmak izleri gibi her bireyde birbirinden tamamen farklıdır."
+  },
+  {
+    "tr": "Kaplumbağa",
+    "en": "Tortoise",
+    "ku": "Kûsî",
+    "description": "Sırtında sert bir kabuk taşıyan kaplumbağa, sabırlı ve uzun ömürlü bir sürüngendir. Tehlike hissettiğinde başını ve bacaklarını koruyucu kabuğunun içine çekerek saklanır.",
+    "classification_or_origin": "Sürüngen / Kaplumbağagiller",
+    "location_or_function": "Çayırlar, kurak ovalar ve sıcak orman kıyıları; bitki tohumlarının yayılmasına yardımcı olan otçul",
+    "distinctive_feature": "Omurgasıyla kaynaşmış, taş gibi sağlam bir sırt zırhı taşır.",
+    "fascinating_detail": "Dişleri yoktur; bunun yerine yaprak ve meyveleri kesmek için keskin gagamsı çene kenarları kullanır."
+  },
+  {
+    "tr": "Köpekbalığı",
+    "en": "Shark",
+    "ku": "Segmasî",
+    "description": "Okyanusların en eski sakinlerinden biri olan köpekbalığı, yüz milyonlarca yıldır denizlerde yaşamaktadır. Keskin duyuları sayesinde okyanus ekosisteminin sağlıklı kalmasında büyük rol oynar.",
+    "classification_or_origin": "Kıkırdaklı Balık / Kıkırdaklılar",
+    "location_or_function": "Dünyanın tüm okyanusları ve derin denizleri; deniz besin zincirinin dengeleyici avcısı",
+    "distinctive_feature": "İskeleti sert kemik yerine esnek ve hafif kıkırdaktan oluşur.",
+    "fascinating_detail": "Yaşamı boyunca dökülen dişlerinin yerine sürekli yenileri çıkar ve toplamda binlerce diş değiştirebilir."
+  },
+  {
+    "tr": "Deniz Kaplumbağası",
+    "en": "Sea turtle",
+    "ku": "Kûsiyê deryayê",
+    "description": "Okyanuslarda uzun yolculuklar yapan deniz kaplumbağası, palet biçimindeki güçlü yüzgeçleriyle zarifçe yüzer. Yalnızca yumurtalarını bırakmak için kumsallara çıkar.",
+    "classification_or_origin": "Sürüngen / Deniz Kaplumbağagiller",
+    "location_or_function": "Tropikal ve ılıman okyanuslar; deniz çayırlarını ve mercan resiflerini sağlıklı tutan canlı",
+    "distinctive_feature": "Karadaki akrabalarının aksine başını kabuğunun içine çekemez ve yüzmeye uyumlu uzun paletlere sahiptir.",
+    "fascinating_detail": "Dişiler binlerce kilometre yüzdükten sonra bile yumurtlamak için genellikle kendi doğdukları kumsala geri döner."
+  },
+  {
+    "tr": "Fil",
+    "en": "Elephant",
+    "ku": "Fîl",
+    "description": "Karada yaşayan en büyük memeli olan fil, güçlü hafızası ve derin aile bağlarıyla tanınır. Uzun hortumuyla hem su içer hem de ağaç dallarından yaprak koparır.",
+    "classification_or_origin": "Memeli Hayvan / Filgiller",
+    "location_or_function": "Afrika savanları ve Asya ormanları; su kaynakları açan ve tohum yayan ekosistem mimarı",
+    "distinctive_feature": "Kırk binden fazla kas içeren uzun, esnek hortumu ve serinlemeye yarayan dev kulakları vardır.",
+    "fascinating_detail": "Ayak tabanlarıyla yerdeki titreşimleri hissederek kilometrelerce ötedeki sürü arkadaşlarının seslerini algılayabilir."
+  },
+  {
+    "tr": "Zürafa",
+    "en": "Giraffe",
+    "ku": "Zîrafe",
+    "description": "Dünyanın en uzun kara hayvanı olan zürafa, yüksek ağaçların en taze yapraklarına kolayca ulaşabilir. Savanlarda diğer hayvanların göremediği uzak tehlikeleri erkenden fark eder.",
+    "classification_or_origin": "Memeli Hayvan / Zürafagiller",
+    "location_or_function": "Afrika savanları ve seyrek ağaçlık alanlar; yüksek ağaç yapraklarıyla beslenen otçul",
+    "distinctive_feature": "Uzun boynu, benekli postu ve dikenli dallardan yaprak koparabilen mor renkli uzun dili vardır.",
+    "fascinating_detail": "Upuzun boynunda tıpkı insanlarda olduğu gibi yalnızca yedi adet boyun omuru bulunur."
+  },
+  {
+    "tr": "Maymun",
+    "en": "Monkey",
+    "ku": "Meymûn",
+    "description": "Ağaç dalları arasında büyük bir çeviklikle zıplayan maymun, zeki ve sosyal bir primattır. Çoğu türü kalabalık gruplar halinde yaşar ve seslerle birbirine haber verir.",
+    "classification_or_origin": "Memeli Hayvan / Primatlar",
+    "location_or_function": "Tropikal ormanlar, savanlar ve dağlık bölgeler; meyve yiyerek orman tohumlarını yayan canlı",
+    "distinctive_feature": "Dalları sıkıca kavrayabilen esnek elleri, ayakları ve dengesini sağlayan uzun kuyruğu vardır.",
+    "fascinating_detail": "Grup içindeki dostluğu güçlendirmek için birbirlerinin tüylerini saatlerce özenle temizlerler."
+  },
+  {
+    "tr": "Zebra",
+    "en": "Zebra",
+    "ku": "Zebra",
+    "description": "Siyah beyaz çizgili postuyla Afrika ovalarının en dikkat çekici hayvanlarından biri olan zebra, sürüler halinde yaşar. Hızlı koşusu ve güçlü çifte vuruşuyla avcılara karşı kendini korur.",
+    "classification_or_origin": "Memeli Hayvan / Atgiller",
+    "location_or_function": "Doğu ve Güney Afrika'nın otlakları ve savanları; göç eden otçul sürü hayvanı",
+    "distinctive_feature": "Vücudunu baştan ayağa saran siyah ve beyaz çizgileri her bireyde farklı bir desen oluşturur.",
+    "fascinating_detail": "Sürü halinde yan yana durduklarında çizgileri birbirine karışarak avcıların tek bir hedef seçmesini zorlaştırır."
+  },
+  {
+    "tr": "Ayı",
+    "en": "Bear",
+    "ku": "Hirç",
+    "description": "İri gövdeli ve güçlü pençeli bir memeli olan ayı, hem bitkilerle hem de balık ve bal gibi besinlerle beslenir. Soğuk iklimlerde yaşayan türleri kışın derin bir dinlenme dönemine girer.",
+    "classification_or_origin": "Memeli Hayvan / Ayıgiller",
+    "location_or_function": "Ormanlar, dağlık bölgeler ve kutup çevreleri; tohum yayan ve besin dengesini koruyan hepçil",
+    "distinctive_feature": "Kalın kürkü, kısa kuyruğu ve topuklarını yere basarak yürümesini sağlayan geniş tabanlı ayakları vardır.",
+    "fascinating_detail": "Ağır görünmesine rağmen gerektiğinde saatte 50 kilometreye yakın hızla koşabilir ve ustaca ağaçlara tırmanabilir."
+  },
+  {
+    "tr": "Penguen",
+    "en": "Penguin",
+    "ku": "Penguen",
+    "description": "Uçamayan ama okyanuslarda adeta uçarcasına yüzen penguen, Güney Yarımküre'nin sevimli kuşudur. Siyah beyaz tüyleri ona sudaki avcılardan gizlenmesinde yardımcı olur.",
+    "classification_or_origin": "Kuş / Penguengiller",
+    "location_or_function": "Antarktika kıyıları ve Güney Yarımküre'nin soğuk denizleri; balık ve kril avlayan deniz kuşu",
+    "distinctive_feature": "Kanatları uçmak yerine su altında hızla ilerlemek için sert paletlere dönüşmüştür.",
+    "fascinating_detail": "Dondurucu soğuklarda ısınmak için binlercesi bir araya gelip sırayla dış halkadan iç halkaya geçer."
+  },
+  {
+    "tr": "Timsah",
+    "en": "Crocodile",
+    "ku": "Tîmsah",
+    "description": "Nehir ve bataklıkların zırhlı sürüngeni olan timsah, dinozorlar çağından beri neredeyse hiç değişmeden varlığını sürdürür. Suyun içinde gözleri ve burun delikleri dışarıda kalacak şekilde gizlice bekler.",
+    "classification_or_origin": "Sürüngen / Timsahgiller",
+    "location_or_function": "Tropikal nehirler, göller ve sulak alanlar; tatlı su ekosisteminin büyük avcısı",
+    "distinctive_feature": "Sert pullarla kaplı uzun gövdesi, güçlü kuyruğu ve olağanüstü basınç uygulayan çenesi vardır.",
+    "fascinating_detail": "Sıcak havalarda serinlemek için ter bezleri olmadığından kıyıya çıkıp ağzını genişçe açık tutar."
+  },
+  {
+    "tr": "Kartal",
+    "en": "Eagle",
+    "ku": "Eylo",
+    "description": "Gökyüzünün en görkemli yırtıcı kuşlarından biri olan kartal, geniş kanatlarıyla sıcak hava akımlarında süzülür. Yüksek kayalıklara ve dev ağaç tepelerine sağlam yuvalar kurar.",
+    "classification_or_origin": "Kuş / Atmacagiller",
+    "location_or_function": "Dağlık bölgeler, bozkırlar ve nehir vadileri; doğal dengeyi koruyan yırtıcı kuş",
+    "distinctive_feature": "Kıvrık güçlü gagası, keskin pençeleri ve kilometrelerce uzaktan küçük hareketleri seçen gözleri vardır.",
+    "fascinating_detail": "Yuvalarını her yıl yeni dallar ekleyerek büyütür; bazı eski yuvalar birkaç metre genişliğe ulaşabilir."
+  },
+  {
+    "tr": "Balık",
+    "en": "Fish",
+    "ku": "Masî",
+    "description": "Denizlerin, göllerin ve nehirlerin temel sakinleri olan balıklar, binlerce farklı renk ve boyutta bulunur. Solungaçları sayesinde suyun içindeki oksijeni doğrudan soluyabilirler.",
+    "classification_or_origin": "Omurgalı Su Canlısı / Balıklar",
+    "location_or_function": "Okyanuslar, denizler, nehirler ve göller; su altı besin zincirinin temel halkası",
+    "distinctive_feature": "Pullarla kaplı kaygan gövdesi, yön veren yüzgeçleri ve su altında nefes almasını sağlayan solungaçları vardır.",
+    "fascinating_detail": "Pek çok türü, yan taraflarında bulunan özel duyu çizgisiyle sudaki en küçük titreşimleri bile hissedebilir."
+  },
+  {
+    "tr": "Kurbağa",
+    "en": "Frog",
+    "ku": "Beq",
+    "description": "Hem suda hem karada yaşayabilen kurbağa, yaşamına suda kuyruklu bir iribaş olarak başlar. Büyüdükçe bacakları gelişir ve uzun sıçramalarla böcek avlayan bir amfibiye dönüşür.",
+    "classification_or_origin": "Amfibi / Kuyruksuz İkiyaşamlılar",
+    "location_or_function": "Göletler, dereler, bataklıklar ve nemli ormanlar; böcek nüfusunu dengeleyen canlı",
+    "distinctive_feature": "Nemli ve pürüzsüz derisi, güçlü arka bacakları ve hızla fırlayan yapışkan dili vardır.",
+    "fascinating_detail": "Suyu ağzıyla içmek yerine doğrudan gövdesindeki ince deriden emerek vücuduna alır."
+  },
+  {
+    "tr": "Yunus",
+    "en": "Dolphin",
+    "ku": "Dolfîn",
+    "description": "Zekâsı ve oyuncu davranışlarıyla bilinen yunus, denizlerde yaşayan sosyal bir memelidir. Balık değildir; tıpkı insanlar gibi akciğerleriyle nefes almak için su yüzeyine çıkar.",
+    "classification_or_origin": "Memeli Hayvan / Yunusgiller",
+    "location_or_function": "Dünyanın ılıman ve tropikal denizleri ile bazı büyük nehirler; sosyal deniz avcısı",
+    "distinctive_feature": "Başının tepesinde nefes deliği, kıvrık sırt yüzgeci ve ses dalgalarıyla yön bulma yeteneği vardır.",
+    "fascinating_detail": "Uyurken boğulmamak için beyninin yalnızca bir yarısını dinlendirir, diğer yarısı uyanık kalır."
+  },
+  {
+    "tr": "Balina",
+    "en": "Whale",
+    "ku": "Balîna",
+    "description": "Dünya tarihinde yaşamış en büyük canlıları barındıran balina, okyanusların dev memelisidir. Bazı türleri dişliyken, bazıları dev ağızlarındaki süzgeçlerle minik deniz canlılarını süzer.",
+    "classification_or_origin": "Memeli Hayvan / Balinalar",
+    "location_or_function": "Tüm dünya okyanusları; okyanus besin döngüsünü zenginleştiren deniz memelisi",
+    "distinctive_feature": "Yatay kuyruk yüzgeci ve başının tepesinden buhar püskürten solunum deliği vardır.",
+    "fascinating_detail": "Bazı türleri okyanusların derinliklerinde yüzlerce kilometre öteden duyulabilen uzun şarkılar söyler."
+  },
+  {
+    "tr": "Sincap",
+    "en": "Squirrel",
+    "ku": "Sîmore",
+    "description": "Ağaç dallarında hızla koşturan sincap, fındık, ceviz ve meşe palamudu toplayan hareketli bir kemirgendir. Kış için toprağa gömdüğü tohumların bir kısmını unutması yeni ağaçların büyümesini sağlar.",
+    "classification_or_origin": "Memeli Hayvan / Sincapgiller",
+    "location_or_function": "Ormanlar, korular ve şehir parkları; unuttuğu tohumlarla yeni ağaçlar yeşerten doğa bahçıvanı",
+    "distinctive_feature": "Dallardan atlarken paraşüt ve denge çubuğu gibi kullandığı kabarık, uzun bir kuyruğu vardır.",
+    "fascinating_detail": "Ön dişleri yaşamı boyunca uzamaya devam eder; sert kabuklu yemişleri kemirerek bu dişleri törpüler."
+  },
+  {
+    "tr": "Tavşan",
+    "en": "Rabbit",
+    "ku": "Kîvroşk",
+    "description": "Uzun kulakları ve yumuşak tüyleriyle sevilen tavşan, hızlı zıplayabilen otçul bir memelidir. Tehlikelerden korunmak için yer altına bağlantılı tüneller ve yuvalar kazar.",
+    "classification_or_origin": "Memeli Hayvan / Tavşangiller",
+    "location_or_function": "Çayırlar, orman kenarları ve otlaklar; otçul beslenici ve birçok avcı için önemli besin kaynağı",
+    "distinctive_feature": "Sesleri çok uzaklardan algılayan uzun kulakları, ponpon benzeri kısa kuyruğu ve güçlü arka bacakları vardır.",
+    "fascinating_detail": "Gözleri başının iki yanında yer aldığı için başını çevirmeden neredeyse etrafının tamamını görebilir."
+  },
+  {
+    "tr": "İnek",
+    "en": "Cow",
+    "ku": "Çêlek",
+    "description": "Çiftliklerin sakin ve faydalı memelisi olan inek, taze otlarla beslenerek besleyici süt üretir. Sürü içinde yaşamayı sever ve diğer sürü arkadaşlarıyla güçlü bağlar kurar.",
+    "classification_or_origin": "Memeli Hayvan / Boynuzlugiller",
+    "location_or_function": "Çiftlikler, meralar ve yeşil çayırlar; süt ve tarım ekonomisinde insanlara destek olan evcil hayvan",
+    "distinctive_feature": "Sert bitkileri sindirebilmek için dört ayrı bölmeden oluşan özel bir midesi vardır.",
+    "fascinating_detail": "Koku alma duyusu o kadar gelişmiştir ki rüzgârla gelen kokuları kilometrelerce öteden fark edebilir."
+  },
+  {
+    "tr": "At",
+    "en": "Horse",
+    "ku": "Hesp",
+    "description": "Yüzyıllar boyunca insanlara ulaşımda ve tarımda yoldaşlık eden at, güçlü ve hızlı bir memelidir. Geniş ovalarda koşmayı sever ve insan duygularına karşı oldukça duyarlıdır.",
+    "classification_or_origin": "Memeli Hayvan / Atgiller",
+    "location_or_function": "Çiftlikler, bozkırlar ve çayırlar; ulaşım, spor ve arkadaşlıkta insanlarla iş birliği yapan otçul",
+    "distinctive_feature": "Her ayağında tek bir sert toynak, uzun bir yele ve dalgalanan kabarık bir kuyruk bulunur.",
+    "fascinating_detail": "Bacaklarındaki özel kilitlenme mekanizması sayesinde kısa kestirmelerini ayakta uyuyarak yapabilir."
+  },
+  {
+    "tr": "Koyun",
+    "en": "Sheep",
+    "ku": "Mîh",
+    "description": "Yumuşak yünüyle bilinen koyun, otlaklarda kalabalık sürüler halinde dolaşan barışçıl bir çiftlik hayvanıdır. Yününden sıcak tutan giysiler, sütünden ise lezzetli peynir ve yoğurt yapılır.",
+    "classification_or_origin": "Memeli Hayvan / Boynuzlugiller",
+    "location_or_function": "Meralar, yaylalar ve çiftlikler; yün ve süt sağlayan, otları kısaltarak meraları düzenleyen otçul",
+    "distinctive_feature": "Soğuk havalardan koruyan kalın, kıvırcık yün tabakası ve yatay dikdörtgen göz bebekleri vardır.",
+    "fascinating_detail": "Hafızası şaşırtıcı derecede güçlüdür; onlarca farklı insan ve sürü arkadaşının yüzünü yıllarca hatırlayabilir."
+  },
+  {
+    "tr": "Keçi",
+    "en": "Goat",
+    "ku": "Bizin",
+    "description": "Meraklı ve enerjik bir çiftlik hayvanı olan keçi, dik kayalıklara bile kolayca tırmanabilir. İnsanların binlerce yıl önce evcilleştirdiği en dayanıklı hayvanlardan biridir.",
+    "classification_or_origin": "Memeli Hayvan / Boynuzlugiller",
+    "location_or_function": "Dağlık bölgeler, makilikler ve çiftlikler; süt ve kıl sağlayan, çalılıkları temizleyen çevik otçul",
+    "distinctive_feature": "Esnek yarık toynakları, geriye kıvrılan boynuzları ve çenesinin altında sakal benzeri tüyleri vardır.",
+    "fascinating_detail": "Yatay göz bebekleri başını eğip otlarken bile etrafındaki tehlikeleri geniş bir açıyla görmesini sağlar."
+  },
+  {
+    "tr": "Baykuş",
+    "en": "Owl",
+    "ku": "Kund",
+    "description": "Gecelerin sessiz avcısı olan baykuş, karanlıkta keskin gözleri ve üstün işitme duyusuyla avlanır. Gündüzleri ağaç kovuklarında ya da sık dalların arasında gizlenerek dinlenir.",
+    "classification_or_origin": "Kuş / Baykuşgiller",
+    "location_or_function": "Ormanlar, tarlalar ve eski yapılar; gece kemirgenlerini avlayarak ekosistemi dengeleyen yırtıcı",
+    "distinctive_feature": "Yüz tüyleri sesleri kulaklarına toplayan bir çanak şeklindedir ve uçarken neredeyse hiç ses çıkarmaz.",
+    "fascinating_detail": "Göz kürelerini yuvasında oynatamadığı için başını yaklaşık 270 derece döndürerek arkasına bakabilir."
+  },
+  {
+    "tr": "Kelebek",
+    "en": "Butterfly",
+    "ku": "Perperîk",
+    "description": "Rengârenk kanatlarıyla bahçeleri süsleyen kelebek, tırtıldan kozaya uzanan mucizevi bir başkalaşım geçirir. Çiçeklerden nektar içerken polen taşıyarak bitkilerin çoğalmasına yardım eder.",
+    "classification_or_origin": "Böcek / Pullukanatlılar",
+    "location_or_function": "Çayırlar, bahçeler ve orman açıklıkları; çiçeklerin tozlaşmasını sağlayan önemli böcek",
+    "distinctive_feature": "Mikroskobik renkli pullarla kaplı dört geniş kanadı ve pipet gibi kıvrılan ince hortumu vardır.",
+    "fascinating_detail": "Tat alma alıcıları ayaklarında bulunur; konduğu yaprağın tadını ayaklarıyla dokunarak anlar."
+  },
+  {
+    "tr": "Arı",
+    "en": "Bee",
+    "ku": "Mêşa hingiv",
+    "description": "Doğanın en çalışkan böceklerinden biri olan arı, çiçeklerden topladığı nektarı kovanda bala dönüştürür. Çiçekten çiçeğe konarak meyve ve sebzelerin oluşması için hayati tozlaşma yapar.",
+    "classification_or_origin": "Böcek / Zar Kanatlılar",
+    "location_or_function": "Çiçekli çayırlar, bahçeler ve ormanlar; doğanın en önemli tozlaştırıcısı ve bal üreticisi",
+    "distinctive_feature": "Sarı siyah çizgili tüylü gövdesi ve polen taşımaya yarayan arka bacak sepetçikleri vardır.",
+    "fascinating_detail": "Yeni bir çiçek tarlası bulduğunda kovana dönüp özel bir sekiz dansı yaparak diğerlerine yönünü ve uzaklığını tarif eder."
+  },
+  {
+    "tr": "Karınca",
+    "en": "Ant",
+    "ku": "Mêrû",
+    "description": "Milyonlarcası bir arada düzen içinde yaşayan karınca, takım çalışmasının doğadaki en güzel örneğidir. Toprağın altına karmaşık odacıklar ve uzun tüneller kazarak yuvasını kurar.",
+    "classification_or_origin": "Böcek / Zar Kanatlılar",
+    "location_or_function": "Kutuplar hariç tüm karalar; toprağı havalandıran ve doğadaki artıkları temizleyen çalışkan böcek",
+    "distinctive_feature": "İnce beli, dirsekli antenleri ve iş bölümüyle yönetilen kalabalık koloni yaşamı vardır.",
+    "fascinating_detail": "Kendi vücut ağırlığının 10 ila 50 katı kadar ağır parçaları çenesiyle taşıyabilir."
+  },
+  {
+    "tr": "Yılan",
+    "en": "Snake",
+    "ku": "Mar",
+    "description": "Bacakları olmadan kıvrılarak ilerleyen yılan, dünyanın birçok farklı iklimine uyum sağlamış bir sürüngendir. Çoğu türü zehirsizdir ve tarlalardaki kemirgen sayısını dengede tutar.",
+    "classification_or_origin": "Sürüngen / Pullular",
+    "location_or_function": "Ormanlar, çöller, çayırlar ve sulak alanlar; kemirgen ve böcek nüfusunu kontrol eden avcı",
+    "distinctive_feature": "Göz kapakları yoktur; gözlerini şeffaf bir pul tabakası korur ve büyüdükçe eski derisini tek parça halinde değiştirir.",
+    "fascinating_detail": "Çatallı dilini sık sık dışarı çıkararak havadaki koku parçacıklarını toplar ve yolunu bulur."
+  },
+  {
+    "tr": "Fare",
+    "en": "Mouse",
+    "ku": "Mişk",
+    "description": "Küçük, hızlı ve meraklı bir kemirgen olan fare, özellikle geceleri yiyecek aramak için yuvasından çıkar. Çok dar aralıklardan bile kıvrak gövdesi sayesinde kolayca geçebilir.",
+    "classification_or_origin": "Memeli Hayvan / Sıçangiller",
+    "location_or_function": "Tarlalar, ormanlar, depolar ve şehir çevreleri; tohum yayan ve besin zincirinde önemli yer tutan kemirgen",
+    "distinctive_feature": "Yuvarlak büyük kulakları, uzun ince kuyruğu ve sürekli uzayan keskin ön dişleri vardır.",
+    "fascinating_detail": "İnsan kulağının duyamayacağı kadar ince frekanslarda minik şarkılara benzeyen seslerle iletişim kurabilir."
+  },
+  {
+    "tr": "Geyik",
+    "en": "Deer",
+    "ku": "Ask",
+    "description": "Zarif yürüyüşü ve ince uzun bacaklarıyla ormanların en estetik hayvanlarından biri olan geyik, ürkek ve hızlı bir otçuldur. Yaprak, filiz ve taze otlarla beslenir.",
+    "classification_or_origin": "Memeli Hayvan / Geyikgiller",
+    "location_or_function": "Ormanlar, korular ve açık çayırlar; bitki örtüsünü şekillendiren zarif otçul",
+    "distinctive_feature": "Erkeklerinin başında her yıl yenilenen dallı kemik boynuzlar büyür.",
+    "fascinating_detail": "Yavrularının sırtındaki beyaz benekler, orman zeminine düşen güneş beneklerine benzeyerek onları gizler."
+  },
+  {
+    "tr": "Kurt",
+    "en": "Wolf",
+    "ku": "Gur",
+    "description": "Aile bağları çok güçlü olan kurt, sürü halinde yaşayan ve birlikte avlanan zeki bir yırtıcıdır. Uzun ulumalarıyla kilometrelerce ötedeki sürü üyeleriyle haberleşir.",
+    "classification_or_origin": "Memeli Hayvan / Köpekgiller",
+    "location_or_function": "Ormanlar, tundralar ve dağlık bozkırlar; sürü sağlığını ve doğa dengesini koruyan tepe avcı",
+    "distinctive_feature": "Kalın çift katmanlı kürkü, uzun bacakları ve kilometrelerce öteden duyulan korolu uluması vardır.",
+    "fascinating_detail": "Evcil köpeklerin tüm ırkları binlerce yıl önce bu yabani atadan türemiştir."
+  },
+  {
+    "tr": "Tilki",
+    "en": "Fox",
+    "ku": "Rovî",
+    "description": "Kurnazlığı ve çevikliğiyle masallara konu olan tilki, tek başına avlanan meraklı bir memelidir. Meyvelerden böceklere ve küçük kemirgenlere kadar çok çeşitli besinlerle beslenir.",
+    "classification_or_origin": "Memeli Hayvan / Köpekgiller",
+    "location_or_function": "Ormanlar, kırsal alanlar, çöller ve şehir kenarları; kemirgenleri azaltan uyum yeteneği yüksek hepçil",
+    "distinctive_feature": "Sivri burnu, dik üçgen kulakları ve kışın battaniye gibi burnuna sardığı kabarık kuyruğu vardır.",
+    "fascinating_detail": "Kar altındaki minik kemirgenlerin yerini Dünya'nın manyetik alanından faydalanarak sıçrayıp yakalayabilir."
+  },
+  {
+    "tr": "Kuş",
+    "en": "Bird",
+    "ku": "Çûk",
+    "description": "Tüylü gövdeleri ve kanatlarıyla gökyüzünde özgürce süzülen kuşlar, Dünya'nın her kıtasında yaşar. Kimi türleri mevsim değişince binlerce kilometre yol katederek göç eder.",
+    "classification_or_origin": "Omurgalı Hayvan / Kuşlar Sınıfı",
+    "location_or_function": "Ormanlar, denizler, çöller ve şehirler; tohum yayan, böcek kontrol eden ve şarkılarıyla doğayı canlandıran canlı",
+    "distinctive_feature": "Vücutları hafif tüylerle kaplıdır, dişsiz gagaları vardır ve uçmayı kolaylaştıran içi boşluklu kemiklere sahiptir.",
+    "fascinating_detail": "Bilim insanlarına göre bu kanatlı canlılar, milyonlarca yıl önce yaşamış tüylü dinozorların günümüzdeki akrabalarıdır."
+  },
+  {
+    "tr": "Ördek",
+    "en": "Duck",
+    "ku": "Werdek",
+    "description": "Göletlerde ve derelerde neşeyle yüzen ördek, hem suda hem havada ustaca hareket edebilen bir su kuşudur. Yavruları yumurtadan çıktıktan kısa süre sonra annelerinin peşinden yüzmeye başlar.",
+    "classification_or_origin": "Kuş / Ördekgiller",
+    "location_or_function": "Göller, nehirler, sulak alanlar ve parklar; su bitkileri ve böceklerle beslenen su kuşu",
+    "distinctive_feature": "Kürek gibi çalışan perdeli ayakları ve suyu süzmeye yarayan yassı geniş gagası vardır.",
+    "fascinating_detail": "Tüylerini kuyruk dibindeki özel yağ bezinden aldığı yağla kapladığı için saatlerce yüzse bile ıslanmaz."
+  },
+  {
+    "tr": "Tavuk",
+    "en": "Chicken",
+    "ku": "Mirîşk",
+    "description": "Çiftliklerin en tanıdık kuşlarından biri olan tavuk, toprağı eşeleyerek tohum ve böcek arar. Yumurtalarını korumak için özenle kuluçkaya yatar ve yavrularına büyük şefkat gösterir.",
+    "classification_or_origin": "Kuş / Sülüngiller",
+    "location_or_function": "Çiftlikler ve köyler; yumurta sağlayan ve bahçedeki zararlı böcekleri temizleyen evcil kuş",
+    "distinctive_feature": "Başının tepesinde kırmızı ibiği ve toprağı kazımaya elverişli güçlü pençeli ayakları vardır.",
+    "fascinating_detail": "Yaklaşık 30 farklı ses çıkararak arkadaşlarına yemek bulduğunu ya da gökyüzünde yırtıcı gördüğünü haber verebilir."
+  },
+  {
+    "tr": "Horoz",
+    "en": "Rooster",
+    "ku": "Dîk",
+    "description": "Sabahın ilk ışıklarıyla birlikte ötüşüyle bilinen horoz, kümesin koruyucu ve dikkatli lideridir. Parlak renkli uzun kuyruk tüyleriyle hemen fark edilir.",
+    "classification_or_origin": "Kuş / Sülüngiller",
+    "location_or_function": "Çiftlikler ve kümesler; sürüsünü tehlikelere karşı uyaran ve yemek bulunca paylaşan koruyucu kuş",
+    "distinctive_feature": "Başında büyük kırmızı bir ibik, parlak kavisli kuyruk tüyleri ve bacaklarında savunma mahmuzları bulunur.",
+    "fascinating_detail": "İçsel biyolojik saati o kadar hassastır ki tamamen karanlık bir odada bile gün doğumunu bilip ötebilir."
+  },
+  {
+    "tr": "Deve",
+    "en": "Camel",
+    "ku": "Hêştir",
+    "description": "Kızgın çöllerin dayanıklı yolcusu olan deve, günlerce susuz ve yemeksiz yürüyebilir. Uzun kirpikleri ve kapanabilen burun delikleri sayesinde kum fırtınalarından etkilenmez.",
+    "classification_or_origin": "Memeli Hayvan / Devegiller",
+    "location_or_function": "Asya ve Afrika'nın kurak çölleri; çöl yaşamına ve uzun yolculuklara uyum sağlamış güçlü memeli",
+    "distinctive_feature": "Sırtında enerji deposu olarak yağ biriktiren bir veya iki hörgücü ve kuma batmayan geniş tabanlı ayakları vardır.",
+    "fascinating_detail": "Hörgücünde su değil yağ depolar; su bulduğunda ise yalnızca birkaç dakika içinde 100 litreden fazla su içebilir."
+  },
+  {
+    "tr": "Yarasa",
+    "en": "Bat",
+    "ku": "Şevşevok",
+    "description": "Gerçek anlamda kanat çırparak uçabilen tek memeli olan yarasa, genellikle geceleri aktif olur. Gündüzleri mağara tavanlarında ya da ağaç dallarında baş aşağı asılarak uyur.",
+    "classification_or_origin": "Memeli Hayvan / Yarasalar",
+    "location_or_function": "Mağaralar, ormanlar ve şehir parkları; bir gecede yüzlerce sivrisinek yiyen ve çiçek tozlaştıran memeli",
+    "distinctive_feature": "Uzun parmak kemikleri arasına gerilmiş ince, esnek deri kanatları vardır.",
+    "fascinating_detail": "Karanlıkta yolunu bulmak için çıkardığı yüksek frekanslı seslerin yankılarını dinleyerek adeta sesle görür."
+  },
+  {
+    "tr": "Örümcek",
+    "en": "Spider",
+    "ku": "Pîrhevok",
+    "description": "İncecik ve şaşırtıcı derecede sağlam ağlar ören örümcek, böcek değil bir eklembacaklıdır. Bahçe ve ormanlardaki zararlı böcekleri yakalayarak doğanın dengesine büyük katkı sağlar.",
+    "classification_or_origin": "Eklembacaklı / Örümcekgiller",
+    "location_or_function": "Ormanlar, bahçeler, mağaralar ve ev köşeleri; böcek nüfusunu dengeleyen usta ağ ustası",
+    "distinctive_feature": "Altı yerine sekiz bacağı, iki parçalı gövdesi ve ipek üreten özel bezleri vardır.",
+    "fascinating_detail": "Ürettiği ipek tel, aynı kalınlıktaki bir çelik telden bile daha dayanıklı ve esnektir."
+  },
+  {
+    "tr": "Sinek",
+    "en": "Fly",
+    "ku": "Mêş",
+    "description": "Dünyanın hemen her yerinde görülebilen sinek, havada ani dönüşler yapabilen çok çevik bir böcektir. Doğadaki çürüyen organik maddeleri parçalayarak toprağa geri kazandırır.",
+    "classification_or_origin": "Böcek / İki Kanatlılar",
+    "location_or_function": "Dünya genelinde doğal ve kentsel alanlar; ayrıştırıcı ve birçok kuş ile kurbağanın besin kaynağı",
+    "distinctive_feature": "Binlerce minik mercekten oluşan büyük petek gözleri ve yalnızca tek çift uçuş kanadı vardır.",
+    "fascinating_detail": "Ayaklarındaki mikroskobik kıllar ve yapışkan yastıkçıklar sayesinde tavanda baş aşağı kolayca yürüyebilir."
+  },
+  {
+    "tr": "Akrep",
+    "en": "Scorpion",
+    "ku": "Dûpişk",
+    "description": "Çöl ve kayalıkların kadim sakini olan akrep, milyonlarca yıldır yeryüzünde yaşayan bir eklembacaklıdır. Gündüzleri taş altlarında gizlenir, gece olunca böcek avlamak için dışarı çıkar.",
+    "classification_or_origin": "Eklembacaklı / Örümceğimsiler",
+    "location_or_function": "Çöller, kayalık yamaçlar ve sıcak kurak bölgeler; gece avlanan böcek kontrolcüsü",
+    "distinctive_feature": "Önde iki güçlü kıskacı ve sırtına doğru kıvrılan iğneli uzun bir kuyruğu vardır.",
+    "fascinating_detail": "Üzerine morötesi (UV) ışık tutulduğunda kabuğundaki özel maddeler nedeniyle parlak mavi-yeşil renkte parlar."
+  },
+  {
+    "tr": "Ahtapot",
+    "en": "Octopus",
+    "ku": "Heştpê",
+    "description": "Denizlerin en zeki omurgasızlarından biri olan ahtapot, problem çözme ve saklanma konusunda gerçek bir ustadır. Tehlike anında suyun içine koyu bir mürekkep bulutu püskürterek kaçar.",
+    "classification_or_origin": "Yumuşakça / Kafadanbacaklılar",
+    "location_or_function": "Mercan resifleri ve kayalık deniz dipleri; zeki ve gizlenmede usta deniz avcısı",
+    "distinctive_feature": "Vantuzlarla kaplı sekiz esnek kolu, kemiksiz yumuşak gövdesi ve saniyeler içinde renk değiştiren derisi vardır.",
+    "fascinating_detail": "Vücudunda üç kalp, mavi renkli kan ve her kolunda ayrı karar verebilen sinir kümeleri bulunur."
+  },
+  {
+    "tr": "Panda",
+    "en": "Giant panda",
+    "ku": "Panda",
+    "description": "Siyah beyaz tüyleriyle tüm dünyanın sevdiği panda, Çin'in sisli dağ ormanlarında yaşayan barışçıl bir ayı türüdür. Günün büyük bölümünü bambu saplarını keyifle çiğneyerek geçirir.",
+    "classification_or_origin": "Memeli Hayvan / Ayıgiller",
+    "location_or_function": "Orta Çin'in dağlık bambu ormanları; bambu ormanlarının korunmasının simgesi",
+    "distinctive_feature": "Göz çevresinde, kulaklarında ve omuzlarında siyah lekeler bulunan bembeyaz kürklü bir gövdesi vardır.",
+    "fascinating_detail": "Bambu saplarını sıkıca tutabilmek için bilek kemiğinden gelişmiş, başparmağa benzeyen ekstra bir çıkıntıya sahiptir."
+  },
+  {
+    "tr": "Panter",
+    "en": "Black panther",
+    "ku": "Panter",
+    "description": "Koyu siyah postuyla gecenin gölgesine benzeyen panter, aslında melanizm adı verilen pigment fazlasına sahip bir leopar veya jaguardır. Ağaçlara ustalıkla tırmanır ve sessizce avlanır.",
+    "classification_or_origin": "Memeli Hayvan / Kedigiller",
+    "location_or_function": "Asya, Afrika ve Güney Amerika'nın yoğun tropikal ormanları; gece aktif büyük avcı",
+    "distinctive_feature": "Kapkara görünen kürkünün altında, güneş ışığı vurduğunda seçilebilen gizli benek desenleri bulunur.",
+    "fascinating_detail": "Kendi ağırlığından bile ağır avları güçlü çenesiyle tutarak ağaç dallarının tepesine çıkarabilir."
+  },
+  {
+    "tr": "Manda",
+    "en": "Water buffalo",
+    "ku": "Gamêş",
+    "description": "Suyu ve çamurlu göletleri çok seven manda, iri yapılı ve güçlü bir çiftlik ve sulak alan memelisidir. Zengin ve kıvamlı sütünden özellikle geleneksel kaymak ve peynir yapılır.",
+    "classification_or_origin": "Memeli Hayvan / Boynuzlugiller",
+    "location_or_function": "Sulak alanlar, sazlıklar ve nehir kenarları; tarım ve süt üretiminde değerli otçul",
+    "distinctive_feature": "Koyu gri derisi, geriye doğru geniş hilal şeklinde kıvrılan iri boynuzları ve çamur banyosu alışkanlığı vardır.",
+    "fascinating_detail": "Vücudunu kalın bir çamur tabakasıyla kaplayarak hem güneşten korunur hem de sinekleri kendinden uzak tutar."
+  },
+  {
+    "tr": "Kaz",
+    "en": "Goose",
+    "ku": "Qaz",
+    "description": "Göç ederken gökyüzünde kusursuz bir V harfi oluşturan kaz, sosyal ve güçlü bir su kuşudur. Eşine ve sürüsüne çok bağlıdır; tehlike gördüğünde yüksek sesle bağırarak herkesi uyarır.",
+    "classification_or_origin": "Kuş / Ördekgiller",
+    "location_or_function": "Göller, çayırlar ve çiftlikler; uzun mesafeler uçabilen göçmen su kuşu",
+    "distinctive_feature": "Uzun boynu, güçlü kanatları ve yüksek sesli koruyucu çağrıları vardır.",
+    "fascinating_detail": "Göç sırasında V düzeninde uçmaları rüzgâr direncini azaltır ve öndeki yorulunca arkadaki liderliği devralır."
+  },
+  {
+    "tr": "Deve Kuşu",
+    "en": "Ostrich",
+    "ku": "Hêştirçûk",
+    "description": "Dünyanın yaşayan en büyük ve en ağır kuşu olan deve kuşu, uçamaz ama kara üzerinde yarış arabası gibi koşar. Savanlarda uzun boynu sayesinde uzaklardaki tehlikeleri erkenden görür.",
+    "classification_or_origin": "Kuş / Devekuşugiller",
+    "location_or_function": "Afrika'nın savanları ve yarı kurak ovaları; hızlı koşucu otçul ve böcekçil kuş",
+    "distinctive_feature": "Her ayağında yalnızca iki parmak bulunur ve kanatlı canlılar dünyasının en büyük gözlerine sahiptir.",
+    "fascinating_detail": "Tek bir adımı 3 ila 5 metre uzunluğa ulaşabilir ve saatte yaklaşık 70 kilometre hızla koşabilir."
+  },
+  {
+    "tr": "Koala",
+    "en": "Koala",
+    "ku": "Koala",
+    "description": "Avustralya'nın okaliptüs ağaçlarında yaşayan koala, yumuşak gri tüylü sevimli bir keselidir. Ayıya benzese de aslında kangurularla akrabadır ve yavrusunu kesesinde büyütür.",
+    "classification_or_origin": "Memeli Hayvan / Keseliler",
+    "location_or_function": "Doğu Avustralya'nın okaliptüs ormanları; yapraklarla beslenen ağaç sakini",
+    "distinctive_feature": "Büyük tüylü kulakları, iri siyah burnu ve dalları kavramak için her elinde ikişer başparmağı vardır.",
+    "fascinating_detail": "Yediği yapraklar çok az enerji verdiği için günün yaklaşık 18 ila 20 saatini ağaç dallarında uyuyarak geçirir."
+  },
+  {
+    "tr": "Yengeç",
+    "en": "Crab",
+    "ku": "Kevjal",
+    "description": "Kumsallarda ve deniz diplerinde yan yan koşmasıyla tanınan yengeç, sert dış kabuklu bir kabukludur. İki güçlü kıskacıyla hem yiyeceklerini parçalar hem de kendini savunur.",
+    "classification_or_origin": "Eklembacaklı / On Ayaklı Kabuklular",
+    "location_or_function": "Okyanuslar, kıyılar, mercan resifleri ve tatlı sular; deniz tabanının temizlik görevlisi",
+    "distinctive_feature": "Yassı sert kabuğu, önde iki kıskacı ve bacak eklemlerinin yapısı nedeniyle karakteristik yan yürüyüşü vardır.",
+    "fascinating_detail": "Büyüdükçe eski kabuğuna sığmaz; eski zırhını çıkarır ve yerine yenisi sertleşene kadar kayaların arasında saklanır."
+  },
+  {
+    "tr": "Denizanası",
+    "en": "Jellyfish",
+    "ku": "Bûka deryayê",
+    "description": "Şeffaf bir şemsiyeyi andıran gövdesiyle sularda dans eder gibi süzülen denizanası, okyanusların en eski canlılarındandır. Bazı türleri karanlık derinliklerde kendi ışığını üretebilir.",
+    "classification_or_origin": "Omurgasız Su Canlısı / Knidliler",
+    "location_or_function": "Dünyanın tüm denizleri ve okyanusları; plankton ve küçük deniz canlılarıyla beslenen sürükleyici canlı",
+    "distinctive_feature": "Vücudunun yaklaşık yüzde 95'i sudan oluşur; beyni, kalbi ve kemikleri yoktur.",
+    "fascinating_detail": "Bazı özel türleri yaşlandığında ya da yaralandığında hücrelerini yenileyerek tekrar gençlik evresine dönebilir."
+  },
+  {
+    "tr": "Leylek",
+    "en": "Stork",
+    "ku": "Legleg",
+    "description": "Baharın müjdecisi olarak bilinen leylek, her yıl Afrika ile Avrupa arasında binlerce kilometre göç eden uzun bacaklı bir kuştur. Genellikle çatı tepelerine ve yüksek direklere büyük yuvalar kurar.",
+    "classification_or_origin": "Kuş / Leylekgiller",
+    "location_or_function": "Sulak alanlar, tarlalar ve köy çatıları; böcek, kurbağa ve fare avlayan göçmen kuş",
+    "distinctive_feature": "Siyah beyaz tüyleri, uzun kırmızı bacakları ve ince uzun kırmızı gagası vardır.",
+    "fascinating_detail": "Ötme sesi yerine gagasını hızlıca birbirine vurarak çıkardığı takırtı sesiyle eşiyle iletişim kurar."
+  },
+  {
+    "tr": "Kuğu",
+    "en": "Swan",
+    "ku": "Qû",
+    "description": "Uzun ve zarif boynuyla göllerin en asil su kuşlarından biri olan kuğu, su yüzeyinde kayar gibi süzülür. Ailesine son derece bağlıdır ve yavrularını sırtında taşıyarak korur.",
+    "classification_or_origin": "Kuş / Ördekgiller",
+    "location_or_function": "Göller, nehirler ve sakin koylar; su bitkileriyle beslenen zarif su kuşu",
+    "distinctive_feature": "Kar beyazı tüyleri, S harfi gibi kıvrılan ince boynu ve geniş kanat açıklığı vardır.",
+    "fascinating_detail": "Yavruyken gri-kahverengi tüylerle doğar, ancak büyüdükçe bembeyaz tüylere kavuşur ve çoğu türü eşiyle ömür boyu birlikte kalır."
+  },
+  {
+    "tr": "Martı",
+    "en": "Seagull",
+    "ku": "Qaqî",
+    "description": "Deniz kıyılarının ve vapurların neşeli yol arkadaşı olan martı, hem havada hem suda çok beceriklidir. Balıkların yanı sıra kıyılardaki küçük canlılarla da beslenebilir.",
+    "classification_or_origin": "Kuş / Martıgiller",
+    "location_or_function": "Deniz kıyıları, limanlar ve büyük göller; kıyı ekosisteminin zeki temizlikçisi",
+    "distinctive_feature": "Beyaz gövdesi, gri kanatları, perdeli ayakları ve güçlü sarı gagası vardır.",
+    "fascinating_detail": "Gözlerinin üzerindeki özel tuz bezleri sayesinde deniz suyunu içip fazla tuzu burnundan dışarı atabilir."
+  },
+  {
+    "tr": "Pelikan",
+    "en": "Pelican",
+    "ku": "Pelîkan",
+    "description": "Alt gagasının altındaki dev kesesiyle tanınan pelikan, büyük ve sosyal bir su kuşudur. Sürü halinde yüzerek balıkları sığ sulara doğru sıkıştırıp birlikte avlanır.",
+    "classification_or_origin": "Kuş / Pelikangiller",
+    "location_or_function": "Kıyı lagünleri, deltalar ve büyük göller; grup halinde balık avlayan iri su kuşu",
+    "distinctive_feature": "Gagasının altında kepçe gibi genişleyebilen esnek bir deri kesesi bulunur.",
+    "fascinating_detail": "Alt gagasındaki kese midesinden üç kat daha fazla su alabilir; yakaladığı balıkları yutmadan önce suyu kenarından süzer."
+  },
+  {
+    "tr": "Karga",
+    "en": "Crow",
+    "ku": "Qijik",
+    "description": "Kuşlar aleminin en zeki üyelerinden biri olan karga, problem çözme ve alet kullanma konusunda harikadır. Şehirlerden ormanlara kadar her ortamda kolayca uyum sağlayarak yaşar.",
+    "classification_or_origin": "Kuş / Kargagiller",
+    "location_or_function": "Ormanlar, tarlalar ve şehir parkları; doğadaki artıkları temizleyen zeki hepçil",
+    "distinctive_feature": "Parlak siyah veya gri-siyah tüyleri, güçlü düz gagası ve gür ötüşü vardır.",
+    "fascinating_detail": "İnsan yüzlerini yıllarca hafızasında tutabilir ve sert cevizleri kırmak için yola bırakıp araçların üzerinden geçmesini bekleyebilir."
+  },
+  {
+    "tr": "Papağan",
+    "en": "Parrot",
+    "ku": "Tûtî",
+    "description": "Tropikal ormanların rengârenk ve konuşkan sakini olan papağan, duyduğu sesleri taklit etme yeteneğiyle ünlüdür. Meraklı ve sosyal yapısıyla sürü halinde yaşamayı sever.",
+    "classification_or_origin": "Kuş / Papağangiller",
+    "location_or_function": "Tropikal ve subtropikal ormanlar; meyve ve tohumlarla beslenen sosyal kuş",
+    "distinctive_feature": "Sert kabukları kırabilen kanca biçimli gagası ve ikisi öne ikisi arkaya bakan kavrayıcı ayak parmakları vardır.",
+    "fascinating_detail": "Ayaklarını adeta bir el gibi kullanarak yiyeceklerini tutup ağzına götürebilen ender kuşlardandır."
+  },
+  {
+    "tr": "Bukalemun",
+    "en": "Chameleon",
+    "ku": "Bûqelemûn",
+    "description": "Renk değiştirme ustası olarak bilinen bukalemun, ağaç dallarında ağır ve dikkatli hareket eden ilginç bir kertenkeledir. Rengini yalnızca saklanmak için değil, duygularını ve sıcaklığını ayarlamak için de değiştirir.",
+    "classification_or_origin": "Sürüngen / Bukalemungiller",
+    "location_or_function": "Afrika, Madagaskar ve Akdeniz çevresindeki ağaçlık alanlar; böcek avlayan ağaç sürüngeni",
+    "distinctive_feature": "Birbirinden bağımsız hareket eden gözleri, kavrayıcı kıvrık kuyruğu ve renk değiştiren derisi vardır.",
+    "fascinating_detail": "Kendi gövdesinden daha uzun olan yapışkan dilini göz açıp kapayıncaya kadar fırlatarak böcek yakalayabilir."
+  },
+  {
+    "tr": "Kertenkele",
+    "en": "Lizard",
+    "ku": "Marmarok",
+    "description": "Güneşli kayalarda ve duvarlarda hızla koşan kertenkele, soğukkanlı bir sürüngendir. Sabahları güneşlenerek vücudunu ısıtır, sonra böcek avlamak için harekete geçer.",
+    "classification_or_origin": "Sürüngen / Pullular",
+    "location_or_function": "Kayalıklar, bahçeler, çöller ve ormanlar; böcek sayısını dengede tutan çevik sürüngen",
+    "distinctive_feature": "İnce pullu gövdesi, dört kısa bacağı ve hareketli göz kapakları bulunur.",
+    "fascinating_detail": "Bir avcı yakalamaya çalıştığında kuyruğunu bilerek bırakıp kaçabilir ve bir süre sonra yeni bir kuyruk büyütebilir."
+  },
+  {
+    "tr": "Kirpi",
+    "en": "Hedgehog",
+    "ku": "Jûjî",
+    "description": "Sırtı binlerce küçük dikenle kaplı olan kirpi, bahçelerin sevimli gece gezginidir. Tehlike sezdiğinde hızla kıvrılarak dikenli bir top haline gelir ve kendini korur.",
+    "classification_or_origin": "Memeli Hayvan / Kirpigiller",
+    "location_or_function": "Orman kenarları, çalılıklar ve bahçeler; salyangoz ve zararlı böcekleri yiyerek bahçeleri koruyan memeli",
+    "distinctive_feature": "Sırtında yaklaşık 5 bin ila 7 bin arasında sertleşmiş kıldan oluşan koruyucu diken taşır.",
+    "fascinating_detail": "Dikenlerini ok gibi fırlatamaz; tamamen savunma amaçlı olan bu dikenler yavrular doğduğunda yumuşaktır ve hızla sertleşir."
+  },
+  {
+    "tr": "Kanguru",
+    "en": "Kangaroo",
+    "ku": "Kangûrû",
+    "description": "Avustralya'nın simgesi olan kanguru, güçlü arka bacaklarıyla uzun sıçramalar yaparak ilerleyen keseli bir memelidir. Yeni doğan minik yavrusu aylarca annesinin sıcak kesesinde büyür.",
+    "classification_or_origin": "Memeli Hayvan / Keseliler",
+    "location_or_function": "Avustralya'nın geniş otlakları ve çalılıkları; sıçrayarak gezen otçul sürü hayvanı",
+    "distinctive_feature": "Karnında yavrusunu taşıdığı bir kesesi, dev arka ayakları ve denge sağlayan kalın kaslı kuyruğu vardır.",
+    "fascinating_detail": "Büyük ayakları ve ağır kuyruğu yüzünden ileri doğru metrelerce zıplayabilir ama geri geri yürüyemez."
+  },
+  {
+    "tr": "Gergedan",
+    "en": "Rhinoceros",
+    "ku": "Kergedan",
+    "description": "Kalın zırhı andıran derisiyle tarih öncesi çağlardan kalmış gibi görünen gergedan, iri ama otçul bir memelidir. Görme duyusu zayıf olsa da koku ve işitme duyuları çok güçlüdür.",
+    "classification_or_origin": "Memeli Hayvan / Gergedangiller",
+    "location_or_function": "Afrika savanları ve Güney Asya'nın ormanlık sulak alanları; dev otçul memeli",
+    "distinctive_feature": "Burnunun üzerinde kemikten değil, saç ve tırnak maddesi keratinden oluşan bir veya iki boynuz taşır.",
+    "fascinating_detail": "Kocaman gövdesine rağmen saatte 50 kilometreye varan hızlarla koşabilir ve çamur banyosu yapmaya bayılır."
+  },
+  {
+    "tr": "Su Aygırı",
+    "en": "Hippopotamus",
+    "ku": "Hespê avê",
+    "description": "Gündüzleri serinlemek için nehirlerde ve göllerde zaman geçiren su aygırı, Afrika'nın en ağır kara memelilerindendir. Gece serinliğinde kıyıya çıkıp bolca taze ot yer.",
+    "classification_or_origin": "Memeli Hayvan / Su Aygırıgiller",
+    "location_or_function": "Afrika'nın nehirleri, gölleri ve bataklık kıyıları; nehir ekosistemini besleyen dev yarı sucul otçul",
+    "distinctive_feature": "Dev ağız açıklığı, kalın çıplak derisi ve yüzerken dışarıda kalan göz ile kulak konumuna sahiptir.",
+    "fascinating_detail": "Derisi güneşten yanmasın diye kırmızımsı pembe renkte, doğal güneş kremi görevi gören özel bir sıvı salgılar."
+  },
+  {
+    "tr": "Çita",
+    "en": "Cheetah",
+    "ku": "Çîta",
+    "description": "Karadaki en hızlı hayvan olan çita, ince uzun bacakları ve esnek omurgasıyla rüzgâr gibi koşar. Diğer büyük kedilerin aksine gündüzleri açık savanlarda avlanmayı tercih eder.",
+    "classification_or_origin": "Memeli Hayvan / Kedigiller",
+    "location_or_function": "Afrika savanları ve İran'ın kurak düzlükleri; kısa mesafe koşusunda rekor sahibi avcı",
+    "distinctive_feature": "Gözlerinden ağzının iki yanına inen siyah çizgiler güneş parlamasını azaltmaya yarar.",
+    "fascinating_detail": "Sadece birkaç saniye içinde saatte 100 kilometrenin üzerine çıkabilir ama kükreyemez; kuş cıvıltısına benzeyen sesler çıkarır."
+  },
+  {
+    "tr": "Leopar",
+    "en": "Leopard",
+    "ku": "Pars",
+    "description": "Altın sarısı benekli kürküyle tanınan leopar, gizlilik ve tırmanma konusunda ustalaşmış büyük bir kedidir. Ormanlardan dağ eteklerine kadar çok farklı ortamlara kolayca uyum sağlar.",
+    "classification_or_origin": "Memeli Hayvan / Kedigiller",
+    "location_or_function": "Afrika ve Asya'nın ormanları, savanları ve kayalık bölgeleri; tek başına yaşayan çevik avcı",
+    "distinctive_feature": "Postunda içi açık renkli gül desenine benzeyen koyu halkalı benekler bulunur.",
+    "fascinating_detail": "Yakaladığı avları sırtlan veya aslanlardan korumak için yüksek ağaç dallarının tepesine taşıyabilir."
+  },
+  {
+    "tr": "Vaşak",
+    "en": "Lynx",
+    "ku": "Weşeq",
+    "description": "Ormanların sessiz ve gizemli kedisi olan vaşak, karlı arazilerde bile hiç zorlanmadan yürüyebilir. Türkiye'nin dağlık ormanlarında da yaşayan bu nadir canlı genellikle tek başına dolaşır.",
+    "classification_or_origin": "Memeli Hayvan / Kedigiller",
+    "location_or_function": "Avrupa, Asya ve Kuzey Amerika'nın dağlık ormanları; tavşan ve kemirgen nüfusunu dengeleyen avcı",
+    "distinctive_feature": "Kulak uçlarında siyah püskülleri, kısa küt kuyruğu ve kar ayakkabısına benzeyen geniş tüylü patileri vardır.",
+    "fascinating_detail": "Kulaklarındaki siyah püsküller bir anten gibi çalışarak çok hafif sesleri bile yakalamasına yardımcı olur."
+  },
+  {
+    "tr": "Sırtlan",
+    "en": "Hyena",
+    "ku": "Keftar",
+    "description": "Afrika savanlarının yanlış anlaşılan ama çok zeki hayvanlarından biri olan sırtlan, hem yetenekli bir avcı hem de doğanın en önemli temizlikçisidir. Kalabalık ve düzenli klanlar halinde yaşar.",
+    "classification_or_origin": "Memeli Hayvan / Sırtlangiller",
+    "location_or_function": "Afrika savanları ve Orta Doğu ile Asya'nın kurak bölgeleri; doğayı temizleyen sosyal yırtıcı",
+    "distinctive_feature": "Ön bacakları arka bacaklarından uzun olduğu için sırtı arkaya doğru eğimli görünür ve çenesi kemikleri kıracak kadar güçlüdür.",
+    "fascinating_detail": "Köpeğe benzemesine rağmen biyolojik olarak kedilere daha yakındır ve kahkahaya benzeyen seslerle heyecanını belli eder."
+  },
+  {
+    "tr": "Çakal",
+    "en": "Jackal",
+    "ku": "Çeqel",
+    "description": "Alacakaranlıkta ve geceleri aktif olan çakal, kurnaz ve çevik bir köpekgil türüdür. Küçük hayvanların yanı sıra meyveler ve böceklerle de beslenebilen uyumlu bir hepçildir.",
+    "classification_or_origin": "Memeli Hayvan / Köpekgiller",
+    "location_or_function": "Afrika, Asya ve Güneydoğu Avrupa'nın çalılık ve ovaları; ekosistemin fırsatçı temizlikçisi",
+    "distinctive_feature": "Altın sarısı ile gri tonlarında kürkü, uzun bacakları ve akşamları duyulan keskin ulumaları vardır.",
+    "fascinating_detail": "Eşler yaşam boyu birbirine sadık kalır ve yavrularını büyütmek için ailece nöbetleşe yiyecek taşırlar."
+  },
+  {
+    "tr": "Şempanze",
+    "en": "Chimpanzee",
+    "ku": "Şempanze",
+    "description": "Genetik olarak insanlara en yakın canlılardan biri olan şempanze, oldukça zeki ve duygusal bir büyük insansı maymundur. Ağaç dallarından yatak örer ve kalabalık topluluklarda yaşar.",
+    "classification_or_origin": "Memeli Hayvan / İnsansı Maymunlar",
+    "location_or_function": "Orta ve Batı Afrika'nın tropikal yağmur ormanları; tohum yayan sosyal primat",
+    "distinctive_feature": "Kuyruğu yoktur; güçlü kolları, anlamlı yüz ifadeleri ve ince dalları alet olarak kullanma becerisi vardır.",
+    "fascinating_detail": "Sert kabuklu yemişleri kırmak için taşları çekiç gibi, termit yuvalarından böcek çıkarmak için de ince çubukları olta gibi kullanır."
+  },
+  {
+    "tr": "Goril",
+    "en": "Gorilla",
+    "ku": "Gorîl",
+    "description": "Dünyanın en büyük primatı olan goril, heybetli görünümüne karşın aslında son derece nazik ve utangaç bir otçuldur. Aile grupları halinde yaşar ve yaprak, filiz ile meyve yer.",
+    "classification_or_origin": "Memeli Hayvan / İnsansı Maymunlar",
+    "location_or_function": "Orta Afrika'nın dağ ve ova yağmur ormanları; orman bitki örtüsünü yenileyen barışçıl dev",
+    "distinctive_feature": "Geniş omuzları, siyah gür kürkü ve lider yetişkin erkeklerin sırtında gümüş rengi tüyler bulunur.",
+    "fascinating_detail": "Her gece yaprak ve dalları bükerek kendine sıfırdan yeni, yumuşak bir uyku yuvası hazırlar."
+  },
+  {
+    "tr": "Orangutan",
+    "en": "Orangutan",
+    "ku": "Orangûtan",
+    "description": "Adı Malay dilinde 'orman insanı' anlamına gelen orangutan, yaşamının neredeyse tamamını yüksek ağaç tepelerinde geçirir. Uzun kızıl tüyleri ve sakin, zeki bakışlarıyla hemen tanınır.",
+    "classification_or_origin": "Memeli Hayvan / İnsansı Maymunlar",
+    "location_or_function": "Borneo ve Sumatra adalarının yağmur ormanları; ağaç tepelerinin tohum bahçıvanı",
+    "distinctive_feature": "Kızıl-turuncu uzun tüyleri ve kendi boyundan bile uzun, dallara uzanmaya elverişli kolları vardır.",
+    "fascinating_detail": "Yağmur yağdığında ıslanmamak için geniş orman yapraklarını koparıp başının üzerinde şemsiye gibi tutar."
+  },
+  {
+    "tr": "Tembel Hayvan",
+    "en": "Sloth",
+    "ku": "Ajelê teral",
+    "description": "Orta ve Güney Amerika'nın yağmur ormanlarında yaşayan tembel hayvan, dünyadaki en yavaş hareket eden memelilerden biridir. Bu yavaşlığı sayesinde yırtıcıların dikkatini çekmeden ağaçlarda güvenle yaşar.",
+    "classification_or_origin": "Memeli Hayvan / Dişsiz Memeliler",
+    "location_or_function": "Orta ve Güney Amerika tropikal yağmur ormanları; ağaç tepelerinde yaşayan yavaş otçul",
+    "distinctive_feature": "Kanca gibi kıvrılan uzun tırnaklarıyla dallara baş aşağı tutunarak uyur, yer ve dinlenir.",
+    "fascinating_detail": "O kadar ağır hareket eder ki nemli tüylerinin üzerinde yeşil yosunlar büyür ve bu yosunlar ona yapraklar arasında mükemmel bir kamuflaj sağlar."
+  },
+  {
+    "tr": "Karıncayiyen",
+    "en": "Anteater",
+    "ku": "Mêrûxwer",
+    "description": "Uzun boru biçimindeki burnuyla benzersiz bir görünüme sahip olan karıncayiyen, böcek yuvalarını bulmak için keskin koku alma duyusunu kullanır. Hiç dişi yoktur ama yiyeceğini şimşek hızıyla toplar.",
+    "classification_or_origin": "Memeli Hayvan / Dişsiz Memeliler",
+    "location_or_function": "Orta ve Güney Amerika'nın savan ve ormanları; termit ve böcek kolonilerini dengeleyen canlı",
+    "distinctive_feature": "Dişsiz uzun burnu, dev kazıcı ön pençeleri ve uyurken battaniye gibi üzerine örttüğü kabarık kuyruğu vardır.",
+    "fascinating_detail": "Yaklaşık 60 santimetre uzunluğundaki yapışkan dilini dakikada 150 kez dışarı çıkarıp geri çekebilir."
+  },
+  {
+    "tr": "Armadillo",
+    "en": "Armadillo",
+    "ku": "Armadîlo",
+    "description": "Vücudu kemiksi zırh plakalarıyla kaplı olan armadillo, İspanyolcada 'küçük zırhlı' anlamına gelir. Toprağı kazarak yer altında yuvalar açar ve böceklerle beslenir.",
+    "classification_or_origin": "Memeli Hayvan / Zırhlı Memeliler",
+    "location_or_function": "Amerika kıtasının sıcak otlakları, çöller ve ormanları; toprağı havalandıran böcekçil memeli",
+    "distinctive_feature": "Başını, sırtını ve kuyruğunu örten esnek kemik bantlarından oluşan doğal bir zırh taşır.",
+    "fascinating_detail": "Bazı türleri tehlike anında tamamen kapalı, pürüzsüz bir top şekline bürünerek avcılardan korunabilir."
+  },
+  {
+    "tr": "Şinşilla",
+    "en": "Chinchilla",
+    "ku": "Şînşîla",
+    "description": "Güney Amerika'nın soğuk And Dağları'ndan gelen şinşilla, dünyadaki en yumuşak ve sık kürke sahip kemirgendir. Geceleri kayalık yamaçlarda hızla zıplayarak ot ve tohum arar.",
+    "classification_or_origin": "Memeli Hayvan / Şinşillagiller",
+    "location_or_function": "And Dağları'nın yüksek ve kuru kayalık bölgeleri; soğuğa dayanıklı gececi kemirgen",
+    "distinctive_feature": "Her bir kıl kökünden onlarca ince tüy çıkan kadife gibi yoğun bir kürkü ve büyük yuvarlak kulakları vardır.",
+    "fascinating_detail": "Kürkü çok yoğun olduğu için suyla yıkanmaz; bunun yerine ince volkanik kumun içinde yuvarlanarak toz banyosu yapar."
+  },
+  {
+    "tr": "Antilop",
+    "en": "Antelope",
+    "ku": "Antîlop",
+    "description": "Savanların hızlı ve zarif koşucusu olan antilop, kalabalık sürüler halinde dolaşan otçul bir memelidir. Farklı türleri minik boyutlardan dev iri gövdelere kadar büyük çeşitlilik gösterir.",
+    "classification_or_origin": "Memeli Hayvan / Boynuzlugiller",
+    "location_or_function": "Afrika ve Asya'nın savanları, bozkırları ve yarı çölleri; hızlı göçmen otçul",
+    "distinctive_feature": "Geyiklerin aksine hiç dökülmeyen içi boş kalıcı boynuzlara ve çok ince güçlü bacaklara sahiptir.",
+    "fascinating_detail": "Tehlike hissettiğinde avcılara ne kadar güçlü olduğunu göstermek için dört ayağıyla aynı anda havaya zıplar."
+  },
+  {
+    "tr": "Ceylan",
+    "en": "Gazelle",
+    "ku": "Xezal",
+    "description": "İri koyu gözleri ve zarif adımlarıyla şiirlere konu olan ceylan, açık ovaların en çevik otçullarındandır. Yırtıcılardan kurtulmak için ani zikzaklar çizerek yüksek hızla koşabilir.",
+    "classification_or_origin": "Memeli Hayvan / Boynuzlugiller",
+    "location_or_function": "Afrika, Orta Doğu ve Güneydoğu Anadolu'nun bozkır ve yarı çölleri; zarif ve hızlı otçul",
+    "distinctive_feature": "İncecik bacakları, halkalı zarif boynuzları ve yanlarında belirgin koyu şeritli açık kahverengi postu vardır.",
+    "fascinating_detail": "Yediği bitkilerden yeterli nemi alabildiği için kurak dönemlerde çok uzun süre hiç su içmeden yaşayabilir."
+  },
+  {
+    "tr": "Bizon",
+    "en": "Bison",
+    "ku": "Bîzon",
+    "description": "Kuzey Amerika çayırlarının ve Avrupa ormanlarının güçlü devi olan bizon, tarihte milyonlarca bireylik sürüler halinde dolaşmıştır. Kalın kürkü sayesinde şiddetli kış fırtınalarına bile göğüs gerer.",
+    "classification_or_origin": "Memeli Hayvan / Boynuzlugiller",
+    "location_or_function": "Kuzey Amerika çayırları ve Avrupa'nın korunan ormanları; otlak ekosistemini yenileyen iri otçul",
+    "distinctive_feature": "Kocaman tüylü başı, kaslı yüksek omuz hörgücü ve kısa kıvrık boynuzları vardır.",
+    "fascinating_detail": "Kışın derin karın altındaki otlara ulaşmak için dev başını bir kar küreme aracı gibi sağa sola sallayarak karı temizler."
+  },
+  {
+    "tr": "Ren Geyiği",
+    "en": "Reindeer",
+    "ku": "Aska renê",
+    "description": "Kuzey kutup çevresinin dondurucu tundralarında yaşayan ren geyiği, soğuğa mükemmel biçimde uyum sağlamış göçmen bir memelidir. Kışın karın altındaki likenleri bularak beslenir.",
+    "classification_or_origin": "Memeli Hayvan / Geyikgiller",
+    "location_or_function": "Arktik tundra ve kuzey ormanları; karlı bölgelerde uzun göçler yapan dayanıklı otçul",
+    "distinctive_feature": "Ailesi içinde hem erkeklerinin hem de dişilerinin başında dallı boynuz çıkan tek türdür.",
+    "fascinating_detail": "Göz rengi mevsimle birlikte değişir; yazın altın sarısı olan göz dokusu, karanlık kuzey kışlarında ışığı daha iyi toplamak için maviye döner."
+  },
+  {
+    "tr": "Sığın",
+    "en": "Moose",
+    "ku": "Mûs",
+    "description": "Geyikgiller ailesinin en büyük üyesi olan sığın, kuzeyin soğuk ormanlarında ve göl kıyılarında yaşar. Uzun bacakları sayesinde derin karlarda ve bataklıklarda rahatça yürür.",
+    "classification_or_origin": "Memeli Hayvan / Geyikgiller",
+    "location_or_function": "Kuzey Amerika, İskandinavya ve Sibirya'nın ormanları ve sulak alanları; dev orman otçulu",
+    "distinctive_feature": "Erkeklerinin başında el ayası gibi geniş, yassı dev boynuzlar ve çenesinin altında sarkan tüylü bir deri kıvrımı vardır.",
+    "fascinating_detail": "Kocaman gövdesine rağmen harika bir yüzücüdür ve su bitkilerini yemek için birkaç metre derinliğe kadar dalabilir."
+  },
+  {
+    "tr": "Porsuk",
+    "en": "Badger",
+    "ku": "Kurbeşk",
+    "description": "Yüzündeki siyah beyaz şeritlerle hemen tanınan porsuk, yer altına çok odalı geniş yuvalar kazan çalışkan bir memelidir. Geceleri yiyecek arar ve yuvasını daima tertemiz tutar.",
+    "classification_or_origin": "Memeli Hayvan / Sansargiller",
+    "location_or_function": "Avrupa ve Asya'nın ormanları, koruları ve kırsal yamaçları; toprağı kazan ve böceklerle beslenen gececi memeli",
+    "distinctive_feature": "Beyaz yüzünün iki yanında gözlerinden geçen belirgin siyah çizgiler ve güçlü kazıcı ön pençeleri vardır.",
+    "fascinating_detail": "Yaptığı yer altı yuvaları o kadar sağlamdır ki aynı aile tarafından yüzlerce yıl boyunca nesilden nesile kullanılır."
+  },
+  {
+    "tr": "Sansar",
+    "en": "Marten",
+    "ku": "Kûze",
+    "description": "Ormanlarda ve kayalıklarda yaşayan sansar, ince uzun gövdeli ve son derece çevik bir memelidir. Ağaç dalları arasında sincaplar kadar hızlı sıçrayabilir.",
+    "classification_or_origin": "Memeli Hayvan / Sansargiller",
+    "location_or_function": "Ormanlar, kayalık yamaçlar ve köy çevreleri; küçük kemirgenleri avlayan çevik gececi memeli",
+    "distinctive_feature": "Parlak kahverengi yumuşak kürkü, uzun gür kuyruğu ve boğazında açık renkli belirgin bir lekesi vardır.",
+    "fascinating_detail": "Ağaçtan baş aşağı inerken dengesini kaybetmemek için arka ayak bileklerini 180 derece döndürebilir."
+  },
+  {
+    "tr": "Gelincik",
+    "en": "Weasel",
+    "ku": "Bûkink",
+    "description": "Dünyanın en küçük etçil memelisi olan gelincik, minicik ama son derece cesur ve enerjik bir avcıdır. İncecik gövdesi sayesinde kemirgenlerin yer altı tünellerine kolayca girebilir.",
+    "classification_or_origin": "Memeli Hayvan / Sansargiller",
+    "location_or_function": "Çayırlar, tarlalar ve orman kenarları; tarlalardaki fare sayısını azaltan minik avcı",
+    "distinctive_feature": "Sırtı kızıl-kahve, karnı bembeyaz, kalem gibi ince ve uzun bir gövdeye sahiptir.",
+    "fascinating_detail": "Kuzeyin karlı bölgelerinde yaşayan türleri, kış geldiğinde karda görünmemek için kürkünü tamamen bembeyaz renge çevirir."
+  },
+  {
+    "tr": "Vizon",
+    "en": "Mink",
+    "ku": "Vîzon",
+    "description": "Akarsu ve göl kıyılarında yaşayan vizon, hem karada hem de suda çok hızlı hareket edebilen yarı sucul bir memelidir. Balık, kurbağa ve su böcekleriyle beslenir.",
+    "classification_or_origin": "Memeli Hayvan / Sansargiller",
+    "location_or_function": "Nehir kıyıları, dereler ve sazlık göller; su kenarlarında avlanan yarı sucul memeli",
+    "distinctive_feature": "Su geçirmeyen koyu parlak kürkü ve yüzmesini kolaylaştıran yarı perdeli ayak parmakları vardır.",
+    "fascinating_detail": "Su altında birkaç metre derinliğe dalıp nefesini tutarak balıkları ustaca kovalayabilir."
+  },
+  {
+    "tr": "Mors",
+    "en": "Walrus",
+    "ku": "Mors",
+    "description": "Kuzey Kutbu'nun buzlu sularında yaşayan mors, bıyıklı yüzü ve uzun fildişleriyle hemen ayırt edilen dev bir deniz memelisidir. Buz kütleleri üzerinde kalabalık gruplar halinde güneşlenmeyi sever.",
+    "classification_or_origin": "Memeli Hayvan / Morsgiller",
+    "location_or_function": "Kuzey Kutbu'nun buzlu kıyıları ve sığ denizleri; deniz tabanından midye toplayan dev memeli",
+    "distinctive_feature": "Ağzından aşağıya doğru uzanan iki dev fildişi ve yüzlerce hassas dokunma bıyığı bulunur.",
+    "fascinating_detail": "Uzun dişlerini buz kütlelerine tırmanırken adeta birer buz baltası gibi kullanır."
+  },
+  {
+    "tr": "Deniz İneği",
+    "en": "Manatee",
+    "ku": "Çêleka deryayê",
+    "description": "Sıcak kıyı sularında ağır ağır süzülen deniz ineği, tamamen otçul ve son derece uysal bir deniz memelisidir. Suyun altındaki deniz çayırlarını otlayarak beslenir.",
+    "classification_or_origin": "Memeli Hayvan / Deniz İneğigiller",
+    "location_or_function": "Karayipler, Florida ve Batı Afrika'nın ılık sığ kıyıları ve nehirleri; sakin otçul deniz memelisi",
+    "distinctive_feature": "Küreği andıran yuvarlak yassı bir kuyruğu, kırışık gri derisi ve bıyıklı yumuşak bir ağzı vardır.",
+    "fascinating_detail": "Suda yaşamasına rağmen karadaki en yakın akrabalarından biri devasa kara hayvanı fillerdir."
+  },
+  {
+    "tr": "Balaban",
+    "en": "Eurasian bittern",
+    "ku": "Balaban",
+    "description": "Sazlıkların usta gizlenme sanatçısı olan balaban, balıkçıllarla akraba utangaç bir su kuşudur. Çizgili kahverengi tüyleri sayesinde kamışların arasında neredeyse görünmez olur.",
+    "classification_or_origin": "Kuş / Balıkçılgiller",
+    "location_or_function": "Avrupa ve Asya'nın yoğun sazlık gölleri ve bataklıkları; gizlenerek avlanan sulak alan kuşu",
+    "distinctive_feature": "Tehlike hissettiğinde gagasını gökyüzüne dikip rüzgârda saz gibi sallanarak kamufle olur.",
+    "fascinating_detail": "Erkekleri ilkbaharda boş bir şişeye üflermiş gibi derinden gelen ve kilometrelerce öteden duyulan bir ses çıkarır."
+  },
+  {
+    "tr": "Bıldırcın",
+    "en": "Quail",
+    "ku": "Hevîrde",
+    "description": "Tarla ve çayırlarda yere yakın yaşayan bıldırcın, tombul ve küçük bir göçmen kuştur. Çoğunlukla yerde koşarak gizlenir, ancak tehlike çok yaklaşınca hızla havalanır.",
+    "classification_or_origin": "Kuş / Sülüngiller",
+    "location_or_function": "Tahıl tarlaları, çayırlar ve bozkırlar; tohum ve böcek yiyen küçük göçmen kuş",
+    "distinctive_feature": "Toprak renginde çizgili desenli tüyleri, kısa kuyruğu ve yerde hızlı koşan bacakları vardır.",
+    "fascinating_detail": "Küçük boyutuna karşın uzun mesafeli göç yapabilen nadir tavuksu kuşlardan biridir ve yumurtaları koyu beneklidir."
+  },
+  {
+    "tr": "Sülün",
+    "en": "Pheasant",
+    "ku": "Qirqewil",
+    "description": "Orman kenarlarının ve çayırlık alanların en süslü kuşlarından biri olan sülün, göz alıcı tüyleriyle tanınır. Özellikle erkeklerinin parlak renkli tüyleri güneş ışığında mücevher gibi parlar.",
+    "classification_or_origin": "Kuş / Sülüngiller",
+    "location_or_function": "Orman kenarları, çalılıklar ve tarım alanları; tohum ve böceklerle beslenen renkli kuş",
+    "distinctive_feature": "Erkeklerinin metalik yeşil başı, göz çevresinde kırmızı dokusu ve çok uzun sivri bir kuyruğu vardır.",
+    "fascinating_detail": "Uçmaktan çok yerde hızla koşmayı tercih eder; ancak korktuğunda dikey şekilde gürültülü kanat çırpışlarıyla havalanabilir."
+  },
+  {
+    "tr": "Keklik",
+    "en": "Partridge",
+    "ku": "Kew",
+    "description": "Kayalık dağ yamaçlarının ve Anadolu bozkırlarının neşeli ötüşlü kuşu olan keklik, sürüler halinde dolaşır. Taşların rengine uyum sağlayan tüyleriyle kendini doğada kolayca saklar.",
+    "classification_or_origin": "Kuş / Sülüngiller",
+    "location_or_function": "Kayalık tepeler, dağ yamaçları ve bozkırlar; böcek ve tohumlarla beslenen yer kuşu",
+    "distinctive_feature": "Kırmızı gagası, kırmızı ayakları, yanlarında siyah-beyaz çizgileri ve boynunda siyah bir kolye deseni vardır.",
+    "fascinating_detail": "Dağ yamaçlarında yokuş yukarı koşarken o kadar çeviktir ki çoğu zaman uçmadan bile tehlikeden uzaklaşabilir."
+  },
+  {
+    "tr": "Tavuskuşu",
+    "en": "Peafowl",
+    "ku": "Tawis",
+    "description": "Doğa tarihinin en göz kamaştırıcı kuyruk gösterisini sunan tavuskuşu, Hindistan ve Güney Asya kökenli görkemli bir kuştur. Erkekleri kuyruk tüylerini dev bir yelpaze gibi açarak hayranlık uyandırır.",
+    "classification_or_origin": "Kuş / Sülüngiller",
+    "location_or_function": "Güney Asya'nın ormanları ve dünya genelindeki parklar; gösterişli ve dikkatli yer kuşu",
+    "distinctive_feature": "Erkek bireylerinin üzerinde göz desenleri bulunan metrelerce uzunlukta parlak mavi-yeşil süs tüyleri vardır.",
+    "fascinating_detail": "Yelpaze gibi açtığı o görkemli tüyler aslında kuyruğu değil, sırtından uzayan süs tüyleridir ve her yaz dökülüp yeniden uzar."
+  },
+  {
+    "tr": "Turna",
+    "en": "Common crane",
+    "ku": "Quling",
+    "description": "Türkülerde ve masallarda zarafetin ve özgürlüğün simgesi olan turna, çok uzun mesafeler aşabilen iri bir göçmen kuştur. Baharda yaptıkları zarif zıplama danslarıyla çok ünlüdür.",
+    "classification_or_origin": "Kuş / Turnagiller",
+    "location_or_function": "Geniş sulak alanlar, bataklıklar ve bozkırlar; kıtalar arası göç eden büyük kuş",
+    "distinctive_feature": "Uzun ince bacakları, uzun boynu ve uçarken boynunu geriye kıvırmadan dümdüz ileri uzatmasıyla tanınır.",
+    "fascinating_detail": "Trompet gibi yankılanan yüksek sesini, göğsünün içinde kıvrımlı bir boru gibi uzanan uzun soluk borusuna borçludur."
+  },
+  {
+    "tr": "Kırlangıç",
+    "en": "Swallow",
+    "ku": "Hecîreşk",
+    "description": "İlkbaharda sıcak ülkelerden geri dönerek gökyüzünde akrobatik dönüşler yapan kırlangıç, böcek avlamada ustadır. Çamuru tükürüğüyle karıştırıp çatı saçaklarının altına çanak şeklinde yuvalar örer.",
+    "classification_or_origin": "Kuş / Kırlangıçgiller",
+    "location_or_function": "Köyler, şehirler, nehir kıyıları ve açık alanlar; havada sinek ve böcek avlayan göçmen kuş",
+    "distinctive_feature": "Sivri uzun kanatları ve makas gibi ikiye ayrılan derin çatallı kuyruğu vardır.",
+    "fascinating_detail": "Uçuş becerisi o kadar gelişmiştir ki hem böcek avını hem de göl yüzeyinden su içme işini hiç yere konmadan havada yapabilir."
+  },
+  {
+    "tr": "Serçe",
+    "en": "Sparrow",
+    "ku": "Çûçik",
+    "description": "Sokakların, bahçelerin ve pencerelerin en tanıdık minik misafiri olan serçe, neşeli cıvıltılarıyla her mevsime canlılık katar. İnsan yerleşimlerine binlerce yıl önce uyum sağlamıştır.",
+    "classification_or_origin": "Kuş / Serçegiller",
+    "location_or_function": "Şehirler, köyler, parklar ve tarlalar; tohum ve böcek yiyerek doğaya destek olan sosyal ötücü kuş",
+    "distinctive_feature": "Küçük tombul gövdesi, kahverengi desenli tüyleri ve tohum kırmaya uygun kısa konik gagası vardır.",
+    "fascinating_detail": "Yürümek yerine iki ayağıyla aynı anda zıplayarak ilerler ve sıcak günlerde serinlemek için toz banyosu yapmayı çok sever."
+  },
+  {
+    "tr": "Saka",
+    "en": "European goldfinch",
+    "ku": "Zerdik",
+    "description": "Kırmızı yüzü ve sarı kanat şeritleriyle rengârenk bir ötücü kuş olan saka, melodi dolu şakımalarıyla tanınır. Özellikle devedikeni tohumlarını ayıklamak için ince gagasını ustaca kullanır.",
+    "classification_or_origin": "Kuş / İspinozgiller",
+    "location_or_function": "Meyve bahçeleri, parklar ve çayırlıklar; yabani ot tohumlarıyla beslenen neşeli ötücü kuş",
+    "distinctive_feature": "Parlak kırmızı yüz maskesi, siyah-beyaz baş desenleri ve siyah kanatlarında canlı sarı şeritler bulunur.",
+    "fascinating_detail": "İnce sivri gagası sayesinde başka kuşların ulaşamadığı dikenli çiçek başlarından minik tohumları kolayca çıkarabilir."
+  },
+  {
+    "tr": "Bülbül",
+    "en": "Nightingale",
+    "ku": "Bilbil",
+    "description": "Sade kahverengi tüylerine karşın dünyanın en etkileyici şarkıcılarından biri olan bülbül, özellikle bahar gecelerinde ötüşüyle bilinir. Sık çalılıkların arasında gizlenmeyi sever.",
+    "classification_or_origin": "Kuş / Sinekkapangiller",
+    "location_or_function": "Sık çalılıklar, koruluklar ve bahçeler; böcek ve meyvelerle beslenen göçmen ötücü kuş",
+    "distinctive_feature": "Dış görünüşü sade kahverengi ve pas rengi kuyrukludur ama sesi olağanüstü güçlü ve melodiktir.",
+    "fascinating_detail": "Tek bir birey yüzlerce farklı melodi ve notadan oluşan zengin bir şarkı repertuvarı söyleyebilir."
+  },
+  {
+    "tr": "Kanarya",
+    "en": "Canary",
+    "ku": "Kanarya",
+    "description": "Adını Atlas Okyanusu'ndaki Kanarya Adaları'ndan alan kanarya, tatlı ve berrak ötüşüyle sevilen küçük bir ispinoz türüdür. Doğada sarı-yeşil renkliyken, evcil türleri parlak sarı, turuncu veya beyaz olabilir.",
+    "classification_or_origin": "Kuş / İspinozgiller",
+    "location_or_function": "Kanarya Adaları'nın bahçeleri ve dünya genelinde evler; tohumla beslenen melodik ötücü kuş",
+    "distinctive_feature": "Canlı sarı tüyleri, minik yapılı gövdesi ve uzun, kesintisiz şakıyan tatlı sesi vardır.",
+    "fascinating_detail": "Eski dönemlerde madenciler yer altındaki zararlı gazları erken fark edebilmek için bu hassas kuşları yanlarında taşırlardı."
+  },
+  {
+    "tr": "Komodo Ejderi",
+    "en": "Komodo dragon",
+    "ku": "Ejderhayê Komodoyê",
+    "description": "Dünyanın yaşayan en büyük kertenkelesi olan Komodo ejderi, Endonezya'nın birkaç sıcak adasında yaşar. Üç metreye ulaşabilen dev boyuyla adasının en güçlü yırtıcısıdır.",
+    "classification_or_origin": "Sürüngen / Dev Kertenkelegiller",
+    "location_or_function": "Endonezya'nın Komodo ve çevresindeki adalar; adanın tepe avcısı dev sürüngen",
+    "distinctive_feature": "Sert pullu dev gövdesi, güçlü pençeleri ve koku almak için sürekli dışarı çıkardığı uzun sarı çatallı dili vardır.",
+    "fascinating_detail": "Koku alma duyusu o kadar keskindir ki rüzgârla gelen yiyecek kokusunu kilometrelerce öteden fark edebilir."
+  },
+  {
+    "tr": "Piton",
+    "en": "Python",
+    "ku": "Pîton",
+    "description": "Dünyanın en uzun yılan türlerini içeren piton, zehirsiz ama son derece kaslı bir sürüngendir. Avını zehirle değil, güçlü gövdesiyle sararak etkisiz hale getirir.",
+    "classification_or_origin": "Sürüngen / Pitongiller",
+    "location_or_function": "Asya, Afrika ve Avustralya'nın tropikal ormanları ve savanları; iri zehirsiz sürüngen",
+    "distinctive_feature": "Ağ desenli kalın gövdesi, zehirsiz dişleri ve ağzının çevresinde ısıyı algılayan özel çukurcukları vardır.",
+    "fascinating_detail": "Dişisi yumurtalarını bıraktıktan sonra etraflarına sarılır ve kaslarını titretip ısı üreterek onları sıcak tutar."
+  },
+  {
+    "tr": "Kobra",
+    "en": "Cobra",
+    "ku": "Kobra",
+    "description": "Tehlike hissettiğinde başının ön kısmını yukarı kaldırıp boynunu genişleterek uyarı veren kobra, Asya ve Afrika'da yaşayan zehirli bir yılandır. Bu etkileyici duruşuyla düşmanlarını uzaklaştırmaya çalışır.",
+    "classification_or_origin": "Sürüngen / Kobragiller",
+    "location_or_function": "Asya ve Afrika'nın ormanları, tarlaları ve savanları; kemirgenleri avlayan zehirli sürüngen",
+    "distinctive_feature": "Tehdit altında boyun kaburgalarını yana doğru açarak geniş bir kukuleta görünümü oluşturur.",
+    "fascinating_detail": "Bazı türleri kendini savunmak için zehrini yaklaşık iki metre uzağa, doğrudan saldırganın gözlerine nişan alarak püskürtebilir."
+  },
+  {
+    "tr": "Boa Yılanı",
+    "en": "Boa constrictor",
+    "ku": "Marê boayê",
+    "description": "Orta ve Güney Amerika'nın sıcak ormanlarında yaşayan boa yılanı, güçlü kaslarıyla tanınan zehirsiz bir sürüngendir. Yavruyken ağaçlarda, büyüdükçe daha çok yerde gizlenerek avlanır.",
+    "classification_or_origin": "Sürüngen / Boagiller",
+    "location_or_function": "Orta ve Güney Amerika'nın tropikal ormanları ve nehir kıyıları; kemirgen ve kuş avlayan zehirsiz sürüngen",
+    "distinctive_feature": "Kuyruğuna doğru kızıl-kahverengi eyer biçimli desenleri olan kalın, kaslı ve zehirsiz bir gövdesi vardır.",
+    "fascinating_detail": "Diğer pek çok sürüngenin aksine dışarıya yumurta bırakmaz; yavrularını annenin vücudunda geliştirip canlı olarak dünyaya getirir."
+  },
+  {
+    "tr": "Engerek",
+    "en": "Viper",
+    "ku": "Marê efî",
+    "description": "Üçgen biçimli başı ve sırtındaki zikzak desenleriyle bilinen engerek, zehirli bir yılan ailesinin üyesidir. Genellikle sessizce pusuya yatar ve yalnızca tehdit edildiğinde kendini savunur.",
+    "classification_or_origin": "Sürüngen / Engerekgiller",
+    "location_or_function": "Avrupa, Asya ve Afrika'nın kayalıkları, bozkırları ve orman kenarları; kemirgen kontrolcüsü zehirli sürüngen",
+    "distinctive_feature": "Geniş üçgen başı, dikey kedi gözüne benzeyen göz bebekleri ve ağzı kapandığında geriye katlanan uzun zehir dişleri vardır.",
+    "fascinating_detail": "Uzun zehir dişleri menteşeli bir çakı gibi üst çenesine katlanır ve yalnızca ağzını açtığında öne doğru uzanır."
+  },
+  {
+    "tr": "Somon",
+    "en": "Salmon",
+    "ku": "Somon",
+    "description": "Yaşamının en şaşırtıcı yolculuğunu yapan balıklardan biri olan somon, tatlı su nehirlerinde doğup okyanusta büyür. Yetişkin olunca yumurtlamak için doğduğu nehre geri döner.",
+    "classification_or_origin": "Kemikli Balık / Alabalıkgiller",
+    "location_or_function": "Kuzey okyanusları ve soğuk dağ nehirleri; denizden ormanlara besin taşıyan göçmen balık",
+    "distinctive_feature": "Gümüşi pulları, güçlü kaslı kuyruğu ve tatlı su ile tuzlu su arasında yaşayabilme yeteneği vardır.",
+    "fascinating_detail": "Yumurtlamak için akıntıya karşı yüzerek ve şelalelerden zıplayarak tam olarak doğduğu dereyi kokusundan bulur."
+  },
+  {
+    "tr": "Alabalık",
+    "en": "Trout",
+    "ku": "Masiyê deqdeqî",
+    "description": "Berrak, soğuk ve bol oksijenli dağ derelerini seven alabalık, pullarındaki renkli benekleriyle çok güzel bir tatlı su balığıdır. Temiz suyun doğadaki en güvenilir göstergelerinden biridir.",
+    "classification_or_origin": "Kemikli Balık / Alabalıkgiller",
+    "location_or_function": "Soğuk dağ akarsuları, berrak göller ve dereler; temiz su ekosisteminin önemli avcısı",
+    "distinctive_feature": "Sırtında ve yanlarında kırmızı, siyah veya gökkuşağı tonlarında parlak benekler bulunur.",
+    "fascinating_detail": "Suyun yüzüne konan sinek ve böcekleri yakalamak için nehir suyunun dışına doğru çevik sıçramalar yapabilir."
+  },
+  {
+    "tr": "Hamsi",
+    "en": "Anchovy",
+    "ku": "Hamsî",
+    "description": "Karadeniz'in en sevilen simgelerinden biri olan hamsi, dev gümüş sürüler halinde dolaşan küçük bir deniz balığıdır. Denizlerdeki birçok büyük balık ve deniz kuşu için hayati bir besin kaynağıdır.",
+    "classification_or_origin": "Kemikli Balık / Hamsigiller",
+    "location_or_function": "Karadeniz, Akdeniz ve ılıman kıyı denizleri; planktonla beslenen kalabalık sürü balığı",
+    "distinctive_feature": "İnce gümüşi gövdesi, parlak mavi-yeşil sırtı ve suyu süzerek plankton yakalayan geniş ağzı vardır.",
+    "fascinating_detail": "Yüz binlerce birey avcılardan korunmak için tek bir dev canlıymış gibi aynı anda yön değiştirerek yüzer."
+  },
+  {
+    "tr": "Lüfer",
+    "en": "Bluefish",
+    "ku": "Lufer",
+    "description": "İstanbul Boğazı'nın simgesi haline gelmiş çevik bir göçmen balık olan lüfer, hızlı ve güçlü bir deniz avcısıdır. Mevsimlere göre Karadeniz ile Marmara ve Ege arasında sürüler halinde göç eder.",
+    "classification_or_origin": "Kemikli Balık / Lüfergiller",
+    "location_or_function": "Ilıman ve subtropikal denizler ile Türkiye boğazları; hızlı göçmen yırtıcı balık",
+    "distinctive_feature": "Parlak gümüşi-mavi gövdesi, belirgin büyük gözleri ve jilet gibi keskin dişlerle dolu güçlü çenesi vardır.",
+    "fascinating_detail": "Büyüdükçe boyuna göre farklı isimler alır; küçükken defneyaprağı ve çinekop, büyüdüğünde ise kofana olarak adlandırılır."
+  },
+  {
+    "tr": "Palamut",
+    "en": "Atlantic bonito",
+    "ku": "Palamût",
+    "description": "Torpido biçimindeki gövdesiyle denizlerde ok gibi süzülen palamut, sonbaharda boğazlardan geçen hızlı bir göçmen balıktır. Açık sularda küçük balık sürülerini kovalayarak beslenir.",
+    "classification_or_origin": "Kemikli Balık / Uskumrugiller",
+    "location_or_function": "Karadeniz, Akdeniz ve Atlas Okyanusu'nun açık suları; hızlı yüzen göçmen avcı balık",
+    "distinctive_feature": "Mavi-yeşil sırtında eğik koyu çizgiler ve kuyruk sapında sürtünmeyi azaltan minik yüzgeççikler bulunur.",
+    "fascinating_detail": "Su içinde hiç durmadan yüzerek solungaçlarından sürekli taze oksijenli su geçirir ve çok hızlı büyür."
+  },
+  {
+    "tr": "İstavrit",
+    "en": "Horse mackerel",
+    "ku": "Îstavrît",
+    "description": "Türkiye denizlerinde sıkça görülen istavrit, parlak gümüş pullarıyla kalabalık sürüler halinde gezen bir kıyı balığıdır. Hem küçük deniz canlılarını yer hem de daha büyük balıklara besin olur.",
+    "classification_or_origin": "Kemikli Balık / İstavritgiller",
+    "location_or_function": "Karadeniz, Marmara, Ege ve Akdeniz kıyıları; sürü halinde yaşayan deniz balığı",
+    "distinctive_feature": "Vücudunun iki yanından kuyruğa kadar uzanan, zırh gibi sert dikenli pullardan oluşan belirgin bir çizgisi vardır.",
+    "fascinating_detail": "Yavruları bazen açık denizdeki büyük denizanalarının dokunaçlarının altına saklanarak avcılardan korunur."
+  },
+  {
+    "tr": "Kefal",
+    "en": "Flathead grey mullet",
+    "ku": "Kefal",
+    "description": "Kıyı sularında, limanlarda ve nehir ağızlarında sıkça görülen kefal, hem tuzlu hem de az tuzlu sulara kolayca uyum sağlar. Su yüzeyinde sık sık neşeyle havaya sıçramasıyla tanınır.",
+    "classification_or_origin": "Kemikli Balık / Kefalgiller",
+    "location_or_function": "Deniz kıyıları, lagünler ve nehir ağızları; yosun ve dip çamurundaki organik parçaları temizleyen balık",
+    "distinctive_feature": "Geniş yassı bir başı, iri parlak pulları ve gözlerinin çevresinde şeffaf yağ dokusundan oluşan koruyucu bir kapağı vardır.",
+    "fascinating_detail": "Dişleri çok küçüktür; bunun yerine kuşlardaki taşlığa benzeyen kaslı midesiyle yuttuğu kum tanelerini kullanarak yosunları öğütür."
+  },
+  {
+    "tr": "Levrek",
+    "en": "European seabass",
+    "ku": "Levrek",
+    "description": "Akdeniz ve Ege kıyılarının zarif ve zeki avcısı olan levrek, kayalık kıyılar ile akarsu ağızları arasında dolaşır. Özellikle şafak ve alacakaranlık saatlerinde küçük balık ve karides avlar.",
+    "classification_or_origin": "Kemikli Balık / Levrekgiller",
+    "location_or_function": "Akdeniz, Karadeniz ve Doğu Atlas kıyıları; kıyı ekosisteminin güçlü avcısı",
+    "distinctive_feature": "Gümüş grisi gövdesi, sırtında dikenli ve yumuşak iki ayrı yüzgeci ve solungaç kapağında koyu bir lekesi vardır.",
+    "fascinating_detail": "Genç bireyleri sürü halinde gezerken, büyüyüp yetişkin olduklarında tek başlarına dolaşan yalnız avcılara dönüşürler."
+  },
+  {
+    "tr": "Çipura",
+    "en": "Gilt-head bream",
+    "ku": "Çîpûra",
+    "description": "Alnındaki altın sarısı şeridiyle hemen ayırt edilen çipura, Akdeniz ve Ege'nin ılık kıyı sularında yaşayan bir deniz balığıdır. Sert kabuklu midye ve yengeçleri kolayca kırıp yiyebilir.",
+    "classification_or_origin": "Kemikli Balık / İzmaritgiller (Mercangiller)",
+    "location_or_function": "Akdeniz, Ege ve Doğu Atlas'ın kumlu ve deniz çayırlı kıyıları; kabuklu avcısı kıyı balığı",
+    "distinctive_feature": "İki gözünün arasında taç gibi parlayan altın sarısı bir bant ve taş gibi sert azı dişleri bulunur.",
+    "fascinating_detail": "Yaşamının ilk yıllarında erkek olarak büyür, belirli bir yaşa ve boya ulaştığında doğal olarak dişiye dönüşebilir."
+  },
+  {
+    "tr": "Denizatı",
+    "en": "Seahorse",
+    "ku": "Hespê deryayê",
+    "description": "Başının şekli satranç taşını andıran denizatı, dikey şekilde yüzen benzersiz bir küçük balıktır. Deniz çayırları ve mercanlar arasında kuyruğuyla tutunarak akıntıya karşı kendini sabitler.",
+    "classification_or_origin": "Kemikli Balık / Deniziğnesigiller",
+    "location_or_function": "Ilık ve tropikal kıyı sularındaki deniz çayırları ve mercan resifleri; minik kabuklularla beslenen ilginç balık",
+    "distinctive_feature": "Pulları yerine kemiksi halkalardan oluşan bir dış iskeleti, boru gibi ince ağzı ve bitkilere sarılan kıvrık kuyruğu vardır.",
+    "fascinating_detail": "Doğada yavrularını karnındaki kesede taşıyıp dünyaya getiren babalara sahip ender canlılardan biridir."
+  },
+  {
+    "tr": "Mürekkep Balığı",
+    "en": "Cuttlefish",
+    "ku": "Masiyê hibîrê",
+    "description": "Kıyı denizlerinin kamuflaj dahisi olan mürekkep balığı, balık değil ahtapotlarla akraba zeki bir yumuşakçadır. Vücudunun kenarındaki dalgalanan yüzgeçle suda zarifçe ileri ve geri süzülür.",
+    "classification_or_origin": "Yumuşakça / Kafadanbacaklılar",
+    "location_or_function": "Ilıman ve tropikal kıyı suları; karides ve yengeç avlayan zeki deniz yumuşakçası",
+    "distinctive_feature": "W harfi biçiminde göz bebekleri, sekiz kolu, iki uzun av dokunacı ve içinde gözenekli beyaz bir sırt kemiği vardır.",
+    "fascinating_detail": "Renk körü olmasına rağmen derisindeki milyonlarca pigment hücresiyle çevresindeki taş ve kumun desenini saniyede birebir taklit edebilir."
+  },
+  {
+    "tr": "Midye",
+    "en": "Mussel",
+    "ku": "Mîdye",
+    "description": "Kıyı kayalarına ve iskele direklerine sıkıca tutunarak yaşayan midye, çift kabuklu bir su canlısıdır. Suyu sürekli süzerek beslendiği için denizlerin doğal arıtma cihazı gibi çalışır.",
+    "classification_or_origin": "Yumuşakça / Çift Kabuklular",
+    "location_or_function": "Deniz kıyıları, kayalıklar ve tatlı sular; suyu süzerek berraklaştıran doğal filtre",
+    "distinctive_feature": "Menteşe gibi açılıp kapanan koyu lacivert-siyah iki uzun kabuğu ve kayalara yapışan dayanıklı iplikçikleri vardır.",
+    "fascinating_detail": "Su altında bile yapışkanlığını kaybetmeyen o kadar güçlü doğal bir tutkal üretir ki bilim insanları bundan ilham alarak yeni yapıştırıcılar geliştirir."
+  },
+  {
+    "tr": "İstiridye",
+    "en": "Oyster",
+    "ku": "Îstîrîdye",
+    "description": "Sert ve pürüzlü kabuklarının içinde yaşayan istiridye, deniz tabanında koloni halinde resifler oluşturan bir yumuşakçadır. Tek bir tanesi günde onlarca litre deniz suyunu süzerek temizler.",
+    "classification_or_origin": "Yumuşakça / Çift Kabuklular",
+    "location_or_function": "Kıyı denizleri ve sığ koylar; suyu temizleyen ve küçük canlılara sığınak sunan resif yapıcısı",
+    "distinctive_feature": "Dışı dalgalı ve pürüzlü, içi ise pürüzsüz parlak sedefle kaplı iki sert kabuğa sahiptir.",
+    "fascinating_detail": "Kabuğunun içine minik bir kum tanesi ya da yabancı cisim kaçtığında, kendini korumak için üzerini kat kat sedefle kaplayarak parlak bir inci oluşturur."
+  },
+  {
+    "tr": "Denizkestanesi",
+    "en": "Sea urchin",
+    "ku": "Jûjiyê deryayê",
+    "description": "Deniz tabanındaki kayalarda yaşayan denizkestanesi, her yöne uzanan uzun dikenleriyle küre biçiminde bir omurgasızdır. Kayaların üzerindeki yosunları kazıyarak deniz ekosistemini dengede tutar.",
+    "classification_or_origin": "Omurgasız Su Canlısı / Derisidikenliler",
+    "location_or_function": "Kıyı kayalıkları, mercan resifleri ve deniz tabanları; yosunları kontrol eden dikenli canlı",
+    "distinctive_feature": "Yuvarlak sert kabuğunun tamamı hareket edebilen dikenlerle kaplıdır ve ağzı gövdesinin tam altındadır.",
+    "fascinating_detail": "Beş keskin dişten oluşan özel ağız yapısıyla taşların üzerindeki yosunları ve hatta yumuşak kayaları bile oyabilir."
+  },
+  {
+    "tr": "Denizyıldızı",
+    "en": "Starfish",
+    "ku": "Stêrka deryayê",
+    "description": "Okyanus tabanlarının renkli süsü olan denizyıldızı, balık değil derisidikenliler grubundan bir omurgasızdır. Genellikle beş kolludur ama bazı türlerinin yirmiden fazla kolu olabilir.",
+    "classification_or_origin": "Omurgasız Su Canlısı / Derisidikenliler",
+    "location_or_function": "Tüm okyanusların kıyı kayalıkları ve derin dipleri; kabuklularla beslenen deniz tabanı avcısı",
+    "distinctive_feature": "Merkezden dışa uzanan simetrik kollarının altında yüzlerce minik tüp ayak bulunur.",
+    "fascinating_detail": "Bir avcı kollarından birini koparsa bile aylar içinde o kolu baştan aşağı yeniden büyütebilir ve her kolunun ucunda ışığı seçen minik bir göz noktası vardır."
+  },
+  {
+    "tr": "Kırkayak",
+    "en": "Millipede",
+    "ku": "Hezarpê",
+    "description": "Nemli orman zeminlerinde ve yaprak altlarında yaşayan kırkayak, çok sayıda bacağıyla dalga gibi süzülerek yürür. Çürüyen yaprakları yiyip toprağa karıştırdığı için doğanın geri dönüşüm uzmanıdır.",
+    "classification_or_origin": "Eklembacaklı / Çok Bacaklılar",
+    "location_or_function": "Orman tabanları, taş altları ve nemli bahçeler; kuru yaprakları besleyici toprağa dönüştüren ayrıştırıcı",
+    "distinctive_feature": "Bölümlü silindirik gövdesinin her bir halkasında iki çift minik bacak yer alır.",
+    "fascinating_detail": "Tehlike hissettiğinde kendini korumak için zemberek gibi sıkı bir spiral şeklinde kıvrılır ve bazı nadir türlerinin bacak sayısı 1000'i geçer."
+  },
+  {
+    "tr": "Kene",
+    "en": "Tick",
+    "ku": "Qirnî",
+    "description": "Çayır, otlak ve ormanlık alanlarda yaşayan kene, böcek değil örümceklerle akraba küçük bir parazittir. Uzun otların ucunda bekleyip yanından geçen canlılara tutunarak yaşamını sürdürür.",
+    "classification_or_origin": "Eklembacaklı / Örümceğimsiler (Akarlar)",
+    "location_or_function": "Otlaklar, çalılıklar ve orman kenarları; sıcakkanlı canlıların kanıyla beslenen küçük eklembacaklı",
+    "distinctive_feature": "Yassı oval gövdesi, yetişkinliğinde sekiz bacağı ve avının ısısını algılayan ön bacak duyu organları vardır.",
+    "fascinating_detail": "Zıplayamaz ve uçamaz; bunun yerine otların tepesine tırmanıp ön bacaklarını havaya kaldırarak yanından geçecek bir canlıyı sabırla bekler."
+  },
+  {
+    "tr": "Tahtakurusu",
+    "en": "Bed bug",
+    "ku": "Kêça textan",
+    "description": "Ahşap çatlaklarında ve mobilya aralıklarında saklanan tahtakurusu, mercimek tanesi büyüklüğünde yassı bir böcektir. Gündüzleri dar yarıklarda gizlenir, geceleri ise oldukça hareketlidir.",
+    "classification_or_origin": "Böcek / Yarım Kanatlılar",
+    "location_or_function": "Evlerdeki ahşap yarıklar, mobilya eklemleri ve yuvalar; gece aktif küçük parazit böcek",
+    "distinctive_feature": "Kanatsız, kâğıt kadar ince yassı ve kırmızımsı kahverengi gövdesiyle en dar yarıklara bile sığabilir.",
+    "fascinating_detail": "Zorlu koşullarda yiyecek bulamadığında hareketini tamamen yavaşlatarak aylarca uyku benzeri bir bekleme halinde hayatta kalabilir."
+  },
+  {
+    "tr": "Peygamberdevesi",
+    "en": "Praying mantis",
+    "ku": "Hêştira pêxember",
+    "description": "Ön bacaklarını dua edermiş gibi göğsünün önünde birleştiren peygamberdevesi, bahçelerin sabırlı ve dikkatli avcısıdır. Yaprak ya da çiçek gibi görünerek saatlerce kıpırdamadan avını bekler.",
+    "classification_or_origin": "Böcek / Peygamberdeveleri",
+    "location_or_function": "Bahçeler, çayırlar ve sıcak ormanlar; zararlı böcekleri avlayan kamuflaj ustası",
+    "distinctive_feature": "Üçgen biçimli başı, dikenli katlanan ön av bacakları ve böcekler arasında nadir görülen üç boyutlu derinlik algısı vardır.",
+    "fascinating_detail": "Böcekler dünyasında başını omzunun üzerinden geriye bakabilecek şekilde 180 derece döndürebilen tek canlıdır."
+  },
+  {
+    "tr": "Karadul",
+    "en": "Black widow spider",
+    "ku": "Bîya reş",
+    "description": "Parlak siyah gövdesi ve karnındaki kırmızı işaretle tanınan karadul, sakin ve kuytu köşelerde ağ ören zehirli bir örümcektir. Utangaç bir canlıdır ve yalnızca sıkıştırıldığında kendini savunur.",
+    "classification_or_origin": "Eklembacaklı / Örümcekgiller",
+    "location_or_function": "Sıcak ve ılıman bölgelerdeki taş altları, odunluklar ve kuytu köşeler; böcek avlayan ağ örücü",
+    "distinctive_feature": "Dişisinin parlak siyah, küre biçimli karnının alt tarafında kırmızı bir kum saati deseni yer alır.",
+    "fascinating_detail": "Ördüğü düzensiz görünümlü ağ o kadar sağlamdır ki ipek telleri küçük bir böceğin yanı sıra çok daha büyük avları bile tutabilir."
+  },
+  {
+    "tr": "Tarantula",
+    "en": "Tarantula",
+    "ku": "Tarantûla",
+    "description": "İri ve kadife gibi tüylü gövdesiyle hemen dikkat çeken tarantula, avını ağ örmeden doğrudan yakalayan büyük bir örümcektir. Korkutucu görünmesine karşın çoğu türü insanlar için tehlikeli değildir.",
+    "classification_or_origin": "Eklembacaklı / Kuş Yiyen Örümcekler",
+    "location_or_function": "Tropikal ormanlar, savanlar ve çöllerdeki yer altı yuvaları; gece aktif büyük böcek avcısı",
+    "distinctive_feature": "Sekiz kalın tüylü bacağı, iri gövdesi ve toprağa ipekle döşenmiş yuva açma alışkanlığı vardır.",
+    "fascinating_detail": "Pek çok türü tehlike anında arka bacaklarıyla karnındaki kaşındırıcı minik tüyleri havaya savurarak avcıları uzaklaştırır."
+  },
+  {
+    "tr": "Semender",
+    "en": "Salamander",
+    "ku": "Semender",
+    "description": "Kertenkeleye benzese de aslında kurbağalarla akraba olan semender, nemli ormanların ve serin derelerin sessiz amfibisidir. Parlak sarı-siyah lekeli türleri avcılara zehirli olabileceğini hatırlatır.",
+    "classification_or_origin": "Amfibi / Kuyruklu İkiyaşamlılar",
+    "location_or_function": "Nemli ormanlar, dere kenarları ve taş altları; solucan ve böcek yiyen temiz çevre göstergesi",
+    "distinctive_feature": "Pulları olmayan pürüzsüz nemli derisi, uzun kuyruğu ve bazı türlerinde parlak uyarı renkleri vardır.",
+    "fascinating_detail": "Biyoloji dünyasının yenilenme şampiyonudur; kopan bir bacağını, kuyruğunu ve hatta hasar gören bazı dokularını tamamen yeniden oluşturabilir."
+  },
+  {
+    "tr": "Çöl Tilkisi",
+    "en": "Fennec fox",
+    "ku": "Roviyê çolê",
+    "description": "Sahra Çölü'nün en küçük ve en sevimli yırtıcısı olan çöl tilkisi, kum rengi yumuşak kürküyle geceleri avlanır. Gündüzün yakıcı sıcağından korunmak için serin yer altı yuvalarında uyur.",
+    "classification_or_origin": "Memeli Hayvan / Köpekgiller",
+    "location_or_function": "Kuzey Afrika'nın Sahra Çölü ve kum tepeleri; böcek, meyve ve küçük canlılarla beslenen gececi memeli",
+    "distinctive_feature": "Küçücük gövdesine oranla dev gibi görünen, yaklaşık 15 santimetre uzunluğunda kocaman kulakları vardır.",
+    "fascinating_detail": "Kocaman kulakları hem kumun altındaki minik böceklerin sesini duymasını hem de vücudundaki fazla ısıyı dışarı atarak serinlemesini sağlar."
+  },
+  {
+    "tr": "Mirket",
+    "en": "Meerkat",
+    "ku": "Mîrket",
+    "description": "Güney Afrika çöllerinin takım ruhu en yüksek hayvanlarından biri olan mirket, kalabalık aileler halinde yaşar. Sürünün diğer üyeleri böcek ararken biri yüksek bir tümseğe çıkıp iki ayağı üzerinde nöbet tutar.",
+    "classification_or_origin": "Memeli Hayvan / Kuyruksürengiller",
+    "location_or_function": "Kalahari ve Namib çölleri ile kurak savanlar; akrep ve böcek avlayan sosyal memeli",
+    "distinctive_feature": "Göz çevresinde güneş gözlüğü gibi koyu halkalar bulunur ve nöbet tutarken kuyruğunu destek yaparak dimdik ayakta durur.",
+    "fascinating_detail": "Akrep zehrine karşı yüksek bağışıklığa sahiptir ve yetişkinler yavrularına zehirli akrepleri güvenle nasıl avlayacaklarını uygulamalı olarak öğretir."
+  },
+  {
+    "tr": "Lemur",
+    "en": "Lemur",
+    "ku": "Lemûr",
+    "description": "Dünyada doğal olarak yalnızca Madagaskar Adası'nda yaşayan lemur, iri parlak gözlü ve sosyal bir primattır. Sabahları ısınmak için kollarını iki yana açıp güneşe dönerek oturmayı çok sever.",
+    "classification_or_origin": "Memeli Hayvan / Lemurgiller",
+    "location_or_function": "Madagaskar'ın ormanları ve dikenli çalılıkları; meyve ve çiçeklerle beslenip tohum yayan primat",
+    "distinctive_feature": "Sivri burnu, iri sarı gözleri ve en bilinen türünde siyah-beyaz halkalı çok uzun bir kuyruğu vardır.",
+    "fascinating_detail": "Sürülerde liderlik genellikle dişilerdedir ve sabahları hep birlikte güneş banyosu yaparak serin gecenin ardından vücutlarını ısıtırlar."
+  },
+  {
+    "tr": "Babun",
+    "en": "Baboon",
+    "ku": "Babûn",
+    "description": "Afrika savanlarının ve kayalık tepelerinin güçlü primatı olan babun, zamanının çoğunu ağaçlarda değil yerde geçirir. Yüzlerce bireyden oluşan düzenli topluluklar halinde dolaşır.",
+    "classification_or_origin": "Memeli Hayvan / Köpeksi Maymunlar",
+    "location_or_function": "Afrika'nın savanları, yarı çölleri ve kayalık bölgeleri; kök, meyve ve böcek yiyen sosyal hepçil",
+    "distinctive_feature": "Köpeğinkini andıran uzun burnu, güçlü çenesi ve yanaklarında yiyecek saklayabildiği geniş keseleri vardır.",
+    "fascinating_detail": "Zeki ve iş birlikçidir; tehlike anında sürüdeki tüm yetişkinler bir araya gelerek yavruları korumak için birlikte hareket eder."
+  },
+  {
+    "tr": "Makak",
+    "en": "Macaque",
+    "ku": "Makak",
+    "description": "Asya ormanlarından karlı Japonya dağlarına kadar çok geniş bir coğrafyada yaşayan makak, uyum yeteneği çok yüksek bir primattır. Meraklı, hızlı ve son derece zeki bir sürü hayvanıdır.",
+    "classification_or_origin": "Memeli Hayvan / Köpeksi Maymunlar",
+    "location_or_function": "Asya'nın ormanları, dağları ve Kuzey Afrika kayalıkları; meyve ve yapraklarla beslenen sosyal primat",
+    "distinctive_feature": "İfade dolu tüysüz yüzü, yemek depolayan yanak keseleri ve farklı iklimlere göre değişen kürk kalınlığı vardır.",
+    "fascinating_detail": "Japonya'nın karlı dağlarında yaşayan türleri, kışın soğuktan korunmak için doğal sıcak kaplıcalara girip keyifle banyo yapar."
+  },
+  {
+    "tr": "Kar Leoparı",
+    "en": "Snow leopard",
+    "ku": "Parsê berfê",
+    "description": "Orta Asya'nın yüksek ve karlı zirvelerinde yaşadığı için 'dağların hayaleti' olarak anılan kar leoparı, ender görülen çok zarif bir kedidir. Sarp uçurumlarda inanılmaz bir dengeyle yürür.",
+    "classification_or_origin": "Memeli Hayvan / Kedigiller",
+    "location_or_function": "Himalayalar ve Orta Asya'nın yüksek kayalık dağları; dağ ekosisteminin nadir tepe avcısı",
+    "distinctive_feature": "Duman grisi koyu benekli kalın kürkü, kayalarda denge sağlayan neredeyse gövdesi kadar uzun kuyruğu vardır.",
+    "fascinating_detail": "Kükreyemez, bunun yerine yumuşak homurtular çıkarır ve dondurucu gecelerde uzun kabarık kuyruğunu atkı gibi burnuna sararak uyur."
+  },
+  {
+    "tr": "Karakulak",
+    "en": "Caracal",
+    "ku": "Guhreş",
+    "description": "Adını Türkçe'den alan ve dünya dillerine de geçen karakulak, kum rengi kürküyle çok çevik bir yaban kedisidir. Güneybatı Anadolu'nun makilik ve kayalık bölgelerinde de sessizce yaşar.",
+    "classification_or_origin": "Memeli Hayvan / Kedigiller",
+    "location_or_function": "Afrika, Orta Doğu ve Güneybatı Türkiye'nin kurak çalılık ve kayalık alanları; çevik gececi avcı",
+    "distinctive_feature": "Düz tarçın rengi kısa kürkü ve uzun, simsiyah, uçları püsküllü sivri kulakları vardır.",
+    "fascinating_detail": "Güçlü arka bacakları sayesinde olduğu yerden havaya yaklaşık üç metre sıçrayarak uçmakta olan kuşları patileriyle yakalayabilir."
+  },
+  {
+    "tr": "Yaban Kedisi",
+    "en": "Wildcat",
+    "ku": "Pisîka kovî",
+    "description": "Evlerdeki dostlarımızın vahşi akrabası olan yaban kedisi, yoğun ormanlarda ve kayalık vadilerde insanlardan uzak yaşar. Ev kedisinden daha iri yapılı ve çok daha gür kürklüdür.",
+    "classification_or_origin": "Memeli Hayvan / Kedigiller",
+    "location_or_function": "Avrupa, Anadolu, Afrika ve Asya'nın sessiz ormanları; gece avlanan küçük yırtıcı",
+    "distinctive_feature": "Kalın çizgili kürkü ve ucunda siyah halkalar bulunan küt, gür bir kuyruğu vardır.",
+    "fascinating_detail": "İnsan gözünden o kadar ustaca saklanır ki aynı ormanda yıllarca yaşasa bile varlığı çoğu zaman yalnızca fotokapanlarla anlaşılır."
+  },
+  {
+    "tr": "Dingo",
+    "en": "Dingo",
+    "ku": "Dîngo",
+    "description": "Avustralya'nın kurak çöllerinde ve ormanlarında yaşayan dingo, altın sarısı kürküyle tanınan yabani bir köpektir. Binlerce yıl önce adaya ulaşmış ve doğaya tamamen uyum sağlamıştır.",
+    "classification_or_origin": "Memeli Hayvan / Köpekgiller",
+    "location_or_function": "Avustralya'nın çölleri, otlakları ve orman kenarları; kıtanın en büyük kara yırtıcılarından biri",
+    "distinctive_feature": "Altın-kızıl kürkü, dik kulakları, beyaz patileri ve esnek bilek eklemleri vardır.",
+    "fascinating_detail": "Evcil akrabaları gibi sık sık havlamaz; iletişim kurmak için tıpkı kurtlar gibi uzun ve melodik şekilde ulur."
+  },
+  {
+    "tr": "Koyote",
+    "en": "Coyote",
+    "ku": "Koyote",
+    "description": "Kuzey Amerika'nın bozkırlarında, çöllerinde ve hatta şehir kenarlarında yaşayabilen koyote, çok zeki ve hızlı bir köpekgildir. Zorlu çevre şartlarına çabucak uyum sağlamasıyla ünlüdür.",
+    "classification_or_origin": "Memeli Hayvan / Köpekgiller",
+    "location_or_function": "Kuzey ve Orta Amerika'nın bozkırları, çölleri ve ormanları; kemirgen ve meyve yiyen zeki hepçil",
+    "distinctive_feature": "İnce uzun burnu, büyük sivri kulakları ve koşarken aşağı doğru tuttuğu siyah uçlu gür kuyruğu vardır.",
+    "fascinating_detail": "Saatte 65 kilometreye yakın hızla koşabilir ve bazen Amerikan porsuğuyla iş birliği yaparak birlikte yer altı yuvalarında avlanabilir."
+  },
+  {
+    "tr": "Bozayı",
+    "en": "Brown bear",
+    "ku": "Hirça gewr",
+    "description": "Türkiye'nin Karadeniz ve Doğu Anadolu ormanlarında da yaşayan bozayı, güçlü ama çoğunlukla meyve, kök ve bal yiyen bir devdir. Sonbaharda bolca beslenip kışın mağarasında uzun bir dinlenmeye çekilir.",
+    "classification_or_origin": "Memeli Hayvan / Ayıgiller",
+    "location_or_function": "Avrupa, Asya ve Kuzey Amerika'nın dağlık ormanları; tohum yayan ve nehir kenarlarında avlanan büyük hepçil",
+    "distinctive_feature": "Omuzlarının üzerinde güçlü kaslardan oluşan belirgin bir hörgücü ve uzun kazıcı pençeleri vardır.",
+    "fascinating_detail": "Kış uykusu sırasında aylarca hiç yemek yemez, su içmez ama kalp atışlarını yavaşlatarak enerjisini mükemmel şekilde korur."
+  },
+  {
+    "tr": "Kutup Ayısı",
+    "en": "Polar bear",
+    "ku": "Hirça cemserê",
+    "description": "Kuzey Kutbu'nun uçsuz bucaksız buzullarında yaşayan kutup ayısı, dünyanın en büyük kara etçilidir. Deniz buzları arasında kilometrelerce durmadan yüzebilen olağanüstü bir deniz memelisidir.",
+    "classification_or_origin": "Memeli Hayvan / Ayıgiller",
+    "location_or_function": "Kuzey Kutbu'nun deniz buzulları ve Arktik kıyılar; buz ekosisteminin tepe avcısı",
+    "distinctive_feature": "Buzda kaymayı önleyen tüylü geniş patileri ve kalın yağ tabakasıyla soğuğu geçirmeyen kürkü vardır.",
+    "fascinating_detail": "Kürkü aslında beyaz değil içi boş şeffaf kıllardan oluşur; altındaki derisi ise güneş ısısını daha iyi emebilmek için kapkaradır."
+  },
+  {
+    "tr": "Alpaka",
+    "en": "Alpaca",
+    "ku": "Alpaka",
+    "description": "Güney Amerika'nın yüksek And Dağları'nda yaşayan alpaka, bulut gibi yumuşak yünü ve sevimli yüzüyle tanınan evcil bir memelidir. Nazik ve sosyal yapısıyla sürü halinde yaşamayı sever.",
+    "classification_or_origin": "Memeli Hayvan / Devegiller",
+    "location_or_function": "And Dağları'nın yüksek yaylaları ve çiftlikler; çok sıcak tutan ince yün sağlayan uysal otçul",
+    "distinctive_feature": "Uzun zarif boynu, kabarık yünlü gövdesi ve küçük sivri kulakları vardır.",
+    "fascinating_detail": "Yünü koyun yününden daha hafif, daha sıcak ve su iticidir; ayrıca birbirleriyle yumuşak mırıltı sesleriyle konuşurlar."
+  },
+  {
+    "tr": "Misk Öküzü",
+    "en": "Muskox",
+    "ku": "Gayê miskê",
+    "description": "Buzul Çağı'ndan beri Kuzey Kutbu'nda yaşayan misk öküzü, yere kadar uzanan uzun tüyleriyle dondurucu rüzgârlara meydan okur. İsmi büyükbaş gibi dursa da aslında keçi ve koyunlarla daha yakın akrabadır.",
+    "classification_or_origin": "Memeli Hayvan / Boynuzlugiller",
+    "location_or_function": "Grönland, Kanada ve Alaska'nın Arktik tundraları; aşırı soğuğa dayanıklı sürü otçulu",
+    "distinctive_feature": "Alnında kalkan gibi birleşip aşağı kıvrılan ağır boynuzları ve iki katmanlı çok uzun kürkü vardır.",
+    "fascinating_detail": "Kurtlar yaklaştığında yetişkinler başları dışa dönük sıkı bir çember oluşturup yavrularını güvenli merkezde korur."
+  },
+  {
+    "tr": "Yak",
+    "en": "Yak",
+    "ku": "Yak",
+    "description": "Himalayalar ve Tibet Yaylası'nın yüksek, oksijeni az tepelerinde yaşayan yak, soğuğa son derece dayanıklı güçlü bir sığır türüdür. Dağ köylerinde yaşayan insanlar için süt, yün ve taşımacılıkta büyük yardımcıdır.",
+    "classification_or_origin": "Memeli Hayvan / Boynuzlugiller",
+    "location_or_function": "Tibet Yaylası, Himalayalar ve Orta Asya'nın yüksek dağları; yüksek irtifa yaşamına uyumlu iri otçul",
+    "distinctive_feature": "Karnından neredeyse yere kadar sarkan etek biçimli uzun tüyleri, geniş boynuzları ve kabarık kuyruğu vardır.",
+    "fascinating_detail": "Oksijenin çok az olduğu 5000 metre yükseklikte rahatça yaşayabilmek için diğer sığırlardan çok daha büyük akciğerlere ve kalbe sahiptir."
+  },
+  {
+    "tr": "Tapir",
+    "en": "Tapir",
+    "ku": "Tapîr",
+    "description": "Kısa ve hareketli hortumuyla fil yavrusunu andıran tapir, aslında atlar ve gergedanlarla akraba utangaç bir orman memelisidir. Suyu çok sever ve tehlike anında nehre dalıp saklanır.",
+    "classification_or_origin": "Memeli Hayvan / Tapirgiller",
+    "location_or_function": "Güney Amerika ve Güneydoğu Asya'nın tropikal yağmur ormanları; orman tohumlarını yayan bahçıvan memeli",
+    "distinctive_feature": "Üst dudağı ile burnunun birleşmesiyle oluşan kısa, esnek ve dalları kavrayabilen küçük bir hortumu vardır.",
+    "fascinating_detail": "Yavruları doğduğunda karpuz kabuğunu andıran sarı-beyaz çizgili ve benekli tüylere sahiptir; bu desen onları gölgeli ormanda gizler."
+  },
+  {
+    "tr": "Kapibara",
+    "en": "Capybara",
+    "ku": "Kapîbara",
+    "description": "Dünyanın en büyük kemirgeni olan kapibara, Güney Amerika'nın nehir ve bataklık kıyılarında yaşayan son derece sakin bir hayvandır. Öylesine barışçıldır ki kuşlar, kaplumbağalar ve maymunlar sık sık sırtında dinlenir.",
+    "classification_or_origin": "Memeli Hayvan / Kobaygiller",
+    "location_or_function": "Güney Amerika'nın nehir, göl ve bataklık kıyıları; yarı sucul sosyal otçul kemirgen",
+    "distinctive_feature": "Fıçı biçimli iri gövdesi, yarı perdeli ayakları ve yüzerken suyun üstünde kalan göz, kulak ve burun dizilimi vardır.",
+    "fascinating_detail": "Tehlikeden kaçmak için suyun altına dalıp burnunu bile çıkarmadan yaklaşık beş dakika boyunca nefesini tutabilir."
+  },
+  {
+    "tr": "Oklu Kirpi",
+    "en": "Porcupine",
+    "ku": "Sîxur",
+    "description": "Sırtında siyah-beyaz halkalı çok uzun dikenler taşıyan oklu kirpi, bahçe kirpisinden farklı olarak iri bir kemirgendir. Geceleri ağaç kabukları, kökler ve meyvelerle beslenir.",
+    "classification_or_origin": "Memeli Hayvan / Oklu Kirpigiller",
+    "location_or_function": "Afrika, Asya, Akdeniz çevresi ve Güney Türkiye'nin kayalık ve ormanlık alanları; gececi otçul kemirgen",
+    "distinctive_feature": "Otuz santimetreyi bulabilen siyah-beyaz çizgili uzun, içi boş savunma dikenleri taşır.",
+    "fascinating_detail": "Dikenlerini uzaktan fırlatamaz ama tehdit edildiğinde dikenlerini çıngırak gibi sallayıp ses çıkararak uyarı verir; dokunan avcıya ise kolayca kopup saplanır."
+  },
+  {
+    "tr": "Vombat",
+    "en": "Wombat",
+    "ku": "Wombat",
+    "description": "Avustralya'nın yer altında uzun tüneller kazan tombul keselisi olan vombat, utangaç ve geceleri aktif bir otçuldur. Koalanın karada yaşayan en yakın akrabasıdır.",
+    "classification_or_origin": "Memeli Hayvan / Keseliler",
+    "location_or_function": "Avustralya'nın ormanlık ve çalılık yamaçları; yer altı tünelleri açan otçul keseli",
+    "distinctive_feature": "Kısa güçlü bacakları, kazıcı pençeleri ve toprağın dolmaması için ağzı arkaya bakan özel bir yavru kesesi vardır.",
+    "fascinating_detail": "Doğada dışkısını yuvarlak değil kusursuz küp şeklinde yapan tek hayvandır; bu küpler yuvarlanmadan kayaların üzerinde durarak bölgesini işaretler."
+  },
+  {
+    "tr": "Tazmanya Canavarı",
+    "en": "Tasmanian devil",
+    "ku": "Cinawirê Tazmanyayê",
+    "description": "Yalnızca Avustralya'nın güneyindeki Tazmanya Adası'nda yaşayan bu siyah kürklü keseli, dünyanın yaşayan en büyük etçil keselilerindendir. Korkutucu adına rağmen çoğunlukla doğadaki leşleri temizler.",
+    "classification_or_origin": "Memeli Hayvan / Keseliler",
+    "location_or_function": "Tazmanya Adası'nın ormanları ve kıyı çalılıkları; adanın ekosistemini temiz tutan etçil keseli",
+    "distinctive_feature": "Siyah kürkünün göğsünde beyaz bir lekesi, vücut boyutuna göre olağanüstü güçlü bir çenesi ve kalın bir kuyruğu vardır.",
+    "fascinating_detail": "Heyecanlandığında ya da kızdığında kan akışı hızlandığı için kulakları parlak kırmızı renge döner ve geceleyin gür çığlıklar atar."
+  },
+  {
+    "tr": "Emu",
+    "en": "Emu",
+    "ku": "Emû",
+    "description": "Deve kuşundan sonra dünyanın en büyük ikinci kuşu olan emu, Avustralya'nın geniş ovalarında dolaşan meraklı ve uçamayan bir kuştur. Uzun mesafeler boyunca yiyecek ve su arayarak gezer.",
+    "classification_or_origin": "Kuş / Tepeli Devekuşugiller",
+    "location_or_function": "Avustralya'nın savanları, orman açıklıkları ve yarı kurak düzlükleri; tohum yayan hızlı koşucu kuş",
+    "distinctive_feature": "Saç gibi yumuşak, sarkık kahverengi tüyleri, uzun güçlü üç parmaklı bacakları ve küçücük kanatları vardır.",
+    "fascinating_detail": "Yumurtaları koyu zümrüt yeşili renktedir ve yavrular çıkana kadar haftalarca kuluçkaya yatan kişi anne değil babadır."
+  },
+  {
+    "tr": "Kivi Kuşu",
+    "en": "Kiwi",
+    "ku": "Çûka kîwî",
+    "description": "Yeni Zelanda'nın ulusal simgesi olan kivi kuşu, tavuk boyutunda, kanatsız gibi görünen ve geceleri dolaşan çok ilginç bir kuştur. Uzun gagasıyla toprağı yoklayarak solucan ve böcek arar.",
+    "classification_or_origin": "Kuş / Kivigiller",
+    "location_or_function": "Yeni Zelanda'nın nemli ormanları ve çalılıkları; gece aktif, uçamayan yer kuşu",
+    "distinctive_feature": "Tüyleri kürk gibi ince ve yumuşaktır; burun delikleri gagasının tabanında değil tam ucunda yer alır.",
+    "fascinating_detail": "Vücut boyutuna kıyasla tüm kanatlı canlılar arasında en büyük yumurtayı bırakır; yumurtası neredeyse kendi ağırlığının beşte biri kadardır."
+  },
+  {
+    "tr": "Kakadu",
+    "en": "Cockatoo",
+    "ku": "Kakadû",
+    "description": "Başının tepesindeki açılıp kapanabilen süslü tüyleriyle hemen tanınan kakadu, Avustralya ve çevresinde yaşayan çok zeki ve neşeli bir papağan türüdür. Müziğe ritim tutarak dans etmeyi çok sever.",
+    "classification_or_origin": "Kuş / Kakadugiller",
+    "location_or_function": "Avustralya, Endonezya ve Papua Yeni Gine ormanları; tohum ve meyvelerle beslenen sosyal kuş",
+    "distinctive_feature": "Heyecanlandığında veya meraklandığında yelpaze gibi dikleşen hareketli bir tepe tüyü (ibik) taşır.",
+    "fascinating_detail": "Bazı türleri ağaç dalı parçalarını davul tokmağı gibi kullanarak içi boş ağaç gövdelerine ritmik müzik çalar."
+  },
+  {
+    "tr": "Makav",
+    "en": "Macaw",
+    "ku": "Makaw",
+    "description": "Güney ve Orta Amerika'nın yağmur ormanlarında gökkuşağı gibi parlayan makav, dünyanın en büyük ve en uzun kuyruklu papağanlarındandır. Sürüler halinde yüksek sesle çağrışarak ağaç tepelerinde uçar.",
+    "classification_or_origin": "Kuş / Papağangiller",
+    "location_or_function": "Orta ve Güney Amerika'nın tropikal yağmur ormanları; sert yemişleri kırabilen iri renkli kuş",
+    "distinctive_feature": "Kırmızı, mavi ve sarı canlı tüyleri, göz çevresinde çizgili çıplak yüz derisi ve çok uzun kuyruğu vardır.",
+    "fascinating_detail": "Yediği bazı olgunlaşmamış orman meyvelerindeki acı maddeleri dengelemek için nehir kıyılarındaki mineralce zengin killi toprakları yer."
+  },
+  {
+    "tr": "Tukan",
+    "en": "Toucan",
+    "ku": "Tûkan",
+    "description": "Tropikal ormanların neşeli meyve avcısı olan tukan, gövdesine göre devasa görünen parlak renkli gagasıyla tanınır. İnce dallardaki meyvelere ulaşmak için uzun gagasını maşa gibi kullanır.",
+    "classification_or_origin": "Kuş / Tukangiller",
+    "location_or_function": "Orta ve Güney Amerika'nın tropikal ormanları; meyve çekirdeklerini dağıtan orman bahçıvanı",
+    "distinctive_feature": "Canlı turuncu-sarı tonlarında kocaman ama süngerimsi dokusu sayesinde tüy kadar hafif bir gagası vardır.",
+    "fascinating_detail": "Kocaman gagası yalnızca meyve koparmaya değil, sıcak havalarda içindeki kan damarlarıyla vücut ısısını düşüren doğal bir klimaya da yarar."
+  },
+  {
+    "tr": "Albatros",
+    "en": "Albatross",
+    "ku": "Albatros",
+    "description": "Okyanus rüzgârlarının en büyük gezgini olan albatros, yaşayan tüm kuşlar arasında en geniş kanat açıklığına sahiptir. Yaşamının büyük bölümünü hiç karaya inmeden açık denizlerin üzerinde süzülerek geçirir.",
+    "classification_or_origin": "Kuş / Albatrosgiller",
+    "location_or_function": "Güney Okyanusu ve Kuzey Pasifik'in açık denizleri; uzun menzilli deniz gezgini",
+    "distinctive_feature": "İnce ve 3,5 metreyi bulabilen dev kanatlarıyla saatlerce tek bir kanat çırpmadan rüzgârda süzülebilir.",
+    "fascinating_detail": "Genç bireyleri yuvadan ayrıldıktan sonra ilk kez karaya ayak basmadan önce okyanus üzerinde kesintisiz birkaç yıl geçirebilir."
+  },
+  {
+    "tr": "Sümsük Kuşu",
+    "en": "Blue-footed booby",
+    "ku": "Sûmsûk",
+    "description": "Tropikal okyanus adalarında yaşayan sümsük kuşu, gökyüzünden ok gibi denize dalarak balık avlayan ustaca bir deniz kuşudur. Karada biraz sakar yürüse de havada ve suda muhteşem bir sporcudur.",
+    "classification_or_origin": "Kuş / Sümsükkuşugiller",
+    "location_or_function": "Tropikal okyanus kıyıları ve Galapagos gibi adalar; yüksekten dalış yapan balık avcısı deniz kuşu",
+    "distinctive_feature": "Bazı türlerinin parlak turkuaz mavi renkte perdeli ayakları ve darbe emici sivri gagası vardır.",
+    "fascinating_detail": "Erkekleri eşlerini etkilemek için parlak mavi ayaklarını sırayla havaya kaldırarak çok sevimli bir yürüyüş dansı sergiler."
+  },
+  {
+    "tr": "Kılıçbalığı",
+    "en": "Swordfish",
+    "ku": "Masiyê şûr",
+    "description": "Açık okyanusların en hızlı yüzücülerinden biri olan kılıçbalığı, uzun ve yassı burnuyla hemen ayırt edilen görkemli bir deniz avcısıdır. Sıcak ve ılıman sular arasında büyük göçler yapar.",
+    "classification_or_origin": "Kemikli Balık / Kılıçbalığıgiller",
+    "location_or_function": "Atlas, Pasifik, Hint Okyanusları ve Akdeniz'in açık suları; derin ve yüzey sularının hızlı avcısı",
+    "distinctive_feature": "Üst çenesinden öne doğru uzanan uzun, keskin ve yassı bir silahı andıran çıkıntısı vardır.",
+    "fascinating_detail": "Soğuk derin sularda bile keskin görebilmek için yalnızca gözlerini ve beynini sıcak tutan özel bir kas ısıtma sistemine sahiptir."
+  },
+  {
+    "tr": "Vatoz",
+    "en": "Stingray",
+    "ku": "Watoz",
+    "description": "Deniz tabanında bir uçurtma gibi süzülerek yüzen vatoz, köpekbalıklarıyla yakın akraba olan kıkırdaklı bir balıktır. Dinlenirken kendini kumun altına gömüp yalnızca gözlerini dışarıda bırakır.",
+    "classification_or_origin": "Kıkırdaklı Balık / Kıkırdaklılar",
+    "location_or_function": "Ilık ve tropikal denizlerin kumlu tabanları; kabuklu ve küçük dip canlılarıyla beslenen balık",
+    "distinctive_feature": "Yassı elmas biçimli geniş gövdesi, kanat gibi dalgalanan göğüs yüzgeçleri ve kamçıya benzeyen ince kuyruğu vardır.",
+    "fascinating_detail": "Gözleri sırtının üstünde, ağzı ise altındadır; bu yüzden kumun altındaki avlarını görmeden elektrik sinyallerini algılayarak bulur."
+  },
+  {
+    "tr": "Piranha",
+    "en": "Piranha",
+    "ku": "Pîranha",
+    "description": "Güney Amerika'nın Amazon gibi büyük nehirlerinde yaşayan piranha, keskin üçgen dişleri ve parlak pullarıyla ünlü bir tatlı su balığıdır. Aslında filmlerdeki kadar korkutucu değildir; birçok türü meyve ve tohum da yer.",
+    "classification_or_origin": "Kemikli Balık / Piranagiller",
+    "location_or_function": "Güney Amerika'nın tropikal nehirleri ve gölleri; nehirlerin temizlenmesine yardım eden sürü balığı",
+    "distinctive_feature": "Alt çenesi öne çıkık güçlü bir ağza ve birbirine kilitlenen jilet gibi üçgen dişlere sahiptir.",
+    "fascinating_detail": "Su altında yalnızca sessizce yüzmez; hava kesesini titreştirerek köpek havlamasını andıran uyarı sesleri çıkarabilir."
+  },
+  {
+    "tr": "Yayın Balığı",
+    "en": "Catfish",
+    "ku": "Masiyê simbêl",
+    "description": "Nehir ve göllerin derin, bulanık tabanlarında yaşayan yayın balığı, ağzının çevresindeki uzun bıyıklarıyla tanınır. Bazı türleri birkaç santimetreyken, Avrupa türleri iki metreden uzun devasa boylara ulaşabilir.",
+    "classification_or_origin": "Kemikli Balık / Yayıngiller",
+    "location_or_function": "Büyük nehirler, baraj gölleri ve göletler; gece aktif dip avcısı",
+    "distinctive_feature": "Pulsuz kaygan derisi, geniş yassı başı ve kedi bıyığına benzeyen uzun duyu uzantıları vardır.",
+    "fascinating_detail": "Tat alma tomurcukları yalnızca ağzında değil tüm vücudunun derisinde bulunur; bu sayede karanlık sularda yiyeceği adeta tüm gövdesiyle tadar."
+  },
+  {
+    "tr": "Sazan",
+    "en": "Common carp",
+    "ku": "Sazan",
+    "description": "Tatlı su göllerinin ve sakin nehirlerin en dayanıklı balıklarından biri olan sazan, uzun ömürlü ve zeki bir dip besleyicisidir. Renkli süs türü olan koi balıkları da bu aileden gelir.",
+    "classification_or_origin": "Kemikli Balık / Sazangiller",
+    "location_or_function": "Göller, göletler ve yavaş akan nehirler; bitki, böcek ve dip canlılarıyla beslenen dayanıklı balık",
+    "distinctive_feature": "İri altın-kahverengi pulları, öne doğru uzayabilen esnek ağzı ve dudak kenarlarında kısa bıyıkçıkları vardır.",
+    "fascinating_detail": "Soğuk kış aylarında gölün en dibine inip metabolizmasını yavaşlatarak ilkbahar gelene kadar çok az oksijenle hayatta kalabilir."
+  },
+  {
+    "tr": "Ton Balığı",
+    "en": "Tuna",
+    "ku": "Masiyê tonê",
+    "description": "Okyanusların süper atletlerinden biri olan ton balığı, kıtalar arasında binlerce kilometre yol alan güçlü ve iri bir balıktır. Kaslı gövdesi sayesinde denizlerde yüksek hızla uzun süre yüzebilir.",
+    "classification_or_origin": "Kemikli Balık / Uskumrugiller",
+    "location_or_function": "Tüm dünya okyanusları ve Akdeniz; açık denizlerin büyük göçmen avcısı",
+    "distinctive_feature": "Kusursuz damla biçimli ağır kaslı gövdesi ve hilal şeklinde güçlü kuyruk yüzgeci vardır.",
+    "fascinating_detail": "Çoğu soğukkanlı deniz canlısının aksine kaslarını sıcak tutabilen özel bir dolaşım sistemine sahiptir; bu sayede soğuk okyanus sularında bile çok hızlı yüzebilir."
+  },
+  {
+    "tr": "Uçan Balık",
+    "en": "Flying fish",
+    "ku": "Masiyê firinde",
+    "description": "Avcılardan kaçmak için suyun dışına sıçrayıp havada uzun mesafeler süzülebilen uçan balık, sıcak okyanusların şaşırtıcı sakinidir. Aslında kuş gibi kanat çırpmaz, rüzgârda planör gibi kayar.",
+    "classification_or_origin": "Kemikli Balık / Uçanbalıkgiller",
+    "location_or_function": "Tropikal ve subtropikal açık okyanuslar; yüzey sularında planktonla beslenen sürü canlısı",
+    "distinctive_feature": "Kanat gibi açılabilen olağanüstü geniş, ince ve uzun göğüs yüzgeçlerine sahiptir.",
+    "fascinating_detail": "Suyun içinden saatte 60 kilometre hızla fırlayıp yüzgeçlerini açtığında tek bir sıçrayışta 200 metreye kadar havada süzülebilir."
+  },
+  {
+    "tr": "Fener Balığı",
+    "en": "Anglerfish",
+    "ku": "Masiyê fanosê",
+    "description": "Okyanusların zifiri karanlık derinliklerinde yaşayan fener balığı, başının önündeki ışıklı olta uzantısıyla adeta bilim kurgu filmlerinden çıkmış gibidir. Bu ışığı kullanarak meraklı küçük deniz canlılarını kendine çeker.",
+    "classification_or_origin": "Kemikli Balık / Fenerbalığıgiller",
+    "location_or_function": "Okyanusların derin ve karanlık suları; derin deniz ekosisteminin sabırlı pusu avcısı",
+    "distinctive_feature": "Başının tepesinden öne doğru sarkan, içinde ışık üreten bakteriler barındıran parlayan bir olta uzantısına sahiptir.",
+    "fascinating_detail": "Esnek çenesi ve genişleyebilen midesi sayesinde kendisinden neredeyse iki kat büyük avları bile tek lokmada yutabilir."
+  },
+  {
+    "tr": "Sülük",
+    "en": "Leech",
+    "ku": "Zîro",
+    "description": "Durgun göletlerde ve tatlı su bataklıklarında yaşayan sülük, halkalı solucanlarla akraba esnek gövdeli bir su canlısıdır. Yüzerken gövdesini dalgalandırarak suda zarifçe ilerler.",
+    "classification_or_origin": "Omurgasız / Halkalı Solucanlar",
+    "location_or_function": "Tatlı su göletleri, sazlıklar ve nemli ormanlar; su canlılarının ve tıbbi araştırmaların ilgisini çeken canlı",
+    "distinctive_feature": "Gövdesinin her iki ucunda da yüzeylere sıkıca tutunmasını sağlayan güçlü vantuzlar bulunur.",
+    "fascinating_detail": "Vücudunda 32 ayrı sinir düğümü kümesi ve bazı türlerinde üç minik testere gibi çalışan çene yapısı yer alır."
+  },
+  {
+    "tr": "Sünger",
+    "en": "Sea sponge",
+    "ku": "Îsfenc",
+    "description": "Bitki gibi deniz tabanına tutunarak yaşasa da aslında dünyanın en eski hayvanlarından biri olan sünger, gözenekli yapısıyla tanınır. Vücudundan sürekli su geçirerek mikroskobik besinleri süzer.",
+    "classification_or_origin": "Omurgasız Su Canlısı / Süngerler",
+    "location_or_function": "Okyanus tabanları, mercan resifleri ve kayalık deniz dipleri; deniz suyunu süzerek temizleyen ilkel hayvan",
+    "distinctive_feature": "Beyni, kalbi ve sinir sistemi yoktur; tüm gövdesi suyu içeri çekip dışarı atan binlerce minik delikle kaplıdır.",
+    "fascinating_detail": "Hücreleri bir elekten geçirilip dağıtılsa bile yeniden bir araya gelip aynı canlıyı tekrar oluşturabilme yeteneğine sahiptir."
+  },
+  {
+    "tr": "Mercan",
+    "en": "Coral",
+    "ku": "Mircan",
+    "description": "Sıcak ve berrak tropikal denizlerde renkli su altı şehirleri kuran mercan, kaya ya da bitki değil minik deniz hayvanlarının oluşturduğu bir kolonidir. Resifler okyanus canlılarının dörtte birine yuva olur.",
+    "classification_or_origin": "Omurgasız Su Canlısı / Knidliler",
+    "location_or_function": "Tropikal ve subtropikal sığ denizler; binlerce balık ve deniz canlısına barınak sağlayan resif kurucusu",
+    "distinctive_feature": "Polip adı verilen milyonlarca minik canlının ürettiği kireçli iskeletler birleşerek rengârenk dallı yapılar oluşturur.",
+    "fascinating_detail": "Canlı ve parlak renklerini dokularında kendisiyle ortak yaşayan ve güneş ışığından besin üreten mikroskobik yosunlara borçludur."
+  },
+  {
+    "tr": "Tırtıl",
+    "en": "Caterpillar",
+    "ku": "Kurmik",
+    "description": "Kelebeklerin ve güvelerin yumurtadan çıkan ilk evresi olan tırtıl, bütün gün taze yaprak yiyerek hızla büyür. Yeterince enerji topladığında etrafına koza örüp kanatlı bir böceğe dönüşür.",
+    "classification_or_origin": "Böcek Larvası / Pullukanatlılar",
+    "location_or_function": "Bahçeler, çayırlar ve orman yaprakları; başkalaşım geçiren yaprak yiyici larva",
+    "distinctive_feature": "Yumuşak halkalı gövdesinde önde altı gerçek bacak, arkada ise yapraklara tutunan vantuz benzeri yalancı ayaklar vardır.",
+    "fascinating_detail": "Küçücük gövdesinde insan vücudundakinden çok daha fazla, yaklaşık 4000 adet kas bulunur ve büyüdükçe derisini birkaç kez değiştirir."
+  },
+  {
+    "tr": "Ağustos Böceği",
+    "en": "Cicada",
+    "ku": "Çirçirk",
+    "description": "Sıcak yaz öğleden sonralarının unutulmaz müziğini yapan ağustos böceği, ağaç gövdelerinde gizlenerek yüksek sesle öter. Yetişkin ömrü kısadır ama yaşamının çok büyük bölümünü yer altında geçirir.",
+    "classification_or_origin": "Böcek / Yarım Kanatlılar",
+    "location_or_function": "Sıcak ormanlar, zeytinlikler ve bahçe ağaçları; yazın korosuyla bilinen bitki özsuyu besleyicisi",
+    "distinctive_feature": "Şeffaf damarlı dört kanadı, iri ayrık gözleri ve erkeklerinin karnında ses üreten davul benzeri zarları vardır.",
+    "fascinating_detail": "Bazı türleri toprak altında ağaç kökleriyle beslenerek tam 13 veya 17 yıl bekler, sonra milyonlarcası aynı yaz hep birlikte yüzeye çıkar."
+  },
+  {
+    "tr": "Güve",
+    "en": "Moth",
+    "ku": "Perwanok",
+    "description": "Kelebeklerin gececi akrabası olan güve, karanlık çöktüğünde çiçeklerin tozlaşmasında büyük görev üstlenir. Bazı türleri parlak renkli ve çok büyük, bazıları ise ağaç kabuğu gibi gizlenmeye elverişlidir.",
+    "classification_or_origin": "Böcek / Pullukanatlılar",
+    "location_or_function": "Ormanlar, çayırlar ve bahçeler; gece açan çiçekleri tozlaştıran önemli böcek",
+    "distinctive_feature": "Kelebeklerin ince çubuk antenlerinden farklı olarak tüylü veya tarak biçimli hassas antenlere sahiptir ve dinlenirken kanatlarını yana açar.",
+    "fascinating_detail": "Erkekleri, tüylü antenleri sayesinde kilometrelerce uzaklıktaki bir eşin kokusunu havadaki birkaç molekülden bile algılayabilir."
+  },
+  {
+    "tr": "Eşek Arısı",
+    "en": "Wasp",
+    "ku": "Moz",
+    "description": "Parlak sarı ve siyah çizgileriyle tanınan eşek arısı, tarım bahçelerindeki zararlı tırtıl ve sinekleri avlayan faydalı bir böcektir. Çiğnediği ağaç liflerini tükürüğüyle karıştırarak kâğıttan sağlam yuvalar yapar.",
+    "classification_or_origin": "Böcek / Zar Kanatlılar",
+    "location_or_function": "Ormanlar, bahçeler ve çatı saçakları; zararlı böcekleri kontrol eden ve kâğıt yuva ören sosyal böcek",
+    "distinctive_feature": "Pürüzsüz parlak sarı-siyah çizgili gövdesi, çok ince bir beli ve soktuğunda kopmayan düz bir iğnesi vardır.",
+    "fascinating_detail": "Ağaç kabuklarını çiğneyip hamura çevirerek inşa ettiği altıgen gözlü yuvalar, insanlara kâğıt yapımında ilham vermiştir."
+  },
+  {
+    "tr": "Hamamböceği",
+    "en": "Cockroach",
+    "ku": "Kêzika reş",
+    "description": "Dinozorlar döneminden bile önce yeryüzünde yaşamaya başlamış olan hamamböceği, doğanın en dayanıklı böceklerinden biridir. Ormanlarda yaşayan binlerce türü çürüyen bitkileri parçalayarak toprağı besler.",
+    "classification_or_origin": "Böcek / Hamamböcekleri",
+    "location_or_function": "Tropikal ormanlar, yaprak altları ve sıcak kuytu alanlar; organik artıkları geri dönüştüren dayanıklı böcek",
+    "distinctive_feature": "Yassı parlak oval gövdesi, çok uzun hareketli antenleri ve saniyede onlarca gövde boyu koşabilen hızlı bacakları vardır.",
+    "fascinating_detail": "Nefesini yaklaşık 40 dakika boyunca tutabilir ve gövdesindeki küçük hava delikleriyle nefes aldığı için su altında bile uzun süre dayanabilir."
+  },
+  {
+    "tr": "Boğa",
+    "en": "Bull",
+    "ku": "Ga",
+    "description": "Sığır türünün güçlü erkek bireyi olan boğa, kaslı gövdesi ve heybetli duruşuyla tanınır. Tarih boyunca tarımda ve pek çok kültürün sanatında güç ve dayanıklılığın simgesi olmuştur.",
+    "classification_or_origin": "Memeli Hayvan / Boynuzlugiller",
+    "location_or_function": "Çiftlikler ve geniş meralar; sürüye liderlik eden güçlü otçul memeli",
+    "distinctive_feature": "Kalın kaslı boynu, geniş omuzları ve başının iki yanından öne kıvrılan sert boynuzları vardır.",
+    "fascinating_detail": "Yaygın inanışın aksine kırmızı renge kızmaz; çünkü kırmızı rengi ayırt edemez, onu harekete geçiren şey yalnızca sallanan nesnenin hareketidir."
+  },
+  {
+    "tr": "Buzağı",
+    "en": "Calf",
+    "ku": "Golik",
+    "description": "İneğin yeni doğmuş sevimli yavrusu olan buzağı, yumuşak tüyleri ve meraklı iri gözleriyle çiftliklerin neşesidir. İlk aylarında annesinin sütüyle hızla büyüyüp güçlenir.",
+    "classification_or_origin": "Memeli Hayvan / Boynuzlugiller (Yavru)",
+    "location_or_function": "Çiftlikler ve yeşil meralar; annesinin yanında büyüyen genç otçul",
+    "distinctive_feature": "Uzun ince bacakları, büyük yumuşak kulakları ve alnında henüz çıkmamış boynuz yerleri vardır.",
+    "fascinating_detail": "Doğduktan yalnızca yarım saat ila bir saat içinde kendi bacakları üzerinde ayağa kalkıp yürümeye başlayabilir."
+  },
+  {
+    "tr": "Kuzu",
+    "en": "Lamb",
+    "ku": "Berx",
+    "description": "Bahar aylarında çayırlarda neşeyle zıplayan kuzu, koyunun yumuşacık yünlü yavrusudur. Annesinin sesini kalabalık bir sürünün içinde bile hemen ayırt edebilir.",
+    "classification_or_origin": "Memeli Hayvan / Boynuzlugiller (Yavru)",
+    "location_or_function": "Yaylalar, çayırlar ve çiftlikler; baharda doğan oyuncu otçul yavru",
+    "distinctive_feature": "Kıvırcık bembeyaz ya da benekli yumuşak yünü, sarkık kulakları ve ince tiz meleme sesi vardır.",
+    "fascinating_detail": "Oyun oynarken heyecanlandığında dört ayağıyla aynı anda havaya sıçrayarak çayırlarda minik zıplama yarışları yapar."
+  },
+  {
+    "tr": "Oğlak",
+    "en": "Goat kid",
+    "ku": "Karik",
+    "description": "Keçinin hiperaktif ve meraklı yavrusu olan oğlak, doğduktan çok kısa süre sonra kayalara ve saman balyalarına tırmanmaya başlar. Oyunculuğu ve cesaretiyle çiftlikte herkesi güldürür.",
+    "classification_or_origin": "Memeli Hayvan / Boynuzlugiller (Yavru)",
+    "location_or_function": "Dağ köyleri, çiftlikler ve kayalık meralar; enerjik ve tırmanıcı genç otçul",
+    "distinctive_feature": "Esnek minik yarık toynakları, dik veya sarkık sevimli kulakları ve sürekli kıpırdayan kısa kuyruğu vardır.",
+    "fascinating_detail": "Yüksek bir tümsek ya da taş bulduğunda dengesini geliştirmek için saatlerce üzerinden atlayıp zıplayarak antrenman yapar."
+  },
+  {
+    "tr": "Tay",
+    "en": "Foal",
+    "ku": "Canî",
+    "description": "Atın uzun bacaklı ve zarif yavrusu olan tay, doğar doğmaz çevresini keşfetmeye hazırdır. Annesinin yanında koşup oynayarak birkaç ay içinde hızla güçlenir.",
+    "classification_or_origin": "Memeli Hayvan / Atgiller (Yavru)",
+    "location_or_function": "Çiftlikler, haralar ve geniş çayırlar; hızlı koşmaya doğuştan hazırlıklı genç otçul",
+    "distinctive_feature": "Gövdesine oranla çok uzun ince bacakları, kısa dik yelesi ve kadifemsi yumuşak burnu vardır.",
+    "fascinating_detail": "Doğduğunda bacakları neredeyse yetişkinlikteki uzunluğunun yüzde 90'ına ulaşmıştır; bu sayede doğumdan birkaç saat sonra dörtnala koşabilir."
+  },
+  {
+    "tr": "Sıpa",
+    "en": "Donkey foal",
+    "ku": "Kurî",
+    "description": "Eşeğin kocaman kulaklı ve yumuşak tüylü yavrusu olan sıpa, sakin ve meraklı bir çiftlik dostudur. Annesiyle çok güçlü bir bağ kurar ve ilk aylarında neredeyse hiç yanından ayrılmaz.",
+    "classification_or_origin": "Memeli Hayvan / Atgiller (Yavru)",
+    "location_or_function": "Köyler, çiftlikler ve kırsal çayırlar; sevecen ve dayanıklı genç otçul",
+    "distinctive_feature": "Başına göre çok büyük tüylü kulakları, koyu yuvarlak gözleri ve yumuşak boz tüyleri vardır.",
+    "fascinating_detail": "Doğduktan hemen sonra ayağa kalkar ve annesinin adımlarını takip ederek engebeli köy patikalarında dengeli yürümeyi hızla öğrenir."
+  },
+  {
+    "tr": "Enik",
+    "en": "Puppy",
+    "ku": "Tûle",
+    "description": "Köpeklerin ve yabani köpekgillerin minik yavrusu olan enik, dünyaya gözleri ve kulakları kapalı olarak gelir. İlk haftalarda bolca uyuyup süt içtikten sonra çok oyuncu ve öğrenmeye açık hale gelir.",
+    "classification_or_origin": "Memeli Hayvan / Köpekgiller (Yavru)",
+    "location_or_function": "Evler, çiftlikler ve doğal yuvalar; oyun oynayarak sosyal beceriler kazanan genç memeli",
+    "distinctive_feature": "Yumuşak tüyleri, pembe minik patileri ve henüz tamamen gelişmemiş süt dişleri vardır.",
+    "fascinating_detail": "Doğduğunda ne görebilir ne de duyabilir; yaklaşık iki haftalık olduğunda gözleri açılır ve dünyayı koklayıp oyun oynayarak keşfetmeye başlar."
+  },
+  {
+    "tr": "Civciv",
+    "en": "Chick",
+    "ku": "Çêlik",
+    "description": "Yumurtadan yeni çıkmış minik tavuk yavrusu olan civciv, puf gibi yumuşak sarı tüyleriyle baharın en tatlı görüntülerindendir. Çıktığı ilk günden itibaren yemleri gagalamayı ve annesini takip etmeyi bilir.",
+    "classification_or_origin": "Kuş / Sülüngiller (Yavru)",
+    "location_or_function": "Çiftlikler ve kümesler; yumurtadan çıktıktan hemen sonra yürüyebilen minik yavru kuş",
+    "distinctive_feature": "Tüyleri henüz uçma teleğine dönüşmemiş yumuşacık hav tüyleriyle kaplıdır ve sürekli cik-cik sesi çıkarır.",
+    "fascinating_detail": "Yumurtanın kabuğunu içeriden kırabilmek için gagasının ucunda 'yumurta dişi' denen geçici minik bir çıkıntıyla doğar ve kısa süre sonra bu çıkıntı düşer."
+  },
+  {
+    "tr": "Puhu",
+    "en": "Eurasian eagle-owl",
+    "ku": "Bûm",
+    "description": "Dünyanın en büyük baykuş türlerinden biri olan puhu, gece gökyüzünün heybetli ve sessiz avcısıdır. Sarp kayalıkları ve ıssız orman vadilerini yuva olarak seçer.",
+    "classification_or_origin": "Kuş / Baykuşgiller",
+    "location_or_function": "Avrupa, Asya ve Anadolu'nun kayalık dağları ve ormanları; büyük gece yırtıcısı",
+    "distinctive_feature": "İki metreye yaklaşan kanat açıklığı, kulak gibi dikilen uzun tüy tutamları ve parlak turuncu gözleri vardır.",
+    "fascinating_detail": "Kanat tüylerinin tarak gibi püsküllü kenarları havayı sessizce yarar; bu sayede kocaman cüssesine rağmen tam bir sessizlik içinde uçar."
+  },
+  {
+    "tr": "Kerkenez",
+    "en": "Common kestrel",
+    "ku": "Başok",
+    "description": "Tarlaların ve şehir kenarlarının çevik küçük doğanı olan kerkenez, havada tek bir noktada asılı kalabilme ustalığıyla tanınır. Yüksekten yere bakarak böcek ve küçük tarla farelerini avlar.",
+    "classification_or_origin": "Kuş / Doğangiller",
+    "location_or_function": "Tarlalar, çayırlar ve yüksek binalar; zararlı böcek ve kemirgenleri avlayan yırtıcı kuş",
+    "distinctive_feature": "Kızıl-kahve benekli sırtı, uzun kuyruğu ve rüzgâra karşı kanat çırparak havada sabit durma yeteneği vardır.",
+    "fascinating_detail": "Gözleri morötesi (UV) ışığı görebilir; bu sayede tarla farelerinin otların arasında bıraktığı izleri havadan parlayan bir harita gibi seçebilir."
+  },
+  {
+    "tr": "Kumru",
+    "en": "Eurasian collared dove",
+    "ku": "Qumrî",
+    "description": "Şehir balkonlarının ve park ağaçlarının sakin misafiri olan kumru, güvercin ailesinin narin ve uysal bir üyesidir. Yumuşak üç heceli ötüşüyle sabahları huzurlu bir ses çıkarır.",
+    "classification_or_origin": "Kuş / Güvercingiller",
+    "location_or_function": "Parklar, bahçeler, köyler ve şehirler; tohum ve tahıllarla beslenen barışçıl kuş",
+    "distinctive_feature": "Açık krem-gri tüylerinin üzerinde ensesini yarım halka gibi saran ince siyah bir şerit bulunur.",
+    "fascinating_detail": "Eşine son derece bağlıdır; anne ve baba ince dallardan yaptıkları yuvada sırayla kuluçkaya yatar ve yavrularını birlikte büyütür."
+  },
+  {
+    "tr": "Kılıçdişli Kaplan",
+    "en": "Smilodon",
+    "ku": "Pilingê diranşûr",
+    "description": "Buzul Çağı'nda yaşamış ve yaklaşık on bin yıl önce soyu tükenmiş olan bu tarih öncesi dev kedi, fosilleriyle bilim insanlarını hayran bırakır. Bugünkü kedilerden çok daha kaslı ve ağır bir gövdeye sahipti.",
+    "classification_or_origin": "Soyu Tükenmiş Memeli / Kedigiller",
+    "location_or_function": "Tarih öncesi Amerika kıtasının otlakları ve orman kenarları; Buzul Çağı'nın güçlü pusu avcısı",
+    "distinctive_feature": "Üst çenesinden aşağıya doğru yaklaşık 20 santimetre uzanan bıçak gibi iki dev köpek dişine sahipti.",
+    "fascinating_detail": "Kocaman uzun dişlerini kullanabilmek için çenesini bugünkü aslanların neredeyse iki katı genişlikte, yaklaşık 120 derece açabiliyordu."
+  },
+  {
+    "tr": "Mamut",
+    "en": "Mammoth",
+    "ku": "Mamût",
+    "description": "Buzul Çağı'nın karlı tundralarında sürüler halinde dolaşan mamut, günümüz fillerinin uzun tüylü tarih öncesi akrabasıdır. Yaklaşık dört bin yıl öncesine kadar uzak Arktik adalarda yaşamaya devam etmiştir.",
+    "classification_or_origin": "Soyu Tükenmiş Memeli / Filgiller",
+    "location_or_function": "Tarih öncesi Kuzey Avrasya ve Kuzey Amerika tundraları; Buzul Çağı'nın dev otçulu",
+    "distinctive_feature": "Soğuktan koruyan kalın, uzun kahverengi kürkü, küçük kulakları ve yukarı doğru kıvrılan metrelerce uzunlukta fildişleri vardı.",
+    "fascinating_detail": "Sibirya'nın donmuş topraklarında binlerce yıl boyunca neredeyse hiç bozulmadan korunmuş tüylü fosilleri bulunmuştur."
+  },
+  {
+    "tr": "Ağaçkakan",
+    "en": "Woodpecker",
+    "ku": "Darkutik",
+    "description": "Ormanların ritmik marangozu olan ağaçkakan, sağlam gagasıyla ağaç kabuklarını tıkırdatarak içindeki böcekleri bulur. Kendi oyduğu ağaç kovukları daha sonra başka kuşlara da hazır yuva olur.",
+    "classification_or_origin": "Kuş / Ağaçkakangiller",
+    "location_or_function": "Ormanlar, korular ve parklar; ağaçlara zarar veren kurtçukları temizleyen orman doktoru",
+    "distinctive_feature": "Keski gibi güçlü gagası, gövdeye dik tutunan sert kuyruk tüyleri ve kavrayıcı ayakları vardır.",
+    "fascinating_detail": "Saniyede 20 kez ağaca vururken başı ağrımaz; çünkü kafatasında darbe emici süngerimsi kemikler ve beynini saran çok uzun kıvrık bir dil vardır."
+  },
+  {
+    "tr": "Atmaca",
+    "en": "Eurasian sparrowhawk",
+    "ku": "Waşe",
+    "description": "Sık orman ağaçlarının arasında yıldırım gibi manevralar yapabilen atmaca, keskin bakışlı ve çok çevik bir yırtıcı kuştur. Kısa kanatları ve uzun kuyruğu ona dar alanlarda inanılmaz bir dönüş yeteneği kazandırır.",
+    "classification_or_origin": "Kuş / Atmacagiller",
+    "location_or_function": "Ormanlar, koruluklar ve ağaçlı bahçeler; küçük kuşları avlayan hızlı orman yırtıcısı",
+    "distinctive_feature": "Göğsünde ince yatay çizgiler, parlak sarı gözler ve ağaçların arasında ani dönüş sağlayan uzun dümen kuyruğu vardır.",
+    "fascinating_detail": "Dişi bireyleri erkeklerinden belirgin şekilde daha iridir; bu sayede eşler farklı boyutlardaki avları yakalayarak birbirleriyle rekabet etmezler."
+  },
+  {
+    "tr": "Puma",
+    "en": "Cougar",
+    "ku": "Pûma",
+    "description": "Dağ aslanı olarak da anılan puma, Amerika kıtasının en geniş alana yayılmış büyük kedisidir. Kanada'nın karlı ormanlarından Güney Amerika'nın And Dağları'na kadar her koşula uyum sağlar.",
+    "classification_or_origin": "Memeli Hayvan / Kedigiller",
+    "location_or_function": "Kuzey ve Güney Amerika'nın dağları, ormanları ve kanyonları; yalnız yaşayan çevik avcı",
+    "distinctive_feature": "Düz açık kahverengi beneksiz postu, uzun kalın kuyruğu ve çok güçlü arka sıçrama bacakları vardır.",
+    "fascinating_detail": "Aslanlar gibi kükreyemez ama ev kedileri gibi mırlar ve tek bir hamlede ileriye doğru 12 metre, yukarıya doğru ise 5 metre sıçrayabilir."
+  },
+  {
+    "tr": "Lama",
+    "en": "Llama",
+    "ku": "Lama",
+    "description": "Güney Amerika'nın yüksek And Dağları'nda binlerce yıldır insanlara yük taşımada yardımcı olan lama, devegiller ailesinden uzun boyunlu bir memelidir. Zeki, sosyal ve oldukça meraklı bir hayvandır.",
+    "classification_or_origin": "Memeli Hayvan / Devegiller",
+    "location_or_function": "And Dağları'nın yüksek platoları ve çiftlikler; yük taşıyan, sürü koruyan ve yün sağlayan otçul",
+    "distinctive_feature": "Muz şeklinde kıvrık uzun kulakları, hörgüçsüz sırtı ve dağ patikalarında kaymayan yumuşak tabanlı ayakları vardır.",
+    "fascinating_detail": "Kızdığında ya da sınırları aşıldığında uyarı olarak kulaklarını geriye yatırır ve gerekirse rahatsız edene doğru tükürebilir."
+  },
+  {
+    "tr": "Jaguar",
+    "en": "Jaguar",
+    "ku": "Jagûar",
+    "description": "Amerika kıtasının en büyük ve en güçlü kedisi olan jaguar, Amazon yağmur ormanlarının nehir kıyılarında yaşar. Suyu çok sever; nehirlerde ustalıkla yüzerek balık ve hatta küçük timsahlar bile avlayabilir.",
+    "classification_or_origin": "Memeli Hayvan / Kedigiller",
+    "location_or_function": "Orta ve Güney Amerika'nın yağmur ormanları ve sulak alanları; nehir kıyılarının tepe avcısı",
+    "distinctive_feature": "Leopara benzer ama daha iri gövdelidir ve postundaki koyu halkalı beneklerin tam ortasında küçük siyah noktalar bulunur.",
+    "fascinating_detail": "Tüm büyük kediler arasında vücut boyutuna göre en güçlü ısırığa sahiptir; sert kaplumbağa kabuklarını bile tek hamlede kırabilir."
+  },
+  {
+    "tr": "Rakun",
+    "en": "Raccoon",
+    "ku": "Rakûn",
+    "description": "Gözlerinin çevresindeki siyah maske deseniyle sevimli bir kaşifi andıran rakun, son derece zeki ve becerikli bir gece memelisidir. Kıvrak ön patileriyle kilitleri ve kapakları bile kolayca açabilir.",
+    "classification_or_origin": "Memeli Hayvan / Rakungiller",
+    "location_or_function": "Kuzey Amerika'nın ormanları, nehir kıyıları ve parkları; meyve, böcek ve kabuklularla beslenen zeki hepçil",
+    "distinctive_feature": "Yüzünde siyah göz maskesi, koyu halkalı kabarık kuyruğu ve insan eline benzeyen beş parmaklı ön patileri vardır.",
+    "fascinating_detail": "Yiyeceklerini sık sık suya batırıp ovalar; bunu aslında temizlemekten çok, ıslanan hassas patileriyle nesnenin dokusunu daha iyi hissetmek için yapar."
+  },
+  {
+    "tr": "Kunduz",
+    "en": "Beaver",
+    "ku": "Qundiz",
+    "description": "Doğanın en yetenekli mühendisi olan kunduz, ağaç dallarını ve çamuru kullanarak derelerin önüne sağlam barajlar inşa eder. Oluşturduğu göletler kurbağalar, balıklar ve su kuşları için yeni yaşam alanları açar.",
+    "classification_or_origin": "Memeli Hayvan / Kunduzgiller",
+    "location_or_function": "Kuzey Yarımküre'nin orman akarsuları ve gölleri; barajlar kurarak sulak alanlar yaratan ekosistem mimarı",
+    "distinctive_feature": "Kürek gibi yassı pullu bir kuyruğu, perdeli arka ayakları ve ağaç gövdelerini kesebilen turuncu keskin ön dişleri vardır.",
+    "fascinating_detail": "Ön dişlerinin parlak turuncu rengi, diş minesinin içinde ekstra dayanıklılık sağlayan demir mineralinin bulunmasından kaynaklanır."
+  },
+  {
+    "tr": "Fok",
+    "en": "True seal",
+    "ku": "Fok",
+    "description": "Kıyı sularının ve buzlu denizlerin sevimli akrobatı olan fok, karada karnının üzerinde zıplayarak ilerler ama suda adeta dans eder. Akdeniz'de yaşayan nadir türleri de koruma altındadır.",
+    "classification_or_origin": "Memeli Hayvan / Fokgiller",
+    "location_or_function": "Kutup denizleri, ılıman kıyılar ve Akdeniz mağaraları; balık ve mürekkep balığı avlayan deniz memelisi",
+    "distinctive_feature": "Dış kulak kepçesi yoktur; kalın yağ tabakası, büyük koyu gözleri ve suya uyumlu palet ayakları bulunur.",
+    "fascinating_detail": "Uzun hassas bıyıklarıyla bulanık ve karanlık sularda bile dakikalar önce oradan geçmiş bir balığın bıraktığı su dalgalarını hissedebilir."
+  },
+  {
+    "tr": "Samur",
+    "en": "Sable",
+    "ku": "Semûr",
+    "description": "Sibirya'nın karlı çam ormanlarında yaşayan samur, sansargiller ailesinin en çevik ve yoğun kürklü üyelerinden biridir. Hem ağaçlara tırmanır hem de karda hızlıca sıçrayarak küçük avlar ve orman meyveleri arar.",
+    "classification_or_origin": "Memeli Hayvan / Sansargiller",
+    "location_or_function": "Rusya, Moğolistan ve Kuzeydoğu Asya'nın soğuk tayga ormanları; gece aktif çevik hepçil",
+    "distinctive_feature": "İpeksi koyu kahverengi sık kürkü, sivri burnu, büyük üçgen kulakları ve kısa kabarık kuyruğu vardır.",
+    "fascinating_detail": "Kışın dondurucu soğuğunda karın altına tüneller açarak hem sıcak kalır hem de kar altındaki küçük kemirgenleri avlar."
+  },
+  {
+    "tr": "Midilli",
+    "en": "Pony",
+    "ku": "Ponî",
+    "description": "Kısa boylu, sağlam yapılı ve son derece sevecen bir at türü olan midilli, çocukların binicilik öğrenirken en çok sevdiği dostlardandır. Küçük görünmesine karşın şaşırtıcı derecede güçlü ve dayanıklıdır.",
+    "classification_or_origin": "Memeli Hayvan / Atgiller",
+    "location_or_function": "Çiftlikler, adalar ve serin meralar; dayanıklı, uysal ve zeki küçük yapılı otçul",
+    "distinctive_feature": "Yetişkinliğinde bile omuz yüksekliği yaklaşık 147 santimetreden kısadır; gür yelesi, kalın kuyruğu ve kısa sağlam bacakları vardır.",
+    "fascinating_detail": "Sert ve soğuk iklimlere uyum sağlamak için geliştiğinden, iri atlara göre çok daha kalın bir kış kürküne ve daha uzun bir ömre sahiptir."
+  },
+  {
+    "tr": "Pitbull",
+    "en": "Pit bull",
+    "ku": "Pîtbûl",
+    "description": "Kaslı gövdesi ve yüksek enerjisiyle tanınan pitbull, iyi bir eğitim ve sevgiyle büyütüldüğünde oldukça oyuncu ve sadık bir köpek grubudur. Güçlü atletik yapısı nedeniyle düzenli egzersize ihtiyaç duyar.",
+    "classification_or_origin": "Memeli Hayvan / Köpekgiller (Evcil Irk Grubu)",
+    "location_or_function": "Evler ve eğitim merkezleri; atletik, enerjik ve doğru sosyalleştirildiğinde insan odaklı evcil köpek",
+    "distinctive_feature": "Kısa parlak tüylü, geniş göğüslü, kaslı yapılı ve kareye yakın güçlü bir baş biçimine sahiptir.",
+    "fascinating_detail": "Kısa tüylü olduğu için sıcak ve soğuk havalara karşı hassastır ve yüksek zıplama ile çeviklik sporlarında üstün başarı gösterir."
+  },
+  {
+    "tr": "Kaniş",
+    "en": "Poodle",
+    "ku": "Kanîş",
+    "description": "Kıvırcık tüyleriyle süs köpeği gibi görünse de kaniş, aslında dünyanın en zeki köpek ırklarından biridir. Tarihte göllerden su kuşlarını getiren harika bir yüzücü olarak yetiştirilmiştir.",
+    "classification_or_origin": "Memeli Hayvan / Köpekgiller (Evcil Irk)",
+    "location_or_function": "Evler ve şehirler; çok hızlı öğrenen, suyu seven ve neşeli arkadaş köpek",
+    "distinctive_feature": "Dökülmeye dirençli sık kıvırcık tüyleri, uzun zarif bacakları ve standart, minyatür ile oyuncak olmak üzere üç ayrı boyu vardır.",
+    "fascinating_detail": "Adı Almancada 'su birikintisinde sıçramak' anlamına gelen bir kelimeden gelir ve geleneksel ponponlu tüy kesimi soğuk suda eklemlerini sıcak tutmak için ortaya çıkmıştır."
+  },
+  {
+    "tr": "Doberman",
+    "en": "Dobermann",
+    "ku": "Doberman",
+    "description": "Zarif, hızlı ve son derece dikkatli bir koruma köpeği olan doberman, 19. yüzyılda Almanya'da geliştirilmiştir. Yüksek zekâsı ve odaklanma becerisi sayesinde arama kurtarma ve rehberlik görevlerinde de başarılıdır.",
+    "classification_or_origin": "Memeli Hayvan / Köpekgiller (Evcil Irk)",
+    "location_or_function": "Evler ve görev merkezleri; sadık, çevik ve hızlı öğrenen koruma ve çalışma köpeği",
+    "distinctive_feature": "Siyah veya kahverengi kısa parlak kürkünün üzerinde pas rengi belirgin lekeler ve ince uzun atletik bir gövde vardır.",
+    "fascinating_detail": "Dünyanın en kolay eğitilebilen en zeki beş köpek ırkı arasında yer alır ve yeni bir komutu yalnızca birkaç tekrarda kavrayabilir."
+  },
+  {
+    "tr": "İguana",
+    "en": "Iguana",
+    "ku": "Îgûana",
+    "description": "Orta ve Güney Amerika'nın sıcak ormanlarında ağaç dallarında güneşlenen iguana, iri ve barışçıl bir otçul kertenkeledir. Yeşil rengiyle yaprakların arasında ustaca gizlenir.",
+    "classification_or_origin": "Sürüngen / İguanagiller",
+    "location_or_function": "Orta ve Güney Amerika'nın tropikal ormanları; yaprak, çiçek ve meyvelerle beslenen iri ağaç sürüngeni",
+    "distinctive_feature": "Sırtı boyunca uzanan tarak benzeri yumuşak dikenleri, çenesinin altında sarkan deri kesesi ve çok uzun bir kuyruğu vardır.",
+    "fascinating_detail": "Başının tam tepesinde şekil seçemeyen ama ışık ve gölge değişimlerini algılayıp yukarıdan gelen yırtıcı kuşları fark eden 'üçüncü bir göz' organı taşır."
+  },
+  {
+    "tr": "Akbaba",
+    "en": "Vulture",
+    "ku": "Sîsalk",
+    "description": "Doğanın en önemli temizlik görevlisi olan akbaba, dev kanatlarıyla gökyüzünde çok yükseklerde süzülür. Ölü hayvan kalıntılarını temizleyerek doğada hastalıkların yayılmasını önler.",
+    "classification_or_origin": "Kuş / Atmacagiller ve Yeni Dünya Akbabaları",
+    "location_or_function": "Dağlık bölgeler, bozkırlar ve savanlar; ekosistemi temiz tutan leşçil büyük yırtıcı",
+    "distinctive_feature": "Geniş kanat açıklığı, kıvrık güçlü gagası ve beslenirken temiz kalmasını sağlayan tüysüz başı ile boynu vardır.",
+    "fascinating_detail": "Mide asidi o kadar güçlüdür ki diğer canlıları hasta edebilecek mikropları bile kolayca yok ederek doğayı sağlıklı tutar."
+  },
+  {
+    "tr": "Oselot",
+    "en": "Ocelot",
+    "ku": "Oselot",
+    "description": "Orta ve Güney Amerika'nın sık ormanlarında yaşayan oselot, göz alıcı benekli ve şeritli kürküyle orta boylu bir yaban kedisidir. Geceleri avlanır, harika yüzer ve ağaçlara kolayca tırmanır.",
+    "classification_or_origin": "Memeli Hayvan / Kedigiller",
+    "location_or_function": "Orta ve Güney Amerika'nın yağmur ormanları ve çalılıkları; gece aktif, yalnız yaşayan çevik avcı",
+    "distinctive_feature": "Altın rengi kürkünün üzerinde zincir gibi uzanan koyu şeritli benekler ve kulak arkasında beyaz göz benzeri lekeler vardır.",
+    "fascinating_detail": "Diğer birçok kedinin aksine suyu sever; nehirleri rahatça yüzerek geçebilir ve sığ sulardan balık bile yakalayabilir."
+  },
+  {
+    "tr": "Şahin",
+    "en": "Common buzzard",
+    "ku": "Şahîn",
+    "description": "Geniş kanatlarıyla gökyüzünde daireler çizerek süzülen şahin, orman kenarlarının ve açık tarlaların keskin gözlü yırtıcı kuşudur. Elektrik direkleri veya yüksek ağaç dallarında oturup sabırla çevresini gözetler.",
+    "classification_or_origin": "Kuş / Atmacagiller",
+    "location_or_function": "Orman kenarları, tarlalar ve vadiler; fare ve tarla kemirgenlerini avlayarak tarıma fayda sağlayan yırtıcı",
+    "distinctive_feature": "Yuvarlak uçlu geniş süzülme kanatları, yelpaze gibi açılan kuyruğu ve değişken kahverengi tonlarda tüyleri vardır.",
+    "fascinating_detail": "Gözleri insan gözünden katbekat keskindir; yüzlerce metre yüksekte süzülürken otların arasında kıpırdayan minik bir kemirgeni seçebilir."
+  },
+  {
+    "tr": "Doğan",
+    "en": "Falcon",
+    "ku": "Baz",
+    "description": "Gökyüzünün jet uçağı olarak bilinen doğan, yüksekten avına doğru yaptığı dikey dalışlarla dünyadaki en yüksek hızlara ulaşan yırtıcı kuştur. İnce sivri kanatları ona olağanüstü bir aerodinamik kazandırır.",
+    "classification_or_origin": "Kuş / Doğangiller",
+    "location_or_function": "Kayalık uçurumlar, bozkırlar ve şehir gökdelenleri; havada avlanan en hızlı yırtıcı kuş",
+    "distinctive_feature": "Orak biçiminde sivri uzun kanatları, göz çevresinde koyu bıyık çizgisi ve burun deliklerinde hava akışını düzenleyen özel çıkıntıları vardır.",
+    "fascinating_detail": "Gök türü avına doğru pikeye geçtiğinde saatte 300 kilometrenin üzerine çıkarak yeryüzünde bilinen en hızlı hayvan unvanını alır."
+  },
+  {
+    "tr": "Balıkçıl",
+    "en": "Heron",
+    "ku": "Masîgir",
+    "description": "Sığ göl ve nehir kıyılarında heykel gibi kıpırdamadan duran balıkçıl, sabrıyla ünlü uzun bacaklı bir su kuşudur. Suyun içinde bir hareket gördüğü anda uzun boynunu yay gibi fırlatıp avını yakalar.",
+    "classification_or_origin": "Kuş / Balıkçılgiller",
+    "location_or_function": "Göller, nehirler, sazlıklar ve deniz kıyıları; sığ sularda pusu kurarak avlanan uzun bacaklı kuş",
+    "distinctive_feature": "Uzun ince bacakları, hançer gibi sivri gagası ve uçarken boynunu S harfi şeklinde geriye kıvırma duruşu vardır.",
+    "fascinating_detail": "Bazı akıllı türleri suya ekmek kırıntısı veya minik böcek bırakıp yem kullanarak su altındaki avları yüzeye çekebilir."
+  },
+  {
+    "tr": "Salyangoz",
+    "en": "Snail",
+    "ku": "Şeytanok",
+    "description": "Yağmur yağdıktan sonra bahçelerde ortaya çıkan salyangoz, evini her zaman sırtında taşıyan sevimli bir yumuşakçadır. Çok yavaş ilerler ama geçtiği yerde gümüşi parlak bir iz bırakır.",
+    "classification_or_origin": "Yumuşakça / Karındanbacaklılar",
+    "location_or_function": "Nemli bahçeler, ormanlar ve gölgeli taş kenarları; yaprak ve organik parçalarla beslenen yavaş canlı",
+    "distinctive_feature": "Sırtında spiral biçimli sert bir kabuk ve başında dokunma ile görmeye yarayan iki çift uzayıp kısalan anten taşır.",
+    "fascinating_detail": "Ürettiği kaygan mukus o kadar koruyucudur ki keskin bir bıçak ağzının üzerinden bile kendini hiç incitmeden geçebilir ve aşırı kurak dönemlerde yıllarca uyuyabilir."
+  },
+  {
+    "tr": "Uğur Böceği",
+    "en": "Ladybug",
+    "ku": "Xalxalok",
+    "description": "Kırmızı kabuğunun üzerindeki siyah benekleriyle çocukların en sevdiği böceklerden biri olan uğur böceği, bahçelerin gerçek kahramanıdır. Bitkilere zarar veren yaprak bitlerini yiyerek çiçek ve ağaçları korur.",
+    "classification_or_origin": "Böcek / Kınkanatlılar",
+    "location_or_function": "Bahçeler, çayırlar ve tarım alanları; bitkileri zararlı böceklerden koruyan faydalı avcı",
+    "distinctive_feature": "Kubbe biçimli parlak kırmızı-turuncu koruyucu dış kanatları üzerinde siyah noktalar bulunur.",
+    "fascinating_detail": "Parlak rengi kuşlara tadının acı olduğunu hatırlatan bir uyarıdır ve tek bir tanesi yaşamı boyunca yaklaşık 5000 adet yaprak biti yiyebilir."
+  },
+  {
+    "tr": "Çekirge",
+    "en": "Grasshopper",
+    "ku": "Kulî",
+    "description": "Yaz aylarında güneşli çayırlarda zıplayan çekirge, güçlü arka bacaklarıyla kendi boyunun onlarca katı uzağa sıçrayabilen bir böcektir. Yapraklar ve otlarla beslenir.",
+    "classification_or_origin": "Böcek / Düz Kanatlılar",
+    "location_or_function": "Çayırlar, tarlalar ve sıcak otlaklar; bitkilerle beslenen ve pek çok kuşa besin olan sıçrayıcı böcek",
+    "distinctive_feature": "Yay gibi katlanan uzun güçlü arka bacakları, kısa antenleri ve otların arasına uyum sağlayan yeşil-kahve rengi vardır.",
+    "fascinating_detail": "Kulakları kafasında değil karnının yan tarafında bulunur ve arka bacağını kanadına sürterek keman çalar gibi cırcır sesi çıkarır."
+  },
+  {
+    "tr": "Flamingo",
+    "en": "Flamingo",
+    "ku": "Flamîngo",
+    "description": "Tuzlu göllerde ve lagünlerde binlercesi bir arada pembe bulutlar gibi görünen flamingo, ince uzun bacaklı zarif bir su kuşudur. Türkiye'de Tuz Gölü ve Gediz Deltası önemli yaşam alanlarındandır.",
+    "classification_or_origin": "Kuş / Flamingogiller",
+    "location_or_function": "Sığ tuzlu göller, lagünler ve deltalar; suyu süzerek minik kabuklu ve alglerle beslenen sosyal kuş",
+    "distinctive_feature": "Suya başını ters çevirerek sokup yiyecek süzen kıvrık gagası ve sık sık tek ayak üzerinde dinlenme alışkanlığı vardır.",
+    "fascinating_detail": "Doğduğunda gri-beyaz tüylüdür; meşhur pembe rengini yediği mikroskobik yosunlar ve minik tuz karideslerindeki doğal renk maddelerinden kazanır."
+  },
+  {
+    "tr": "Stegozor",
+    "en": "Stegosaurus",
+    "ku": "Stegozor",
+    "description": "Yaklaşık 150 milyon yıl önce Jura Dönemi'nde yaşamış olan stegozor, sırtındaki dev kemik plakalarıyla en kolay tanınan otçul dinozorlardandır. Kocaman gövdesine karşın oldukça sakin bir bitki yiyiciydi.",
+    "classification_or_origin": "Dinozor / Zırhlı Otçul Dinozorlar",
+    "location_or_function": "Tarih öncesi Kuzey Amerika ormanları ve eğrelti otu ovaları; alçak bitkilerle beslenen dev otçul",
+    "distinctive_feature": "Sırtı boyunca çift sıra halinde dizilmiş beşgen kemik plakaları ve kuyruğunun ucunda dört uzun savunma dikeni vardı.",
+    "fascinating_detail": "Bir otobüs uzunluğundaki devasa gövdesine rağmen beyni yalnızca bir ceviz büyüklüğündeydi."
+  },
+  {
+    "tr": "Hindi",
+    "en": "Wild turkey",
+    "ku": "Elok",
+    "description": "Kuzey Amerika ormanlarından tüm dünyaya yayılan iri bir kümes ve yaban kuşu olan hindi, gulu-gulu sesiyle hemen tanınır. Çiftliklerdeki ağır türlerinin aksine yaban türleri ağaç dallarına kadar uçabilir.",
+    "classification_or_origin": "Kuş / Sülüngiller",
+    "location_or_function": "Kuzey Amerika ormanları ve dünya genelindeki çiftlikler; tohum, meyve ve böcek yiyen iri kuş",
+    "distinctive_feature": "Erkekleri kuyruk tüylerini yelpaze gibi kabartır ve gagasının üzerinde sarkan kırmızı renkli etli bir ibik taşır.",
+    "fascinating_detail": "Başındaki ve boynundaki tüysüz derinin rengi ruh haline göre saniyeler içinde kırmızı, mavi veya beyaza dönüşebilir."
+  },
+  {
+    "tr": "Brakiyozor",
+    "en": "Brachiosaurus",
+    "ku": "Brakiyozor",
+    "description": "Jura Dönemi'nin en yüksek ağaçlarının tepesine bile kolayca uzanabilen brakiyozor, dev boyunlu otçul bir dinozordu. Adı, uzun ön ayakları nedeniyle 'kollu kertenkele' anlamına gelir.",
+    "classification_or_origin": "Dinozor / Uzun Boyunlu Sauropodlar",
+    "location_or_function": "Tarih öncesi Kuzey Amerika ve Afrika ormanları; yüksek kozalaklı ağaç yapraklarını yiyen dev otçul",
+    "distinctive_feature": "Ön bacakları arka bacaklarından daha uzun olduğu için sırtı zürafa gibi yukarıya doğru eğimliydi ve burun delikleri başının tepesindeydi.",
+    "fascinating_detail": "Başını yerden yaklaşık 12 metre, yani dört katlı bir bina yüksekliğine kadar kaldırabiliyordu."
+  },
+  {
+    "tr": "Triseratops",
+    "en": "Triceratops",
+    "ku": "Trîseratops",
+    "description": "Adı 'üç boynuzlu yüz' anlamına gelen triseratops, dinozorlar çağının son döneminde yaşamış güçlü bir otçul dinozordu. Boynunu koruyan dev kemik yakalığıyla yırtıcı devlere karşı cesurca kendini savunabiliyordu.",
+    "classification_or_origin": "Dinozor / Boynuzlu Otçul Dinozorlar",
+    "location_or_function": "Tarih öncesi Kuzey Amerika ovaları; sert palmiye ve eğrelti otlarıyla beslenen güçlü otçul",
+    "distinctive_feature": "İkisi kaşlarının üzerinde, biri burnunda olmak üzere üç büyük boynuzu ve başının arkasında geniş bir kemik kalkanı vardı.",
+    "fascinating_detail": "Papağan gagasına benzeyen ön ağız yapısının arkasında, sert bitkileri makas gibi doğramak için yüzlerce yedek dişten oluşan sıralar bulunuyordu."
+  },
+  {
+    "tr": "Velosiraptor",
+    "en": "Velociraptor",
+    "ku": "Velosîraptor",
+    "description": "Adı 'hızlı avcı' anlamına gelen velosiraptor, yaklaşık 75 milyon yıl önce Orta Asya çöllerinde yaşamış zeki ve çevik bir etçil dinozordu. Filmlerdeki gibi dev değil, aslında iri bir hindi boyutundaydı.",
+    "classification_or_origin": "Dinozor / Teropodlar",
+    "location_or_function": "Tarih öncesi Moğolistan'ın kumlu düzlükleri ve çölleri; küçük avları kovalayan hızlı yırtıcı",
+    "distinctive_feature": "Her iki arka ayağının ikinci parmağında avını kavramaya yarayan büyük, orak biçimli kıvrık bir pençe taşıyordu.",
+    "fascinating_detail": "Fosillerindeki kemik izleri, bu hızlı dinozorun pullu değil, tıpkı bugünkü kuşlar gibi gövdesinin ve kollarının tüylerle kaplı olduğunu kanıtlamıştır."
+  },
+  {
+    "tr": "Sivrisinek",
+    "en": "Mosquito",
+    "ku": "Pêşû",
+    "description": "Yaz akşamlarının vızıltılı minik böceği olan sivrisinek, yumurtalarını durgun sulara bırakır. İlginç biçimde erkekleri hiç ısırmaz; yalnızca çiçek nektarı ve bitki özsuyuyla beslenir.",
+    "classification_or_origin": "Böcek / İki Kanatlılar",
+    "location_or_function": "Sulak alanlar, göletler ve sıcak bölgeler; yarasalar, kurbağalar ve kırlangıçlar için önemli besin kaynağı",
+    "distinctive_feature": "Çok ince uzun altı bacağı, hassas antenleri ve iğne gibi ince bir beslenme hortumu vardır.",
+    "fascinating_detail": "Kulağımızda duyduğumuz o ince vızıltı sesi aslında ağzından değil, kanatlarını saniyede 500 kezden fazla çırpmasından kaynaklanır."
+  },
+  {
+    "tr": "Tiranozor",
+    "en": "Tyrannosaurus",
+    "ku": "Tîranozor",
+    "description": "Dinozorlar dünyasının en ünlü etçil devi olan tiranozor, yaklaşık 66 milyon yıl önce Kuzey Amerika'da yaşamıştır. Kocaman kafatası ve güçlü bacaklarıyla çağının en etkili yırtıcılarından biriydi.",
+    "classification_or_origin": "Dinozor / Teropodlar",
+    "location_or_function": "Tarih öncesi Batı Kuzey Amerika ormanları ve nehir vadileri; Kretase döneminin dev tepe avcısı",
+    "distinctive_feature": "Devasa güçlü bir çenesi, muz büyüklüğünde tırtıklı dişleri ve kocaman gövdesine kıyasla iki parmaklı çok küçük ön kolları vardı.",
+    "fascinating_detail": "Tarihte karada yaşamış tüm hayvanlar arasında en güçlü ısırıklardan birine sahipti ve koku alma duyusu bugünkü av köpeklerinden bile keskindi."
+  },
+  {
+    "tr": "Eşek",
+    "en": "Donkey",
+    "ku": "Ker",
+    "description": "Binlerce yıldır insanlara en zorlu dağ yollarında yoldaşlık eden eşek, sabırlı, zeki ve son derece dayanıklı bir memelidir. İnatçı sanılsa da aslında tehlikeli bulduğu bir adımı atmadan önce dikkatle düşünür.",
+    "classification_or_origin": "Memeli Hayvan / Atgiller",
+    "location_or_function": "Köyler, dağlık araziler ve çiftlikler; zorlu arazilerde dengeli yürüyen ve yük taşıyan dayanıklı otçul",
+    "distinctive_feature": "Uzun geniş kulakları, kısa dik yelesi, sırtında koyu haç biçimli şeridi ve uzaklardan duyulan anırma sesi vardır.",
+    "fascinating_detail": "Mükemmel bir hafızaya sahiptir; bir kez yürüdüğü dağ patikasını ya da tanıştığı bir arkadaşını aradan yirmi yıl geçse bile unutmaz."
+  }
+]

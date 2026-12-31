@@ -1,0 +1,1592 @@
+[
+  {
+    "tr": "Masa",
+    "en": "Table (furniture)",
+    "ku": "Mase",
+    "description": "Üzerinde yemek yediğimiz, ödev yaptığımız veya oyun oynadığımız düz yüzeyli temel mobilyadır. Genellikle dört ayak üzerinde durur ve evin birçok odasında buluşma noktası olur.",
+    "classification_or_origin": "Ev ve Ofis Mobilyası",
+    "location_or_function": "Odalarda, mutfaklarda ve sınıflarda eşyaları koymak ve çalışmak için kullanılır.",
+    "distinctive_feature": "Yerden yüksek yatay bir tablası ve ağırlığı dengeli dağıtan destek ayakları vardır.",
+    "fascinating_detail": "Antik Mısırlılar yaklaşık dört bin beş yüz yıl önce eşyalarını yerden uzak tutmak için taştan ve tahtadan ilk örneklerini yapmıştır."
+  },
+  {
+    "tr": "Sandalye",
+    "en": "Chair",
+    "ku": "Kursî",
+    "description": "İnsanların rahatça oturup sırtını yaslayabilmesi için tasarlanmış tek kişilik mobilyadır. Ahşap, metal veya plastik gibi pek çok farklı malzemeden üretilebilir.",
+    "classification_or_origin": "Oturma Mobilyası",
+    "location_or_function": "Evlerde, okullarda ve bahçelerde oturma ve dinlenme amacıyla kullanılır.",
+    "distinctive_feature": "Dört ayağının yanı sıra sırtı destekleyen dik bir arkalık bölümüne sahiptir.",
+    "fascinating_detail": "Eski dönemlerde sırtlı oturaklar o kadar değerliydi ki çoğu evde yalnızca aile büyükleri ya da önemli konuklar bunlara otururdu."
+  },
+  {
+    "tr": "Yatak",
+    "en": "Bed",
+    "ku": "Nivîn",
+    "description": "Geceleri derin ve sağlıklı bir uyku çekmemizi sağlayan yumuşak dinlenme alanıdır. Bedenimiz büyürken ve yorgunluğunu atarken omurgamıza rahat destek verir.",
+    "classification_or_origin": "Yatak Odası Mobilyası",
+    "location_or_function": "Yatak odalarında uyku ve dinlenme için kullanılır.",
+    "distinctive_feature": "Esnek yayları veya sünger katmanları sayesinde vücudun şekline uyum sağlayarak rahatlık sunar.",
+    "fascinating_detail": "İnsanlar ortalama bir ömrün yaklaşık üçte birini bu yumuşak dinlenme alanının üzerinde uyuyarak geçirir."
+  },
+  {
+    "tr": "Dolap",
+    "en": "Cabinet (furniture)",
+    "ku": "Dolab",
+    "description": "Giysileri, tabakları, kitapları veya ev eşyalarını düzenli ve tozdan uzak biçimde saklayan kapaklı mobilyadır. İçindeki raflar ve çekmeceler sayesinde odalar her zaman derli toplu kalır.",
+    "classification_or_origin": "Depolama Mobilyası",
+    "location_or_function": "Mutfak, banyo ve odalarda eşyaları düzenlemek ve korumak için kullanılır.",
+    "distinctive_feature": "Açılıp kapanabilen kapakları sayesinde içindeki eşyaları hem gizler hem de tozdan korur.",
+    "fascinating_detail": "Orta Çağ'da eşyalar genellikle dikey kapaklı mobilyalar yerine ağır ahşap sandıklarda saklanırdı."
+  },
+  {
+    "tr": "Saat",
+    "en": "Clock",
+    "ku": "Saet",
+    "description": "Günün kaçıncı dakikasında olduğumuzu gösteren, zamanı ölçmeye yarayan vazgeçilmez bir araçtır. Akrep ve yelkovanlı ya da dijital ekranlı modelleriyle planlarımızı zamanında yapmamıza yardım eder.",
+    "classification_or_origin": "Zaman Ölçüm Aracı",
+    "location_or_function": "Ev duvarlarında, meydan kulelerinde ve masalarda zamanı takip etmek için kullanılır.",
+    "distinctive_feature": "İçindeki hassas çarklar ya da kuvars kristali saniyeleri şaşmaz bir ritimle sayar.",
+    "fascinating_detail": "Mekanik modeller icat edilmeden önce insanlar zamanı güneşin gölgesiyle, akan suyla ya da ince kum taneleriyle ölçerdi."
+  },
+  {
+    "tr": "Kitap",
+    "en": "Book",
+    "ku": "Pirtûk",
+    "description": "Bilgiyi, masalları ve hayal gücünü sayfalarında taşıyan yazılı bilgi hazinesidir. Kapağını açtığımızda uzak diyarlara, tarihe veya bilimin derinliklerine yolculuk yapabiliriz.",
+    "classification_or_origin": "Basılı Yayın ve Kültür Eşyası",
+    "location_or_function": "Okullarda, kütüphanelerde ve evlerde okumak, öğrenmek ve eğlenmek için kullanılır.",
+    "distinctive_feature": "Bir sırt etrafında birleştirilmiş numaralı sayfalar ve onları koruyan sert ya da esnek bir kapaktan oluşur.",
+    "fascinating_detail": "15. yüzyılda matbaanın icadıyla elle aylarca kopyalanan metinler çok daha hızlı basılıp milyonlarca insana ulaşmaya başladı."
+  },
+  {
+    "tr": "Kanepe",
+    "en": "Couch",
+    "ku": "Qenepe",
+    "description": "Ailece oturup sohbet ettiğimiz, kitap okuduğumuz veya film izlediğimiz uzun ve yumuşak oturma mobilyasıdır. Yumuşak minderleri ve kolçaklarıyla salonun en konforlu köşesini oluşturur.",
+    "classification_or_origin": "Salon Oturma Mobilyası",
+    "location_or_function": "Oturma odalarında birden fazla kişinin rahatça dinlenmesi için kullanılır.",
+    "distinctive_feature": "Tek kişilik koltuklardan daha geniştir ve yan yana iki, üç hatta dört kişiyi ağırlayabilir.",
+    "fascinating_detail": "Bazı akıllı tasarımlar tek bir hareketle açılarak misafirler için geniş bir uyuma alanına dönüşebilir."
+  },
+  {
+    "tr": "Halı",
+    "en": "Carpet",
+    "ku": "Xalîçe",
+    "description": "Odaların zeminini örterek ayaklarımızı sıcak tutan ve ortama renkli desenler katan dokuma yaygıdır. Yün, pamuk veya ipek ipliklerin binlerce düğümle birleştirilmesiyle üretilir.",
+    "classification_or_origin": "Ev Tekstili ve Dokuma Eşyası",
+    "location_or_function": "Salonlarda ve odalarda zemini ısıtmak, sesi yumuşatmak ve dekorasyon için kullanılır.",
+    "distinctive_feature": "Kalın dokusu sayesinde soğuk zemini yalıtır ve odadaki yankıyı azaltarak sessizlik sağlar.",
+    "fascinating_detail": "Sibirya'da buzun içinde donarak günümüze ulaşan Pazırık dokuması, yaklaşık iki bin beş yüz yıllık yaşıyla dünyanın en eski düğümlü örneğidir."
+  },
+  {
+    "tr": "Perde",
+    "en": "Curtain",
+    "ku": "Perde",
+    "description": "Pencerelerin önüne asılarak güneş ışığını ayarlayan ve evin içini dışarıdan koruyan kumaş örtüdür. Tül olanları ışığı yumuşatırken kalın kumaşlar odayı tamamen karartabilir.",
+    "classification_or_origin": "Ev Tekstili ve Pencere Eşyası",
+    "location_or_function": "Pencerelerde ışık kontrolü, ısı yalıtımı ve mahremiyet sağlamak için kullanılır.",
+    "distinctive_feature": "Raylar veya halkalar üzerinde yana kaydırılarak odanın ne kadar güneş alacağını anında değiştirebilir.",
+    "fascinating_detail": "Kalın dokulu pencere örtüleri kışın soğuk havayı, yazın ise yakıcı güneş ısısını engelleyerek enerji tasarrufuna katkı sağlar."
+  },
+  {
+    "tr": "Lamba",
+    "en": "Lamp",
+    "ku": "Çira",
+    "description": "Karanlık çöktüğünde odaları, masaları ve sokakları ışıkla dolduran aydınlatma aracıdır. Günümüzde az elektrik harcayan uzun ömürlü LED ampullerle çalışır.",
+    "classification_or_origin": "Aydınlatma Eşyası",
+    "location_or_function": "Evlerde, okullarda ve çalışma alanlarında karanlığı aydınlatmak için kullanılır.",
+    "distinctive_feature": "Elektrik enerjisini gözle görülebilen parlak ışık dalgalarına dönüştürerek karanlıkta görmemizi sağlar.",
+    "fascinating_detail": "İnsanlar elektrikli aydınlatmadan önce binlerce yıl boyunca zeytinyağı yakan kilden kandillerle evlerini aydınlatırdı."
+  },
+  {
+    "tr": "Ayna",
+    "en": "Mirror",
+    "ku": "Neynik",
+    "description": "Işığı neredeyse eksiksiz geri yansıtarak karşısındaki her şeyin görüntüsünü gösteren parlak cam yüzeydir. Sabahları hazırlanırken saçımızı ve yüzümüzü kontrol etmemize yardım eder.",
+    "classification_or_origin": "Optik ve Dekorasyon Eşyası",
+    "location_or_function": "Banyolarda, odalarda ve araçlarda görüntü yansıtmak için kullanılır.",
+    "distinctive_feature": "Pürüzsüz camın arkasına kaplanan ince metal tabaka sayesinde karşısındaki görüntüyü ters simetriyle gösterir.",
+    "fascinating_detail": "İlk yansıtıcı yüzeyler camdan değil, Anadolu'da yaklaşık sekiz bin yıl önce parlatılmış siyah volkanik obsidyen taşından yapılmıştı."
+  },
+  {
+    "tr": "Televizyon",
+    "en": "Television",
+    "ku": "Televîzyon",
+    "description": "Uzak şehirlerden ve ülkelerden gelen hareketli görüntüleri ve sesleri evimizdeki ekrana taşıyan elektronik cihazdır. Belgeseller, çizgi filmler ve haberler sayesinde dünyayı salondan izlememizi sağlar.",
+    "classification_or_origin": "Elektronik ve İletişim Cihazı",
+    "location_or_function": "Oturma odalarında yayınları, filmleri ve eğitici programları izlemek için kullanılır.",
+    "distinctive_feature": "Milyonlarca minik renkli ışık noktasının saniyede onlarca kez değişmesiyle akıcı hareketli sahneler oluşturur.",
+    "fascinating_detail": "İlk yayınlar 1920'lerin sonunda yalnızca siyah-beyazdı ve ekranları neredeyse küçük bir posta kartı boyutundaydı."
+  },
+  {
+    "tr": "Radyo",
+    "en": "Radio",
+    "ku": "Radyo",
+    "description": "Görünmez elektromanyetik dalgaları yakalayarak müzik, haber ve sohbet programlarını ses olarak dinlememizi sağlayan cihazdır. Elektrik kesildiğinde bile pille çalışıp acil haberleri ulaştırabilir.",
+    "classification_or_origin": "Sesli Yayın ve İletişim Cihazı",
+    "location_or_function": "Evlerde, arabalarda ve doğada sesli yayınları ve müzikleri dinlemek için kullanılır.",
+    "distinctive_feature": "Görüntüye ihtiyaç duymadan yalnızca havadaki görünmez dalgaları antenden alıp sese dönüştürür.",
+    "fascinating_detail": "19. yüzyılın sonunda kablosuz ses iletimi geliştirildiğinde okyanustaki gemiler ilk kez karayla anında haberleşebildi."
+  },
+  {
+    "tr": "Fırın",
+    "en": "Oven",
+    "ku": "Firne",
+    "description": "Kapalı ve yalıtımlı haznesinde sıcak hava dolaştırarak kek, börek, ekmek ve yemekleri pişiren mutfak cihazıdır. Isıyı her yönden eşit dağıtarak yiyeceklerin üzerinin nar gibi kızarmasını sağlar.",
+    "classification_or_origin": "Büyük Mutfak Beyaz Eşyası",
+    "location_or_function": "Mutfaklarda hamur işleri, sebze ve ana yemekleri kuru sıcaklıkla pişirmek için kullanılır.",
+    "distinctive_feature": "Sıcaklığı belirli bir derecede sabit tutabilen termostatı ve içi izlemeye yarayan ısıya dayanıklı cam kapağı vardır.",
+    "fascinating_detail": "İnsanlık bilinen en eski kapalı pişirme ocaklarını yaklaşık yirmi dokuz bin yıl önce toprağa kazdıkları çukurlarla yapmıştır."
+  },
+  {
+    "tr": "Buzdolabı",
+    "en": "Refrigerator",
+    "ku": "Sarinc",
+    "description": "İçindeki havayı sürekli soğuk tutarak süt, meyve, sebze ve yemeklerin bozulmadan uzun süre taze kalmasını sağlayan cihazdır. Soğuk ortam, yiyecekleri bozan mikropların çoğalmasını yavaşlatır.",
+    "classification_or_origin": "Büyük Mutfak Beyaz Eşyası",
+    "location_or_function": "Mutfaklarda gıdaları soğutmak ve dondurarak saklamak için gece gündüz çalışır.",
+    "distinctive_feature": "Özel soğutucu gaz döngüsüyle içerideki ısıyı dışarı taşır ve kapağı açıldığında iç ışığı otomatik yanar.",
+    "fascinating_detail": "Elektrikli soğutucular icat edilmeden önce kışın donmuş göllerden kesilen dev buz kalıpları saman altında saklanıp yazın evlere satılırdı."
+  },
+  {
+    "tr": "Çamaşır Makinesi",
+    "en": "Washing machine",
+    "ku": "Makîneya cilşûştinê",
+    "description": "Kirlenen giysileri su, deterjan ve dönen metal tamburu sayesinde zahmetsizce temizleyen akıllı ev aletidir. Farklı kumaşlar için uygun sıcaklık ve sıkma hızı seçebilir.",
+    "classification_or_origin": "Temizlik Beyaz Eşyası",
+    "location_or_function": "Banyolarda veya mutfaklarda giysi ve ev tekstillerini yıkayıp durular.",
+    "distinctive_feature": "Delikli metal kazanı hızla dönerek merkezkaç kuvvetiyle ıslak kumaşlardaki suyun büyük kısmını uzaklaştırır.",
+    "fascinating_detail": "Bu icattan önce aileler giysileri elde yıkamak için haftanın neredeyse bütün bir gününü kaynar su ve tahta tahtalar başında geçirirdi."
+  },
+  {
+    "tr": "Ütü",
+    "en": "Clothes iron",
+    "ku": "Utî",
+    "description": "Yıkanıp kuruduktan sonra kırışan giysileri sıcaklık ve buhar gücüyle dümdüz yapan elektrikli ev aletidir. Gömlek ve pantolonların düzenli ve bakımlı görünmesini sağlar.",
+    "classification_or_origin": "Küçük Elektrikli Ev Aleti",
+    "location_or_function": "Evlerde kumaşlardaki kırışıklıkları ısı ve buharla açmak için kullanılır.",
+    "distinctive_feature": "Sivri uçlu pürüzsüz metal tabanı düğme aralarına kolayca girer ve küçük deliklerinden sıcak buhar püskürtür.",
+    "fascinating_detail": "Elektrikten önce içine kor kömür doldurulan ağır dökme demir modeller kullanılırdı."
+  },
+  {
+    "tr": "Ütü Masası",
+    "en": "Ironing board",
+    "ku": "Maseya utiyê",
+    "description": "Kıyafetlerin kırışıklıklarını güvenli ve rahat bir yükseklikte açabilmek için tasarlanmış katlanabilir çalışma yüzeyidir. Isıya dayanıklı kumaş kaplaması buharın kolayca geçmesine izin verir.",
+    "classification_or_origin": "Ev Düzenleme ve Bakım Eşyası",
+    "location_or_function": "Evlerde giysileri düzgünce serip düzleştirmek için destek yüzeyi olarak kullanılır.",
+    "distinctive_feature": "Bir ucu gömlek omuzlarının rahatça geçirilebilmesi için özel olarak daraltılmıştır ve iş bitince katlanıp saklanır.",
+    "fascinating_detail": "Modern katlanabilir ve dar uçlu tasarımı 1892 yılında Sarah Boone adlı mucidin patent almasıyla bugünkü kullanışlı şekline kavuştu."
+  },
+  {
+    "tr": "Tencere",
+    "en": "Cookware and bakeware",
+    "ku": "Qazan",
+    "description": "Çorba, pilav ve sulu yemekleri ocak üzerinde güvenle pişirdiğimiz derin ve kapaklı mutfak gerecidir. Çelik, bakır, cam veya seramik gibi ısıyı iyi ileten malzemelerden yapılır.",
+    "classification_or_origin": "Pişirme Mutfak Gereci",
+    "location_or_function": "Mutfakta ocak üzerinde yemekleri kaynatmak ve pişirmek için kullanılır.",
+    "distinctive_feature": "İki yanında kolay tutmayı sağlayan kulpları ve buharı içeride tutan uyumlu bir kapağı vardır.",
+    "fascinating_detail": "Kapağı kapalı pişirme yapmak ısı kaybını azalttığı için yemeğin daha çabuk pişmesini sağlar ve büyük ölçüde enerji tasarrufu sunar."
+  },
+  {
+    "tr": "Tava",
+    "en": "Frying pan",
+    "ku": "Tawe",
+    "description": "Omlet, krep, sebze sote veya pankek gibi yemekleri hızlıca pişirmek için kullanılan geniş ve sığ pişirme gerecidir. Uzun sapı sayesinde ocak başında yiyecekleri kolayca çevirmemizi sağlar.",
+    "classification_or_origin": "Pişirme Mutfak Gereci",
+    "location_or_function": "Mutfakta az yağla pişirme, kızartma ve soteleme işlemleri için kullanılır.",
+    "distinctive_feature": "Geniş düz tabanı ısıyı hızla yayar ve tek tarafındaki uzun sapı elin ateşten uzak kalmasını sağlar.",
+    "fascinating_detail": "Dökme demirden yapılan ağır modeller doğru bakımla yüz yıldan uzun süre dayanıp kuşaktan kuşağa aktarılabilir."
+  },
+  {
+    "tr": "Tabak",
+    "en": "Plate (dishware)",
+    "ku": "Sênî",
+    "description": "Pişen yemekleri düzenli, temiz ve iştah açıcı bir biçimde sunup yememizi sağlayan sofra eşyasıdır. Çorba için çukur, ana yemek için düz, tatlı için küçük çeşitleri vardır.",
+    "classification_or_origin": "Sofra ve Servis Eşyası",
+    "location_or_function": "Yemek masalarında yiyecekleri porsiyonlamak ve servis etmek için kullanılır.",
+    "distinctive_feature": "Genellikle yuvarlak formda olup yemeğin dökülmesini engelleyen hafif yükseltilmiş kenarlara sahiptir.",
+    "fascinating_detail": "Orta Çağ Avrupa'sında porselen henüz yaygın değilken insanlar yemeklerini birkaç gün bekletilmiş sert ve düz ekmek dilimlerinin üzerinde yerdi."
+  },
+  {
+    "tr": "Bardak",
+    "en": "Drinking glass",
+    "ku": "Qedeh",
+    "description": "Su, süt, ayran veya meyve suyu gibi içecekleri rahatça içmemizi sağlayan silindirik sofra kabıdır. Genellikle şeffaf camdan yapıldığı için içindeki sıvının rengini ve miktarını görebiliriz.",
+    "classification_or_origin": "İçecek ve Sofra Eşyası",
+    "location_or_function": "Evlerde, okullarda ve restoranlarda soğuk ya da sıcak içecek içmek için kullanılır.",
+    "distinctive_feature": "Avuç içine rahatça oturan pürüzsüz kenarlı bir içecek kabıdır.",
+    "fascinating_detail": "Camın ana ham maddesi doğadaki ince kuvarz kumudur; bu kum yaklaşık bin yedi yüz derecede eritilince şeffaf bir sıvıya dönüşür."
+  },
+  {
+    "tr": "Çatal",
+    "en": "Fork",
+    "ku": "Çetel",
+    "description": "Yemek yerken katı yiyecekleri ellerimiz kirlenmeden tutmamızı ve ağzımıza götürmemizi sağlayan uçları dişli sofra aletidir. Genellikle paslanmaz çelikten üretilir ve dört ince uca sahiptir.",
+    "classification_or_origin": "Çatal Bıçak Takımı",
+    "location_or_function": "Yemek masasında makarna, salata ve sebze gibi yiyecekleri almak için kullanılır.",
+    "distinctive_feature": "Bir sapın ucunda yan yana dizilmiş ince sivri dişleri sayesinde yiyecekleri kaymadan kavrar.",
+    "fascinating_detail": "Avrupa'da 16. yüzyıla kadar sofralarda yaygın değildi; ilk kullanılmaya başlandığında birçok kişi onu gereksiz bir süs sanıp şaşırmıştı."
+  },
+  {
+    "tr": "Kaşık",
+    "en": "Spoon",
+    "ku": "Kevçî",
+    "description": "Çorba, yoğurt, sütlaç ve pilav gibi sıvı ya da taneli yiyecekleri kolayca yememizi sağlayan çukur uçlu sofra aracıdır. Bebeklerin kendi başına yemek yemeyi öğrendiği ilk gereçlerden biridir.",
+    "classification_or_origin": "Çatal Bıçak Takımı",
+    "location_or_function": "Sofrada ve mutfakta sıvı yemekleri içmek, karıştırmak ve ölçmek için kullanılır.",
+    "distinctive_feature": "Sapının ucundaki küçük oval çukur, sıvıları dökmeden taşımak için kusursuz bir biçime sahiptir.",
+    "fascinating_detail": "Tarih öncesi insanlar ilk örneklerini büyük deniz kabuklarına ya da oyulmuş tahta parçalarına sap bağlayarak yapmışlardır."
+  },
+  {
+    "tr": "Bıçak",
+    "en": "Knife",
+    "ku": "Kêr",
+    "description": "Ekmek, meyve ve sebzeleri düzenli dilimlere ayırmamızı sağlayan keskin kenarlı mutfak ve sofra aletidir. Çocuklar keskin kenarlarından korunmak için onu her zaman yetişkin gözetiminde kullanır.",
+    "classification_or_origin": "Kesici Mutfak ve Sofra Aleti",
+    "location_or_function": "Mutfakta doğrama, soyma ve sofrada ekmek ya da tereyağı sürme için kullanılır.",
+    "distinctive_feature": "Rahat kavranan bir sap ile inceltilmiş çelik bir kesme kenarından oluşur.",
+    "fascinating_detail": "İnsanlığın yaptığı en eski taş aletler yaklaşık iki buçuk milyon yıl önce çakmaktaşının kenarları yontularak oluşturulmuştur."
+  },
+  {
+    "tr": "Havlu",
+    "en": "Towel",
+    "ku": "Xawlî",
+    "description": "Elimizi, yüzümüzü yıkadıktan veya banyodan çıktıktan sonra vücudumuzdaki suyu hızla emerek bizi kurulayan yumuşak kumaştır. Pamuklu ilmekli dokusu sayesinde cilde nazik davranır.",
+    "classification_or_origin": "Banyo ve Kişisel Bakım Tekstili",
+    "location_or_function": "Banyolarda, plajlarda ve mutfaklarda ıslaklığı kurutmak için kullanılır.",
+    "distinctive_feature": "Yüzeyindeki binlerce minik pamuk ilmeği sünger gibi davranarak su damlacıklarını hızla içine çeker.",
+    "fascinating_detail": "17. yüzyılda Bursa'da dokunan kadifemsi pamuklu kumaşlar, dünya genelinde modern banyo dokumacılığının öncüsü kabul edilir."
+  },
+  {
+    "tr": "Sabun",
+    "en": "Soap",
+    "ku": "Sabûn",
+    "description": "Suyla birleşip köpürdüğünde ellerimizdeki kirleri, yağları ve görünmez mikropları söküp atan temizlik maddesidir. Katı kalıp veya sıvı hâlinde bulunur ve sağlığımızı korur.",
+    "classification_or_origin": "Kişisel Hijyen ve Temizlik Ürünü",
+    "location_or_function": "Lavabolarda ve banyolarda el, yüz ve vücut temizliği için kullanılır.",
+    "distinctive_feature": "Moleküllerinin bir ucu suya, diğer ucu yağa tutunduğu için kirleri deriden ayırıp suyla akıtır.",
+    "fascinating_detail": "Bilinen en eski temizleyici tarifi, yaklaşık dört bin sekiz yüz yıl önce Babil'de su, odun külü ve yağ karışımı olarak kil tabletlere yazılmıştır."
+  },
+  {
+    "tr": "Şampuan",
+    "en": "Shampoo",
+    "ku": "Şampuan",
+    "description": "Saç tellerindeki tozu ve fazla yağı nazikçe temizleyerek saç derisinin ferah kalmasını sağlayan sıvı bakım ürünüdür. Çocuklar için üretilen özel çeşitleri göz yakmayan formüller içerir.",
+    "classification_or_origin": "Saç Bakımı ve Hijyen Ürünü",
+    "location_or_function": "Banyoda saçları yıkamak, arındırmak ve güzel kokmasını sağlamak için kullanılır.",
+    "distinctive_feature": "Sıvı ve köpüren yapısıyla saç tellerini dolaştırmadan temizleyip kolay durulanır.",
+    "fascinating_detail": "Bu ürünün adı, Hintçe'de başa masaj yapmak ve ovmak anlamına gelen 'chāmpo' kelimesinden bütün dünya dillerine yayılmıştır."
+  },
+  {
+    "tr": "Diş Fırçası",
+    "en": "Toothbrush",
+    "ku": "Firçeya diranan",
+    "description": "Yemek artıklarını ve çürük yapan plakları temizleyerek ağız sağlığımızı koruyan ince kıllı bakım aracıdır. Sabah ve akşam iki dakika boyunca düzenli kullanıldığında gülüşümüzü sağlıklı tutar.",
+    "classification_or_origin": "Ağız ve Diş Bakım Eşyası",
+    "location_or_function": "Banyoda günde en az iki kez diş yüzeylerini temizlemek için kullanılır.",
+    "distinctive_feature": "Uzun ince bir sapın ucunda dar aralıklara ulaşabilen yüzlerce yumuşak naylon kıl bulunur.",
+    "fascinating_detail": "1938 yılında yumuşak naylon kıllı modern modelleri icat edilmeden önce pek çok kültürde doğal misvak dalları kullanılırdı."
+  },
+  {
+    "tr": "Diş Macunu",
+    "en": "Toothpaste",
+    "ku": "Macûna diranan",
+    "description": "Ağız temizliği sırasında çürükleri önlemeye, lekeleri gidermeye ve nefesi tazelemeye yardımcı olan kremsi bakım ürünüdür. Çocuklar için çilekli veya hafif naneli seçenekleri bulunur.",
+    "classification_or_origin": "Ağız Bakımı ve Hijyen Ürünü",
+    "location_or_function": "Banyoda fırça üzerine nohut tanesi kadar sıkılarak ağız temizliğinde kullanılır.",
+    "distinctive_feature": "Sıkılabilir tüp içinde saklanır ve içindeki nazik minerallerle mine tabakasını güçlendirir.",
+    "fascinating_detail": "Antik Mısırlılar modern tüplerden binlerce yıl önce ezilmiş yumurta kabuğu, nane ve kaya tuzunu karıştırarak temizleyici tozlar hazırlardı."
+  },
+  {
+    "tr": "Tarak",
+    "en": "Comb",
+    "ku": "Şeh",
+    "description": "Karışan saç tellerini nazikçe açarak düzenli ve bakımlı bir görünüm kazandıran ince dişli kişisel bakım aracıdır. Saç derisine hafif masaj yaparak saçların sağlıklı taranmasını sağlar.",
+    "classification_or_origin": "Kişisel Bakım Eşyası",
+    "location_or_function": "Banyolarda, odalarda ve çantalarda saçları düzeltmek ve ayırmak için kullanılır.",
+    "distinctive_feature": "Bir gövde boyunca yan yana sıralanmış eşit aralıklı dişleri sayesinde düğümlenmiş telleri ayırır.",
+    "fascinating_detail": "Arkeologlar yaklaşık beş bin yıl öncesine ait fildişi ve ahşaptan oyulmuş süslü örnekler bulmuştur."
+  },
+  {
+    "tr": "Bulaşık Makinesi",
+    "en": "Dishwasher",
+    "ku": "Makîneya firaqan",
+    "description": "Kirlenen tabak, bardak ve çatal kaşıkları yüksek sıcaklıktaki tazyikli suyla yıkayıp kurutan mutfak cihazıdır. Elde yıkamaya göre hem zamandan hem de büyük miktarda sudan tasarruf sağlar.",
+    "classification_or_origin": "Büyük Mutfak Beyaz Eşyası",
+    "location_or_function": "Mutfaklarda yemek sonrası kirli sofra eşyalarını hijyenik biçimde yıkar.",
+    "distinctive_feature": "İçindeki dönen pervane kolları sıcak suyu her köşeye fıskiye gibi püskürterek yağları çözer.",
+    "fascinating_detail": "İlk başarılı mekanik modeli 1886 yılında Josephine Cochrane, değerli porselen takımlarının elde yıkanırken kırılmasını önlemek için icat etmiştir."
+  },
+  {
+    "tr": "Elektrikli Süpürge",
+    "en": "Vacuum cleaner",
+    "ku": "Gêziya karebayê",
+    "description": "Güçlü hava emişi sayesinde halıların, koltukların ve zeminlerin üzerindeki toz ve kırıntıları hızla içine çeken temizlik cihazıdır. İçindeki filtreler tozları hapsederek evin havasını temiz tutar.",
+    "classification_or_origin": "Elektrikli Temizlik Cihazı",
+    "location_or_function": "Evlerde ve ofislerde zemin ve döşemelerdeki tozları emerek temizler.",
+    "distinctive_feature": "İçindeki motorun oluşturduğu vakum gücüyle en ince toz taneciklerini bile hortumundan haznesine çeker.",
+    "fascinating_detail": "1901 yılında üretilen ilk büyük vakumlu temizleyici o kadar devasaydı ki at arabasıyla evlerin önüne getirilir, uzun hortumları pencereden içeri uzatılırdı."
+  },
+  {
+    "tr": "Vantilatör",
+    "en": "Fan (machine)",
+    "ku": "Perwane",
+    "description": "Sıcak yaz günlerinde dönen kanatlarıyla odada ferah bir esinti oluşturan elektrikli serinletme aracıdır. Cildimizdeki terin daha hızlı buharlaşmasını sağlayarak serinlik hissi verir.",
+    "classification_or_origin": "İklimlendirme ve Ev Cihazı",
+    "location_or_function": "Evlerde ve çalışma masalarında havayı hareketlendirerek serinlik sağlar.",
+    "distinctive_feature": "Koruyucu kafes içindeki açılı pervanesi dönerek havayı öne doğru iter ve başı sağa sola salınabilir.",
+    "fascinating_detail": "Aslında odanın gerçek sıcaklığını düşürmez; yalnızca cildin etrafındaki ılık hava katmanını uzaklaştırarak bizi serin hissettirir."
+  },
+  {
+    "tr": "Klima",
+    "en": "Air conditioning",
+    "ku": "Klîma",
+    "description": "Kapalı ortamların havasını yazın serinleten, kışın ısıtan ve nem dengesini ayarlayan modern iklimlendirme sistemidir. Sıcak havalarda okullarda, evlerde ve araçlarda konforlu ortam sunar.",
+    "classification_or_origin": "İklimlendirme Cihazı",
+    "location_or_function": "Binalarda ve taşıtlarda oda sıcaklığını ve hava nemini kontrol eder.",
+    "distinctive_feature": "Hem sıcaklığı belirlenen derecede sabit tutar hem de havadaki fazla nemi çekerek bunaltıcılığı giderir.",
+    "fascinating_detail": "İlk modern elektrikli soğutma sistemi 1902'de insanları serinletmek için değil, nem yüzünden kâğıtların büzüşmesini önlemek amacıyla bir matbaa için icat edilmiştir."
+  },
+  {
+    "tr": "Isıtıcı",
+    "en": "Space heater",
+    "ku": "Germker",
+    "description": "Soğuk kış günlerinde elektrik, su veya doğalgaz enerjisini sıcaklığa dönüştürerek odaları sıcacık yapan cihazdır. Çocukların üşümeden oyun oynamasına ve ders çalışmasına yardımcı olur.",
+    "classification_or_origin": "İklimlendirme ve Isıtma Cihazı",
+    "location_or_function": "Evlerde, okullarda ve iş yerlerinde soğuk havalarda ortamı ısıtır.",
+    "distinctive_feature": "İçindeki rezistans veya sıcak borular aracılığıyla bulunduğu odanın hava sıcaklığını kısa sürede yükseltir.",
+    "fascinating_detail": "Güvenli modern modellerde devrilme anında elektriği kendi kendine kesen akıllı koruma anahtarları bulunur."
+  },
+  {
+    "tr": "Bilgisayar",
+    "en": "Computer",
+    "ku": "Komputer",
+    "description": "Bilgileri işleyen, hesaplamalar yapan, çizim, araştırma ve oyun için kullanılan akıllı elektronik cihazdır. Birbirine bağlı donanım ve yazılımlar sayesinde saniyede milyarlarca işlem gerçekleştirebilir.",
+    "classification_or_origin": "Bilgi Teknolojisi ve Elektronik Cihaz",
+    "location_or_function": "Evlerde, okullarda ve ofislerde öğrenme, yazma, tasarım ve iletişim için kullanılır.",
+    "distinctive_feature": "Ekranı, klavyesi ve işlemcisiyle yalnızca 0 ve 1 sayılarından oluşan ikili kodları karmaşık görevlere çevirir.",
+    "fascinating_detail": "1945 yılında yapılan ilk genel amaçlı elektronik örneklerden ENIAC, tam bir spor salonu büyüklüğünde ve otuz ton ağırlığındaydı."
+  },
+  {
+    "tr": "Telefon",
+    "en": "Telephone",
+    "ku": "Telefon",
+    "description": "Dünyanın öbür ucundaki sevdiklerimizle anında konuşmamızı, mesajlaşmamızı ve bilgiye ulaşmamızı sağlayan iletişim aracıdır. İlk kablolu modellerinden bugün cebe sığan akıllı ekranlara kadar büyük bir gelişim göstermiştir.",
+    "classification_or_origin": "İletişim ve Elektronik Cihaz",
+    "location_or_function": "Her yerde sesli, görüntülü ve yazılı haberleşme için kullanılır.",
+    "distinctive_feature": "İnsan sesini elektrik veya radyo sinyallerine çevirip saniyeler içinde kilometrelerce uzağa iletir.",
+    "fascinating_detail": "1876'da Alexander Graham Bell'in bu cihazla ilettiği ilk ünlü cümle, yan odadaki yardımcısına seslendiği 'Bay Watson, buraya gelin!' sözü olmuştur."
+  },
+  {
+    "tr": "Şarj Aleti",
+    "en": "Battery charger",
+    "ku": "Şarjker",
+    "description": "Pili biten telefon, tablet veya oyuncaklara elektrik prizinden güvenli miktarda enerji aktarıp onları yeniden çalıştıran güç adaptörüdür. Yüksek duvar akımını hassas cihazlara uygun düşük seviyeye indirir.",
+    "classification_or_origin": "Elektronik Aksesuar",
+    "location_or_function": "Prizlere takılarak taşınabilir cihazların bataryalarını doldurmak için kullanılır.",
+    "distinctive_feature": "İçindeki küçük dönüştürücü devre, cihazın piline zarar vermeden doğru voltajı düzenli biçimde iletir.",
+    "fascinating_detail": "Kullanılmadığı hâlde prizde bırakılan güç adaptörleri çok küçük miktarlarda da olsa elektrik tüketmeye devam eder; iş bitince prizden çıkarmak tasarruf sağlar."
+  },
+  {
+    "tr": "Pil",
+    "en": "Electric battery",
+    "ku": "Pîl",
+    "description": "Kimyasal enerjiyi elektrik enerjisine dönüştürerek kumanda, fener ve oyuncakların kablosuz çalışmasını sağlayan küçük güç kaynağıdır. Bittiğinde doğayı korumak için mutlaka geri dönüşüm kutusuna atılmalıdır.",
+    "classification_or_origin": "Taşınabilir Enerji Kaynağı",
+    "location_or_function": "Kablosuz oyuncak, el feneri, saat ve elektronik aletlere enerji verir.",
+    "distinctive_feature": "Bir ucu artı, diğer ucu eksi kutup olarak işaretlenmiştir ve doğru yönde takıldığında devreyi tamamlar.",
+    "fascinating_detail": "İlk kimyasal elektrik hücresi 1800 yılında İtalyan bilim insanı Alessandro Volta tarafından çinko ve bakır diskler üst üste dizilerek icat edildi."
+  },
+  {
+    "tr": "Anahtar",
+    "en": "Key (lock)",
+    "ku": "Mifte",
+    "description": "Kapıları, sandıkları veya bisiklet kilitlerini yalnızca sahibinin açabilmesini sağlayan girintili çıkıntılı metal araçtır. Her birinin üzerindeki küçük dişler yalnızca kendi kilidine tam uyar.",
+    "classification_or_origin": "Güvenlik ve Kilit Aksesuarı",
+    "location_or_function": "Ev, araba ve dolap kilitlerini açıp kapatmak için kullanılır.",
+    "distinctive_feature": "Kenarındaki benzersiz yükseklikteki tırtıklar, kilit içindeki pimleri doğru hizaya getirerek dönmesini sağlar.",
+    "fascinating_detail": "Eski Roma'da zengin vatandaşlar küçük kilitlerini açan metalleri kaybetmemek için yüzük biçiminde parmaklarına takardı."
+  },
+  {
+    "tr": "Cüzdan",
+    "en": "Wallet",
+    "ku": "Cuzdan",
+    "description": "Kâğıt paraları, bozuklukları, kimlikleri ve otobüs kartlarını düzenli biçimde cepte veya çantada taşımaya yarayan katlanabilir küçük kılıftır. Deri veya dayanıklı kumaşlardan yapılır.",
+    "classification_or_origin": "Kişisel Taşıma Aksesuarı",
+    "location_or_function": "Ceplerde ve çantalarda para ve kartları kaybolmadan düzenli tutar.",
+    "distinctive_feature": "İki veya üç parçaya katlanan ince yapısı içinde kartlar ve madeni paralar için ayrı bölmeler barındırır.",
+    "fascinating_detail": "Kâğıt para 17. yüzyılda yaygınlaşınca insanlar yuvarlak madeni para keseleri yerine bu düz ve katlanır bölmeli tasarıma geçti."
+  },
+  {
+    "tr": "Çanta",
+    "en": "Bag",
+    "ku": "Çente",
+    "description": "Kitaplarımızı, defterlerimizi, beslenme kutumuzu veya günlük eşyalarımızı kolayca yanımızda taşımamızı sağlayan kulplu ya da askılı eşyadır. Sırt, okul ve bez alışveriş modelleriyle her yerde işimize yarar.",
+    "classification_or_origin": "Kişisel Taşıma Eşyası",
+    "location_or_function": "Okula, seyahate veya alışverişe giderken eşyaları bir arada taşımak için kullanılır.",
+    "distinctive_feature": "Fermuarlı ya da düğmeli bölmeleri ve omuzda ağırlığı dengeleyen askıları sayesinde elleri serbest bırakır.",
+    "fascinating_detail": "Kumaş alışveriş modelleri yüzlerce tek kullanımlık plastik poşetin yerine geçerek deniz canlılarını ve doğayı korur."
+  },
+  {
+    "tr": "Şemsiye",
+    "en": "Umbrella",
+    "ku": "Sîwan",
+    "description": "Yağmurlu günlerde ıslanmamamızı, güneşli günlerde ise gölgede kalmamızı sağlayan katlanabilir taşınabilir çatıdır. Tek bir düğmeye basıldığında kubbe gibi açılarak bizi korur.",
+    "classification_or_origin": "Hava Koşullarına Karşı Kişisel Aksesuar",
+    "location_or_function": "Açık havada yağmurdan veya yakıcı güneşten korunmak için elde taşınır.",
+    "distinctive_feature": "İnce metal çubukların gergin tuttuğu su geçirmez kumaşı sayesinde kullanılmadığında ince bir baston gibi kapanır.",
+    "fascinating_detail": "Bu kelimenin İngilizce karşılığı Latince 'gölge' anlamına gelen 'umbra' sözcüğünden gelir; çünkü ilk örnekleri yağmur için değil, güneşten korunmak için yapılmıştı."
+  },
+  {
+    "tr": "Gözlük",
+    "en": "Glasses",
+    "ku": "Berçavk",
+    "description": "Uzağı ya da yakını bulanık görenlerin dünyayı net görmesini sağlayan, ayrıca güneş ışınlarından koruyan mercekli aksesuardır. Çerçevesi burun köprüsü ve kulaklar üzerinde hafifçe durur.",
+    "classification_or_origin": "Optik ve Kişisel Sağlık Aksesuarı",
+    "location_or_function": "Yüzde takılarak görme keskinliğini düzeltir veya gözleri parlak ışıktan korur.",
+    "distinctive_feature": "Özel eğimli mercekleri ışığı doğru açıya bükerek görüntünün retina üzerinde net odaklanmasını sağlar.",
+    "fascinating_detail": "Bilinen ilk takılabilir mercekli çerçeveler yaklaşık yedi yüz yıl önce İtalya'nın Kuzey şehirlerindeki cam ustaları tarafından üretilmiştir."
+  },
+  {
+    "tr": "Saat (Kol)",
+    "en": "Wristwatch",
+    "ku": "Saeta destan",
+    "description": "Bileğimize kayışla takarak gün boyunca zamanı tek bir bakışla öğrenmemizi sağlayan taşınabilir zaman ölçerdir. Analog, dijital ve adım sayabilen akıllı çeşitleri bulunur.",
+    "classification_or_origin": "Kişisel Zaman Ölçüm Aksesuarı",
+    "location_or_function": "Bilekte taşınarak her an saati, tarihi ve süreyi takip etmeyi sağlar.",
+    "distinctive_feature": "Deri, silikon veya metal kordonuyla bileği sarar ve el hareket etse bile darbelere dayanıklı çalışır.",
+    "fascinating_detail": "20. yüzyılın başlarında pilotlar uçarken ellerini kumandadan çekip ceplerine uzanamadıkları için bileğe takılan modeller hızla popüler oldu."
+  },
+  {
+    "tr": "Yastık",
+    "en": "Pillow",
+    "ku": "Balîf",
+    "description": "Uyurken başımızı ve boynumuzu yumuşacık destekleyerek rahat bir uyku çekmemize yardımcı olan dolgulu ev tekstilidir. Pamuk, elyaf veya kuş tüyü gibi hafif malzemelerle doldurulur.",
+    "classification_or_origin": "Yatak Odası Tekstili",
+    "location_or_function": "Yataklarda ve koltuklarda başı ve sırtı desteklemek için kullanılır.",
+    "distinctive_feature": "Yıkanabilir kılıfı ve başın ağırlığına göre şekil alan yumuşak dolgusuyla boyun kaslarını dinlendirir.",
+    "fascinating_detail": "Antik Mısır ve eski Çin'de insanlar bugünkü yumuşak dolgular yerine taştan, porselenden veya ahşaptan oyulmuş sert baş destekleri kullanırdı."
+  },
+  {
+    "tr": "Yorgan",
+    "en": "Duvet",
+    "ku": "Lihêf",
+    "description": "Soğuk kış gecelerinde üzerimize örterek vücut ısımızı koruyan kalın, yumuşak ve kabarık örtüdür. Pamuk, yün ya da hafif elyaf dolgusuyla bizi sıcacık sarar.",
+    "classification_or_origin": "Yatak Odası Tekstili",
+    "location_or_function": "Yataklarda soğuk havalarda sıcak kalmak için örtünme amacıyla kullanılır.",
+    "distinctive_feature": "İki kumaş katmanı arasına hapsedilen kabarık dolgu, hava cepleri oluşturarak soğuk havayı dışarıda tutar.",
+    "fascinating_detail": "Geleneksel el işçiliğinde dolgunun kaymaması için üstüne çiçek ve yıldız desenli dikişler atılması başlı başına bir zanaat sanatıdır."
+  },
+  {
+    "tr": "Battaniye",
+    "en": "Blanket",
+    "ku": "Betanî",
+    "description": "Serin akşamlarda kitap okurken veya uyurken omuzlarımıza ya da üzerimize aldığımız yumuşak dokuma örtüdür. Yün, pamuk veya polar kumaşıyla hızlıca sıcaklık sağlar.",
+    "classification_or_origin": "Ev Tekstili",
+    "location_or_function": "Yataklarda, koltuklarda ve kamplarda üşümemek için kullanılır.",
+    "distinctive_feature": "Tek katmanlı kalın dokusu sayesinde kolayca katlanıp taşınabilir ve anında yumuşak bir sıcaklık verir.",
+    "fascinating_detail": "Ağırlıklı özel tasarımları, hafif ve dengeli bir sarılma hissi vererek bazı insanların daha sakin uyumasına yardımcı olur."
+  },
+  {
+    "tr": "Çarşaf",
+    "en": "Bed sheet",
+    "ku": "Çarşef",
+    "description": "Uyuma yüzeyini temiz, serin ve pürüzsüz tutmak için serilen ince pamuklu veya keten kumaş örtüdür. Kolayca çıkarılıp yıkandığı için hijyenik bir uyku ortamı sunar.",
+    "classification_or_origin": "Yatak Odası Tekstili",
+    "location_or_function": "Yatakların üzerine serilerek cilde yumuşak ve temiz bir temas yüzeyi sağlar.",
+    "distinctive_feature": "Köşeleri lastikli olan modelleri gece boyunca ne kadar dönülse de kaymadan gergin kalır.",
+    "fascinating_detail": "Kumaşın bir santimetrekarelik alanında ne kadar çok ince pamuk ipliği dokunmuşsa dokusu o kadar yumuşak ve dayanıklı olur."
+  },
+  {
+    "tr": "Koltuk",
+    "en": "Armchair",
+    "ku": "Koltux",
+    "description": "Yumuşak süngeri, sırt desteği ve iki yanındaki kol dayama yerleriyle dinlenmek için tasarlanmış konforlu mobilyadır. Kitap okurken veya sohbet ederken vücudu rahatça sarar.",
+    "classification_or_origin": "Oturma Mobilyası",
+    "location_or_function": "Salonlarda, çalışma odalarında ve kütüphanelerde konforlu oturma alanı sunar.",
+    "distinctive_feature": "Sıradan sandalyelerden farklı olarak dolgun minderleri ve iki yanda kolları dinlendiren yumuşak destekleri vardır.",
+    "fascinating_detail": "İçindeki sünger ve yay teknolojisi geliştikçe eski sert ahşap oturaklar yerini saatlerce rahatça oturulabilen ergonomik tasarımlara bırakmıştır."
+  },
+  {
+    "tr": "Sehpa",
+    "en": "Coffee table",
+    "ku": "Sehpa",
+    "description": "Oturma alanının ortasına veya yanına yerleştirilen, çay bardağı, kitap ve dergi koymaya yarayan alçak küçük masadır. Koltukta otururken elimizin uzanabileceği rahat bir yüksekliktedir.",
+    "classification_or_origin": "Salon Yardımcı Mobilyası",
+    "location_or_function": "Oturma odalarında ikramları, kumandaları ve kitapları koymak için kullanılır.",
+    "distinctive_feature": "Yemek masalarından çok daha alçaktır ve iç içe geçebilen zigon modelleri yerden tasarruf sağlar.",
+    "fascinating_detail": "Bu alçak mobilyalar 19. yüzyılın sonlarında Avrupa'da çay ve kahve sohbetlerinin yaygınlaşmasıyla evlerin vazgeçilmez bir parçası hâline geldi."
+  },
+  {
+    "tr": "Vazo",
+    "en": "Vase",
+    "ku": "Guldank",
+    "description": "Kesilmiş taze çiçekleri su içinde uzun süre canlı tutmak ve odayı süslemek için kullanılan dekoratif kaptır. Cam, seramik, porselen veya metal gibi malzemelerden zarif biçimlerde yapılır.",
+    "classification_or_origin": "Ev Dekorasyonu Eşyası",
+    "location_or_function": "Masalarda ve raflarda çiçek sergilemek ve mekâna estetik katmak için kullanılır.",
+    "distinctive_feature": "Daralan boynu çiçek saplarını dik tutarken geniş gövdesi suyun dengeli kalmasını sağlar.",
+    "fascinating_detail": "Antik Yunan'da toprak ustalarının yaptığı resimli çömlekler, o dönemin sporlarını ve mitolojik hikâyelerini günümüze kadar korumuştur."
+  },
+  {
+    "tr": "Çerçeve",
+    "en": "Picture frame",
+    "ku": "Çarçove",
+    "description": "En sevdiğimiz fotoğrafları, çocukluk çizimlerimizi veya diplomaları koruyup duvarda ya da masada sergilemeye yarayan kenarlıktır. Anıları tozdan ve yıpranmadan saklayarak öne çıkarır.",
+    "classification_or_origin": "Ev Dekorasyonu Eşyası",
+    "location_or_function": "Duvarlarda ve raflarda fotoğraf, resim ve belgeleri sergilemek için kullanılır.",
+    "distinctive_feature": "Önündeki şeffaf cam ve dört kenarını saran kenarlık sayesinde içindeki görüntüyü düzenli biçimde vurgular.",
+    "fascinating_detail": "Bilinen en eski ahşap örneklerinden biri yaklaşık iki bin yıl önce Antik Mısır'da bir portreyi korumak için yapılmıştır."
+  },
+  {
+    "tr": "Tablo",
+    "en": "Painting",
+    "ku": "Tablo",
+    "description": "Ressamların renkler ve fırça darbeleriyle tuval üzerine oluşturduğu, duvarlara sanat ve duygu katan görsel eserdir. Doğa manzaraları, portreler veya hayal ürünü sahneler içerebilir.",
+    "classification_or_origin": "Sanat ve Dekorasyon Eşyası",
+    "location_or_function": "Ev, müze ve galerilerin duvarlarında sanat eseri olarak sergilenir.",
+    "distinctive_feature": "Gergin bir bez yüzey üzerine boyalarla işlenerek mekâna derinlik ve estetik kazandırır.",
+    "fascinating_detail": "Leonardo da Vinci'nin ünlü Mona Lisa eseri sanıldığının aksine dev boyutlarda değildir; yalnızca 77 santimetre boyunda ve 53 santimetre enindedir."
+  },
+  {
+    "tr": "Süpürge",
+    "en": "Broom",
+    "ku": "Gêzî",
+    "description": "Yere dökülen kırıntıları, yaprakları ve tozları elektrik kullanmadan bir araya toplamamızı sağlayan uzun saplı temizlik aracıdır. Bahçeden mutfağa her yerde sessiz ve pratik temizlik sunar.",
+    "classification_or_origin": "El Temizlik Aracı",
+    "location_or_function": "Evlerde, balkonlarda ve bahçelerde zeminleri süpürmek için kullanılır.",
+    "distinctive_feature": "Uzun bir sapın ucuna sıkıca bağlanmış esnek kıllar veya doğal lifler sayesinde yerdeki çöpleri tek noktada toplar.",
+    "fascinating_detail": "18. yüzyılda düzleştirilmiş uçlu tasarımı icat edilmeden önce hemen tüm örnekleri yuvarlak demet biçimindeydi."
+  },
+  {
+    "tr": "Faraş",
+    "en": "Dustpan",
+    "ku": "Faraş",
+    "description": "Yerde bir araya toplanan toz ve kırıntıları eğilmeden ya da el değmeden çöp kutusuna taşımaya yarayan düz ağızlı kürektir. Süpürme işinin en sadık yardımcısıdır.",
+    "classification_or_origin": "El Temizlik Aracı",
+    "location_or_function": "Ev ve ofislerde yerden toplanan çöpleri kaldırıp atmak için kullanılır.",
+    "distinctive_feature": "Ön kenarındaki ince kauçuk şerit zemine sıfır yapışarak en ufak kırıntının bile altına kaçmasını önler.",
+    "fascinating_detail": "1858 yılında patenti alınan ilk metal örnekleri, bugün hâlâ kullanılan pratik eğimli ağız yapısını o günden beri korumuştur."
+  },
+  {
+    "tr": "Kova",
+    "en": "Bucket",
+    "ku": "Satil",
+    "description": "Su, kum, meyve veya temizlik malzemelerini kolayca taşımaya yarayan üstü açık ve saplı derin kaptır. Plajda kumdan kale yaparken de ev temizliğinde de çok işe yarar.",
+    "classification_or_origin": "Taşıma ve Temizlik Kabı",
+    "location_or_function": "Evlerde, bahçelerde, şantiyelerde ve kumsallarda sıvı veya katı madde taşır.",
+    "distinctive_feature": "Üstten aşağıya doğru hafifçe daralan yapısı sayesinde birden fazlası iç içe geçirilip az yer kaplayarak saklanır.",
+    "fascinating_detail": "Geçmişte ahşap tahtaların demir çemberlerle sıkıca birleştirilmesiyle yapılan örnekleri kuyulardan su çekmek için kullanılırdı."
+  },
+  {
+    "tr": "Paspas",
+    "en": "Mop",
+    "ku": "Paspas",
+    "description": "Islak veya nemli uçlarıyla sert zeminleri silip parlatmaya yarayan temizlik aracı ya da kapı önünde ayakkabı silinen örtüdür. Evin zeminini lekesiz ve hijyenik tutar.",
+    "classification_or_origin": "Zemin Temizlik Eşyası",
+    "location_or_function": "Kapı girişlerinde ayakkabı temizlemek ve ev içinde ıslak zemin silmek için kullanılır.",
+    "distinctive_feature": "Suyu iyi emen lifli başlığı veya pütürlü dokusu sayesinde zemindeki çamuru ve lekeleri zahmetsizce alır.",
+    "fascinating_detail": "Mikrofiber lifli modern temizlik başlıkları, bir insan saçından yüz kat daha ince iplikleriyle kimyasal olmadan bile kiri yakalayabilir."
+  },
+  {
+    "tr": "Askı",
+    "en": "Clothes hanger",
+    "ku": "Daleqandî",
+    "description": "Ceket, gömlek ve elbiselerin dolap içinde kırışmadan ve şekli bozulmadan durmasını sağlayan omuz biçimli eşyadır. Kancası sayesinde dolap çubuğuna kolayca asılır.",
+    "classification_or_origin": "Dolap Düzenleme Eşyası",
+    "location_or_function": "Gardıroplarda ve vestiyerlerde giysileri düzgün biçimde asılı tutmak için kullanılır.",
+    "distinctive_feature": "İnsan omuzlarının eğimini taklit eden kavisli kolları ve üstünde dönen bir kancası vardır.",
+    "fascinating_detail": "1903 yılında bir tel fabrikasında çalışan Albert Parkhouse, paltosunu asacak kanca bulamayınca elindeki metal teli bükerek ilk tel modeli icat etti."
+  },
+  {
+    "tr": "Makas",
+    "en": "Scissors",
+    "ku": "Meqes",
+    "description": "Kâğıt, kumaş veya kartonu iki keskin metal kolun birbiri üzerinden kaymasıyla düzgünce kesen el aletidir. Çocuklar için ucu yuvarlatılmış güvenli okul modelleri üretilir.",
+    "classification_or_origin": "Kesme ve Kırtasiye Aleti",
+    "location_or_function": "Okullarda, evlerde ve atölyelerde kâğıt, ip ve kumaş kesmek için kullanılır.",
+    "distinctive_feature": "Ortadaki bir pim etrafında dönen iki çapraz metal bıçak ve parmakların geçtiği iki halkadan oluşur.",
+    "fascinating_detail": "Ortadan pimli modern tasarım Antik Roma'da geliştirilmiştir; daha eski Mısır örnekleri ise tek parça bükülmüş bronzdan yapılırdı."
+  },
+  {
+    "tr": "Bant",
+    "en": "Adhesive tape",
+    "ku": "Bant",
+    "description": "Yırtılan kâğıtları birleştirmeye, hediye paketlerini kapatmaya veya resim asmaya yarayan tek yüzü yapışkanlı rulo şerittir. Şeffaf, kâğıt ve renkli çeşitleriyle el işlerinin vazgeçilmezidir.",
+    "classification_or_origin": "Kırtasiye ve Yapıştırma Malzemesi",
+    "location_or_function": "Okullarda, evlerde ve paketleme işlerinde yüzeyleri pratikçe birleştirir.",
+    "distinctive_feature": "Kendi etrafında rulo hâlinde sarılıdır ve ek bir sıvı sürmeden bastırıldığı yüzeye anında tutunur.",
+    "fascinating_detail": "1930'da icat edilen ilk şeffaf selofan rulo, ekonomik sıkıntı döneminde insanların yırtık kitap ve paketlerini tamir etmesine yaradığı için hızla tüm dünyaya yayıldı."
+  },
+  {
+    "tr": "Zımba",
+    "en": "Stapler",
+    "ku": "Zimba",
+    "description": "Birden fazla kâğıt yaprağını küçük U biçimli metal tellerle birbirine sabitleyen pratik masaüstü kırtasiye aletidir. Dağınık ödev sayfalarını tek bir düzenli dosya hâline getirir.",
+    "classification_or_origin": "Kırtasiye ve Ofis Aleti",
+    "location_or_function": "Okullarda, ofislerde ve evlerde kâğıt sayfalarını bir arada tutturmak için kullanılır.",
+    "distinctive_feature": "Üstüne bastırıldığında ince metal tel kâğıttan geçer ve alttaki oluklu plaka uçlarını içe doğru kıvırır.",
+    "fascinating_detail": "18. yüzyılda Fransa Kralı 15. Louis için yapılan el yapımı ilk örnekte her bir küçük telin üzerine kraliyet arması işlenmişti."
+  },
+  {
+    "tr": "Kalem",
+    "en": "Pencil",
+    "ku": "Pênûs",
+    "description": "Yazı yazmamızı, not almamızı ve rengârenk resimler çizmemizi sağlayan en temel öğrenme aracıdır. Kurşun, tükenmez, dolma ve boya çeşitleriyle düşüncelerimizi kâğıda aktarır.",
+    "classification_or_origin": "Yazı ve Çizim Kırtasiye Aleti",
+    "location_or_function": "Okullarda, evlerde ve ofislerde yazmak ve çizim yapmak için kullanılır.",
+    "distinctive_feature": "Parmaklar arasında kolayca tutulan ince gövdesi ve kâğıtta iz bırakan grafit ya da mürekkepli ucu vardır.",
+    "fascinating_detail": "Standart bir kurşun uçlu modelin içindeki grafit hiç kırılmadan kullanılırsa yaklaşık elli beş kilometre uzunluğunda kesintisiz bir çizgi çizebilir."
+  },
+  {
+    "tr": "Defter",
+    "en": "Notebook",
+    "ku": "Lênûsk",
+    "description": "Ders notlarımızı, günlük anılarımızı, matematik işlemlerimizi veya hayal ettiğimiz çizimleri sakladığımız boş sayfalı kırtasiye eşyasıdır. Çizgili, kareli ve çizgisiz türleri bulunur.",
+    "classification_or_origin": "Kırtasiye ve Eğitim Eşyası",
+    "location_or_function": "Okullarda ve evlerde yazı yazmak, ödev yapmak ve fikirleri kaydetmek için kullanılır.",
+    "distinctive_feature": "Dikişli ya da spiralli sırtıyla bir arada tutulan düzenli boş sayfalardan oluşur.",
+    "fascinating_detail": "Ünlü mucit Leonardo da Vinci, fikirlerini ve çizimlerini binlerce sayfalık cep günlüklerine soldan sağa değil, aynada okunabilecek biçimde tersten yazardı."
+  },
+  {
+    "tr": "Silgi",
+    "en": "Eraser",
+    "ku": "Jêbir",
+    "description": "Kurşun kalemle yaptığımız yazım veya çizim hatalarını kâğıda zarar vermeden temizleyen yumuşak kauçuk parçasıdır. Hata yapmaktan korkmadan özgürce deneme yapmamıza cesaret verir.",
+    "classification_or_origin": "Kırtasiye Malzemesi",
+    "location_or_function": "Okullarda ve çizim masalarında grafit izlerini kâğıttan çıkarmak için kullanılır.",
+    "distinctive_feature": "Kâğıda sürtüldüğünde küçük parçacıklar oluşturarak grafit taneciklerini kâğıt liflerinden koparıp üzerine toplar.",
+    "fascinating_detail": "1770 yılında doğal kauçuğun grafiti temizlediği keşfedilmeden önce öğrenciler yazı hatalarını nemli ekmek içi yuvarlayarak silerdi."
+  },
+  {
+    "tr": "Cetvel",
+    "en": "Ruler",
+    "ku": "Rastkêş",
+    "description": "Uzunlukları santimetre ve milimetre cinsinden ölçmeye ve dümdüz çizgiler çizmeye yarayan ölçüm aracıdır. Matematik ve resim derslerinde düzgün şekiller oluşturmamızı kolaylaştırır.",
+    "classification_or_origin": "Ölçüm ve Kırtasiye Aleti",
+    "location_or_function": "Okullarda, atölyelerde ve tasarım masalarında mesafe ölçmek ve düz çizgi çizmek için kullanılır.",
+    "distinctive_feature": "Düz kenarı boyunca eşit aralıklarla işaretlenmiş sayısal ölçü çizgileri bulunur.",
+    "fascinating_detail": "Arkeologlar İndus Vadisi'nde yaklaşık dört bin beş yüz yıl önce fildişinden yapılmış son derece hassas dereceli bir ölçü çubuğu bulmuştur."
+  },
+  {
+    "tr": "Çöp Kutusu",
+    "en": "Waste container",
+    "ku": "Qutiya zibil",
+    "description": "Kullanılmayan ambalajları, kâğıtları ve atıkları çevreyi kirletmeden biriktirmemizi sağlayan kapaklı veya açık kaptır. Geri dönüşüm renklerine ayrılmış çeşitleriyle doğayı korumaya yardım eder.",
+    "classification_or_origin": "Çevre ve Temizlik Eşyası",
+    "location_or_function": "Evlerde, sınıflarda ve parklarda atıkları düzenli toplamak için kullanılır.",
+    "distinctive_feature": "Ayak pedallı kapaklı modelleri el değmeden açılır ve kötü kokuların odaya yayılmasını engeller.",
+    "fascinating_detail": "Kâğıt, cam, plastik ve metali ayrı bölmelere atmak bir alüminyum içecek tenekesinin yeniden üretilmesinde yüzde doksan beşe kadar enerji tasarrufu sağlar."
+  },
+  {
+    "tr": "Kumbara",
+    "en": "Piggy bank",
+    "ku": "Qutiya pereyan",
+    "description": "Harçlıklarımızdan artan bozuk ve kâğıt paraları biriktirerek tasarruf alışkanlığı kazanmamızı sağlayan sevimli kutudur. Küçük birikimlerin zamanla büyük hayallere dönüşebileceğini öğretir.",
+    "classification_or_origin": "Tasarruf ve Çocuk Eşyası",
+    "location_or_function": "Çocuk odalarında düzenli para biriktirmek ve tutumlu olmayı öğrenmek için kullanılır.",
+    "distinctive_feature": "Üstünde paraların kolayca girebildiği ancak hemen çıkarılmasını zorlaştıran dar bir yarık bulunur.",
+    "fascinating_detail": "Eski dönemlerde Avrupa'da 'pygg' adı verilen turuncu kilden yapılan tasarruf kavanozları, ses benzerliği nedeniyle zamanla sevimli domuz figürü şeklinde tasarlanmaya başlamıştır."
+  },
+  {
+    "tr": "Oyuncak",
+    "en": "Toy",
+    "ku": "Lîstok",
+    "description": "Çocukların eğlenirken hayal gücünü, el becerisini ve paylaşma duygusunu geliştiren her türlü oyun eşyasıdır. Yapı blokları, peluş ayılar, yapbozlar ve tahta trenler çocukluğun en neşeli arkadaşlarıdır.",
+    "classification_or_origin": "Oyun ve Çocuk Gelişimi Eşyası",
+    "location_or_function": "Evlerde, anaokullarında ve parklarda oyun oynamak ve yeni beceriler kazanmak için kullanılır.",
+    "distinctive_feature": "Çocukların yaşına uygun güvenli malzemelerden tasarlanır ve oyun yoluyla dünyayı taklit etmeyi sağlar.",
+    "fascinating_detail": "Antik Mısır ve Anadolu'daki arkeolojik kazılarda binlerce yıl önce çocukların oynadığı tekerlekli kilden arabalar ve taş topaçlar bulunmuştur."
+  },
+  {
+    "tr": "Bebek Arabası",
+    "en": "Stroller",
+    "ku": "Erebeya zarokan",
+    "description": "Henüz uzun süre yürüyemeyen minik bebekleri parkta ve sokakta güvenle ve rahatça gezdirmeye yarayan tekerlekli taşıyıcıdır. Güneşliği ve emniyet kemeriyle bebekleri her mevsim korur.",
+    "classification_or_origin": "Bebek Bakım ve Taşıma Eşyası",
+    "location_or_function": "Sokaklarda, parklarda ve yolculuklarda bebekleri güvenle taşımak için itilerek kullanılır.",
+    "distinctive_feature": "Dönebilen tekerlekleri, ayak freni ve tek hamlede katlanabilen hafif gövdesiyle kolayca taşınır.",
+    "fascinating_detail": "1733 yılında İngiltere'de yapılan ilk örnekleri insanlar tarafından itilmek yerine küçük keçiler veya midilliler tarafından çekilecek biçimde tasarlanmıştı."
+  },
+  {
+    "tr": "Gardırop",
+    "en": "Wardrobe",
+    "ku": "Gardîrop",
+    "description": "Kıyafetlerin, montların, ayakkabıların ve nevresimlerin düzenli biçimde asılıp saklandığı büyük yatak odası dolabıdır. Sürgülü veya aynalı kapaklarıyla giyinme alanını düzenli tutar.",
+    "classification_or_origin": "Yatak Odası Depolama Mobilyası",
+    "location_or_function": "Yatak odalarında tüm mevsimlik giysileri düzenli saklamak için kullanılır.",
+    "distinctive_feature": "İçinde uzun askı boruları, katlanan kazaklar için raflar ve küçük eşyalar için çekmeceler bir arada bulunur.",
+    "fascinating_detail": "Bu mobilyanın adı eski Fransızca'da 'elbiseleri koruyan yer' anlamına gelen iki kelimenin birleşmesinden doğmuştur."
+  },
+  {
+    "tr": "Şifonyer",
+    "en": "Chest of drawers",
+    "ku": "Şîfonyer",
+    "description": "Tişört, çorap ve küçük giyim eşyalarını kategorilere ayırıp saklamak için üst üste dizilmiş çekmecelerden oluşan mobilyadır. Üst yüzeyi ayna veya küçük süs eşyaları için de kullanılabilir.",
+    "classification_or_origin": "Yatak Odası Mobilyası",
+    "location_or_function": "Odalarda katlanabilen küçük giysileri ve kişisel eşyaları düzenli saklar.",
+    "distinctive_feature": "Büyük kapaklar yerine tamamı öne doğru kayarak açılan dört veya beş geniş çekmeceden oluşur.",
+    "fascinating_detail": "Fransa'da 18. yüzyılda zarif ipek eşarpları ve küçük dikiş parçalarını düzenli tutmak için tasarlandığında hızla tüm evlere yayıldı."
+  },
+  {
+    "tr": "Komodin",
+    "en": "Nightstand",
+    "ku": "Komodîn",
+    "description": "Yatağın hemen başucunda duran, gece lambası, okunan kitap, gözlük ve su bardağı koymaya yarayan küçük dolaptır. Uyumadan önce ve uyanınca elimizin altındaki en pratik yardımcıdır.",
+    "classification_or_origin": "Yatak Odası Yardımcı Mobilyası",
+    "location_or_function": "Yatak başlarında gece ihtiyaç duyulan küçük eşyaları el altında tutar.",
+    "distinctive_feature": "Yatak yüksekliğiyle hemen hemen aynı boyda olup genellikle bir veya iki küçük çekmeceye sahiptir.",
+    "fascinating_detail": "Adı Fransızca'da 'kullanışlı ve rahat' anlamına gelen sözcükten gelir; çünkü karanlıkta kalkmadan eşyalara ulaşmayı kolaylaştırır."
+  },
+  {
+    "tr": "Kitaplık",
+    "en": "Bookcase",
+    "ku": "Pirtûkdank",
+    "description": "Masalları, ansiklopedileri, çizgi romanları ve dergileri dik ve düzenli biçimde dizip sakladığımız çok raflı mobilyadır. Her evde kendi küçük bilgi köşemizi kurmamızı sağlar.",
+    "classification_or_origin": "Çalışma ve Depolama Mobilyası",
+    "location_or_function": "Odalarda, okullarda ve salonlarda yazılı eserleri düzenli sergilemek ve saklamak için kullanılır.",
+    "distinctive_feature": "Ağır ciltlerin yükünü eğilmeden taşıyabilecek sağlam yatay raflardan oluşur.",
+    "fascinating_detail": "Eski yüzyıllarda ciltler bugünkü gibi sırtları dışarı bakacak şekilde değil, sayfalarının ön kenarları dışarı dönük olarak yatay dizilirdi."
+  },
+  {
+    "tr": "Fincan",
+    "en": "Cup",
+    "ku": "Fîncan",
+    "description": "Sıcak çay, kahve veya bitki çayı içmek için kullanılan, eli yanmadan tutmayı sağlayan kulplu porselen veya seramik kaptır. Genellikle altındaki uyumlu küçük tabakla birlikte sunulur.",
+    "classification_or_origin": "Sıcak İçecek ve Sofra Eşyası",
+    "location_or_function": "Evlerde ve kafelerde sıcak içeceklerin servis edilmesinde kullanılır.",
+    "distinctive_feature": "Yanındaki küçük halka kulpu sayesinde içindeki sıvı çok sıcak olsa bile parmaklar yanmadan tutulabilir.",
+    "fascinating_detail": "İnce porselen yapımının sırrı yüzlerce yıl boyunca yalnızca Çinli ustalar tarafından bilindiği için Avrupa'da uzun süre 'beyaz altın' olarak anıldı."
+  },
+  {
+    "tr": "Tirbuşon",
+    "en": "Corkscrew",
+    "ku": "Tîrbuşon",
+    "description": "Doğal mantar tıpayla sıkıca kapatılmış cam şişeleri kolayca açmaya yarayan burgulu metal mutfak aletidir. Kaldıraç prensibi sayesinde çok az güç harcayarak tıpayı dışarı çeker.",
+    "classification_or_origin": "Mutfak Açacak Aleti",
+    "location_or_function": "Mutfaklarda mantar kapaklı şişeleri tıpayı parçalamadan açmak için kullanılır.",
+    "distinctive_feature": "Ucundaki spiral metal burgu tıpanın içine dönerek girer ve kolları kaldırıldığında tıpayı yukarı çeker.",
+    "fascinating_detail": "Cam şişelerin ağzı 17. yüzyılda meşe ağacı kabuğundan yapılan mantarlarla kapatılmaya başlanınca bu spiral açacak da hemen ardından icat edilmiştir."
+  },
+  {
+    "tr": "Rende",
+    "en": "Grater",
+    "ku": "Rende",
+    "description": "Havuç, peynir, elma veya limon kabuğu gibi yiyecekleri ince şeritlere ya da küçük parçalara ayıran keskin delikli mutfak gerecidir. Salataları ve yemek soslarını hazırlamayı çok hızlandırır.",
+    "classification_or_origin": "Mutfak Hazırlık Gereci",
+    "location_or_function": "Mutfaklarda sert gıdaları incecik doğramak ve parçalamak için kullanılır.",
+    "distinctive_feature": "Dört yüzünde farklı büyüklükte keskin metal delikler bulunur; böylece istenen incelikte parça elde edilir.",
+    "fascinating_detail": "1540'lı yıllarda Fransa'da sertleşmiş peynirleri yemeklerin üzerine serpebilmek için ilk metal delikli örnekleri tasarlanmıştır."
+  },
+  {
+    "tr": "Mikser",
+    "en": "Mixer (appliance)",
+    "ku": "Mîkser",
+    "description": "Kek hamuru, krema ve yumurtayı dönen metal çırpıcılarıyla kısa sürede pürüzsüz ve kabarık hâle getiren elektrikli mutfak aletidir. Elle dakikalar sürecek karıştırma işini saniyeler içinde tamamlar.",
+    "classification_or_origin": "Küçük Elektrikli Mutfak Aleti",
+    "location_or_function": "Mutfaklarda hamur çırpmak, yoğurmak ve sıvı malzemeleri karıştırmak için kullanılır.",
+    "distinctive_feature": "Birbirine ters yönde hızla dönen iki tel çırpıcısı karışıma hava katarak keklerin sünger gibi kabarmasını sağlar.",
+    "fascinating_detail": "İlk motorlu mutfak çırpıcıları 1908 yılında bir fırında işçinin ağır hamuru büyük demir kaşıkla karıştırmasını izleyen bir mühendis tarafından tasarlanmıştır."
+  },
+  {
+    "tr": "Blender",
+    "en": "Blender",
+    "ku": "Blender",
+    "description": "Meyveleri, sebzeleri ve çorbaları yüksek hızda dönen bıçaklarıyla pürüzsüz içecek veya pürelere dönüştüren mutfak cihazıdır. Taze meyveli sütlü karışımlar hazırlamak için harikadır.",
+    "classification_or_origin": "Küçük Elektrikli Mutfak Aleti",
+    "location_or_function": "Mutfaklarda çorba ezmek, meyve püresi ve soğuk içecek hazırlamak için kullanılır.",
+    "distinctive_feature": "Sürahisinin tabanındaki keskin bıçaklar dakikada binlerce kez dönerek buzları bile kar gibi parçalayabilir.",
+    "fascinating_detail": "1922'de Stephen Poplawski, sütlü ve köpüklü malt içeceklerini saniyeler içinde karıştırabilmek için döner bıçaklı ilk modeli icat etmiştir."
+  },
+  {
+    "tr": "Tost Makinesi",
+    "en": "Pie iron",
+    "ku": "Makîneya tostê",
+    "description": "İki sıcak oluklu plaka arasında ekmek dilimlerini çıtır çıtır kızartıp içindeki peyniri eriten pratik mutfak aletidir. Kahvaltıların ve okul sonrası atıştırmalıkların en hızlı yardımcısıdır.",
+    "classification_or_origin": "Küçük Elektrikli Mutfak Aleti",
+    "location_or_function": "Mutfaklarda sıcak sandviç yapmak ve sebze ızgaralamak için kullanılır.",
+    "distinctive_feature": "Üst kapağı aşağı bastırıldığında her iki yüzeyi aynı anda pişirir ve ekmeğin üzerinde şık çizgiler bırakır.",
+    "fascinating_detail": "Yapışmaz kaplamalı plakaları sayesinde neredeyse hiç yağ kullanmadan saniyeler içinde gevrek atıştırmalıklar hazırlanabilir."
+  },
+  {
+    "tr": "Su Isıtıcı",
+    "en": "Electric kettle",
+    "ku": "Germkera avê",
+    "description": "İçine konulan suyu elektrik enerjisiyle birkaç dakika içinde kaynama noktasına getiren hızlı mutfak cihazıdır. Su kaynadığında kendini otomatik olarak kapatarak güvenli kullanım sağlar.",
+    "classification_or_origin": "Küçük Elektrikli Mutfak Aleti",
+    "location_or_function": "Mutfaklarda ve ofislerde çay, makarna ve sıcak içecekler için suyu hızla kaynatır.",
+    "distinctive_feature": "Tabanındaki güçlü ısıtma halkası ve buharı algılayan otomatik kapanma sensörüyle ocaktan çok daha hızlı kaynatır.",
+    "fascinating_detail": "Yalnızca ihtiyacımız kadar su koyup çalıştırmak hem kaynama süresini yarıya indirir hem de her yıl önemli ölçüde elektrik tasarrufu sağlar."
+  },
+  {
+    "tr": "Kahve Makinesi",
+    "en": "Coffeemaker",
+    "ku": "Makîneya qehweyê",
+    "description": "Öğütülmüş çekirdekleri sıcak su ve buharla ideal sıcaklıkta demleyerek mis kokulu sıcak içecekler hazırlayan mutfak cihazıdır. Tek tuşla kıvamlı ve dengeli demleme yapar.",
+    "classification_or_origin": "Küçük Elektrikli Mutfak Aleti",
+    "location_or_function": "Evlerde, ofislerde ve kafelerde otomatik sıcak içecek demlemek için kullanılır.",
+    "distinctive_feature": "Suyun sıcaklığını kaynamadan tam doğru derecede tutarak acılaşmayı önler ve aromayı korur.",
+    "fascinating_detail": "Evlerde kâğıt filtreyle berrak demleme yapma yöntemi 1908 yılında Melitta Bentz'in oğlunun okul defterinden bir kurutma kâğıdını denemesiyle doğmuştur."
+  },
+  {
+    "tr": "Saç Kurutma Makinesi",
+    "en": "Hair dryer",
+    "ku": "Makîneya ziwakirina porê",
+    "description": "Banyo sonrasında ıslak saçlara ılık veya serin hava üfleyerek hızla kurumasını ve üşütmememizi sağlayan elektrikli bakım aletidir. Farklı sıcaklık ve üfleme kademeleriyle kolayca ayarlanır.",
+    "classification_or_origin": "Kişisel Bakım Elektrikli Aleti",
+    "location_or_function": "Banyolarda ve kuaförlerde saç kurutmak ve şekillendirmek için kullanılır.",
+    "distinctive_feature": "İçindeki küçük pervane havayı çeker, ısınan tellerden geçirir ve dar ucundan yoğun bir akımla dışarı verir.",
+    "fascinating_detail": "1920'lerde üretilen ilk elde taşınabilir modeller çelik gövdeliydi, yaklaşık bir kilogram ağırlığındaydı ve oldukça yavaş üflüyordu."
+  },
+  {
+    "tr": "Tartı",
+    "en": "Weighing scale",
+    "ku": "Mêzîn",
+    "description": "İnsanların, meyvelerin veya kek malzemelerinin ağırlığını gram ya da kilogram cinsinden ölçmeye yarayan araçtır. Mutfakta doğru tarifler yaparken ve büyümemizi takip ederken bize yol gösterir.",
+    "classification_or_origin": "Ölçüm Aleti",
+    "location_or_function": "Banyolarda, mutfaklarda ve pazarlarda kütle ve ağırlık ölçmek için kullanılır.",
+    "distinctive_feature": "Üzerine konulan nesnenin yerçekimiyle uyguladığı basıncı yay ya da elektronik sensörle sayıya dönüştürür.",
+    "fascinating_detail": "Antik Mısır'da tüccarlar iki kefeli denge aletleriyle altın ve tahılları taş ağırlıklar kullanarak şaşırtıcı bir doğrulukla ölçerdi."
+  },
+  {
+    "tr": "Matkap",
+    "en": "Drill",
+    "ku": "Metqeb",
+    "description": "Ahşap, duvar veya metal yüzeylerde düzgün yuvarlak delikler açmaya ve vidaları hızla sıkmaya yarayan güçlü tamir aletidir. Dönen ucuna yapılacak işe göre farklı kalınlıkta uçlar takılır.",
+    "classification_or_origin": "Elektrikli El Aleti",
+    "location_or_function": "Atölyelerde ve ev onarımlarında delik açmak ve montaj yapmak için kullanılır.",
+    "distinctive_feature": "Tetiğine basıldığında spiral kanallı çelik ucu hızla dönerek sert yüzeyleri toz hâlinde oyup ilerler.",
+    "fascinating_detail": "İnsanlar elektrikten binlerce yıl önce kemik ve taştan yaptıkları sivri uçları bir yay ipiyle döndürerek boncuk ve tahta delmeyi başarmıştı."
+  },
+  {
+    "tr": "Çekiç",
+    "en": "Hammer",
+    "ku": "Çakûç",
+    "description": "Çivileri ahşaba çakmak veya eğilmiş metalleri düzeltmek için kullanılan ağır metal başlı ve saplı el aletidir. İnsanlık tarihinin en eski ve en tanınmış onarım gereçlerinden biridir.",
+    "classification_or_origin": "Temel El Aleti",
+    "location_or_function": "Marangozlukta, inşaatta ve ev tamirlerinde vurma ve sabitleme işlerinde kullanılır.",
+    "distinctive_feature": "Sapının ucundaki ağır çelik kafa, sallandığında kolun enerjisini küçük bir noktaya yoğunlaştırır.",
+    "fascinating_detail": "Arka tarafı çatal gibi yarıklı olan marangoz modelleri, yanlış çakılan çivileri kaldıraç gücüyle kolayca sökebilir."
+  },
+  {
+    "tr": "Tornavida",
+    "en": "Screwdriver",
+    "ku": "Tornavîda",
+    "description": "Oyuncakların pil kapağından mobilyalara kadar pek çok eşyadaki vidaları döndürerek sıkmaya veya gevşetmeye yarayan el aletidir. Düz ve yıldız gibi farklı uç şekillerine sahiptir.",
+    "classification_or_origin": "Temel El Aleti",
+    "location_or_function": "Ev tamirlerinde, elektronik cihazlarda ve mobilya montajında bağlantı elemanlarını çevirir.",
+    "distinctive_feature": "Ele rahat oturan sapı ile vida başındaki oluğa tam yerleşen ince sertleştirilmiş metal çubuktan oluşur.",
+    "fascinating_detail": "Bazı modellerin uçları mıknatıslıdır; böylece minik metal vidalar dar alanlara düşmeden ucunda asılı kalır."
+  },
+  {
+    "tr": "Pense",
+    "en": "Pliers",
+    "ku": "Pense",
+    "description": "Ellere zarar verebilecek ince telleri, küçük parçaları veya sıkışmış somunları güçlüce kavrayıp bükmeye ve kesmeye yarayan el aletidir. Elektrik işlerinde yalıtkan saplı modelleri kullanılır.",
+    "classification_or_origin": "Tutma ve Kesme El Aleti",
+    "location_or_function": "Atölyelerde ve ev onarımlarında tel bükme, sıkma ve kesme işlemlerinde kullanılır.",
+    "distinctive_feature": "Tırtıklı çelik çeneleri kaldıraç etkisi sayesinde elin uyguladığı sıkma kuvvetini katlayarak aktarır.",
+    "fascinating_detail": "Bronz Çağı'ndaki demirciler, ateşte kızarmış metalleri elleri yanmadan tutabilmek için bu maşa benzeri aracın ilk büyük örneklerini yapmıştır."
+  },
+  {
+    "tr": "Çivi",
+    "en": "Nail (fastener)",
+    "ku": "Bizmar",
+    "description": "İki ahşap parçayı sıkıca birbirine tutturmak için vurularak çakılan ince, sivri uçlu ve düz başlı metal bağlantı parçasıdır. Evlerin çatılarından resim asmaya kadar sayısız alanda kullanılır.",
+    "classification_or_origin": "Hırdavat ve Bağlantı Elemanı",
+    "location_or_function": "Marangozlukta ve inşaatta ahşap parçaları sabitlemek için kullanılır.",
+    "distinctive_feature": "Sivri ucu ahşap liflerini ayırarak içeri girer, düz kafası ise vurulacak yüzeyi ve tutuşu sağlar.",
+    "fascinating_detail": "19. yüzyıla kadar her bir tanesi demirciler tarafından örs üzerinde tek tek elde dövüldüğü için o kadar değerliydi ki insanlar taşınırken eski evlerinden bunları söküp yanlarında götürürdü."
+  },
+  {
+    "tr": "Vida",
+    "en": "Screw",
+    "ku": "Vîda",
+    "description": "Gövdesindeki spiral dişler sayesinde döndürülerek ahşap veya metal parçaları son derece sağlam birleştiren bağlantı elemanıdır. Gerektiğinde tersine çevrilerek zarar vermeden çıkarılabilir.",
+    "classification_or_origin": "Hırdavat ve Bağlantı Elemanı",
+    "location_or_function": "Mobilyalarda, makinelerde ve elektronik cihazlarda parçaları güçlüce sabitler.",
+    "distinctive_feature": "Gövdesine sarılmış eğik yivleri sayesinde çekilmeye karşı düz çivilerden çok daha yüksek tutunma gücü sunar.",
+    "fascinating_detail": "Spiral yiv mekanizmasının ilk matematiksel ilkesi, Antik Yunan bilim insanı Arşimet'in su kaldırma burgusuyla ortaya konmuştur."
+  },
+  {
+    "tr": "Balyoz",
+    "en": "Sledgehammer",
+    "ku": "Balyoz",
+    "description": "Taş kırmak, kalın kazıkları toprağa çakmak veya eski beton duvarları yıkmak için iki elle kullanılan çok ağır metal başlı alettir. Sıradan çekiçlerin yetmediği büyük işlerde güç sağlar.",
+    "classification_or_origin": "Ağır İnşaat ve Yıkım Aleti",
+    "location_or_function": "Şantiyelerde, demircilikte ve ağır tamir işlerinde yüksek darbe gücü uygular.",
+    "distinctive_feature": "Uzun sağlam sapı ve birkaç kilogramlık ağır demir kafasıyla çok büyük bir çarpma enerjisi üretir.",
+    "fascinating_detail": "Uzun sapı sayesinde kafası daha geniş bir yay çizerek hızlanır ve aynı kas gücüyle çok daha etkili bir darbe oluşturur."
+  },
+  {
+    "tr": "Kerpeten",
+    "en": "Pincers (tool)",
+    "ku": "Kerpeten",
+    "description": "Ahşaba gömülmüş çivileri çekip çıkarmaya ve kalın telleri dipten kesmeye yarayan yuvarlak çeneli el aletidir. Kavisli kafası tahta yüzeye yaslanarak kolayca çekme gücü oluşturur.",
+    "classification_or_origin": "Sökme ve Kesme El Aleti",
+    "location_or_function": "Marangozlukta, ayakkabıcılıkta ve inşaatta çivi sökme ve tel kesme için kullanılır.",
+    "distinctive_feature": "İki yarım daire gibi birbirine kapanan keskin uçlu kavisli ağzı yuvarlanma hareketiyle sıkı parçaları söker.",
+    "fascinating_detail": "Romalı askerlerin kamp kurup toplarken çadır ve ahşap bağlantılarını sökmek için bu aracın demir örneklerini yanlarında taşıdığı bilinir."
+  },
+  {
+    "tr": "Testere",
+    "en": "Saw",
+    "ku": "Birrek",
+    "description": "Kenarı sıra sıra keskin dişlerle kaplı çelik bıçağı ileri geri hareket ettirerek tahta, dal veya metal kesen alettir. Her ileri geri harekette ince talaşlar çıkararak düz kesimler yapar.",
+    "classification_or_origin": "Kesici Marangozluk Aleti",
+    "location_or_function": "Atölyelerde ve bahçelerde ahşap doğrama ve dal budama işlerinde kullanılır.",
+    "distinctive_feature": "Üçgen dişleri hafifçe sağa ve sola çapraz bükülmüştür; böylece açtığı kanalda bıçak sıkışmadan ilerler.",
+    "fascinating_detail": "Antik Mısır mezar duvarlarındaki resimlerde marangozların bakır bıçaklı ilk örnekleriyle uzun sedir tahtaları kestiği görülür."
+  },
+  {
+    "tr": "Fırça",
+    "en": "Brush",
+    "ku": "Firçe",
+    "description": "Bir sapa sıkıca dizilmiş yumuşak veya sert kıllarıyla resim boyamaktan duvar badana etmeye, ayakkabı parlatmaktan temizliğe kadar pek çok işte kullanılan araçtır. Boyutuna göre incecik detaylar ya da geniş yüzeyler işlenebilir.",
+    "classification_or_origin": "Sanat, Boya ve Temizlik Aleti",
+    "location_or_function": "Sanat atölyelerinde, evlerde ve temizlikte boya sürmek ve yüzey fırçalamak için kullanılır.",
+    "distinctive_feature": "Kılları arasındaki minik boşluklar sıvı boyayı veya suyu tutar ve yüzeye sürülünce pürüzsüzce bırakır.",
+    "fascinating_detail": "Geleneksel Doğu kaligrafi ustaları binlerce yıldır ince uçlu bambu saplı kıllı araçlarla hem yazı yazar hem resim çizer."
+  },
+  {
+    "tr": "Sünger",
+    "en": "Sponge (tool)",
+    "ku": "Sînger",
+    "description": "İçindeki binlerce minicik gözenek sayesinde kendi ağırlığının katbekat fazlası suyu emip köpürtebilen yumuşak temizlik malzemesidir. Tabak yıkarken ve yüzey silerken çizmeden temizlik sağlar.",
+    "classification_or_origin": "Temizlik ve Banyo Malzemesi",
+    "location_or_function": "Mutfaklarda ve banyolarda su emmek, köpürtmek ve yüzeyleri nazikçe silmek için kullanılır.",
+    "distinctive_feature": "Sıkıldığında içindeki tüm sıvıyı dışarı verir, bırakıldığında ise esnek dokusuyla hemen eski şekline döner.",
+    "fascinating_detail": "Yapay çeşitleri üretilmeden önce insanlar binlerce yıl boyunca deniz tabanında yaşayan doğal deniz canlılarının iskeletlerini kurutup temizlikte kullanırdı."
+  },
+  {
+    "tr": "Kürek",
+    "en": "Shovel",
+    "ku": "Bêr",
+    "description": "Toprağı kazmak, fidan çukuru açmak, kum doldurmak veya karda yol açmak için kullanılan geniş ağızlı ve uzun saplı araçtır. Bahçeciliğin ve inşa işlerinin temel yardımcısıdır.",
+    "classification_or_origin": "Bahçe ve Kazı Aleti",
+    "location_or_function": "Bahçelerde, tarlalarda ve şantiyelerde toprak, kum ve kar taşımak için kullanılır.",
+    "distinctive_feature": "Üst kenarındaki küçük basamak sayesinde ayakla bastırılarak sert toprağa kolayca saplanır.",
+    "fascinating_detail": "Neolitik dönem insanları metal henüz keşfedilmeden önce büyük hayvanların geniş ve yassı omuz kemiklerini kazı aracı olarak kullanmıştır."
+  },
+  {
+    "tr": "Tırmık",
+    "en": "Rake (tool)",
+    "ku": "Tirmik",
+    "description": "Sonbaharda dökülen kuru yaprakları toplamak ve ekim öncesinde bahçe toprağını düzleştirip havalandırmak için kullanılan tarak biçimli bahçe aletidir. Çimlere zarar vermeden yüzeyi temizler.",
+    "classification_or_origin": "Bahçe ve Tarım Aleti",
+    "location_or_function": "Bahçelerde, parklarda ve tarlalarda yaprak toplamak ve toprağı düzeltmek için kullanılır.",
+    "distinctive_feature": "Uzun sapının ucunda yatay bir çubuğa dizilmiş çok sayıda esnek veya metal diş bulunur.",
+    "fascinating_detail": "Japon Zen bahçelerinde bu tarak biçimli araçla ince çakıl taşlarına su dalgalarını andıran sakinleştirici desenler çizilir."
+  },
+  {
+    "tr": "Hortum",
+    "en": "Garden hose",
+    "ku": "Xortim",
+    "description": "Musluktan aldığı suyu bahçenin en uzak çiçeklerine veya yıkanacak alanlara ulaştıran uzun, esnek borudur. Kullanılmadığında daire biçiminde sarılıp düzenli saklanabilir.",
+    "classification_or_origin": "Sulama ve Bahçe Eşyası",
+    "location_or_function": "Bahçelerde, balkonlarda ve yıkama alanlarında suyu uzak noktalara taşır.",
+    "distinctive_feature": "Bükülebilir yapısı sayesinde köşelerden kolayca kıvrılır ve ucuna takılan başlıkla suyu yağmur gibi püskürtebilir.",
+    "fascinating_detail": "İlk esnek su taşıma boruları 17. yüzyılda Hollanda'da yangın söndürme ekiplerinin dar sokaklara ulaşabilmesi için dikilmiş deriden yapılmıştır."
+  },
+  {
+    "tr": "Çim Biçme Makinesi",
+    "en": "Lawn mower",
+    "ku": "Makîneya birîna çîmenan",
+    "description": "Bahçelerdeki ve parklardaki uzayan yeşil otları eşit yükseklikte keserek halı gibi düzenli görünmesini sağlayan tekerlekli araçtır. Bazı modern modelleri sessizce kendi kendine çalışan robotlar gibidir.",
+    "classification_or_origin": "Bahçe Bakım Makinesi",
+    "location_or_function": "Parklarda, futbol sahalarında ve bahçelerde yeşil örtüyü düzenli boyda keser.",
+    "distinctive_feature": "Alt gövdesinde güvenle gizlenmiş hızla dönen bıçaklar otları kırpar ve çoğu zaman arka sepetinde toplar.",
+    "fascinating_detail": "1830 yılında Edwin Budding bu icadı yapmadan önce büyük parkların yeşilliklerini kısa tutmak için çayırlarda koyun sürüleri otlatılırdı."
+  },
+  {
+    "tr": "Berjer",
+    "en": "Bergère",
+    "ku": "Berjer",
+    "description": "Yüksek sırtı, yan kanatları ve geniş yumuşak oturma minderiyle özellikle kitap okuma köşelerinde sevilen zarif tekli koltuktur. Oturana sıcacık ve sarıp sarmalayan bir konfor sunar.",
+    "classification_or_origin": "Salon Oturma Mobilyası",
+    "location_or_function": "Oturma odalarında ve okuma köşelerinde rahatça dinlenmek için kullanılır.",
+    "distinctive_feature": "Sırtının iki yanındaki hafif kıvrımlı kulakçıklar başı destekler ve eski dönemlerde rüzgâr cereyanından korurdu.",
+    "fascinating_detail": "18. yüzyıl Fransa'sında tasarlanan bu zarif mobilyanın adı Fransızca'da 'çoban kızı' anlamındaki bir kelimeden gelir."
+  },
+  {
+    "tr": "Puf",
+    "en": "Ottoman (furniture)",
+    "ku": "Puf",
+    "description": "Sırtlığı ve kolçakları olmayan, yumuşak döşemeli ve alçak oturma ya da ayak uzatma mobilyasıdır. Hafif olduğu için evin her köşesine kolayca taşınır ve ek oturma yeri sağlar.",
+    "classification_or_origin": "Yardımcı Oturma Mobilyası",
+    "location_or_function": "Salonlarda, çocuk odalarında ve antrelerde oturmak veya ayak dinlendirmek için kullanılır.",
+    "distinctive_feature": "Genellikle yuvarlak ya da küp biçimindedir ve bazılarının kapağı açılarak içi oyuncak saklama sandığına dönüşür.",
+    "fascinating_detail": "İngilizce'de 'Ottoman' olarak da anılan bu alçak minderli oturaklar, Osmanlı ev kültüründeki rahat divan geleneğinden dünyaya yayılmıştır."
+  },
+  {
+    "tr": "Yemek Masası",
+    "en": "Dining table",
+    "ku": "Maseya xwarinê",
+    "description": "Aile bireylerinin ve misafirlerin kahvaltıda, öğle ve akşam öğünlerinde bir araya gelip sohbet ederek karınlarını doyurduğu geniş masadır. Evin paylaşma ve birliktelik merkezidir.",
+    "classification_or_origin": "Mutfak ve Yemek Odası Mobilyası",
+    "location_or_function": "Mutfaklarda ve yemek odalarında sofraların kurulması için kullanılır.",
+    "distinctive_feature": "Birden fazla sandalyenin etrafına rahatça sığabileceği yükseklikte ve çoğu zaman misafirler için açılıp büyüyebilen yapıdadır.",
+    "fascinating_detail": "Eski dönemlerde büyük ziyafetlerde şölen bittiğinde salonu açabilmek için tahta tablalar portatif ayaklar üzerinden kaldırılıp kenara konurdu."
+  },
+  {
+    "tr": "Tabure",
+    "en": "Stool (seat)",
+    "ku": "Tabûre",
+    "description": "Sırt yaslama yeri bulunmayan, az yer kaplayan ve kolayca taşınabilen pratik oturaktır. Mutfak tezgâhında, resim atölyesinde veya yüksek raflara uzanırken sıklıkla işe yarar.",
+    "classification_or_origin": "Pratik Oturma Mobilyası",
+    "location_or_function": "Mutfaklarda, atölyelerde ve balkonlarda kısa süreli oturmak için kullanılır.",
+    "distinctive_feature": "Sırtlığı olmadığı için masanın altına tamamen girer ve birden fazlası üst üste dizilerek depolanabilir.",
+    "fascinating_detail": "Üç ayaklı modelleri, matematiksel olarak üç nokta her zaman tek bir düzlem oluşturduğu için engebeli zeminde bile asla sallanmaz."
+  },
+  {
+    "tr": "Raf",
+    "en": "Shelf (storage)",
+    "ku": "Refik",
+    "description": "Kitapları, oyuncakları, kavanozları veya küçük saksıları yerden yüksekte düzenli sergilemek için duvara ya da dolap içine takılan düz levhadır. Duvar alanını verimli kullanarak odada yer açar.",
+    "classification_or_origin": "Duvar ve Depolama Mobilyası",
+    "location_or_function": "Evlerde, marketlerde ve kütüphanelerde eşyaları düzenli dizmek için kullanılır.",
+    "distinctive_feature": "Zeminde hiç yer kaplamadan dikey duvar yüzeyini düzenli bir saklama alanına çevirir.",
+    "fascinating_detail": "Gizli montajlı modern duvar panelleri, dışarıdan hiçbir destek ayağı görünmediği için eşyaların havada süzülüyormuş gibi durmasını sağlar."
+  },
+  {
+    "tr": "Baza",
+    "en": "Storage bed",
+    "ku": "Baza",
+    "description": "Üzerine yatak şiltesinin konulduğu, altı ise geniş bir sandık gibi açılabilen akıllı yatak odası mobilyasıdır. Kışlık yorganları, valizleri ve mevsim dışı eşyaları göz önünden saklar.",
+    "classification_or_origin": "Yatak Odası Depolama Mobilyası",
+    "location_or_function": "Yatak odalarında uyku yüzeyini taşırken altındaki büyük haznede eşya depolar.",
+    "distinctive_feature": "İki yanındaki güçlü amortisör yayları sayesinde ağır şilteyi tek elle zahmetsizce yukarı kaldırıp sabit tutabilir.",
+    "fascinating_detail": "Altındaki gizli saklama alanı, orta boy bir dolap kadar eşyayı odada hiç fazladan yer kaplamadan barındırabilir."
+  },
+  {
+    "tr": "Başlık",
+    "en": "Headboard",
+    "ku": "Serê nivînê",
+    "description": "Yatağın baş ucuna monte edilerek kitap okurken sırtımızı rahatça yaslamamızı sağlayan ve duvarı koruyan dikey mobilya parçasıdır. Kumaş kaplı, ahşap veya metal tasarımlarıyla odaya şıklık katar.",
+    "classification_or_origin": "Yatak Odası Mobilyası",
+    "location_or_function": "Yatakların baş kısmında yaslanma desteği ve duvar koruyucu olarak kullanılır.",
+    "distinctive_feature": "Uyurken yastıkların duvarla yatak arasındaki boşluğa kaymasını önler ve soğuk duvar temasını keser.",
+    "fascinating_detail": "Eski taş evlerde ısıtma bugünkü kadar güçlü değilken bu kalın ahşap paneller, taş duvardan gelen soğuğu kesen doğal bir yalıtım kalkanıydı."
+  },
+  {
+    "tr": "Yatak Örtüsü",
+    "en": "Bedspread",
+    "ku": "Rûnivîn",
+    "description": "Sabahları kalkıp odamızı topladıktan sonra yorganın üzerine serilen, odaya düzenli ve şık bir görünüm kazandıran dekoratif kumaştır. Gün boyunca uyuma alanını tozdan korur.",
+    "classification_or_origin": "Yatak Odası Tekstili",
+    "location_or_function": "Yatak odalarında gündüzleri uyuma alanını örtmek ve düzenli göstermek için kullanılır.",
+    "distinctive_feature": "Kenarlarından aşağı zarifçe sarkarak altındaki çarşaf ve yorganı tamamen örter.",
+    "fascinating_detail": "Sabahları birkaç dakikamızı ayırıp üzerini düzeltmek, güne düzenli ve başarmışlık hissiyle başlamamıza yardımcı olur."
+  },
+  {
+    "tr": "Kırlent",
+    "en": "Throw pillow",
+    "ku": "Balîfa xemlê",
+    "description": "Koltuk ve kanepelerin üzerine renk, desen ve ekstra yumuşaklık katmak için yerleştirilen küçük süs yastığıdır. Farklı şekil ve dokularıyla bir odanın havasını tek hamlede neşelendirebilir.",
+    "classification_or_origin": "Dekoratif Ev Tekstili",
+    "location_or_function": "Salonlarda ve odalarda bel desteği ve renkli dekorasyon unsuru olarak kullanılır.",
+    "distinctive_feature": "Uyku yastıklarından daha küçük olup kare, yuvarlak, yıldız veya bulut gibi eğlenceli biçimlerde yapılabilir.",
+    "fascinating_detail": "Kılıflarını mevsime göre değiştirmek, yeni mobilya almadan oturma odasına bambaşka bir atmosfer kazandırmanın en pratik yoludur."
+  },
+  {
+    "tr": "Nevresim",
+    "en": "Duvet cover",
+    "ku": "Rûpûşê lihêfê",
+    "description": "Yorganı içine geçirerek temiz kalmasını sağlayan ve uyuma alanına renkli desenler katan çıkarılabilir büyük kumaş kılıftır. Yıldızlı, hayvanlı veya çiçekli desenleriyle çocuk odalarını süsler.",
+    "classification_or_origin": "Yatak Odası Tekstili",
+    "location_or_function": "Yataklarda yorganı kirden korumak ve kolayca yıkamak için kullanılır.",
+    "distinctive_feature": "Alt kenarındaki düğme ya da fermuar sayesinde dev bir zarf gibi açılıp kapanır.",
+    "fascinating_detail": "Ağır bir yorganı sık sık yıkamak zor olduğundan bu ince koruyucu kılıfı haftada bir değiştirmek hem pratiklik hem hijyen sağlar."
+  },
+  {
+    "tr": "Stor Perde",
+    "en": "Window blind",
+    "ku": "Perdeya stor",
+    "description": "Yanındaki zincir çekildiğinde üstteki silindir boruya düzgünce sarılıp toplanan modern pencere örtüsüdür. Az yer kaplar ve pencereden giren gün ışığını istenen seviyede ayarlar.",
+    "classification_or_origin": "Modern Pencere Tekstili",
+    "location_or_function": "Evlerde, okullarda ve ofislerde güneş ışığını dikey hareketle kontrol eder.",
+    "distinctive_feature": "Sağa sola açılmak yerine bir rulo mekanizmasına sarılarak yukarı aşağı hareket eder.",
+    "fascinating_detail": "Çift katlı zebra dokulu modelleri, şeffaf ve koyu şeritleri üst üste getirerek tamamen toplamadan bile odayı aydınlatıp karartabilir."
+  },
+  {
+    "tr": "Avize",
+    "en": "Chandelier",
+    "ku": "Avîze",
+    "description": "Odanın tam ortasından tavana asılan, birden fazla ışık kaynağıyla geniş alanları parlak biçimde aydınlatan gösterişli aydınlatma eşyasıdır. Kristal, cam veya modern metal kollu tasarımları vardır.",
+    "classification_or_origin": "Tavan Aydınlatma Eşyası",
+    "location_or_function": "Salonlarda, yemek odalarında ve büyük salonlarda genel aydınlatma ve şıklık sağlar.",
+    "distinctive_feature": "Tavana asılı birden fazla kolu sayesinde ışığı odanın her köşesine eşit biçimde dağıtır.",
+    "fascinating_detail": "Elektrikten önce büyük saray salonlarında yüzlerce mum taşıyan devasa örnekleri, makaralı halatlarla aşağı indirilip yakılırdı."
+  },
+  {
+    "tr": "Abajur",
+    "en": "Lampshade",
+    "ku": "Abajûr",
+    "description": "Başucuna veya çalışma masasına konulan, kumaş ya da cam şapkası sayesinde ışığı yumuşatıp gözü yormadan aydınlatan masa lambasıdır. Yatmadan önce kitap okurken sakin bir ortam yaratır.",
+    "classification_or_origin": "Masaüstü Aydınlatma Eşyası",
+    "location_or_function": "Komodinlerde ve sehpalarda loş, dinlendirici bir bölgesel ışık verir.",
+    "distinctive_feature": "Ampulü saran koni veya silindir biçimli başlığı doğrudan göz kamaşmasını engeller.",
+    "fascinating_detail": "Adı Fransızca'da 'gün ışığını kıran veya yumuşatan' anlamındaki ifadeden gelir."
+  },
+  {
+    "tr": "Lambader",
+    "en": "Floor lamp",
+    "ku": "Lambader",
+    "description": "Kendi uzun ayağı üzerinde doğrudan yerde duran ve özellikle okuma koltuklarının yanını aydınlatan boylu aydınlatma aracıdır. Taşınabilir olduğu için elektrik prizi olan her köşeye kolayca yerleştirilir.",
+    "classification_or_origin": "Ayaklı Aydınlatma Eşyası",
+    "location_or_function": "Salon köşelerinde ve çalışma alanlarında tavan delmeden şık aydınlatma sunar.",
+    "distinctive_feature": "İnsan boyuna yaklaşan ince uzun gövdesi ve devrilmesini önleyen ağır bir alt tabanı vardır.",
+    "fascinating_detail": "Tavana bakan başlığa sahip modelleri, ışığı önce beyaz tavana yansıtıp oradan tüm odaya yumuşakça yayar."
+  },
+  {
+    "tr": "Saksı",
+    "en": "Flowerpot",
+    "ku": "Kûzikê kulîlkan",
+    "description": "Evlerde ve balkonlarda çiçek, fesleğen veya küçük ağaçlar yetiştirmemizi sağlayan toprak dolu bitki kabıdır. Altındaki küçük delikler fazla suyun akıp köklerin sağlıklı kalmasına yardım eder.",
+    "classification_or_origin": "Bitki Bakımı ve Dekorasyon Eşyası",
+    "location_or_function": "Pencere önlerinde, balkonlarda ve bahçelerde bitkilerin köklerini ve toprağını barındırır.",
+    "distinctive_feature": "Alt tabağı ve drenaj delikleri sayesinde sulama sırasında fazla suyu kontrollü biçimde tahliye eder.",
+    "fascinating_detail": "Pişmiş kırmızı topraktan yapılan gözenekli kaplar nefes alabildiği için bitki köklerinin oksijen almasını doğal yoldan destekler."
+  },
+  {
+    "tr": "Biblo",
+    "en": "Figurine",
+    "ku": "Bîblo",
+    "description": "Kitaplık raflarını, masaları veya vitrinleri süsleyen küçük heykelcik ve sevimli dekoratif süs eşyasıdır. Hayvan, masal kahramanı veya seyahat hatırası biçiminde olabilir.",
+    "classification_or_origin": "Küçük Dekorasyon ve Hatıra Eşyası",
+    "location_or_function": "Raflarda ve masalarda estetik görünüm ve güzel anılar sergilemek için kullanılır.",
+    "distinctive_feature": "Avuç içine sığabilen minyatür boyutlarıyla yaşadığı odaya kişisel bir karakter katar.",
+    "fascinating_detail": "Arkeologlar insanların neredeyse otuz bin yıl önce bile mamut dişinden ve kilden küçük hayvan figürleri oyduğunu ortaya çıkarmıştır."
+  },
+  {
+    "tr": "Mum",
+    "en": "Candle",
+    "ku": "Mûm",
+    "description": "Ortasındaki pamuk fitil yakıldığında etrafındaki katı balmumu veya parafinin eriyip yakıt olmasıyla sıcak bir alev veren aydınlatma aracıdır. Doğum günü pastalarının ve elektrik kesintilerinin simgesidir.",
+    "classification_or_origin": "Geleneksel Aydınlatma ve Kutlama Eşyası",
+    "location_or_function": "Doğum günlerinde, elektrik kesintilerinde ve özel sofralarda ışık sağlar.",
+    "distinctive_feature": "Yanan fitil yalnızca kendisi yanmaz, alttan eriyen sıvı yakıtı yukarı çekerek saatlerce ışık verir.",
+    "fascinating_detail": "Antik Çin'de zamanı ölçmek için üzerine eşit aralıklarla çiviler batırılan örnekler yakılır, eriyen noktadaki çivi metal tepsiye düştüğünde saatin geçtiği anlaşılırdı."
+  },
+  {
+    "tr": "Mumluk",
+    "en": "Candlestick",
+    "ku": "Şemdan",
+    "description": "Yanan fitilli ışık kaynaklarını dik, dengeli ve güvenli biçimde tutan, eriyen damlaların masaya akmasını engelleyen altlıktır. Cam, pirinç, seramik veya ahşaptan zarifçe tasarlanır.",
+    "classification_or_origin": "Aydınlatma Aksesuarı ve Dekorasyon",
+    "location_or_function": "Masalarda ve şömine üstlerinde alevli aydınlatmayı güvenle sabitler.",
+    "distinctive_feature": "Geniş tabanı devrilmeyi önler, kenarlı yuvası ise sıcak sıvı damlaları toplar.",
+    "fascinating_detail": "Geçmişte evlerin koridorlarında gece dolaşırken kullanılan elde taşınabilir modellerinin yanında parmak geçirmek için küçük bir halka bulunurdu."
+  },
+  {
+    "tr": "Kumanda",
+    "en": "Remote control",
+    "ku": "Kontrola dûr",
+    "description": "Yerimizden kalkmadan televizyonun kanalını değiştirmemizi, klimayı ayarlamamızı veya oyuncak arabaları yönlendirmemizi sağlayan kablosuz kontrol cihazıdır. Küçük düğmeleriyle görünmez sinyaller gönderir.",
+    "classification_or_origin": "Elektronik Kontrol Aksesuarı",
+    "location_or_function": "Oturma odalarında ve oyunlarda elektronik cihazları uzaktan yönetir.",
+    "distinctive_feature": "Ön ucundaki küçük LED lamba insan gözünün göremediği kızılötesi ışık yanıp sönmeleriyle komut yollar.",
+    "fascinating_detail": "Bu görünmez ışığı telefon kamerasına doğru tutup bir tuşa basarsanız, kamera ekranında ucunun morumsu renkte parladığını görebilirsiniz."
+  },
+  {
+    "tr": "Ocak",
+    "en": "Kitchen stove",
+    "ku": "Tifik",
+    "description": "Mutfakta tencere ve tavaları üzerine koyup doğalgaz alevi ya da elektrik ısısıyla yemek pişirdiğimiz temel cihazdır. Genellikle farklı büyüklükte dört pişirme gözüne sahiptir.",
+    "classification_or_origin": "Büyük Mutfak Cihazı",
+    "location_or_function": "Mutfak tezgâhında çorba, makarna ve ev yemeklerini pişirmek için kullanılır.",
+    "distinctive_feature": "Düğmeleri çevrilerek ısı seviyesi kısık ateşten yüksek güce kadar hassas biçimde ayarlanabilir.",
+    "fascinating_detail": "Modern indüksiyon teknolojili düz cam modeller, elektromanyetik alanla tencerenin kendisini ısıtır; bu yüzden çevresindeki cam yüzeyi çok daha az ısınır."
+  },
+  {
+    "tr": "Davlumbaz",
+    "en": "Kitchen hood",
+    "ku": "Davlumbaz",
+    "description": "Yemek pişirirken yükselen buharı, dumanı ve kızartma kokularını içine çekip filtreleyen mutfak havalandırma cihazıdır. Evin havasının her zaman ferah ve temiz kalmasına yardımcı olur.",
+    "classification_or_origin": "Mutfak Havalandırma Cihazı",
+    "location_or_function": "Pişirme alanının tam üzerinde asılı durur, buhar ve kokuları dışarı atar.",
+    "distinctive_feature": "Altındaki metal yağ filtreleri buhardaki yağ zerreciklerini tutar ve entegre ışığı tencerelerin içini aydınlatır.",
+    "fascinating_detail": "İçindeki süzgeçler bulaşık makinesinde düzenli yıkandığında hem emiş gücü artar hem de mutfak havası çok daha hızlı yenilenir."
+  },
+  {
+    "tr": "Mikrodalga",
+    "en": "Microwave oven",
+    "ku": "Mîkropêl",
+    "description": "Soğuyan yemekleri veya sütü özel elektromanyetik dalgalarla yalnızca birkaç saniye içinde ısıtan hızlı mutfak cihazıdır. Özellikle yiyeceklerin içindeki su moleküllerini titreştirerek ısı oluşturur.",
+    "classification_or_origin": "Elektrikli Mutfak Cihazı",
+    "location_or_function": "Mutfaklarda yemek ısıtmak, buz çözdürmek ve mısır patlatmak için kullanılır.",
+    "distinctive_feature": "İçindeki döner cam tabla yiyeceğin her tarafının eşit ısınmasını sağlar ve kapağındaki metal ağ dalgaları içeride tutar.",
+    "fascinating_detail": "1945 yılında mühendis Percy Spencer bir radar cihazının yanında dururken cebindeki çikolatanın eridiğini fark edince bu teknolojiyi keşfetti."
+  },
+  {
+    "tr": "Mutfak Robotu",
+    "en": "Food processor",
+    "ku": "Robotê metbexê",
+    "description": "Değiştirilebilir bıçak ve diskleriyle sebze doğrayan, havuç rendeleyen, hamur yoğuran ve fındık öğüten çok yönlü elektrikli alettir. Büyük yemek hazırlıklarında adeta bir yardımcı aşçı gibi çalışır.",
+    "classification_or_origin": "Çok Amaçlı Elektrikli Mutfak Aleti",
+    "location_or_function": "Mutfaklarda doğrama, dilimleme, rendeleme ve yoğurma işlerini hızla yapar.",
+    "distinctive_feature": "Geniş şeffaf haznesinin kapağı tam kilitlenmeden güvenlik nedeniyle çalışmaya başlamaz.",
+    "fascinating_detail": "1960'larda Fransa'da restoran aşçılarının saatlerce süren sebze doğrama işini dakikalara indirmek için tasarlanmış, sonra tüm evlere girmiştir."
+  },
+  {
+    "tr": "Çaydanlık",
+    "en": "Teapot",
+    "ku": "Çaydank",
+    "description": "İki katlı yapısıyla altta suyu kaynatıp üstteki demlikte mis kokulu sıcak çay demlemeye yarayan geleneksel mutfak gerecidir. Aile kahvaltılarının ve dost sohbetlerinin vazgeçilmez parçasıdır.",
+    "classification_or_origin": "Geleneksel İçecek Demleme Gereci",
+    "location_or_function": "Mutfaklarda ocak üzerinde çay demlemek ve sıcak su tutmak için kullanılır.",
+    "distinctive_feature": "Alt haznedeki kaynar suyun buharı, üst haznedeki demin soğumadan yavaş yavaş lezzetini salmasını sağlar.",
+    "fascinating_detail": "İki parçalı bu zeki tasarım sayesinde herkes kendi bardağındaki içeceğin rengini açık veya koyu olacak biçimde tam istediği gibi ayarlayabilir."
+  },
+  {
+    "tr": "Cezve",
+    "en": "Cezve",
+    "ku": "Cezwe",
+    "description": "Köpüklü geleneksel Türk kahvesi pişirmek veya küçük miktarlarda süt ısıtmak için kullanılan uzun saplı, dar ağızlı küçük tenceredir. Genellikle bakır, çelik veya seramikten yapılır.",
+    "classification_or_origin": "Geleneksel Mutfak Gereci",
+    "location_or_function": "Mutfakta ocak üzerinde geleneksel kahve pişirmek ve sıvı ısıtmak için kullanılır.",
+    "distinctive_feature": "Altı geniş, boynu hafif dar tasarımı köpüğün yukarıda toplanmasına ve fincana dökülürken taşmamasına yardım eder.",
+    "fascinating_detail": "Bakır olanları ısıyı çok dengeli ilettiği için kahvenin ağır ağır pişip bol köpük oluşturmasını kolaylaştırır."
+  },
+  {
+    "tr": "Kase",
+    "en": "Bowl",
+    "ku": "Tas",
+    "description": "Çorba, yoğurt, salata, meyve salatası veya kahvaltılık gevrek koymak için kullanılan derin ve yuvarlak sofra kabıdır. Avuç içine rahatça sığan şekliyle sıvı yiyecekleri güvenle taşır.",
+    "classification_or_origin": "Sofra ve Mutfak Kabı",
+    "location_or_function": "Sofralarda ve mutfaklarda çorba içmek, malzeme karıştırmak ve atıştırmalık sunmak için kullanılır.",
+    "distinctive_feature": "Düz tabaklardan farklı olarak derin ve yarım küreye yakın çukur bir iç hacme sahiptir.",
+    "fascinating_detail": "Çin'de bulunan yaklaşık on sekiz bin yıllık pişmiş toprak parçaları, insanlığın yaptığı ilk kapların bu çukur formda olduğunu gösterir."
+  },
+  {
+    "tr": "Kupa",
+    "en": "Mug",
+    "ku": "Kûpa",
+    "description": "Sıcak süt, kakao veya bitki çayı içmek için kullanılan, fincandan daha büyük ve kalın duvarlı kulplu bardaktır. Üzerindeki sevimli desenler ve resimler sabahları yüzümüzü güldürür.",
+    "classification_or_origin": "İçecek ve Sofra Eşyası",
+    "location_or_function": "Evlerde ve çalışma masalarında bol miktarda sıcak ya da soğuk içecek içmek için kullanılır.",
+    "distinctive_feature": "Kalın seramik duvarları içindeki sıvının sıcaklığını ince cam bardaklardan daha uzun süre korur.",
+    "fascinating_detail": "Sıcak sıvı döküldüğünde renk değiştirip gizli bir resim ortaya çıkaran eğlenceli modelleri ısıya duyarlı özel boyalarla kaplanır."
+  },
+  {
+    "tr": "Kepçe",
+    "en": "Ladle (spoon)",
+    "ku": "Hesik",
+    "description": "Derin tencerelerdeki çorba, komposto veya sulu yemekleri dökmeden tabaklara paylaştırmamızı sağlayan uzun saplı ve büyük çukur servis aracıdır. Her mutfağın temel servis yardımcısıdır.",
+    "classification_or_origin": "Mutfak Servis Gereci",
+    "location_or_function": "Mutfakta ve sofrada sıvı yemekleri tencereden kâselere aktarmak için kullanılır.",
+    "distinctive_feature": "Sapı derin yuvarlak çanağına dik açıya yakın bağlandığı için sıcak buhardan el yanmadan servis yapılabilir.",
+    "fascinating_detail": "Gökyüzündeki ünlü Büyük Ayı takımyıldızının en parlak yedi yıldızı, gökyüzüne çizilmiş dev bir servis kaşığını andırdığı için bu biçimle kolayca tanınır."
+  },
+  {
+    "tr": "Kevgir",
+    "en": "Skimmer (utensil)",
+    "ku": "Kefgîr",
+    "description": "Kaynayan suyun veya yağın içindeki mantı, makarna veya kızarmış sebzeleri sıvısını süzerek çıkarmaya yarayan delikli servis kaşığıdır. Yiyeceği alırken fazla sıvıyı tencerede bırakır.",
+    "classification_or_origin": "Mutfak Pişirme ve Servis Gereci",
+    "location_or_function": "Mutfakta haşlama ve kızartma sırasında katı yiyecekleri sıvıdan ayırmak için kullanılır.",
+    "distinctive_feature": "Geniş ve hafif çukur kepçe yüzeyi sıvının hızla akıp geçmesi için onlarca düzenli delikle kaplıdır.",
+    "fascinating_detail": "Çorba pişirirken yüzeyde biriken köpüğü almak için de yüzyıllardır aşçıların elinden düşmeyen bir alettir."
+  },
+  {
+    "tr": "Spatula",
+    "en": "Spatula",
+    "ku": "Spatûla",
+    "description": "Tavada pişen krep, omlet veya köfteleri dağılmadan çevirmeye ve kâsedeki kek hamurunu ziyan etmeden sıyırmaya yarayan düz uçlu mutfak gerecidir. Ahşap, silikon veya metal türleri bulunur.",
+    "classification_or_origin": "Mutfak Pişirme Gereci",
+    "location_or_function": "Mutfakta yiyecekleri çevirmek, yaymak ve kapların içini sıyırmak için kullanılır.",
+    "distinctive_feature": "Geniş, ince ve esnek ucu sayesinde hassas yiyeceklerin altına kolayca kayarak onları kırmadan kaldırır.",
+    "fascinating_detail": "Silikon modelleri iki yüz derecenin üzerindeki sıcaklıklara erimeden dayanır ve yapışmaz tavaların yüzeyini hiç çizmez."
+  },
+  {
+    "tr": "Maşa",
+    "en": "Tongs",
+    "ku": "Maşe",
+    "description": "Salataları servis etmeye, sıcak fırın yemeklerini çevirmeye veya ekmek dilimlerini hijyenik biçimde tutmaya yarayan iki kollu kıskaçtır. Sıcak yiyeceklere ellerimiz değmeden güvenli kontrol sağlar.",
+    "classification_or_origin": "Mutfak Tutma ve Servis Gereci",
+    "location_or_function": "Mutfakta ve sofrada sıcak ya da soğuk yiyecekleri tutmak ve çevirmek için kullanılır.",
+    "distinctive_feature": "Bir uçtan birleşik iki esnek kol sıkıldığında bir kuş gagası gibi kapanarak yiyeceği nazikçe kavrar.",
+    "fascinating_detail": "Antik Mısır duvar resimlerinde ateşin içindeki sıcak kömürleri ve metal kapları tutmak için kullanılan bronz örnekleri resmedilmiştir."
+  },
+  {
+    "tr": "Süzgeç",
+    "en": "Colander",
+    "ku": "Parzûn",
+    "description": "Yıkanan sebze ve meyvelerin suyunu akıtmaya, haşlanan makarnayı süzmeye veya unu eleyip havalandırmaya yarayan ince telli ya da delikli mutfak gerecidir. Katı ile sıvıyı saniyeler içinde birbirinden ayırır.",
+    "classification_or_origin": "Mutfak Hazırlık Gereci",
+    "location_or_function": "Lavabolarda ve mutfak tezgâhlarında yıkama, süzme ve eleme işlemlerinde kullanılır.",
+    "distinctive_feature": "İnce örülmüş gözenekli yapısı sıvının hızla akmasına izin verirken en küçük taneleri bile içinde tutar.",
+    "fascinating_detail": "Büyük taneli delikli modelleri makarna için kullanılırken, çok ince telli olanları kek yaparken unu havalandırıp topakları yok eder."
+  },
+  {
+    "tr": "Konserve Açacağı",
+    "en": "Can opener",
+    "ku": "Vekera qutiyan",
+    "description": "Hava almayacak biçimde kapalı teneke gıda kutularının metal kapağını keskin dişli tekerleğiyle güvenle kesip açan mutfak aletidir. İçindeki bezelye, mısır veya domatese kolayca ulaşmamızı sağlar.",
+    "classification_or_origin": "Mutfak Açacak Aleti",
+    "location_or_function": "Mutfaklarda kapalı metal gıda kutularını el kesmeden açmak için kullanılır.",
+    "distinctive_feature": "Kelebek kolu çevrildikçe dişli çark kutunun kenarında yürür ve keskin dairesel bıçak kapağı düzgünce ayırır.",
+    "fascinating_detail": "Şaşırtıcı biçimde kapalı teneke kutular 1810 yılında icat edildiği hâlde, bu özel açıcı alet ancak kırk sekiz yıl sonra ortaya çıkmıştır; öncesinde çekiç ve keski kullanılırdı."
+  },
+  {
+    "tr": "Ceviz Kıracağı",
+    "en": "Nutcracker",
+    "ku": "Gûzşikên",
+    "description": "Sert kabuklu kuruyemişlerin içindeki lezzetli yemişi ezmeden dış kabuğunu çatlatmaya yarayan kaldıraçlı mutfak aletidir. Dişlerimizi korumak için sert kabukları her zaman bu araçla kırmalıyız.",
+    "classification_or_origin": "Mutfak El Aleti",
+    "location_or_function": "Evlerde fındık, badem ve benzeri sert kabuklu yemişleri kırmak için kullanılır.",
+    "distinctive_feature": "İç kısmı tırtıklı iki sağlam metal kol sıkıldığında uygulanan kuvveti artırarak sert kabuğu kolayca çatlatır.",
+    "fascinating_detail": "Almanya'da ahşaptan oyulan renkli oyuncak asker biçimli modelleri, ünlü bir klasik bale eserine ilham vererek dünya çapında ün kazanmıştır."
+  },
+  {
+    "tr": "Sarımsak Ezici",
+    "en": "Garlic press",
+    "ku": "Sîrkut",
+    "description": "Küçük aromalı dişleri bıçakla doğramaya gerek kalmadan tek bir sıkışta incecik püre hâline getiren mutfak gerecidir. Ellere keskin koku sinmeden yemeklere ve soslara hızla lezzet katar.",
+    "classification_or_origin": "Mutfak Hazırlık Aleti",
+    "location_or_function": "Mutfaklarda sos ve yemekler için aromatik dişleri püre yapmak amacıyla kullanılır.",
+    "distinctive_feature": "Kolları sıkıldığında piston, içindeki parçayı küçük delikli metal tabandan ince şeritler hâlinde dışarı iter.",
+    "fascinating_detail": "1950'li yıllarda İsviçreli mucit Karl Zysset tarafından geliştirilen bu pratik tasarım, kısa sürede dünya mutfaklarının klasik aleti olmuştur."
+  },
+  {
+    "tr": "Havan",
+    "en": "Mortar and pestle",
+    "ku": "Curn",
+    "description": "Baharatları, tohumları, kuru otları veya kuruyemişleri tokmağıyla döverek toz ya da ezme hâline getiren kalın duvarlı kaptır. Doğal malzemelerin tüm kokusunu ve aromasını ortaya çıkarır.",
+    "classification_or_origin": "Geleneksel Mutfak ve Eczacılık Gereci",
+    "location_or_function": "Mutfaklarda baharat öğütmek, sos ezmek ve geleneksel karışımlar hazırlamak için kullanılır.",
+    "distinctive_feature": "Ağır taş, mermer, ahşap veya pirinç bir çanak ile ona eşlik eden yuvarlak uçlu sağlam bir el tokmağından oluşur.",
+    "fascinating_detail": "İnsanlığın bilinen en eski mutfak aletlerinden biridir; arkeologlar tahıl öğütmek için yapılmış otuz beş bin yıllık taş örnekler bulmuştur."
+  },
+  {
+    "tr": "Tepsi",
+    "en": "Tray",
+    "ku": "Sênîk",
+    "description": "Birden fazla çay bardağı, tabak veya atıştırmalığı tek seferde güvenle taşımamızı sağlayan kenarlı düz servis levhasıdır. Ayrıca fırında börek ve kurabiye pişirmek için kullanılan metal çeşitleri vardır.",
+    "classification_or_origin": "Servis ve Pişirme Eşyası",
+    "location_or_function": "Evlerde ve kafelerde ikramları taşımak ve fırında hamur işi pişirmek için kullanılır.",
+    "distinctive_feature": "Kenarlarındaki hafif yükselti ve tutma kulpları, taşınan bardak ve tabakların kayıp düşmesini engeller.",
+    "fascinating_detail": "Geleneksel bakır ve gümüş işlemeli büyük servis örnekleri, geçmişte hem sofra hem de şık duvar süsü olarak değerlendirilirdi."
+  },
+  {
+    "tr": "Kesme Tahtası",
+    "en": "Cutting board",
+    "ku": "Texteyê birînê",
+    "description": "Meyve, sebze ve ekmek doğrarken mutfak tezgâhını ve bıçağın keskinliğini koruyan sağlam çalışma levhasıdır. Ahşap, bambu veya kolay yıkanabilir dayanıklı malzemelerden yapılır.",
+    "classification_or_origin": "Mutfak Hazırlık Gereci",
+    "location_or_function": "Mutfak tezgâhında doğrama, dilimleme ve yemek hazırlığı için düz zemin sağlar.",
+    "distinctive_feature": "Bıçak darbelerini emen yüzeyi sayesinde hem tezgâh çizilmez hem de bıçaklar daha geç körelir.",
+    "fascinating_detail": "Profesyonel mutfaklarda hijyen için çiğ sebzeler, ekmek ve etler birbirine karışmasın diye farklı renklerde ayrı levhalar kullanılır."
+  },
+  {
+    "tr": "Ekmek Kutusu",
+    "en": "Breadbox",
+    "ku": "Qutiya nan",
+    "description": "Somunları, bagetleri ve çörekleri hava akışını dengede tutarak bayatlamadan ve küflenmeden saklayan kapaklı mutfak kabıdır. Mutfak tezgâhında düzenli ve temiz bir saklama köşesi oluşturur.",
+    "classification_or_origin": "Mutfak Saklama Eşyası",
+    "location_or_function": "Mutfak tezgâhında unlu mamulleri taze ve tozdan uzak tutmak için kullanılır.",
+    "distinctive_feature": "Tamamen hava geçirmez değildir; içindeki nemin dengede kalmasını sağlayan minik havalandırma boşluklarına sahiptir.",
+    "fascinating_detail": "Unlu mamuller buzdolabına konulduğunda nişasta molekülleri soğukta hızla sertleştiği için oda sıcaklığındaki bu özel kapta çok daha taze kalır."
+  },
+  {
+    "tr": "Baharatlık",
+    "en": "Spice rack",
+    "ku": "Beharatdank",
+    "description": "Kekik, nane, kimyon ve tarçın gibi yemeklere harika kokular katan kuru tatlandırıcıları düzenli saklayan küçük kavanoz takımıdır. Yemek pişirirken aranan lezzeti tek bakışta bulmayı sağlar.",
+    "classification_or_origin": "Mutfak Saklama ve Düzenleme Eşyası",
+    "location_or_function": "Mutfak raflarında ve tezgâhlarda aromalı kuru bitkileri nemden koruyarak saklar.",
+    "distinctive_feature": "Sıkı kapanan kapakları doğal kokuların uçup gitmesini önler, delikli ağızları ise ölçülü serpmeye yarar.",
+    "fascinating_detail": "Eski yüzyıllarda karabiber ve tarçın gibi aromalar o kadar nadirdi ki dünyanın yarısını dolaşan ticaret gemileri yalnızca onları getirmek için yola çıkardı."
+  },
+  {
+    "tr": "Tuzluk",
+    "en": "Salt shaker",
+    "ku": "Xwêdank",
+    "description": "Yemeklere dengeli tat vermek için içine ince sofra tuzu konulan küçük, üstü delikli masa kabıdır. Yemeğe fazla dökülmesini önleyerek kontrollü serpmemize yardımcı olur.",
+    "classification_or_origin": "Sofra Eşyası",
+    "location_or_function": "Yemek masalarında ve mutfaklarda yemekleri tatlandırmak için kullanılır.",
+    "distinctive_feature": "Kapağındaki birkaç küçük delik sayesinde ters çevrilip sallandığında yalnızca azar azar mineral tanecikleri dökülür.",
+    "fascinating_detail": "Nemli havalarda içindeki tanelerin topaklanmaması için bazıları kabın içine birkaç tane kuru pirinç tanesi koyar; pirinç fazla nemi emer."
+  },
+  {
+    "tr": "Biberlik",
+    "en": "Pepper shaker",
+    "ku": "Îsotdank",
+    "description": "Karabiber, pul biber veya tatlı toz biberi sofrada yemeklerin üzerine taze taze serpmek için kullanılan küçük kaptır. Öğütücülü modelleri taneleri anında taze çekerek mis gibi koku yayar.",
+    "classification_or_origin": "Sofra Eşyası",
+    "location_or_function": "Yemek masalarında yemeklere hoş acılık ve aroma eklemek için kullanılır.",
+    "distinctive_feature": "Tuz kabının yanında ikiz gibi durur ve çoğu zaman ayırt edilmesi için farklı sayıda deliğe sahiptir.",
+    "fascinating_detail": "Antik Roma döneminde karabiber o kadar değerliydi ki zaman zaman altınla eşdeğer görülüp vergi ödemelerinde bile kullanılırdı."
+  },
+  {
+    "tr": "Yağlık",
+    "en": "Oil cruet",
+    "ku": "Rûndank",
+    "description": "Zeytinyağı veya ayçiçek yağını salatalara ve yemeklere damlatmadan, ölçülü biçimde dökmeye yarayan ince uçlu cam ya da metal şişedir. Tezgâhı ve sofrayı temiz tutar.",
+    "classification_or_origin": "Mutfak ve Sofra Servis Kabı",
+    "location_or_function": "Mutfaklarda ve masalarda sıvı yemeklik yağları kontrollü dökmek için kullanılır.",
+    "distinctive_feature": "İnce eğimli akıtma ucu ve hava kanalı sayesinde sıvı sıçramadan incecik bir çizgi hâlinde akar.",
+    "fascinating_detail": "Koyu yeşil camdan yapılan örnekleri güneş ışığını süzdüğü için içindeki zeytinyağının tazeliğini ve vitaminlerini daha uzun süre korur."
+  },
+  {
+    "tr": "Sirkelik",
+    "en": "Vinegar cruet",
+    "ku": "Sirkedank",
+    "description": "Salatalara ve çorbalara ferah bir ekşilik katmak için üzüm veya elma sirkesini sofrada şık biçimde sunan küçük kapaklı şişedir. Genellikle yağ kabıyla uyumlu ikili set olarak bulunur.",
+    "classification_or_origin": "Sofra Servis Kabı",
+    "location_or_function": "Yemek masalarında salata ve soslara ekşi aroma eklemek için kullanılır.",
+    "distinctive_feature": "Asidik sıvılardan etkilenmeyen cam veya porselen gövdesi ve dar damlatma ağzı vardır.",
+    "fascinating_detail": "İçindeki doğal fermente sıvı, yaklaşık yedi bin yıl önce Babil'de hurma şırasından elde edilerek hem tatlandırıcı hem koruyucu olarak kullanılmıştır."
+  },
+  {
+    "tr": "Şekerlik",
+    "en": "Sugar bowl",
+    "ku": "Şekirdank",
+    "description": "Küp veya toz şekeri nemden ve tozdan koruyarak çay saatlerinde misafirlere sunmaya yarayan kapaklı küçük kâsedir. Yanında genellikle küçük bir maşa veya minik kaşık bulunur.",
+    "classification_or_origin": "Çay ve Sofra Servis Eşyası",
+    "location_or_function": "Sofralarda ve çay tepsilerinde tatlandırıcı sunmak ve saklamak için kullanılır.",
+    "distinctive_feature": "Kapağının kenarında küçük servis kaşığının sapı için özel olarak açılmış minik bir oyuk bulunur.",
+    "fascinating_detail": "1843 yılında küp şeker icat edilmeden önce şeker büyük koni biçimli sert kalıplar hâlinde satılır ve özel kıskaçlarla küçük parçalara kırılırdı."
+  },
+  {
+    "tr": "Peçetelik",
+    "en": "Napkin holder",
+    "ku": "Destmaldank",
+    "description": "Yemek yerken ellerimizi ve ağzımızı silmek için kullandığımız kâğıt mendilleri masada düzenli ve uçuşmadan bir arada tutan tutucudur. Ahşap, metal veya seramikten dekoratif şekillerde yapılır.",
+    "classification_or_origin": "Sofra Düzenleme Eşyası",
+    "location_or_function": "Yemek masalarında ve kafelerde temizlik kâğıtlarını kolay erişilebilir biçimde tutar.",
+    "distinctive_feature": "Dik veya yatay tutma kolu sayesinde açık havada rüzgâr esse bile kâğıtların savrulmasını engeller.",
+    "fascinating_detail": "Eski dönemlerde sofralarda kâğıt yerine nakışlı büyük kumaş örtüler kullanılırdı; bunların sanatsal katlama teknikleri yüzlerce yıllık bir gelenektir."
+  },
+  {
+    "tr": "Saç Kremi",
+    "en": "Hair conditioner",
+    "ku": "Krema porê",
+    "description": "Şampuandan sonra uygulanarak saç tellerini yumuşatan, elektriklenmeyi azaltan ve tarağın acıtmadan kolayca kaymasını sağlayan bakım ürünüdür. Saçlara parlaklık ve nem kazandırır.",
+    "classification_or_origin": "Kişisel Saç Bakım Ürünü",
+    "location_or_function": "Banyoda yıkama sonrası dolaşan saçları yumuşatmak ve korumak için kullanılır.",
+    "distinctive_feature": "Yoğun ve pürüzsüz dokusu her bir telin etrafını incecik bir koruyucu tabakayla sararak taramayı kolaylaştırır.",
+    "fascinating_detail": "Kurutulmuş teller mikroskop altında çam kozalağı gibi küçük pullarla kaplıdır; bu ürün o pulları düzleştirerek ışığı daha parlak yansıtmasını sağlar."
+  },
+  {
+    "tr": "Duş Jeli",
+    "en": "Shower gel",
+    "ku": "Jela serşokê",
+    "description": "Banyo yaparken suyu ve lifle birleşip bol köpük oluşturan, cildi kurutmadan temizleyip ferahlatan hoş kokulu sıvı temizleyicidir. Kapaklı şişesi sayesinde hijyenik ve pratik kullanım sunar.",
+    "classification_or_origin": "Vücut Temizliği ve Hijyen Ürünü",
+    "location_or_function": "Banyolarda vücut temizliği ve tazelenme amacıyla kullanılır.",
+    "distinctive_feature": "Kalıp temizleyicilerden farklı olarak akışkan jel kıvamındadır ve cildin doğal nem dengesine uygun hazırlanır.",
+    "fascinating_detail": "İçindeki doğal meyve, lavanta veya papatya özleri banyo sırasında sıcak buharla birleşerek sakinleştirici bir koku deneyimi sunar."
+  },
+  {
+    "tr": "Tıraş Makinesi",
+    "en": "Electric shaver",
+    "ku": "Makîneya tiraşê",
+    "description": "Sakal ve saç kıllarını cilde zarar vermeden hızlı ve düzenli biçimde kısaltmaya yarayan elektrikli veya pilli kişisel bakım cihazıdır. Farklı boylardaki tarak başlıklarıyla istenen uzunluk ayarlanabilir.",
+    "classification_or_origin": "Kişisel Bakım Elektronik Aleti",
+    "location_or_function": "Banyolarda ve berberlerde yüz ve saç bakımı için kullanılır.",
+    "distinctive_feature": "İnce koruyucu metal eleğin arkasında hızla hareket eden minik bıçakları sayesinde cildi kesmeden çalışır.",
+    "fascinating_detail": "İlk başarılı elektrikli modelin patenti 1928 yılında Jacob Schick tarafından alınmış ve susuz pratik bakım dönemini başlatmıştır."
+  },
+  {
+    "tr": "Çamaşır Sepeti",
+    "en": "Laundry basket",
+    "ku": "Selika cilan",
+    "description": "Yıkanması gereken kirli giysileri veya yıkanıp kuruyan temiz kıyafetleri düzenli biçimde biriktirip taşımaya yarayan delikli kaptır. Evdeki odaların dağınık görünmesini önler.",
+    "classification_or_origin": "Ev Düzenleme Eşyası",
+    "location_or_function": "Banyolarda ve odalarda giysileri yıkama öncesinde ve sonrasında düzenli toplar.",
+    "distinctive_feature": "Yan duvarlarındaki hava delikleri nemli kumaşların nefes almasını sağlayarak kötü koku oluşumunu engeller.",
+    "fascinating_detail": "Eski dönemlerde hasır ve söğüt dallarından örülen hafif kaplar, nehir kenarına yıkanacak giysileri taşımak için kullanılırdı."
+  },
+  {
+    "tr": "Mandal",
+    "en": "Clothespin",
+    "ku": "Qisqacê cilan",
+    "description": "Yıkanmış ıslak giysilerin rüzgârda uçup yere düşmeden ipte kuruması için onları sıkıca tutturan yaylı küçük kıskaçtır. Rengârenk plastik veya doğal ahşap çeşitleri bulunur.",
+    "classification_or_origin": "Çamaşır Kurutma Yardımcı Eşyası",
+    "location_or_function": "Balkonlarda ve bahçelerde kurutma iplerine giysileri tutturmak için kullanılır.",
+    "distinctive_feature": "Ortadaki küçük metal yay, arka uçlarına basıldığında ağzını açar, bırakıldığında sıkıca kapatır.",
+    "fascinating_detail": "Günümüzde hâlâ kullandığımız yaylı iki parçalı tasarım, 1853 yılında Amerikalı mucit David M. Smith tarafından icat edilmiştir."
+  },
+  {
+    "tr": "Leğen",
+    "en": "Washbasin",
+    "ku": "Teşt",
+    "description": "İçinde sebze yıkamaktan hamur yoğurmaya, elde giysi çitilemekten su doldurmaya kadar pek çok ev işinde kullanılan geniş, yuvarlak ve derin kaptır. Hafif ve dayanıklı yapısıyla çok yönlüdür.",
+    "classification_or_origin": "Çok Amaçlı Ev ve Temizlik Kabı",
+    "location_or_function": "Banyolarda, mutfaklarda ve bahçelerde yıkama, karıştırma ve taşıma işlerinde kullanılır.",
+    "distinctive_feature": "Geniş ağızlı ve tutma kenarlı tasarımı sayesinde içine hem bol su hem de büyük eşyalar rahatça sığar.",
+    "fascinating_detail": "Musluklar evlerin içine girmeden önce misafirlerin ellerini yıkaması için bakırdan yapılan işlemeli ibrik ve kap takımları kullanılırdı."
+  },
+  {
+    "tr": "Çöp Poşeti",
+    "en": "Bin bag",
+    "ku": "Kîsê zibil",
+    "description": "Evsel atıkların kutunun içine sızmasını ve dağılmasını önleyerek hijyenik biçimde toplanıp taşınmasını sağlayan dayanıklı torbadır. Doğaya saygılı geri dönüştürülmüş veya çözünebilir çeşitleri vardır.",
+    "classification_or_origin": "Hijyen ve Atık Toplama Malzemesi",
+    "location_or_function": "Evlerde ve iş yerlerinde atıkları sızdırmadan paketlemek için kullanılır.",
+    "distinctive_feature": "Esnek ve sızdırmaz yapısı, ağız kısmındaki büzgü ipleriyle kolayca bağlanarak temiz taşıma sağlar.",
+    "fascinating_detail": "1950 yılında Kanadalı mucit Harry Wasylyk tarafından ilk kez bir hastanenin hijyen ihtiyacını çözmek amacıyla geliştirilmiştir."
+  },
+  {
+    "tr": "Takım Çantası",
+    "en": "Toolbox",
+    "ku": "Çenteyê alavan",
+    "description": "Çekiç, tornavida, pense, vida ve metre gibi tüm onarım aletlerini düzenli, güvenli ve her an taşınabilir biçimde saklayan sağlam kutudur. Bir şey bozulduğunda aranan aleti saniyeler içinde bulmamızı sağlar.",
+    "classification_or_origin": "Alet Saklama ve Taşıma Eşyası",
+    "location_or_function": "Evlerde, atölyelerde ve arabalarda tamir malzemelerini bir arada ve düzenli tutar.",
+    "distinctive_feature": "İçindeki çoklu küçük bölmeler minik vidaların karışmasını önler, kilitli kapağı ise taşıma sırasında açılmaz.",
+    "fascinating_detail": "19. yüzyıl ustaları kendi ahşap alet sandıklarını o kadar özenli yapardı ki bir ustanın becerisi çoğu zaman kendi sandığına bakılarak anlaşılırdı."
+  },
+  {
+    "tr": "İngiliz Anahtarı",
+    "en": "Adjustable spanner",
+    "ku": "Mifteya îngilîzî",
+    "description": "Üzerindeki dönen çark sayesinde ağzının genişliği ayarlanabilen, farklı boyutlardaki tüm somun ve boru bağlantılarını sıkıp gevşetebilen çok yönlü metal alettir. Tek başına bir sürü sabit anahtarın işini yapar.",
+    "classification_or_origin": "Ayarlanabilir Tamir El Aleti",
+    "location_or_function": "Tesisat, bisiklet ve makine onarımlarında somun ve cıvataları çevirmek için kullanılır.",
+    "distinctive_feature": "Başparmakla çevrilen tırtıklı sonsuz vida, hareketli çenesini milimetre milimetre açıp kapatır.",
+    "fascinating_detail": "Türkçede farklı bir ülkenin adıyla anılsa da günümüzde kullanılan pratik ayarlanabilir mekanizması 1892'de İsveçli mucit Johan Petter Johansson tarafından geliştirilmiştir."
+  },
+  {
+    "tr": "Dübel",
+    "en": "Wall plug",
+    "ku": "Dubel",
+    "description": "Tuğla veya beton duvara raf ve tablo asarken vidanın gevşemeden taş gibi sağlam tutunmasını sağlayan küçük plastik ya da metal destek parçasıdır. Deliğe yerleştirildikten sonra vida girince genişleyerek duvara kilitlenir.",
+    "classification_or_origin": "Yapı ve Montaj Bağlantı Elemanı",
+    "location_or_function": "Duvar montajlarında vidaların ağır eşyaları güvenle taşımasını sağlar.",
+    "distinctive_feature": "İçine vida çevrildikçe kanatları dışa doğru açılarak duvar deliğine sürtünmeyle sıkıca tutunur.",
+    "fascinating_detail": "Modern plastik genişleyen modeli 1958'de Alman mucit Artur Fischer tarafından icat edilmeden önce duvar deliklerine ahşap kamalar çakılırdı."
+  },
+  {
+    "tr": "Metre",
+    "en": "Tape measure",
+    "ku": "Mêtro",
+    "description": "Odaların boyutunu, mobilyaların genişliğini veya boyumuzu ölçmek için kullanılan, kutusunun içine kendiliğinden sarılabilen esnek ölçüm şerididir. İnşaattan terziliğe her alanda doğru ölçümün anahtarıdır.",
+    "classification_or_origin": "Uzunluk Ölçüm Aleti",
+    "location_or_function": "Evlerde, atölyelerde ve şantiyelerde uzunluk, yükseklik ve genişlik ölçer.",
+    "distinctive_feature": "Hafif kavisli çelik şeridi havada bükülmeden birkaç adım uzanabilir ve kilidi açılınca yay gücüyle hızla geri sarılır.",
+    "fascinating_detail": "Ucundaki küçük metal kancanın biraz sallanması bir üretim hatası değildir; bu boşluk hem dıştan hem içten yapılan ölçümlerde tam doğruluk sağlamak içindir."
+  },
+  {
+    "tr": "Su Terazisi",
+    "en": "Spirit level",
+    "ku": "Teraziya avê",
+    "description": "Bir rafın, tablonun veya duvarın yere tam paralel ya da dimdik olup olmadığını kontrol eden ölçüm aletidir. İçindeki şeffaf tüpte yüzen minik hava kabarcığı iki çizginin tam ortasına gelince yüzey dümdüz demektir.",
+    "classification_or_origin": "Denge ve Hizalama Ölçüm Aleti",
+    "location_or_function": "İnşaatta, marangozlukta ve ev dekorasyonunda yüzeylerin eğimini ölçer.",
+    "distinctive_feature": "İçindeki renkli sıvıda donmayı önleyen özel bir karışım ve daima en yüksek noktaya kaçan bir hava kabarcığı bulunur.",
+    "fascinating_detail": "Bu zeki denge aleti 1661 yılında Fransız bilim insanı Melchisédech Thévenot tarafından icat edilmiştir; günümüzde akıllı telefonların içinde de dijital sensör olarak yer alır."
+  },
+  {
+    "tr": "Yapıştırıcı",
+    "en": "Adhesive",
+    "ku": "Zeliqok",
+    "description": "Kâğıt, karton, ahşap veya kırılan küçük eşyaların parçalarını birbirine sağlamca tutturmaya yarayan sıvı ya da katı maddedir. Okul el işi projelerinde renkli kâğıtları birleştirmenin en eğlenceli yoludur.",
+    "classification_or_origin": "Kırtasiye ve Onarım Malzemesi",
+    "location_or_function": "Okullarda, evlerde ve atölyelerde iki yüzeyi kalıcı olarak birleştirmek için kullanılır.",
+    "distinctive_feature": "Sürüldüğü iki yüzey arasındaki mikroskobik girintilere yerleşir ve kuruduğunda onları güçlü bir bağla kilitler.",
+    "fascinating_detail": "İnsanlar iki yüz bin yıl önce huş ağacı kabuğunu ateşle ısıtarak doğal reçineden dünyanın ilk taş alet birleştiricisini üretmiştir."
+  }
+]

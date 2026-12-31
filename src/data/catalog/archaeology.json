@@ -1,0 +1,552 @@
+[
+  {
+    "tr": "Göbeklitepe",
+    "en": "Göbekli Tepe",
+    "ku": "Girê Mirazan",
+    "description": "Göbeklitepe, Şanlıurfa yakınlarında bulunan ve yaklaşık on iki bin yıl önce inşa edilmiş dünyanın bilinen en eski anıtsal inanç merkezidir. İnsanlık tarihini değiştiren bu keşif, tarımdan bile önce dev taşların işlendiğini göstermiştir.",
+    "classification_or_origin": "Neolitik Çağ anıtsal kompleksi, MÖ 9600 civarı",
+    "location_or_function": "Şanlıurfa, Türkiye; tarih öncesi insanların toplanma ve tören alanı",
+    "distinctive_feature": "Üzerinde tilki, yaban domuzu ve turna kabartmaları bulunan T biçimli dev kireçtaşı dikilitaşlar çember halinde dizilmiştir.",
+    "fascinating_detail": "İngiltere'deki Stonehenge'den yaklaşık yedi bin yıl, Mısır piramitlerinden ise yedi bin beş yüz yıl daha eskidir."
+  },
+  {
+    "tr": "Rosetta Taşı",
+    "en": "Rosetta Stone",
+    "ku": "Kevirê Rosettayê",
+    "description": "Rosetta Taşı, üzerinde aynı kraliyet fermanının üç farklı yazı sistemiyle kazındığı çok ünlü bir antik taş levhadır. Bu eşsiz keşif sayesinde bilim insanları binlerce yıldır çözülemeyen Mısır hiyerogliflerini okumayı başarmıştır.",
+    "classification_or_origin": "Antik Mısır yazıtı, MÖ 196, Ptolemaios Dönemi",
+    "location_or_function": "Mısır'da bulundu, bugün Londra'daki British Museum'da sergileniyor",
+    "distinctive_feature": "Koyu granit yüzeyinde hiyeroglif, demotik yazı ve Antik Yunanca olmak üzere üç ayrı metin alt alta yer alır.",
+    "fascinating_detail": "Fransız dilbilimci Jean-François Champollion, üzerindeki kral ve kraliçe adlarını karşılaştırarak 1822'de şifreyi çözdü."
+  },
+  {
+    "tr": "Antik Truva",
+    "en": "Troy",
+    "ku": "Troyaya Kevin",
+    "description": "Antik Truva, Çanakkale Boğazı kıyısında kurulmuş ve Homeros'un ünlü İlyada destanına ilham vermiş efsanevi bir kenttir. Kazılar aynı tepede üst üste kurulmuş dokuz farklı yerleşim katmanı olduğunu ortaya çıkarmıştır.",
+    "classification_or_origin": "Tunç ve Demir Çağı antik kenti, MÖ 3000'den itibaren",
+    "location_or_function": "Çanakkale, Türkiye; deniz ticaretini kontrol eden tarihi kale şehir",
+    "distinctive_feature": "Eğimli dev taş surları ve yüzyıllar boyunca birbirinin üstüne inşa edilmiş dokuz ayrı kent tabakası bulunur.",
+    "fascinating_detail": "Yüzyıllarca yalnızca bir masal sanılan bu şehir, 1870'lerde Hisarlık Tepesi'nde yapılan kazılarla gerçek olduğu kanıtlanarak tarihe geçti."
+  },
+  {
+    "tr": "Pompei",
+    "en": "Pompeii",
+    "ku": "Pompeyî",
+    "description": "Pompei, MS 79 yılında Vezüv Yanardağı'nın patlamasıyla kalın volkanik küller altında kalan antik bir Roma şehridir. Küller sokakları, fırınları ve evleri adeta bir zaman kapsülü gibi koruyarak günümüze ulaştırmıştır.",
+    "classification_or_origin": "Antik Roma kenti, MS 79'da küller altında kaldı",
+    "location_or_function": "Napoli yakınları, İtalya; antik Roma günlük yaşamını gösteren açık hava müzesi",
+    "distinctive_feature": "Taş döşeli caddeleri, renkli duvar resimli villaları ve fırınlarında kalmış ekmekleriyle antik yaşamı dondurmuştur.",
+    "fascinating_detail": "Şehrin sokaklarında yaya geçidi görevi gören yüksek taş bloklar vardır; böylece yayalar yağmurda ayakları ıslanmadan karşıya geçebiliyordu."
+  },
+  {
+    "tr": "Piramit",
+    "en": "Pyramid",
+    "ku": "Pîramîd",
+    "description": "Piramit, tabanı kare veya çokgen olup üçgen yan yüzleri en tepede birleşen dev anıtsal taş yapıdır. En ünlü örnekleri Antik Mısır'da firavunların anıt mezarı olarak inşa edilmiştir.",
+    "classification_or_origin": "Antik anıtsal mimari, MÖ 2600'lü yıllar Mısır ve Amerika uygarlıkları",
+    "location_or_function": "Giza Platosu (Mısır) ve Orta Amerika; kraliyet mezarı veya basamaklı tapınak",
+    "distinctive_feature": "Milyonlarca dev taş bloğun harçsız ve milimetrik bir geometriyle üst üste dizilmesiyle yükselir.",
+    "fascinating_detail": "Giza'daki en büyük örnek, inşa edildiği günden itibaren yaklaşık üç bin sekiz yüz yıl boyunca dünyanın en yüksek insan yapımı binası olarak kaldı."
+  },
+  {
+    "tr": "Stonehenge",
+    "en": "Stonehenge",
+    "ku": "Stonehenge",
+    "description": "Stonehenge, İngiltere'deki geniş bir ovada çember biçiminde dikilmiş dev taş bloklardan oluşan gizemli bir tarih öncesi anıttır. Güneşin yaz ve kış gündönümlerindeki hareketleriyle şaşırtıcı bir uyum içindedir.",
+    "classification_or_origin": "Neolitik ve Tunç Çağı megalitik anıtı, MÖ 3000-2000",
+    "location_or_function": "Wiltshire, İngiltere; antik astronomi gözlem ve tören alanı",
+    "distinctive_feature": "İki dikey dev taşın tepesine yatay bir blok oturtularak oluşturulan dev taş kapılar halka şeklinde sıralanmıştır.",
+    "fascinating_detail": "Anıtta kullanılan bazı mavi taşların tam 240 kilometre uzaklıktaki Galler dağlarından nasıl taşındığı hâlâ arkeologları hayran bırakır."
+  },
+  {
+    "tr": "Kolezyum",
+    "en": "Colosseum",
+    "ku": "Kolezyûm",
+    "description": "Kolezyum, Roma şehrinin kalbinde yükselen ve antik dünyanın en büyük oval gösteri arenası olan görkemli bir yapıdır. Kemerli taş cephesi ve akıllı çıkış kapılarıyla modern stadyumların atası sayılır.",
+    "classification_or_origin": "Antik Roma mimarisi, MS 72-80 yılları arasında inşa edildi",
+    "location_or_function": "Roma, İtalya; elli bin seyircilik antik gösteri ve tiyatro arenası",
+    "distinctive_feature": "Dört katlı kemerli dış cephesi ve altında sahne asansörlerinin bulunduğu labirenti andıran taş tünelleri vardır.",
+    "fascinating_detail": "Seksen ayrı giriş kapısı sayesinde elli bin izleyici yapıyı yalnızca on beş dakika içinde tamamen boşaltabiliyordu."
+  },
+  {
+    "tr": "Machu Picchu",
+    "en": "Machu Picchu",
+    "ku": "Machu Picchu",
+    "description": "Machu Picchu, Peru'daki And Dağları'nın bulutlarla örtülü yüksek zirvesine İnkalar tarafından kurulmuş nefes kesici bir taş şehirdir. Yüzyıllarca gizli kaldıktan sonra 1911 yılında dünyaya yeniden tanıtılmıştır.",
+    "classification_or_origin": "İnka İmparatorluğu dönemi, 15. yüzyıl",
+    "location_or_function": "Cusco bölgesi, Peru; yüksek dağ kraliyet kenti ve tarım terasları",
+    "distinctive_feature": "Yamaçlara oyulmuş basamaklı yeşil tarım terasları ve arasına bıçak bile girmeyen harçsız dev taş duvarları vardır.",
+    "fascinating_detail": "Harç kullanılmadan birbirine kilitlenen taş duvarları sayesinde deprem anında taşlar hafifçe dans edip tekrar eski yerine oturur."
+  },
+  {
+    "tr": "Petra",
+    "en": "Petra",
+    "ku": "Petra",
+    "description": "Petra, Ürdün'ün çöl kanyonlarındaki pembe renkli kayalara doğrudan oyularak inşa edilmiş masalsı bir antik şehirdir. Nebatiler tarafından kurulan kent, baharat ve ipek kervanlarının en zengin durağıydı.",
+    "classification_or_origin": "Nebati Krallığı dönemi, MÖ 4. yüzyıldan itibaren",
+    "location_or_function": "Ürdün; kervan ticaret merkezi ve kayaya oyulmuş anıt kent",
+    "distinctive_feature": "Dar bir kanyondan çıkıldığında karşınıza çıkan görkemli sütunlu cepheler tamamen gül rengi dağ kayasına oyulmuştur.",
+    "fascinating_detail": "Çölün ortasında olmasına rağmen akıllı su kanalları ve barajlar sayesinde şehirde bahçeler, çeşmeler ve yüzme havuzu bile vardı."
+  },
+  {
+    "tr": "Çin Seddi",
+    "en": "Great Wall of China",
+    "ku": "Dîwarê Çînê",
+    "description": "Çin Seddi, dağ sırtları, çöller ve vadiler boyunca ejderha gibi kıvrılarak uzanan dünyanın en uzun insan yapımı savunma duvarıdır. Yüzyıllar boyunca farklı imparatorlar tarafından eklenen bölümlerle büyümüştür.",
+    "classification_or_origin": "Antik ve Orta Çağ Çin hanedanları, MÖ 7. yüzyıldan 17. yüzyıla",
+    "location_or_function": "Kuzey Çin; sınır savunması, gözetleme kuleleri ve İpek Yolu güvenliği",
+    "distinctive_feature": "Tepelerin zirvelerini takip eden binlerce kilometrelik taş duvarı boyunca dumanla haberleşme kuleleri dizilidir.",
+    "fascinating_detail": "Ming Hanedanı döneminde taş blokları sağlamca yapıştırmak için harcın içine yapışkan pirinç unu karıştırılmıştır."
+  },
+  {
+    "tr": "Fosil",
+    "en": "Fossil",
+    "ku": "Fosîl",
+    "description": "Fosil, milyonlarca yıl önce yaşamış dinozorların, deniz canlılarının veya bitkilerin kayaçların içinde taşlaşarak korunmuş izleri ve kalıntılarıdır. Bilim insanları bu izler sayesinde Dünya'nın çok eski tarihini okur.",
+    "classification_or_origin": "Paleontolojik kalıntı, milyonlarca yıllık jeolojik dönemler",
+    "location_or_function": "Tortul kayaç katmanları ve müzeler; geçmiş yaşamın bilimsel kanıtı",
+    "distinctive_feature": "Canlının kemikleri, kabukları veya ayak izleri zamanla minerallerle yer değiştirerek taşa dönüşür.",
+    "fascinating_detail": "Bazen ağaç reçinesi içinde hapsolan minik böcekler, kehribar taşına dönüşerek milyonlarca yıl boyunca en ince kanat detayına kadar bozulmadan kalır."
+  },
+  {
+    "tr": "Hiyeroglif",
+    "en": "Egyptian hieroglyphs",
+    "ku": "Hiyeroglîf",
+    "description": "Hiyeroglif, Antik Mısırlıların tapınak duvarlarına ve papirüslere kuş, göz, güneş ve el gibi resim işaretleriyle yazdığı kutsal yazı sistemidir. Bazı resimler doğrudan nesneyi, bazıları ise sesleri temsil eder.",
+    "classification_or_origin": "Antik Mısır yazı sistemi, MÖ 3200 civarı",
+    "location_or_function": "Mısır tapınakları, mezar duvarları ve papirüs ruloları; resmi ve dini kayıtlar",
+    "distinctive_feature": "Yedi yüzden fazla zarif resim sembolünden oluşur; soldan sağa, sağdan sola veya yukarıdan aşağı okunabilir.",
+    "fascinating_detail": "Bir satırın hangi yönden okunacağını anlamak için çizilen kuş ve hayvan figürlerinin yüzünün hangi tarafa baktığına bakılır."
+  },
+  {
+    "tr": "Çatalhöyük",
+    "en": "Çatalhöyük",
+    "ku": "Çatalhoyuk",
+    "description": "Çatalhöyük, Konya Ovası'nda yer alan ve yaklaşık dokuz bin yıl önce binlerce insanın bir arada yaşadığı dünyanın en eski şehir yerleşimlerinden biridir. Sokaksız mimarisi ve renkli duvar resimleriyle arkeolojide çok özel bir yere sahiptir.",
+    "classification_or_origin": "Neolitik Çağ yerleşimi, MÖ 7500-5700",
+    "location_or_function": "Konya, Türkiye; insanlığın ilk kalabalık tarım kasabalarından biri",
+    "distinctive_feature": "Kerpiç evler sokak bırakmadan birbirine bitişik yapılmıştır ve insanlar evlerine çatılardaki merdivenlerden girerdi.",
+    "fascinating_detail": "Kazılarda bulunan duvar resimlerinden biri, yanardağ patlamasını ve ev planlarını gösterdiği için dünyanın en eski şehir haritası sayılır."
+  },
+  {
+    "tr": "Hattuşaş",
+    "en": "Hattusa",
+    "ku": "Hattûşaş",
+    "description": "Hattuşaş, Çorum'un Boğazkale ilçesinde bulunan ve güçlü Hitit İmparatorluğu'na yüzyıllarca başkentlik yapmış görkemli bir antik kenttir. Dev aslanlı kapıları ve binlerce kil tablet arşiviyle ünlüdür.",
+    "classification_or_origin": "Hitit İmparatorluğu başkenti, MÖ 17. - 12. yüzyıl",
+    "location_or_function": "Çorum, Türkiye; antik imparatorluk yönetim, tapınak ve arşiv merkezi",
+    "distinctive_feature": "Surlarında kayadan yontulmuş dev Aslanlı Kapı, Sfenksli Kapı ve gizli yeraltı geçidi Yerkapı bulunur.",
+    "fascinating_detail": "Bu başkentin kütüphanesinde bulunan Kadeş Antlaşması tableti, insanlık tarihinin bilinen ilk yazılı barış antlaşmasıdır."
+  },
+  {
+    "tr": "Nemrut Dağı",
+    "en": "Mount Nemrut",
+    "ku": "Çiyayê Nemrûdê",
+    "description": "Nemrut Dağı, Adıyaman'da iki bin metreyi aşan zirvesinde dev taş heykellerin güneşi selamladığı büyüleyici bir arkeolojik anıttır. Kommagene Kralı I. Antiochos tarafından anıt mezar ve tapınak olarak yaptırılmıştır.",
+    "classification_or_origin": "Kommagene Krallığı dönemi, MÖ 1. yüzyıl",
+    "location_or_function": "Adıyaman, Türkiye; dağ zirvesinde kraliyet anıt mezarı ve açık hava tapınağı",
+    "distinctive_feature": "Zirvesindeki doğu ve batı teraslarında boyu sekiz metreyi aşan oturan tanrı, aslan ve kartal heykelleri bulunur.",
+    "fascinating_detail": "Burada gün doğumu ve gün batımı o kadar etkileyicidir ki dünyanın dört bir yanından gezginler şafakta zirveye tırmanır."
+  },
+  {
+    "tr": "Efes Antik Kenti",
+    "en": "Ephesus",
+    "ku": "Bajarê Kevin ê Efesê",
+    "description": "Efes Antik Kenti, İzmir'in Selçuk ilçesinde bulunan ve antik çağda Akdeniz'in en büyük mermer liman şehirlerinden biri olan görkemli bir yerleşimdir. Celsus Kütüphanesi ve devasa tiyatrosuyla nefes keser.",
+    "classification_or_origin": "Antik İyon, Helenistik ve Roma kenti, MÖ 10. yüzyıldan itibaren",
+    "location_or_function": "İzmir, Türkiye; antik ticaret, kültür, sanat ve bilim merkezi",
+    "distinctive_feature": "İki katlı süslü mermer cepheli Celsus Kütüphanesi ve yirmi beş bin kişilik büyük tiyatrosuyla tanınır.",
+    "fascinating_detail": "Bir zamanlar deniz kıyısında işlek bir limanken, nehrin getirdiği alüvyonlar nedeniyle bugün denizden kilometrelerce içeride kalmıştır."
+  },
+  {
+    "tr": "Zeugma",
+    "en": "Zeugma (Commagene)",
+    "ku": "Zeugma",
+    "description": "Zeugma, Gaziantep'te Fırat Nehri kıyısında kurulmuş ve göz kamaştırıcı taban resimleriyle ün salmış zengin bir Roma kentidir. Kurtarma kazılarıyla çıkarılan eserler bugün dünyanın en büyük mozaik müzelerinden birinde sergilenmektedir.",
+    "classification_or_origin": "Helenistik ve Roma dönemi kenti, MÖ 300 civarı kuruldu",
+    "location_or_function": "Gaziantep, Türkiye; Fırat Nehri üzerindeki stratejik köprü ve villa kenti",
+    "distinctive_feature": "Antik villaların tabanlarını süsleyen canlı renkli, üç boyutlu derinlik hissi veren minik taş desenleriyle ünlüdür.",
+    "fascinating_detail": "Kazılarda bulunan ve 'Çingene Kızı' olarak tanınan gizemli portrenin gözleri, hangi açıdan bakarsanız bakın sizi izliyormuş gibi görünür."
+  },
+  {
+    "tr": "Chichen Itza",
+    "en": "Chichen Itza",
+    "ku": "Chichen Itza",
+    "description": "Chichen Itza, Meksika'nın Yucatan Yarımadası'nda Mayalar tarafından inşa edilmiş büyük ve bilimsel açıdan hayranlık uyandıran bir antik kenttir. Merkezindeki basamaklı El Castillo piramidi dev bir taş takvim gibi çalışır.",
+    "classification_or_origin": "Maya Uygarlığı, MS 600-1200",
+    "location_or_function": "Yucatan, Meksika; dini, ticari ve astronomik merkez",
+    "distinctive_feature": "Dört yüzündeki doksan birer basamak ve en üst platform toplandığında tam bir yıldaki gün sayısı olan 365 eder.",
+    "fascinating_detail": "İlkbahar ve sonbahar ekinokslarında güneş ışığı basamaklara vurduğunda aşağıya doğru süzülen dev bir yılan gölgesi oluşur."
+  },
+  {
+    "tr": "Parthenon",
+    "en": "Parthenon",
+    "ku": "Partenon",
+    "description": "Parthenon, Antik Yunan mimarisinin en kusursuz eseri sayılan ve bilgelik tanrıçası Athena'ya adanmış beyaz mermer bir tapınaktır. Kusursuz oranlarıyla yüzyıllardır dünyanın dört bir yanındaki mimarlara ilham vermektedir.",
+    "classification_or_origin": "Klasik Yunan dönemi, MÖ 447-432",
+    "location_or_function": "Atina, Yunanistan; şehir koruyucusu Athena'ya adanan baş tapınak",
+    "distinctive_feature": "Çevresini saran yüksek yivli Dor sütunları ve üçgen alınlığıyla kusursuz mermer simetriye sahiptir.",
+    "fascinating_detail": "Gözümüze tamamen dümdüz görünse de aslında tek bir düz çizgisi yoktur; optik yanılsamayı düzeltmek için tabanı ve sütunları çok hafifçe kavisli yapılmıştır."
+  },
+  {
+    "tr": "Akropolis",
+    "en": "Acropolis of Athens",
+    "ku": "Akropolîs",
+    "description": "Akropolis, Antik Yunan şehirlerinde savunması kolay olsun diye şehrin en yüksek kayalık tepesine kurulan kutsal kale ve tapınaklar kompleksidir. En ünlüsü Atina'nın üzerinde tüm şehre bakan kayalık tepedir.",
+    "classification_or_origin": "Antik Yunan şehir planlaması, MÖ 5. yüzyıl Altın Çağ",
+    "location_or_function": "Atina, Yunanistan; tapınakların, hazinelerin ve kutsal anıtların bulunduğu yüksek tepe",
+    "distinctive_feature": "Şehrin tam ortasında yükselen sarp bir kaya platosunun tepesinde mermer tapınakları ve anıtsal giriş kapısını taşır.",
+    "fascinating_detail": "Adı Yunancada 'yukarı şehir' anlamına gelir ve antik çağlarda tehlike anında halkın sığındığı en güvenli noktaydı."
+  },
+  {
+    "tr": "Karnak Tapınağı",
+    "en": "Karnak",
+    "ku": "Perestgeha Karnakê",
+    "description": "Karnak Tapınağı, Mısır'ın Luksor kentinde iki bin yıl boyunca onlarca firavunun yeni bölümler ekleyerek büyüttüğü devasa bir açık hava tapınak kompleksidir. Gökyüzüne uzanan dev sütun ormanıyla ziyaretçileri büyüler.",
+    "classification_or_origin": "Antik Mısır Orta ve Yeni Krallık dönemi, MÖ 2000-100",
+    "location_or_function": "Luksor, Mısır; Antik Mısır'ın en büyük dini ve tören merkezi",
+    "distinctive_feature": "Büyük Hipostil Salonu'nda her biri apartman yüksekliğinde ve hiyerogliflerle süslü 134 dev taş sütun yer alır.",
+    "fascinating_detail": "Tapınağın giriş yolu boyunca koç başlı sfenks heykellerinin sıralandığı kilometrelerce uzunlukta bir tören caddesi bulunur."
+  },
+  {
+    "tr": "Abu Simbel",
+    "en": "Abu Simbel",
+    "ku": "Ebû Sîmbel",
+    "description": "Abu Simbel, Firavun II. Ramses tarafından Nil Nehri kıyısındaki dev bir dağ yamacına oyularak yaptırılmış iki görkemli Mısır tapınağıdır. Girişindeki yirmi metrelik dört dev oturan heykel uzaklardan bile görünür.",
+    "classification_or_origin": "Antik Mısır Yeni Krallık dönemi, MÖ 13. yüzyıl",
+    "location_or_function": "Güney Mısır, Nübye; kraliyet gücü ve güneş tapınağı",
+    "distinctive_feature": "Doğrudan kumtaşı kayalığın cephesine oyulmuş dört dev firavun heykeli tapınağın kapısını bekler.",
+    "fascinating_detail": "1960'larda baraj sularının altında kalmasın diye dev tapınak binlerce bloğa kesilip 65 metre daha yüksekteki yeni yerine taşınıp yeniden birleştirildi."
+  },
+  {
+    "tr": "Sfenks",
+    "en": "Great Sphinx of Giza",
+    "ku": "Sfînks",
+    "description": "Sfenks, aslan gövdesine ve insan başına sahip, antik Mısır piramitlerinin önünde binlerce yıldır nöbet tutan dev bir kaya heykelidir. Aslanın gücünü ve insanın bilgeliğini tek bedende birleştirir.",
+    "classification_or_origin": "Antik Mısır Eski Krallık dönemi, MÖ 2500 civarı",
+    "location_or_function": "Giza Platosu, Mısır; piramitlerin koruyucu anıt heykeli",
+    "distinctive_feature": "Parçalar birleştirilerek değil, tek bir devasa kireçtaşı kaya kütlesi doğrudan yontularak yapılmıştır.",
+    "fascinating_detail": "Yüzlerce yıl boyunca çöl kumlarının altında yalnızca başı dışarıda kalmış, 1930'larda tamamen kumdan çıkarılmıştır."
+  },
+  {
+    "tr": "Terracotta Ordusu",
+    "en": "Terracotta Army",
+    "ku": "Artêşa Terracotta",
+    "description": "Terracotta Ordusu, Çin'in ilk imparatoru Qin Shi Huang'ın mezarını koruması için pişmiş kilden yapılmış sekiz binden fazla gerçek boyutlu asker, at ve savaş arabası heykelinden oluşan dev bir yeraltı ordusudur.",
+    "classification_or_origin": "Çin Qin Hanedanı dönemi, MÖ 210 civarı",
+    "location_or_function": "Xi'an, Çin; ilk imparatorun anıt mezarını koruyan yeraltı koleksiyonu",
+    "distinctive_feature": "Her biri insan boyutunda olan binlerce kil askerin yüz ifadesi, saç şekli ve zırhı birbirinden tamamen farklıdır.",
+    "fascinating_detail": "İki bin iki yüz yıl boyunca toprağın altında saklı kaldıktan sonra 1974 yılında su kuyusu kazan çiftçiler tarafından tesadüfen keşfedildi."
+  },
+  {
+    "tr": "Herculaneum",
+    "en": "Herculaneum",
+    "ku": "Herkûlaneûm",
+    "description": "Herculaneum, Pompei ile aynı gün Vezüv Yanardağı'nın patlamasıyla gömülen ancak daha kalın volkanik çamur altında kaldığı için ahşap eşyaları bile günümüze ulaşan antik bir Roma kıyı kasabasıdır.",
+    "classification_or_origin": "Antik Roma sahil kenti, MS 79'da volkanik akıntıyla örtüldü",
+    "location_or_function": "Napoli Körfezi, İtalya; iyi korunmuş antik Roma evleri ve kütüphanesi",
+    "distinctive_feature": "İki katlı evlerin ahşap kapıları, merdivenleri, yatakları ve hatta kömürleşmiş papirüs ruloları bile korunmuştur.",
+    "fascinating_detail": "Bugün bilim insanları yapay zeka ve X-ışınları kullanarak buradaki yanmış kapalı papirüs tomarlarını açmadan okumayı başarıyorlar."
+  },
+  {
+    "tr": "Knossos Sarayı",
+    "en": "Knossos",
+    "ku": "Qesra Knossosê",
+    "description": "Knossos Sarayı, Girit Adası'nda yaşamış ileri düzeydeki Minos uygarlığının merkezinde yer alan çok katlı, renkli ve karmaşık odalı bir antik saraydır. Yunan mitolojisindeki ünlü labirent efsanesine ilham kaynağı olmuştur.",
+    "classification_or_origin": "Minos Uygarlığı, Tunç Çağı, MÖ 2000-1400",
+    "location_or_function": "Girit Adası, Yunanistan; kraliyet sarayı, depo ve tören merkezi",
+    "distinctive_feature": "Yukarı doğru genişleyen kırmızı sütunları, neşeli yunus duvar resimleri ve binden fazla bağlantılı odası vardır.",
+    "fascinating_detail": "Üç bin beş yüz yıl önce bile sarayın içinde temiz su getiren pişmiş toprak borular ve sifonlu banyo sistemleri bulunuyordu."
+  },
+  {
+    "tr": "Miken Antik Kenti",
+    "en": "Mycenae",
+    "ku": "Bajarê Kevin ê Mîkenê",
+    "description": "Miken Antik Kenti, Yunanistan'da kayalık bir tepeye kurulmuş ve Tunç Çağı'na adını vermiş güçlü bir savaşçı krallığın merkezidir. Efsanevi Kral Agamemnon'un başkenti olarak bilinir.",
+    "classification_or_origin": "Miken Uygarlığı, Geç Tunç Çağı, MÖ 1600-1100",
+    "location_or_function": "Mora Yarımadası, Yunanistan; surlarla çevrili krallık kalesi",
+    "distinctive_feature": "İki aslan kabartmalı ünlü kapısı ve yalnızca devlerin taşıyabileceği sanılan kocaman taş bloklu surları vardır.",
+    "fascinating_detail": "Kraliyet mezarlarından çıkarılan ince altın ölüm maskeleri ve mücevherler, o çağdaki altın işçiliğinin ne kadar gelişmiş olduğunu kanıtlar."
+  },
+  {
+    "tr": "Persepolis",
+    "en": "Persepolis",
+    "ku": "Persepolîs",
+    "description": "Persepolis, antik Pers İmparatorluğu'nun bahar bayramlarını ve büyük törenlerini kutladığı muhteşem mermer sütunlu başkentidir. İran'daki yüksek bir taş teras üzerine inşa edilen sarayları kabartmalarla doludur.",
+    "classification_or_origin": "Ahameniş Pers İmparatorluğu, MÖ 518'de kuruldu",
+    "location_or_function": "Şiraz yakınları, İran; imparatorluk tören başkenti ve kabul salonları",
+    "distinctive_feature": "Geniş taş merdiven duvarlarında imparatorluğun dört bir yanından hediye getiren elçilerin kabartmaları işlenmiştir.",
+    "fascinating_detail": "Sarayın dev giriş kapısına 'Tüm Ulusların Kapısı' adı verilmişti ve çatısını göğe uzanan onlarca zarif taş sütun taşıyordu."
+  },
+  {
+    "tr": "Palmyra",
+    "en": "Palmyra",
+    "ku": "Palmîra",
+    "description": "Palmyra, Suriye Çölü'nün ortasında palmiye ağaçlı bir vahanın yanında yükselen ve Doğu ile Batı arasındaki kervan ticaretini birleştiren görkemli bir antik kenttir. 'Çölün Gelini' olarak anılırdı.",
+    "classification_or_origin": "Antik kervan ve Roma dönemi kenti, MÖ 2. binyıldan MS 3. yüzyıla",
+    "location_or_function": "Suriye Çölü; İpek Yolu ticaret kavşağı ve sütunlu caddeler kenti",
+    "distinctive_feature": "Altın sarısı çöl taşından yapılmış kilometrelerce uzanan sütunlu ana caddesi ve zafer takıyla tanınır.",
+    "fascinating_detail": "Bir dönem kenti yöneten cesur ve bilge Kraliçe Zenobia, şehri bilim insanlarının ve filozofların toplandığı bir kültür merkezine dönüştürmüştü."
+  },
+  {
+    "tr": "Angkor Wat",
+    "en": "Angkor Wat",
+    "ku": "Angkor Wat",
+    "description": "Angkor Wat, Kamboçya'nın yeşil ormanları arasında yükselen ve dünyanın en büyük dini anıt kompleksi olarak kabul edilen görkemli taş tapınaktır. Nilüfer tomurcuğunu andıran beş kulesi su hendeklerine yansır.",
+    "classification_or_origin": "Khmer İmparatorluğu dönemi, 12. yüzyıl",
+    "location_or_function": "Siem Reap, Kamboçya; dev tapınak kompleksi ve ulusal sembol",
+    "distinctive_feature": "Geniş bir su hendeğiyle çevrili olup merkezinde nilüfer çiçeği biçimli beş görkemli taş kule yükselir.",
+    "fascinating_detail": "Ülkesi için o kadar önemlidir ki silueti Kamboçya'nın resmi ulusal bayrağının tam ortasında yer alır."
+  },
+  {
+    "tr": "Borobudur",
+    "en": "Borobudur",
+    "ku": "Borobûdûr",
+    "description": "Borobudur, Endonezya'nın Cava Adası'nda volkanik taşlardan inşa edilmiş, dokuz basamaklı dev bir tapınak anıtıdır. Yukarıdan bakıldığında simetrik bir geometrik çiçek desenini andırır.",
+    "classification_or_origin": "Sailendra Hanedanı dönemi, 9. yüzyıl",
+    "location_or_function": "Orta Cava, Endonezya; dünyanın en büyük Budist tapınak anıtı",
+    "distinctive_feature": "Altta altı kare ve üstte üç dairesel platform üzerinde çan biçimli yetmiş iki taş kubbecik sıralanır.",
+    "fascinating_detail": "İki milyondan fazla volkanik taş bloğu hiçbir yapıştırıcı harç kullanılmadan tıpkı dev bir yapboz gibi birbirine geçirilmiştir."
+  },
+  {
+    "tr": "Tikal",
+    "en": "Tikal",
+    "ku": "Tîkal",
+    "description": "Tikal, Guatemala'nın sık yağmur ormanlarının tepesinden gökyüzüne uzanan dik kireçtaşı piramitleriyle ünlü en büyük Maya şehirlerinden biridir. Bir zamanlar on binlerce insanın yaşadığı güçlü bir krallıktı.",
+    "classification_or_origin": "Klasik Maya Uygarlığı, MÖ 4. yüzyıl - MS 900",
+    "location_or_function": "Peten, Guatemala; yağmur ormanı içinde antik başkent ve tapınaklar",
+    "distinctive_feature": "Yetmiş metreye yaklaşan dik basamaklı tapınak kuleleri dev tropikal ağaçların tepesini aşarak yükselir.",
+    "fascinating_detail": "Ormanın içindeki en yüksek tapınakların oluşturduğu eşsiz manzara, ünlü Yıldız Savaşları filminde bir gezegenin üssü olarak kullanılmıştır."
+  },
+  {
+    "tr": "Teotihuacan",
+    "en": "Teotihuacan",
+    "ku": "Teotîhuacan",
+    "description": "Teotihuacan, Meksika Vadisi'nde kurulmuş, geniş törensel caddesi ve dev Güneş ile Ay piramitleriyle antik Amerika'nın en büyük metropollerinden biri olmuş gizemli bir şehirdir.",
+    "classification_or_origin": "Mezoamerika Klasik Dönem uygarlığı, MÖ 100 - MS 650",
+    "location_or_function": "Meksiko yakınları, Meksika; dev ticaret, zanaat ve tören başkenti",
+    "distinctive_feature": "İki kilometreden uzun düz bir ana cadde boyunca yükselen dev Güneş ve Ay basamaklı anıtlarıyla bilinir.",
+    "fascinating_detail": "Aztekler bu şehri yüzyıllar sonra boş halde bulduklarında o kadar görkemliydi ki ona 'Tanrıların Doğduğu Yer' adını verdiler."
+  },
+  {
+    "tr": "Nazca Çizgileri",
+    "en": "Nazca Lines",
+    "ku": "Xêzên Nazcayê",
+    "description": "Nazca Çizgileri, Peru'daki kurak çöl toprağının yüzeyine iki bin yıl önce dev boyutlarda çizilmiş sinekkuşu, maymun, örümcek ve geometrik şekillerden oluşan gizemli yer resimleridir.",
+    "classification_or_origin": "Nazca Kültürü, MÖ 500 - MS 500",
+    "location_or_function": "Güney Peru çölü; antik tören ve su takvimiyle ilişkili dev jeoglifler",
+    "distinctive_feature": "Yüzlerce metre genişliğindeki hayvan figürleri yerden bakınca anlaşılmaz, yalnızca gökyüzünden tam olarak görülür.",
+    "fascinating_detail": "Bölgede neredeyse hiç yağmur yağmadığı ve rüzgar az olduğu için çakıllar kaldırılarak yapılan bu dev resimler iki bin yıldır bozulmadan kalmıştır."
+  },
+  {
+    "tr": "Paskalya Adası",
+    "en": "Easter Island",
+    "ku": "Girava Paskalyayê",
+    "description": "Paskalya Adası, Pasifik Okyanusu'nun ortasında yer alan ve Moai adı verilen yüzlerce dev insan başlı taş heykeliyle tüm dünyada hayranlık uyandıran volkanik bir adadır. Yerli halkı buraya Rapa Nui der.",
+    "classification_or_origin": "Polinezya Rapa Nui kültürü, MS 1250-1500",
+    "location_or_function": "Şili'ye bağlı Pasifik adası; ataları onurlandıran dev taş heykeller diyarı",
+    "distinctive_feature": "Volkanik kayadan oyulmuş, uzun yüzlü ve ağır taş heykellerin çoğu yüzünü adanın iç kesimine dönmüştür.",
+    "fascinating_detail": "Eskiden yalnızca kocaman kafalardan ibaret sanılan heykellerin, kazılar yapıldığında toprağın altında oymalı gövdeleri de olduğu ortaya çıktı."
+  },
+  {
+    "tr": "Lascaux Mağarası",
+    "en": "Lascaux",
+    "ku": "Şikefta Lascauxê",
+    "description": "Lascaux Mağarası, Fransa'da bulunan ve duvarları yaklaşık on yedi bin yıl önce Buzul Çağı insanları tarafından yapılmış canlı at, geyik ve yaban öküzü resimleriyle kaplı eşsiz bir tarih öncesi sanat galerisidir.",
+    "classification_or_origin": "Üst Paleolitik Çağ sanatı, yaklaşık 17.000 yıl önce",
+    "location_or_function": "Dordogne, Fransa; tarih öncesi insanın sanat ve inanç alanı",
+    "distinctive_feature": "Doğal toprak boyaları ve odun kömürüyle çizilmiş altı yüzden fazla hareketli hayvan resmi taş tavanı süsler.",
+    "fascinating_detail": "1940 yılında köpeği Robot'u arayan dört genç çocuğun dar bir delikten içeri girmesiyle tesadüfen keşfedilmiştir."
+  },
+  {
+    "tr": "Altamira",
+    "en": "Cave of Altamira",
+    "ku": "Şikefta Altamîrayê",
+    "description": "Altamira, İspanya'nın kuzeyinde yer alan ve tavanındaki kırmızı-siyah dev bizon resimleriyle tarih öncesi mağara sanatının dünyaya tanıtılmasını sağlayan ünlü mağaradır.",
+    "classification_or_origin": "Üst Paleolitik Çağ, 14.000 - 36.000 yıl önce",
+    "location_or_function": "Cantabria, İspanya; Buzul Çağı sanatçılarının boyalı mağarası",
+    "distinctive_feature": "Sanatçılar kaya tavanının doğal tümseklerini kullanarak çizdikleri bizonlara üç boyutlu kabartma görünümü vermiştir.",
+    "fascinating_detail": "Mağara tavanındaki eşsiz resimleri ilk fark eden kişi, 1879'da babasıyla kazıya gelen sekiz yaşındaki Maria adlı küçük bir kızdı."
+  },
+  {
+    "tr": "Hammurabi Kanunları",
+    "en": "Code of Hammurabi",
+    "ku": "Qanûnên Hamûrabî",
+    "description": "Hammurabi Kanunları, Babil Kralı tarafından siyah bir taş dikilitaşa çivi yazısıyla kazıtılmış, tarihin en iyi korunmuş en eski kapsamlı hukuk kuralları derlemesidir. Toplumsal düzen ve adalet kurallarını belirler.",
+    "classification_or_origin": "Eski Babil Krallığı, MÖ 1750 civarı",
+    "location_or_function": "Mezopotamya'da yazıldı, bugün Paris'teki Louvre Müzesi'nde sergileniyor",
+    "distinctive_feature": "İki metreden uzun parlak siyah bazalt taşın üzerine tam 282 ayrı yasa maddesi özenle kazınmıştır.",
+    "fascinating_detail": "Yalnızca suçları değil, bir ev yapan ustanın sorumluluklarını, doktor ücretlerini ve çiftçilerin tarla kurallarını bile yazılı hale getirmiştir."
+  },
+  {
+    "tr": "Gılgamış Destanı",
+    "en": "Epic of Gilgamesh",
+    "ku": "Destana Gilgameş",
+    "description": "Gılgamış Destanı, Mezopotamya'da kil tabletlere çivi yazısıyla yazılmış, insanlık tarihinin bilinen en eski büyük edebiyat eseridir. Uruk kralının dostluk, cesaret ve ölümsüzlük arayışını anlatan maceralarla doludur.",
+    "classification_or_origin": "Sümer ve Babil edebiyatı, MÖ 2100 civarı",
+    "location_or_function": "Antik Mezopotamya (Irak); insanlığın ilk yazılı kahramanlık hikayesi",
+    "distinctive_feature": "On iki kil tablet üzerine dizeler halinde işlenmiş olup dostluk ve doğa olayları üzerine derin hikayeler içerir.",
+    "fascinating_detail": "Homeros'un ünlü İlyada ve Odysseia destanlarından bile bin yıldan fazla bir süre önce yazılmıştır."
+  },
+  {
+    "tr": "Ölü Deniz Parşömenleri",
+    "en": "Dead Sea Scrolls",
+    "ku": "Tomarên Deryaya Mirî",
+    "description": "Ölü Deniz Parşömenleri, Kumran yakınlarındaki kuru çöl mağaralarında pişmiş toprak küpler içinde saklanmış yaklaşık iki bin yıllık çok eski el yazması rulolardır. Antik çağ tarihini anlamada paha biçilmez kaynaklardır.",
+    "classification_or_origin": "Antik Yahudi ve İbrani el yazmaları, MÖ 3. - MS 1. yüzyıl",
+    "location_or_function": "Kumran mağaraları, Kudüs müzeleri; bilinen en eski kutsal metin kopyaları",
+    "distinctive_feature": "Deri, papirüs ve hatta ince bakır levhalar üzerine yazılmış yüzlerce rulonun binlerce parçasından oluşur.",
+    "fascinating_detail": "1947 yılında kayıp keçisini arayan genç bir çobanın bir mağaraya taş atıp kırılan küp sesini duymasıyla keşfedilmiştir."
+  },
+  {
+    "tr": "Antikythera Düzeneği",
+    "en": "Antikythera mechanism",
+    "ku": "Mekanîzmaya Antîkîterayê",
+    "description": "Antikythera Düzeneği, iki bin yıl önce Antik Yunan bilginleri tarafından yapılmış ve güneş ile ay tutulmalarını hesaplayabilen şaşırtıcı bir bronz dişli çark mekanizmasıdır. Dünyanın ilk analog bilgisayarı olarak anılır.",
+    "classification_or_origin": "Helenistik Dönem astronomi aracı, MÖ 2. yüzyıl",
+    "location_or_function": "Yunanistan açıklarında bir batıkta bulundu, Atina'da sergileniyor",
+    "distinctive_feature": "İçinde incecik kesilmiş otuzdan fazla bronz dişli çark saat gibi birbirini çevirerek gök cisimlerinin konumunu gösterirdi.",
+    "fascinating_detail": "Bu kadar karmaşık dişli çark teknolojisine dünya, mekanizma battıktan sonra tam bin dört yüz yıl boyunca bir daha ulaşamadı."
+  },
+  {
+    "tr": "Phaistos Diski",
+    "en": "Phaistos Disc",
+    "ku": "Dîska Faîstosê",
+    "description": "Phaistos Diski, Girit Adası'ndaki bir Minos sarayında bulunmuş ve iki yüzünde de sarmal biçimde dizilmiş gizemli damga işaretleri taşıyan pişmiş kil bir yuvarlak tablettir. İçeriği arkeolojinin en büyük gizemlerinden biridir.",
+    "classification_or_origin": "Minos Uygarlığı, Tunç Çağı, MÖ 1700 civarı",
+    "location_or_function": "Girit, Yunanistan; hâlâ şifresi tam çözülememiş antik yazıt",
+    "distinctive_feature": "İşaretler elle çizilmemiş, önceden hazırlanmış küçük mühürler yumuşak kile spiral şeklinde bastırılarak oluşturulmuştur.",
+    "fascinating_detail": "Tek tek damga mühürler kullanıldığı için bazı tarihçiler onu dünyanın en eski matbaa tekniği örneği olarak görür."
+  },
+  {
+    "tr": "Nebra Gökyüzü Tekeri",
+    "en": "Nebra sky disc",
+    "ku": "Dîska Esmanî ya Nebrayê",
+    "description": "Nebra Gökyüzü Tekeri, yaklaşık üç bin altı yüz yıl önce Almanya'da yapılmış, mavi-yeşil bronz üzerine altın güneş, hilal ay ve yıldızların işlendiği dünyanın en eski somut gökyüzü haritasıdır.",
+    "classification_or_origin": "Avrupa Tunç Çağı, MÖ 1600 civarı",
+    "location_or_function": "Saksonya-Anhalt, Almanya; ekim ve hasat zamanlarını hesaplayan gök takvimi",
+    "distinctive_feature": "Otuz santimetre çapındaki dairesel bronz plaka üzerinde parlak altın kakma Ülker yıldız kümesi ve güneş yayları bulunur.",
+    "fascinating_detail": "Eski çiftçiler, üzerindeki yedi yıldızlık Ülker kümesinin gökyüzündeki konumuna bakarak tohum ekme ve hasat vaktini belirliyordu."
+  },
+  {
+    "tr": "Sutton Hoo",
+    "en": "Sutton Hoo",
+    "ku": "Sutton Hoo",
+    "description": "Sutton Hoo, İngiltere'de bir tepenin altında gömülü yirmi yedi metrelik dev bir gemi ve içindeki olağanüstü Anglo-Sakson kraliyet hazinelerinin bulunduğu ünlü arkeolojik kazı alanıdır.",
+    "classification_or_origin": "Erken Orta Çağ Anglo-Sakson dönemi, MS 7. yüzyıl",
+    "location_or_function": "Suffolk, İngiltere; kraliyet gemi mezarı ve sanat hazinesi",
+    "distinctive_feature": "Altın tokalar, yakut taşlı süslemeler ve yüz koruyuculu ünlü demir tören miğferiyle tanınır.",
+    "fascinating_detail": "Gemi ahşabı yüzyıllar içinde çürümüş olsa da kumda bıraktığı kusursuz iz ve demir perçinler geminin tüm şeklini ortaya çıkarmıştır."
+  },
+  {
+    "tr": "Oseberg Gemisi",
+    "en": "Oseberg Ship",
+    "ku": "Keştiya Osebergê",
+    "description": "Oseberg Gemisi, Norveç'te mavi kil tabakasının altında neredeyse bozulmadan korunmuş, ejderha kıvrımlı oymalarla süslü muhteşem bir Viking ahşap gemisidir. Viking çağının marangozluk ustalığını gözler önüne serer.",
+    "classification_or_origin": "Viking Çağı, MS 820 civarı inşa edildi",
+    "location_or_function": "Oslo, Norveç; iki önemli Viking kadını için yapılmış anıt gemi mezarı",
+    "distinctive_feature": "Meşe ağacından yapılmış zarif gövdesinin baş ve kıç uçları kıvrılarak yükselen ince oymalı yılan başlarıyla biter.",
+    "fascinating_detail": "Yirmi bir metrelik bu tekne hem otuz kürekle hem de tek bir geniş kare yelkenle denizlerde çok hızlı yol alabiliyordu."
+  },
+  {
+    "tr": "Titanic Enkazı",
+    "en": "Wreck of the Titanic",
+    "ku": "Keştiya Binavbûyî ya Tîtanîkê",
+    "description": "Titanic Enkazı, 1912 yılında Kuzey Atlantik'te dev bir buzdağına çarparak batan ünlü yolcu gemisinin okyanusun yaklaşık dört kilometre derinliğinde yatan sualtı kalıntılarıdır. Sualtı arkeolojisinin en bilinen keşiflerindendir.",
+    "classification_or_origin": "Modern deniz arkeolojisi, 1912'de battı, 1985'te keşfedildi",
+    "location_or_function": "Kuzey Atlantik Okyanusu tabanı; 3.800 metre derinlikte korunan sualtı alanı",
+    "distinctive_feature": "İki parçaya ayrılmış dev çelik gövdesi derin deniz karanlığında pas sarkıtlarıyla kaplı halde durur.",
+    "fascinating_detail": "Okyanus bilimci Robert Ballard, özel uzaktan kumandalı sualtı robotları kullanarak gemiyi battıktan tam yetmiş üç yıl sonra buldu."
+  },
+  {
+    "tr": "Sümer Tabletleri",
+    "en": "Sumerian cuneiform tablets",
+    "ku": "Tabletên Sûmerî",
+    "description": "Sümer Tabletleri, Mezopotamya'da yaşayan Sümerlerin ıslak kil levhalar üzerine kamış kalemlerle çivi yazısı yazdıkları insanlık tarihinin ilk yazılı belgeleridir. Ticaret hesaplarından okul ödevlerine kadar her şeyi kaydederler.",
+    "classification_or_origin": "Sümer Uygarlığı, MÖ 3200'den itibaren",
+    "location_or_function": "Antik Mezopotamya şehirleri ve müzeler; tarihin ilk yazılı kayıtları",
+    "distinctive_feature": "Avuç içi büyüklüğündeki kil levhaların üzerine üçgen uçlu çivi işaretleri bastırılıp güneşte kurutularak üretilir.",
+    "fascinating_detail": "Bazı küçük levhaların bir yüzünde öğretmenin düzgün yazısı, diğer yüzünde ise beş bin yıl önce yaşamış bir öğrencinin alıştırma yazısı bulunur."
+  },
+  {
+    "tr": "Mısır Mumyası",
+    "en": "Egyptian mummy",
+    "ku": "Mûmyaya Misrê",
+    "description": "Mısır Mumyası, Antik Mısırlıların ölümden sonraki yaşama inanışları gereği bedenleri binlerce yıl bozulmadan korumak için özel doğal tuzlar ve keten sargılarla hazırladığı tarihi kalıntıdır.",
+    "classification_or_origin": "Antik Mısır cenaze geleneği, MÖ 2600'lerden Roma dönemine",
+    "location_or_function": "Antik Mısır mezarları ve müzeler; antik tıp ve yaşam hakkında bilgi kaynağı",
+    "distinctive_feature": "Natron adı verilen doğal kurutucu tuzla işlendikten sonra yüzlerce metre ince keten bezle özenle sarılır.",
+    "fascinating_detail": "Bugün doktorlar sargıları hiç açmadan tomografi cihazlarıyla tarayarak binlerce yıl önceki insanların beslenmesini ve hastalıklarını inceleyebiliyor."
+  },
+  {
+    "tr": "Lahit",
+    "en": "Sarcophagus",
+    "ku": "Lahît",
+    "description": "Lahit, antik dönemlerde krallar ve önemli kişiler için mermer, taş veya pişmiş topraktan oyularak yapılan büyük ve kapaklı sanduka biçimli anıt mezardır. Yan yüzeyleri genellikle sanat eseri gibi kabartmalarla süslenir.",
+    "classification_or_origin": "Antik mezar sanatı, Mısır, Yunan, Likya ve Roma dönemleri",
+    "location_or_function": "Antik kentler ve arkeoloji müzeleri; heykeltıraşlık şaheserleri",
+    "distinctive_feature": "Tek parça büyük taş gövde ve üçgen çatıyı andıran ağır taş kapağıyla anıtsal bir sandık görünümündedir.",
+    "fascinating_detail": "İstanbul Arkeoloji Müzeleri'nde sergilenen ünlü İskender örneği, üzerinde hâlâ orijinal antik boya izlerini barındırır."
+  },
+  {
+    "tr": "Tümülüs",
+    "en": "Tumulus",
+    "ku": "Tûmûlûs",
+    "description": "Tümülüs, antik çağda önemli bir kralın veya komutanın mezar odasının üzerine toprak ve taş yığılarak oluşturulan insan yapımı koni biçimli yığma tepedir. Anadolu'da özellikle Frig ve Lidya döneminden pek çok örneği vardır.",
+    "classification_or_origin": "Antik anıt mezar mimarisi, Demir Çağı ve Helenistik dönem",
+    "location_or_function": "Gordion (Ankara), Sardes ve Avrupa; kraliyet mezar tepeleri",
+    "distinctive_feature": "Doğal bir tepe gibi görünse de aslında mezar odasını gizlemek ve korumak için insan eliyle yığılmış düzgün bir konidir.",
+    "fascinating_detail": "Ankara yakınlarındaki Gordion'da bulunan dev Kral Midas tepesi tam elli üç metre yüksekliğindedir ve içindeki ahşap oda dünyanın en eski ayakta duran ahşap yapısıdır."
+  },
+  {
+    "tr": "Höyük",
+    "en": "Tell (archaeology)",
+    "ku": "Girê dîrokî",
+    "description": "Höyük, aynı yerde yüzyıllar ve hatta binlerce yıl boyunca eski evlerin kalıntıları üzerine yenilerinin kurulmasıyla zamanla yükselip tepeleşen arkeolojik yerleşim alanıdır. Anadolu'da binlerce örneği bulunur.",
+    "classification_or_origin": "Çok katmanlı yerleşim alanı, tarih öncesi çağlardan itibaren",
+    "location_or_function": "Anadolu, Mezopotamya ve Orta Doğu; geçmiş uygarlıkların katmanlı arşivi",
+    "distinctive_feature": "Tıpkı kat kat bir pasta gibi en altta en eski uygarlık, en üstte ise en yeni yerleşim izleri sıralanır.",
+    "fascinating_detail": "Arkeologlar bir dilim keser gibi katmanları inceleyerek aynı tepede beş bin yıl boyunca insanların nasıl değiştiğini okuyabilir."
+  },
+  {
+    "tr": "Mozaik",
+    "en": "Mosaic",
+    "ku": "Mozaîk",
+    "description": "Mozaik, binlerce küçük renkli taş, cam veya seramik parçasının harç içine sabırla yan yana dizilmesiyle oluşturulan kalıcı resim sanatıdır. Antik Roma ve Bizans binalarının zemin ve duvarlarını süslemiştir.",
+    "classification_or_origin": "Antik dekoratif sanat, Mezopotamya'dan Roma ve Bizans'a",
+    "location_or_function": "Antik villalar, hamamlar, kiliseler ve müzeler; dayanıklı zemin ve duvar sanatı",
+    "distinctive_feature": "Renkleri doğal taşlardan geldiği için boyalı resimlerin aksine binlerce yıl boyunca hiç solmadan canlı kalır.",
+    "fascinating_detail": "Büyük bir salonun tabanını süsleyen tek bir sanat eseri bazen bir milyondan fazla tırnak büyüklüğünde küçük taş küpçükten oluşur."
+  },
+  {
+    "tr": "Kazı Alanı",
+    "en": "Archaeological excavation",
+    "ku": "Qada kolandinê",
+    "description": "Kazı Alanı, arkeologların geçmişte yaşamış insanların bıraktığı yapıları, çanak çömlekleri ve eşyaları ortaya çıkarmak için büyük bir titizlikle bilimsel araştırma yürüttüğü bölgedir.",
+    "classification_or_origin": "Arkeolojik araştırma yöntemi, modern bilimsel metodoloji",
+    "location_or_function": "Tarihi yerleşimler; geçmişi kanıtlarla aydınlatan açık hava laboratuvarı",
+    "distinctive_feature": "İplerle düzgün karelere bölünür; araştırmacılar eserlere zarar vermemek için mala ve ince boya fırçalarıyla çalışır.",
+    "fascinating_detail": "Burada bulunan kırık bir küp parçası veya yanmış bir buğday tanesi bile binlerce yıl önceki yaşam hakkında altın değerinde ipuçları verir."
+  },
+  {
+    "tr": "Amfitiyatro",
+    "en": "Amphitheatre",
+    "ku": "Amfîşano",
+    "description": "Amfitiyatro, ortadaki sahneyi veya arenayı çepeçevre saran yükselen taş oturma basamaklarına sahip açık hava antik gösteri yapısıdır. Mükemmel akustiği sayesinde mikrofonsuz bile en arka sıradan ses duyulur.",
+    "classification_or_origin": "Antik Roma ve Yunan mimarisi, MÖ 1. yüzyıldan itibaren",
+    "location_or_function": "Akdeniz şehirleri ve Anadolu; halk gösterileri ve topluluk etkinlikleri",
+    "distinctive_feature": "Dairesel veya elips şeklindeki basamaklı taş tribünleri ortadaki alanı 360 derece çevreler.",
+    "fascinating_detail": "Adı Yunancada 'her iki yandan seyir yeri' anlamına gelir; yarım daire şeklindeki iki tiyatronun birleştirilmesiyle ortaya çıkmıştır."
+  },
+  {
+    "tr": "Hazine",
+    "en": "Hoard",
+    "ku": "Xezîne",
+    "description": "Hazine, geçmiş çağlarda savaş veya tehlike zamanlarında sahipleri tarafından toprağa, küplere ya da gizli odalara saklanmış altın sikkeler, takılar ve değerli sanat eserleri topluluğudur. Arkeologlar için ekonomik tarihi gösteren büyük bir kaynaktır.",
+    "classification_or_origin": "Arkeolojik buluntu grubu, tüm tarihsel dönemler",
+    "location_or_function": "Antik yerleşimler, batık gemiler ve müzeler; tarihsel kültür mirası",
+    "distinctive_feature": "Genellikle bir küp veya sandık içinde topluca saklanmış eski paralar, taçlar ve ince işçilikli takılardan oluşur.",
+    "fascinating_detail": "Arkeolojide bir buluntunun gerçek değeri altın ağırlığından değil, üzerindeki tarih ve desenlerin geçmişe dair anlattığı hikayelerden gelir."
+  }
+]

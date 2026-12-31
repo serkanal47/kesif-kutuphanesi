@@ -1,0 +1,592 @@
+[
+  {
+    "tr": "Futbol",
+    "en": "Association football",
+    "ku": "Futbol",
+    "description": "Futbol, on birer kişilik iki takımın topu ayaklarıyla sürerek rakip kaleye gol atmaya çalıştığı dünyanın en popüler takım sporudur. Dayanıklılık, hızlı paslaşma ve takım ruhu gerektirir.",
+    "classification_or_origin": "Takım sporu, modern kuralları 19. yüzyıl İngiltere kökenli",
+    "location_or_function": "Çim sahalarda ve stadyumlarda oynanır, milyarlarca izleyiciyi birleştirir",
+    "distinctive_feature": "Kaleciler dışında oyuncular topa yalnızca ayakları, başları ve gövdeleriyle dokunabilir.",
+    "fascinating_detail": "Dört yılda bir düzenlenen Dünya Kupası finallerini ekran başında üç milyardan fazla insan izler."
+  },
+  {
+    "tr": "Basketbol",
+    "en": "Basketball",
+    "ku": "Basketbol",
+    "description": "Basketbol, beşer kişilik iki takımın turuncu topu yere sektirerek üç metreden yüksekteki çemberden geçirmeye çalıştığı hızlı bir salon sporudur. Zıplama, çeviklik ve isabetli atış becerisi kazandırır.",
+    "classification_or_origin": "Takım sporu, 1891 yılında ABD'de James Naismith tarafından icat edildi",
+    "location_or_function": "Kapalı spor salonlarında ve açık parke veya asfalt sahalarda oynanır",
+    "distinctive_feature": "Oyuncular topu elleriyle sektirerek ilerler ve yerden 3,05 metre yükseklikteki potaya sayı atar.",
+    "fascinating_detail": "İlk oynandığı yıllarda bugünkü fileli çemberler yerine dibi kapalı tahta şeftali sepetleri kullanılıyordu."
+  },
+  {
+    "tr": "Voleybol",
+    "en": "Volleyball",
+    "ku": "Voleybol",
+    "description": "Voleybol, altı kişilik iki takımın ortadaki yüksek filenin üzerinden topu rakip sahaya düşürmeye çalıştığı heyecanlı bir takım sporudur. Refleksleri güçlendirir ve uyumlu iletişimi öğretir.",
+    "classification_or_origin": "Takım sporu, 1895 yılında ABD'de William G. Morgan tarafından geliştirildi",
+    "location_or_function": "Kapalı salonlarda veya kum plajlarda iki takım arasında oynanır",
+    "distinctive_feature": "Her takım topu yere değdirmeden en fazla üç dokunuşla yüksek filenin üzerinden karşıya göndermelidir.",
+    "fascinating_detail": "Başlangıçta adı 'mintonette' idi ancak topun havada sürekli uçuşması nedeniyle bugünkü adını aldı."
+  },
+  {
+    "tr": "Tenis",
+    "en": "Tennis",
+    "ku": "Tenîs",
+    "description": "Tenis, iki veya dört oyuncunun telli araçlar kullanarak sarı keçeli topu alçak bir filenin üzerinden karşılıklı gönderdiği zarif bir spordur. Çim, toprak veya sert zeminli kortlarda oynanır.",
+    "classification_or_origin": "Raket sporu, 19. yüzyıl İngiltere kökenli",
+    "location_or_function": "Özel çizgili kortlarda bireysel veya çiftler halinde oynanır",
+    "distinctive_feature": "Sayılar 1, 2, 3 yerine 15, 30 ve 40 şeklinde artan ilginç bir puanlama sistemine sahiptir.",
+    "fascinating_detail": "Profesyonel maçlarda atılan güçlü servislerde topun hızı saatte 250 kilometreyi aşabilir."
+  },
+  {
+    "tr": "Yüzme",
+    "en": "Swimming",
+    "ku": "Avjenî",
+    "description": "Yüzme, suyun içinde kolları ve bacakları uyumlu hareket ettirerek ilerlemeyi sağlayan hem eğlenceli hem de tüm kasları çalıştıran bir spordur. Serbest, sırtüstü, kurbağalama ve kelebek olmak üzere dört ana stili vardır.",
+    "classification_or_origin": "Su sporu, insanlık tarihi kadar eski olimpik branş",
+    "location_or_function": "Havuzlarda, denizlerde ve göllerde sağlık, güvenlik ve yarışma amacıyla yapılır",
+    "distinctive_feature": "Suyun kaldırma kuvveti sayesinde eklemleri yormadan vücuttaki neredeyse tüm kas gruplarını çalıştırır.",
+    "fascinating_detail": "Olimpik yarış havuzları tam 50 metre uzunluğundadır ve sporcular nefes kontrolü için su altında ritmik olarak nefes verir."
+  },
+  {
+    "tr": "Koşu",
+    "en": "Running",
+    "ku": "Bazdan",
+    "description": "Koşu, insanın en doğal hareketlerinden biri olan hızlı adımlarla mesafe katetme sporudur. Kısa mesafede patlayıcı hız, uzun mesafede ise sabır ve nefes kontrolü gerektirir.",
+    "classification_or_origin": "Atletizm dalı, antik olimpiyatların en eski yarışı",
+    "location_or_function": "Parklarda, stadyum pistlerinde ve doğa yollarında yapılır",
+    "distinctive_feature": "Adımlar sırasında her iki ayağın aynı anda yerden kesildiği kısa bir havada süzülme anı oluşur.",
+    "fascinating_detail": "MÖ 776 yılında düzenlenen ilk Antik Olimpiyat Oyunları'ndaki tek yarışma yaklaşık 192 metrelik bir sürat yarışıydı."
+  },
+  {
+    "tr": "Güreş",
+    "en": "Wrestling",
+    "ku": "Guleş",
+    "description": "Güreş, iki sporcunun hiçbir araç kullanmadan yalnızca bilek gücü, denge ve teknik hamlelerle rakibinin sırtını yere getirmeye çalıştığı köklü bir mücadele sporudur. Türkiye'de ata sporu olarak büyük saygı görür.",
+    "classification_or_origin": "Mücadele sporu, antik çağlardan günümüze uzanan olimpik dal",
+    "location_or_function": "Özel yumuşak minderlerde veya geleneksel çayırlarda yapılır",
+    "distinctive_feature": "Vurmaya izin verilmez; amaç tutuşlar, denge bozmalar ve tekniklerle rakibi tuş etmektir.",
+    "fascinating_detail": "Edirne'de yapılan tarihi Kırkpınar organizasyonu 660 yılı aşkın geçmişiyle dünyanın en eski kesintisiz spor etkinliğidir."
+  },
+  {
+    "tr": "Boks",
+    "en": "Boxing",
+    "ku": "Boks",
+    "description": "Boks, iki sporcunun koruyucu yumuşak eldivenler takarak iplerle çevrili kare bir alanda belirli kurallar içinde mücadele ettiği bir olimpik spordur. Yüksek hız, ayak oyunu ve savunma zekası gerektirir.",
+    "classification_or_origin": "Dövüş ve savunma sporu, antik Mezopotamya ve Yunan kökenli",
+    "location_or_function": "İplerle çevrili ring adı verilen platformda hakem gözetiminde yapılır",
+    "distinctive_feature": "Yalnızca bel üstüne ve yumuşak dolgulu eldivenlerle puan almak için hamle yapılabilir.",
+    "fascinating_detail": "Sporcular her raunt yalnızca üç dakika sürse bile yüksek tempodan dolayı bir koşu kadar yoğun efor harcar."
+  },
+  {
+    "tr": "Halter",
+    "en": "Weightlifting",
+    "ku": "Halter",
+    "description": "Halter, sporcuların iki ucunda ağır diskler takılı çelik bir çubuğu başlarının üzerine kadar tek hamlede veya iki aşamada kaldırdığı güç sporudur. Sadece kas gücü değil, kusursuz denge ve hız da ister.",
+    "classification_or_origin": "Güç sporu, 1896'dan beri modern olimpiyat dalı",
+    "location_or_function": "Ahşap podyumlarda koparma ve silkme disiplinlerinde yarışılır",
+    "distinctive_feature": "Sporcular kaldırdıkları ağır çubuğu hakem işareti gelene kadar başlarının üstünde hareketsiz tutmalıdır.",
+    "fascinating_detail": "Efsanevi Türk sporcu Naim Süleymanoğlu kendi vücut ağırlığının üç katından fazlasını kaldırarak dünya tarihine geçmiştir."
+  },
+  {
+    "tr": "Jimnastik",
+    "en": "Gymnastics",
+    "ku": "Jîmnastîk",
+    "description": "Jimnastik, esneklik, denge, zarafet ve akrobatik hareketleri bir araya getiren büyüleyici bir spordur. Denge aleti, halka, kurdele ve yer hareketleri gibi pek çok farklı dalı vardır.",
+    "classification_or_origin": "Akrobatik ve artistik spor, Antik Yunan kökenli",
+    "location_or_function": "Özel minderli ve aletli salonlarda artistik, ritmik veya trambolin dallarında yapılır",
+    "distinctive_feature": "Sporcular taklalar, havada dönüşler ve kusursuz duruşlarla hakemlerden estetik ve zorluk puanı alır.",
+    "fascinating_detail": "Olimpiyatlarda 1976 yılında Nadia Comaneci kusursuz bir seri sunarak tarihte ilk kez tam 10 puanı almıştır."
+  },
+  {
+    "tr": "Okçuluk",
+    "en": "Archery",
+    "ku": "Tîravêjî",
+    "description": "Okçuluk, esnek bir yay kullanarak hedef tahtasının tam ortasındaki sarı noktayı vurmaya çalışılan odaklanma sporudur. Sakin nefes alma, sabır ve keskin göz-el uyumu geliştirir.",
+    "classification_or_origin": "Hedef sporu, tarih öncesi çağlardan günümüze uzanan gelenek",
+    "location_or_function": "Açık hava alanlarında veya kapalı salonlarda puanlı hedeflere karşı yapılır",
+    "distinctive_feature": "Yayın kirişi gerilerek depolanan esneklik enerjisi, hedefe fırlatılan çubuğa yüksek bir hız kazandırır.",
+    "fascinating_detail": "Olimpiyat yarışmalarında sporcular 70 metre uzaktaki elma büyüklüğündeki orta noktayı vurmaya çalışır."
+  },
+  {
+    "tr": "Binicilik",
+    "en": "Equestrianism",
+    "ku": "Siwarî",
+    "description": "Binicilik, sporcu ile atın derin bir güven ve uyum içinde birlikte hareket ettiği özel bir doğa ve olimpik spordur. Engel atlama ve zarif yürüyüş gösterileri en sevilen dallarıdır.",
+    "classification_or_origin": "Hayvanla ortak yapılan spor, antik çağlardan beri uygulanan sanat",
+    "location_or_function": "Kum manejlerde ve çim parkurlarda insan ile atın ekip çalışmasıyla yapılır",
+    "distinctive_feature": "Bir insan ile bir hayvanın birlikte yarışarak ortak başarı kazandığı tek olimpik spordur.",
+    "fascinating_detail": "Kadın ve erkek sporcuların aynı kategoride tamamen eşit şartlarda yarıştığı nadir olimpiyat branşlarından biridir."
+  },
+  {
+    "tr": "Kayak",
+    "en": "Skiing",
+    "ku": "Kaşûn",
+    "description": "Kayak, karla kaplı dağ yamaçlarında ayaklara takılan uzun düz plakalar yardımıyla hızla süzülerek yapılan eğlenceli bir kış sporudur. Slalom, atlama ve uzun mesafe gibi çeşitleri bulunur.",
+    "classification_or_origin": "Kış sporu, İskandinavya ve Orta Asya kökenli",
+    "location_or_function": "Karlı dağ merkezlerinde ve kış olimpiyat parkurlarında yapılır",
+    "distinctive_feature": "Ayak altındaki uzun ekipman vücut ağırlığını geniş alana yayarak karda batmadan süzülmeyi sağlar.",
+    "fascinating_detail": "Norveç ve Rusya'daki arkeolojik kazılarda yaklaşık beş bin yıl öncesinden kalma ahşap örnekler bulunmuştur."
+  },
+  {
+    "tr": "Madalya",
+    "en": "Medal",
+    "ku": "Madalya",
+    "description": "Madalya, spor yarışmalarında dereceye giren başarılı sporcuların boynuna kurdeleyle asılan yuvarlak metal ödüldür. Birincilere altın, ikincilere gümüş ve üçüncülere bronz renkli olanı verilir.",
+    "classification_or_origin": "Spor ödülü, 1904 Olimpiyatları'ndan beri üçlü derece sistemi",
+    "location_or_function": "Yarışma sonunda kürsü töreninde başarıyı onurlandırmak için takdim edilir",
+    "distinctive_feature": "Genellikle disk biçiminde metalden basılır, üzerinde turnuva simgesi bulunur ve boyna asılır.",
+    "fascinating_detail": "Modern olimpiyatlarda birincilere verilen altın ödül aslında büyük oranda gümüşten yapılır ve saf altınla kaplanır."
+  },
+  {
+    "tr": "Kupa",
+    "en": "Trophy",
+    "ku": "Kûpa",
+    "description": "Kupa, bir turnuvayı veya ligi şampiyon olarak tamamlayan takımın ya da sporcunun havaya kaldırdığı gösterişli ödüldür. Genellikle iki kulplu zarif bir kadeh biçiminde tasarlanır.",
+    "classification_or_origin": "Şampiyonluk ödülü, Antik Yunan zafer kadehlerinden esinlenilmiştir",
+    "location_or_function": "Şampiyonluk törenlerinde kazanana verilir ve kulüp müzelerinde sergilenir",
+    "distinctive_feature": "Parlak metalden yapılan ve zafer kutlamasında iki elle gökyüzüne kaldırılan tören simgesidir.",
+    "fascinating_detail": "FIFA Dünya Şampiyonluğu ödülü 18 ayar saf altından yapılmıştır ve yaklaşık altı kilogram ağırlığındadır."
+  },
+  {
+    "tr": "Raket",
+    "en": "Racket",
+    "ku": "Raket",
+    "description": "Raket, saplı bir çerçeve ile gergin ağ tellerinden oluşan ve tenis, badminton ya da squash gibi oyunlarda topa vurmak için kullanılan spor aracıdır. Hafif ama çok sağlam malzemelerden üretilir.",
+    "classification_or_origin": "Spor ekipmanı, 16. yüzyıl Avrupa saray oyunlarından evrilmiştir",
+    "location_or_function": "Topa veya tüytopa yön, hız ve falso vermek için elde tutulur",
+    "distinctive_feature": "Oval baş kısmındaki çapraz gergin teller topa değdiğinde küçük bir trambolin gibi esner.",
+    "fascinating_detail": "Eskiden bu araç icat edilmeden önce oyuncular kortta topa çıplak elleriyle veya deri eldivenlerle vuruyorlardı."
+  },
+  {
+    "tr": "Futbol Topu",
+    "en": "Football (ball)",
+    "ku": "Topa futbolê",
+    "description": "Futbol Topu, çim sahada ayakla vurulmak üzere hava dolu ve dayanıklı panellerden üretilmiş yuvarlak spor gerecidir. Siyah beşgenler ve beyaz altıgenlerden oluşan klasik deseni herkesin aklında yer etmiştir.",
+    "classification_or_origin": "Spor gereci, 1970'lerde klasik siyah-beyaz panel tasarımıyla ünlendi",
+    "location_or_function": "Sahada paslaşmak, şut çekmek ve gol atmak için kullanılır",
+    "distinctive_feature": "Yaklaşık 430 gram ağırlığında, hava basıncıyla şişirilen ve 32 panelli geometrik yüzeye sahip küredir.",
+    "fascinating_detail": "Klasik siyah-beyaz desen ilk kez 1970'te, o dönemin siyah-beyaz televizyon ekranlarında izleyiciler daha kolay görebilsin diye tasarlandı."
+  },
+  {
+    "tr": "Basketbol Topu",
+    "en": "Basketball (ball)",
+    "ku": "Topa basketbolê",
+    "description": "Basketbol Topu, parlak turuncu rengi ve elden kaymasını önleyen pütürlü yüzeyiyle hemen tanınan zıplayıcı spor gerecidir. Sert zeminde kolayca sekmesi için özel kauçuk iç lastiğe sahiptir.",
+    "classification_or_origin": "Spor gereci, 1950'lerde turuncu rengiyle standartlaştı",
+    "location_or_function": "Salon ve sokak sahalarında elle sektirilerek potaya atış yapmak için kullanılır",
+    "distinctive_feature": "Siyah oluk çizgileriyle bölünmüş ve parmakların iyi kavraması için binlerce minik kabarcıkla kaplıdır.",
+    "fascinating_detail": "1957 yılına kadar koyu kahverengiydi; oyuncular ve seyirciler sahada daha rahat seçebilsin diye parlak turuncuya çevrildi."
+  },
+  {
+    "tr": "Buz Pateni",
+    "en": "Ice skating",
+    "ku": "Patena qeşayê",
+    "description": "Buz Pateni, ayakkabıların altına takılan ince çelik bıçaklar sayesinde donmuş pistlerde zarifçe kayma ve dönme sporudur. Artistik dans gösterileri ve yüksek hızlı sürat yarışları olarak yapılır.",
+    "classification_or_origin": "Kış sporu, kuzey ülkelerinde binlerce yıl önce ulaşım amacıyla doğdu",
+    "location_or_function": "Kapalı buz pistlerinde ve donmuş göllerde estetik veya hız yarışları için yapılır",
+    "distinctive_feature": "Altındaki ince metal bıçak yüzeye değdiğinde mikroskobik bir su tabakası oluşturarak sürtünmesiz kaymayı sağlar.",
+    "fascinating_detail": "Üç bin yıl önce yaşayan kuzeyli insanlar ilk kayma araçlarını keskinleştirilmiş hayvan kemiklerinden yapmışlardı."
+  },
+  {
+    "tr": "Buz Hokeyi",
+    "en": "Ice hockey",
+    "ku": "Hokeya qeşayê",
+    "description": "Buz Hokeyi, patenli oyuncuların ucu kıvrık sopalarla sert kauçuk diski rakip kaleye göndermeye çalıştığı dünyanın en hızlı takım sporlarından biridir. Oyuncular kask ve özel koruyucular giyerek güvenle oynar.",
+    "classification_or_origin": "Kış takım sporu, 19. yüzyıl Kanada kökenli",
+    "location_or_function": "Kenarları yüksek duvarlı donmuş salon pistlerinde altışar kişilik takımlarla oynanır",
+    "distinctive_feature": "Top yerine 'pak' adı verilen yassı siyah sert bir disk ve uzun kıvrık sopalarla oynanır.",
+    "fascinating_detail": "Maç öncesinde kullanılan sert siyah diskler, pistte daha az zıplayıp daha düzgün kaysın diye derin dondurucuda soğutulur."
+  },
+  {
+    "tr": "Golf",
+    "en": "Golf",
+    "ku": "Golf",
+    "description": "Golf, oyuncuların uzun metal sopalarla küçük beyaz bir topu geniş yeşil arazideki deliklere en az vuruşla sokmaya çalıştığı sakin bir açık hava sporudur. Sabır, strateji ve rüzgarı doğru okuma becerisi ister.",
+    "classification_or_origin": "Açık hava bireysel sporu, 15. yüzyıl İskoçya kökenli",
+    "location_or_function": "Genellikle 18 delikli geniş çim ve kum engelli doğal sahalarda oynanır",
+    "distinctive_feature": "Küçük sert topun yüzeyinde yüzlerce çukurcuk bulunur ve amaç toplamda en düşük puanı elde etmektir.",
+    "fascinating_detail": "1971 yılında astronot Alan Shepard, Ay yüzeyinde iki atış yaparak Dünya dışında oynanan ilk spor unvanını kazandırdı."
+  },
+  {
+    "tr": "Beyzbol",
+    "en": "Baseball",
+    "ku": "Beyzbol",
+    "description": "Beyzbol, dokuzar kişilik iki takımın sırayla topa ahşap sopayla vurup dört köşeli parkurda koşarak sayı aldığı stratejik bir takım sporudur. Özellikle Amerika ve Japonya'da çok sevilir.",
+    "classification_or_origin": "Sopa ve top oyunu, 19. yüzyıl ABD kökenli",
+    "location_or_function": "Elmas biçimli toprak ve çim karışımı geniş sahalarda oynanır",
+    "distinctive_feature": "Vurucu topu uzağa gönderdikten sonra elmas şeklindeki dört istasyona sırayla basıp başlangıç noktasına döner.",
+    "fascinating_detail": "Oyunda kullanılan beyaz topun üzerinde tam 108 adet kırmızı dikiş bulunur ve bu dikişler atıcının topa kavis vermesini sağlar."
+  },
+  {
+    "tr": "Ragbi",
+    "en": "Rugby",
+    "ku": "Ragbî",
+    "description": "Ragbi, oval şekilli bir topu ellerle taşıyarak veya tekmeleyerek rakip çizginin arkasına bırakmaya çalışılan çok tempolu bir takım sporudur. Dayanıklılık ve güçlü ekip dayanışması ön plandadır.",
+    "classification_or_origin": "Takım sporu, 1823 yılında İngiltere'deki Rugby Okulu'nda doğdu",
+    "location_or_function": "Büyük H harfine benzeyen kale direkli çim sahalarda oynanır",
+    "distinctive_feature": "Oyuncular ellerindeki oval topu takım arkadaşlarına yalnızca geriye veya yana doğru paslayabilir.",
+    "fascinating_detail": "Topunun yuvarlak yerine yumurta gibi oval olması, koşarken koltuk altında daha kolay kavranmasını sağlar."
+  },
+  {
+    "tr": "Amerikan Futbolu",
+    "en": "American football",
+    "ku": "Futbola amerîkî",
+    "description": "Amerikan Futbolu, koruyucu kask ve omuzluk giyen oyuncuların oval topu satranç gibi önceden planlanmış taktiklerle rakip alana taşımaya çalıştığı bir takım sporudur. Her hücum kısa ama yüksek stratejili hamlelerden oluşur.",
+    "classification_or_origin": "Takım sporu, 19. yüzyıl sonu ABD üniversiteleri kökenli",
+    "location_or_function": "Yüz yarda uzunluğunda enine çizgili büyük stadyumlarda oynanır",
+    "distinctive_feature": "Oyun kurucu, kahverengi oval topu ileriye doğru uzun ve dönen paslarla takım arkadaşlarına fırlatabilir.",
+    "fascinating_detail": "Şampiyonluk finali olan Super Bowl gecesi, dünyanın en çok izlenen tek günlük spor etkinliklerinden biridir."
+  },
+  {
+    "tr": "Hentbol",
+    "en": "Handball",
+    "ku": "Hentbol",
+    "description": "Hentbol, yedişer kişilik iki takımın küçük bir topu elleriyle paslaşarak rakip kaleye gol atmaya çalıştığı çok hızlı bir salon sporudur. Bol gollü ve tempolu maçlarıyla izlemesi oldukça keyiflidir.",
+    "classification_or_origin": "Takım sporu, 19. yüzyıl sonu Almanya ve İskandinavya kökenli",
+    "location_or_function": "Kapalı spor salonlarında 40x20 metrelik sahada oynanır",
+    "distinctive_feature": "Oyuncular topu ellerinde en fazla üç adım taşıyabilir ve kale önündeki yarım daire çizgisine basmadan zıplayarak şut atar.",
+    "fascinating_detail": "Tek bir maçta her iki takımın toplamda elliden fazla gol atması son derece normaldir."
+  },
+  {
+    "tr": "Su Topu",
+    "en": "Water polo",
+    "ku": "Topa avê",
+    "description": "Su Topu, yedişer kişilik iki takımın derin bir yüzme havuzunda hiç dibe basmadan yüzerek rakip kaleye gol atmaya çalıştığı zorlu bir su sporudur. Hem güçlü yüzme hem de keskin pas yeteneği gerektirir.",
+    "classification_or_origin": "Su takım sporu, 19. yüzyıl İskoçya kökenli",
+    "location_or_function": "Derin yüzme havuzlarında numaralı bone takan takımlar arasında oynanır",
+    "distinctive_feature": "Oyuncular maç boyunca havuzun tabanına dokunamaz ve kaleciler dışında topu tek elle tutmak zorundadır.",
+    "fascinating_detail": "1900 yılında modern olimpiyatlara kabul edilen ilk takım sporu unvanına sahiptir."
+  },
+  {
+    "tr": "Masa Tenisi",
+    "en": "Table tennis",
+    "ku": "Tenîsa maseyê",
+    "description": "Masa Tenisi, çok hafif küçük bir topun alçak fileli bir platform üzerinde minik raketlerle yıldırım hızıyla karşılıklı gönderildiği refleks sporudur. Evde, okulda ve spor salonlarında herkes kolayca oynayabilir.",
+    "classification_or_origin": "Raket sporu, 19. yüzyıl İngiltere'sinde salon oyunu olarak ortaya çıktı",
+    "location_or_function": "İç mekanlarda mavi veya yeşil dikdörtgen platformlarda oynanır",
+    "distinctive_feature": "İçi hava dolu yalnızca 2,7 gramlık küçük top, kauçuk kaplı kısa saplı raketlerle hızla döndürülür.",
+    "fascinating_detail": "Topun çıkardığı neşeli sesten esinlenilerek dünya çapında 'ping-pong' adıyla da bilinir."
+  },
+  {
+    "tr": "Badminton",
+    "en": "Badminton",
+    "ku": "Badmînton",
+    "description": "Badminton, yuvarlak top yerine ucu mantarlı ve arkası tüylü özel bir araçla oynanan dünyanın en hızlı raket sporudur. Yüksek filenin üzerinden yapılan sert smaçlar nefes keser.",
+    "classification_or_origin": "Raket sporu, Hindistan kökenli olup İngiltere'de kurallaştı",
+    "location_or_function": "Rüzgar etkilemesin diye genellikle kapalı salonlarda oynanır",
+    "distinctive_feature": "Top yerine koni biçiminde tüylü bir cisim kullanılır ve yere değmeden karşı sahaya gönderilir.",
+    "fascinating_detail": "Profesyonel bir smaçta tüylü cismin ilk çıkış hızı saatte 500 kilometreyi geçerek tüm raket sporlarının hız rekorunu elinde tutar."
+  },
+  {
+    "tr": "Squash",
+    "en": "Squash (sport)",
+    "ku": "Skwaş",
+    "description": "Squash, iki oyuncunun dört tarafı duvarlarla çevrili kapalı bir odada küçük siyah kauçuk topu ön duvara sektirerek oynadığı çok tempolu bir raket sporudur. Kesintisiz hareket ettiği için harika bir kondisyon sağlar.",
+    "classification_or_origin": "Raket sporu, 19. yüzyılda Londra'daki Harrow Okulu'nda doğdu",
+    "location_or_function": "Dört duvarlı kapalı ve genellikle arka duvarı cam kortlarda oynanır",
+    "distinctive_feature": "İki rakip karşı karşıya değil yan yana durur ve içi boş küçük siyah topu duvarlara çarptırarak sırayla vurur.",
+    "fascinating_detail": "Soğukken neredeyse hiç zıplamayan küçük top, oyuncular vuruş yaptıkça ısınıp esnekleşerek daha yükseğe sekmeye başlar."
+  },
+  {
+    "tr": "Eskrim",
+    "en": "Fencing",
+    "ku": "Şûrbazî",
+    "description": "Eskrim, bembeyaz koruyucu kıyafetler ve tel maskeler giyen iki sporcunun ucu körleştirilmiş esnek kılıçlarla puan kazanmaya çalıştığı zarif bir olimpik spordur. Flöre, epe ve kılıç olmak üzere üç ayrı silah dalı vardır.",
+    "classification_or_origin": "Mücadele sporu, Avrupa şövalye geleneğinden doğan modern spor",
+    "location_or_function": "İnce uzun pistlerde elektronik puanlama kablolarıyla oynanır",
+    "distinctive_feature": "Sporcular hamleleri elektrikli sensörlerle kaydeden esnek çelik kılıçlar ve koruyucu tel maskeler kullanır.",
+    "fascinating_detail": "Kılıç ucunun hareket hızı çok yüksek olduğu için hakemlere yardımcı olan elektrikli dokunuş ışıkları anında yanar."
+  },
+  {
+    "tr": "Judo",
+    "en": "Judo",
+    "ku": "Cûdo",
+    "description": "Judo, rakibin gücünü ona karşı kullanarak dengesini bozmaya ve onu güvenli biçimde mindere düşürmeye dayanan Japon savunma sporudur. Saygı, nezaket ve kendini kontrol etme ilkelerini öğretir.",
+    "classification_or_origin": "Savunma sanatı, 1882 yılında Japonya'da Jigoro Kano tarafından kuruldu",
+    "location_or_function": "Tatami adı verilen yumuşak minderlerde beyaz veya mavi özel kıyafetlerle yapılır",
+    "distinctive_feature": "Tekme ve yumruk yoktur; sporcular rakibin kalın kıyafetinden tutarak denge ve atış teknikleri uygular.",
+    "fascinating_detail": "Adı Japoncada 'nazik yol' anlamına gelir ve sporcular önce zarar görmeden nasıl düşeceklerini öğrenirler."
+  },
+  {
+    "tr": "Karate",
+    "en": "Karate",
+    "ku": "Karate",
+    "description": "Karate, hiçbir silah kullanmadan el, kol ve bacak teknikleriyle savunma yapmayı, dengeyi ve disiplini geliştiren köklü bir Japon dövüş sanatıdır. Kemer renkleri sporcunun eğitim seviyesini gösterir.",
+    "classification_or_origin": "Savunma sporu, Japonya'nın Okinawa Adası kökenli",
+    "location_or_function": "Dojo adı verilen eğitim salonlarında beyaz üniforma ve renkli kuşaklarla çalışılır",
+    "distinctive_feature": "Sporcular 'kata' adı verilen hayali rakiplere karşı düzenli savunma hareketlerini büyük bir odaklanmayla sergiler.",
+    "fascinating_detail": "Japoncada 'boş el' anlamına gelir çünkü bu sanatta herhangi bir alet değil yalnızca beden ve zihin uyumu kullanılır."
+  },
+  {
+    "tr": "Tekvando",
+    "en": "Taekwondo",
+    "ku": "Tekwando",
+    "description": "Tekvando, yüksek ve çevik tekme teknikleriyle tanınan, disiplin ve özgüven kazandıran Kore kökenli olimpik bir savunma sporudur. Müsabakalarda sporcular kask ve göğüs koruyucu giyerek güvenle yarışır.",
+    "classification_or_origin": "Savunma sporu, Güney Kore kökenli olimpik branş",
+    "location_or_function": "Spor salonlarında elektronik koruyucu yeleklerle puanlı karşılaşmalar yapılır",
+    "distinctive_feature": "Diğer savunma sporlarına göre çok daha hızlı, dönerek atılan ve yüksek ayak tekniklerine ağırlık verir.",
+    "fascinating_detail": "Adı Korecede 'ayak, el ve yol' sözcüklerinin birleşiminden oluşur ve 2000 yılından beri resmi olimpiyat sporudur."
+  },
+  {
+    "tr": "Kürek",
+    "en": "Rowing",
+    "ku": "Pêlaw",
+    "description": "Kürek, uzun ve ince bir teknenin içinde oturan sporcuların suya daldırdıkları kollarla uyum içinde ilerledikleri ritmik bir su sporudur. Sırt, bacak ve kol kaslarını aynı anda mükemmel biçimde güçlendirir.",
+    "classification_or_origin": "Su sporu, 19. yüzyıl İngiltere nehir yarışları kökenli",
+    "location_or_function": "Durgun göllerde, nehirlerde ve 2000 metrelik parkurlarda bireysel veya ekipçe yapılır",
+    "distinctive_feature": "Sporcular teknede gidiş yönüne sırtları dönük şekilde oturur ve kayan koltuklar üzerinde tüm vücutlarıyla çeker.",
+    "fascinating_detail": "Oxford ve Cambridge üniversiteleri arasında Thames Nehri'nde yapılan geleneksel yarış 1829 yılından beri düzenlenmektedir."
+  },
+  {
+    "tr": "Yelken",
+    "en": "Sailing",
+    "ku": "Babanî",
+    "description": "Yelken, motor sesi olmadan yalnızca rüzgarın gücünü geniş bezlerle yakalayarak su üzerinde süzülme sporudur. Doğa sevgisi, rüzgar yönünü okuma ve sabır gerektirir.",
+    "classification_or_origin": "Rüzgar ve su sporu, binlerce yıllık denizcilik geleneğinden doğdu",
+    "location_or_function": "Denizlerde ve büyük göllerde şamandıralarla işaretli parkurlarda yapılır",
+    "distinctive_feature": "Motor yerine direğe çekilen özel kumaşların açısı ayarlanarak rüzgara karşı zikzak çizip bile ilerlenebilir.",
+    "fascinating_detail": "Çocuklar sekiz yaşından itibaren 'Optimist' adı verilen küçük tek kişilik teknelerle bu spora güvenle başlayabilir."
+  },
+  {
+    "tr": "Sörf",
+    "en": "Surfing",
+    "ku": "Sorf",
+    "description": "Sörf, okyanus dalgalarının üzerinde özel bir tahtayla ayakta dengede kalarak kayma sporudur. Suyla bütünleşmeyi, hızlı denge kurmayı ve doğru dalgayı beklemeyi öğretir.",
+    "classification_or_origin": "Dalga sporu, Antik Polinezya ve Hawaii kültürü kökenli",
+    "location_or_function": "Güçlü dalgaların kıyıya ulaştığı okyanus ve deniz sahillerinde yapılır",
+    "distinctive_feature": "Sporcu önce yüzüstü yatıp kollarıyla kulaç atar, dalgayı yakaladığı an tahtanın üstünde hızla ayağa kalkar.",
+    "fascinating_detail": "Portekiz'in Nazare kıyılarında dev okyanus dalgaları neredeyse sekiz katlı bir bina yüksekliğine ulaşabilir."
+  },
+  {
+    "tr": "Dalış",
+    "en": "Diving",
+    "ku": "Noqbûn",
+    "description": "Dalış, hem yüksek platformlardan suya estetik taklalar atarak girmeyi hem de suyun derinliklerindeki renkli mercan ve balıkları keşfetmeyi kapsayan heyecanlı bir su sporudur.",
+    "classification_or_origin": "Su sporu, antik sünger avcılarından modern olimpik branşa uzanır",
+    "location_or_function": "Trambolinli havuzlarda gösteri sporu veya denizlerde sualtı keşfi olarak yapılır",
+    "distinctive_feature": "Havuz yarışmalarında sporcular suya girerken ne kadar az su sıçratırsa hakemlerden o kadar yüksek puan alır.",
+    "fascinating_detail": "Olimpiyatlarda en yüksek atlama kulesi tam 10 metre yüksekliğindedir ve sporcular suya saatte 50 kilometre hızla girer."
+  },
+  {
+    "tr": "Dağcılık",
+    "en": "Mountaineering",
+    "ku": "Çiyagerî",
+    "description": "Dağcılık, doğayla uyum içinde yüksek tepelere ve karlı zirvelere tırmanmayı amaçlayan macera dolu bir doğa sporudur. Ekip dayanışması, harita bilgisi ve hava koşullarını doğru değerlendirme becerisi kazandırır.",
+    "classification_or_origin": "Doğa ve keşif sporu, 18. yüzyıl Alpler tırmanışlarıyla yaygınlaştı",
+    "location_or_function": "Yüksek dağ silsilelerinde yürüyüş, kampçılık ve zirve tırmanışı olarak yapılır",
+    "distinctive_feature": "Sporcular soğuk rüzgara ve ince havaya karşı özel botlar, ipler ve sırt çantalarıyla uzun etaplar aşar.",
+    "fascinating_detail": "Dünyanın en yüksek noktası olan Everest'in zirvesine ilk kez 1953 yılında Edmund Hillary ve Tenzing Norgay ulaştı."
+  },
+  {
+    "tr": "Kaya Tırmanışı",
+    "en": "Rock climbing",
+    "ku": "Hilkişîna zinaran",
+    "description": "Kaya Tırmanışı, dik doğal duvarlarda veya renkli tutamaklı yapay salonlarda yalnızca el ve ayak gücüyle yukarı çıkma sporudur. Parmak gücü kadar bir sonraki adımı planlayan zihin çevikliği de ister.",
+    "classification_or_origin": "Doğa ve olimpik salon sporu, 2020'den beri Olimpiyat Oyunları'nda",
+    "location_or_function": "Doğal uçurum duvarlarında ve kapalı tırmanış duvarı salonlarında yapılır",
+    "distinctive_feature": "Emniyet kemeri, sağlam halatlar ve ellerin kaymasını önleyen beyaz magnezyum tozu kullanılarak dikey engeller aşılır.",
+    "fascinating_detail": "Olimpiyatların hız kategorisinde sporcular 15 metrelik dik duvarı beş saniyeden bile kısa sürede tırmanabilir."
+  },
+  {
+    "tr": "Bisiklet Sürme",
+    "en": "Cycling",
+    "ku": "Duçerxevanî",
+    "description": "Bisiklet Sürme, pedalları çevirerek hem çevreyi kirletmeden ulaşım sağlamayı hem de yollarda, dağ patikalarında ya da pistlerde yarışmayı kapsayan harika bir spordur. Dengeyi ve bacak kaslarını geliştirir.",
+    "classification_or_origin": "Tekerlekli dayanıklılık sporu, 19. yüzyıl Avrupa kökenli",
+    "location_or_function": "Asfalt yollarda, orman patikalarında ve eğimli ahşap velodrom pistlerinde yapılır",
+    "distinctive_feature": "İnsan kas enerjisini zincir ve dişlilerle tekerleklere aktararak yürümekten çok daha verimli yol almayı sağlar.",
+    "fascinating_detail": "Ünlü Fransa Turu yarışında sporcular üç hafta boyunca yaklaşık üç bin beş yüz kilometre pedal çevirirler."
+  },
+  {
+    "tr": "Motor Sporları",
+    "en": "Motorsport",
+    "ku": "Werzîşa motoran",
+    "description": "Motor Sporları, özel tasarlanmış yarış otomobilleri veya motosikletlerle yüksek hızda pistlerde ve ralli etaplarında yapılan teknoloji dolu yarışlardır. Pilotların refleksleri kadar mühendislerin tasarımı da belirleyicidir.",
+    "classification_or_origin": "Hız ve mühendislik sporu, 19. yüzyıl sonu Fransa kökenli",
+    "location_or_function": "Özel asfalt yarış pistlerinde, çöl parkurlarında ve toprak etaplarda düzenlenir",
+    "distinctive_feature": "Yarış sırasında pit alanına giren araçların dört lastiği ekip tarafından iki saniyeden kısa sürede değiştirilebilir.",
+    "fascinating_detail": "Formula 1 araçlarının aerodinamik tasarımı o kadar güçlü bastırma kuvveti üretir ki yüksek hızda teorik olarak bir tünelin tavanında ters gidebilirler."
+  },
+  {
+    "tr": "Olimpiyat",
+    "en": "Olympic Games",
+    "ku": "Olîmpiyat",
+    "description": "Olimpiyat, dünyanın dört bir yanından binlerce sporcunun barış ve dostluk içinde yarışmak üzere dört yılda bir buluştuğu en büyük uluslararası spor şölenidir. Yaz ve kış olmak üzere iki ayrı dönemde düzenlenir.",
+    "classification_or_origin": "Uluslararası spor organizasyonu, Antik Yunan'dan modern çağa uzanır",
+    "location_or_function": "Dünyanın farklı şehirlerinde yüzlerce spor dalında barışçıl rekabeti kutlar",
+    "distinctive_feature": "Bayrağında beş kıtanın birliğini simgeleyen mavi, sarı, siyah, yeşil ve kırmızı iç içe geçmiş beş halka bulunur.",
+    "fascinating_detail": "Oyunların başlangıcında yakılan meşale, Yunanistan'ın Antik Olympia kentinde güneş ışınlarının bir aynada odaklanmasıyla tutuşturulur."
+  },
+  {
+    "tr": "Turnuva",
+    "en": "Tournament",
+    "ku": "Tûrnûva",
+    "description": "Turnuva, çok sayıda sporcunun veya takımın belirli bir kura düzeni içinde karşılaşıp kazananın bir üst tura yükseldiği heyecanlı yarışmalar dizisidir. Eleme veya grup aşamaları şeklinde düzenlenebilir.",
+    "classification_or_origin": "Yarışma formatı, Orta Çağ şövalye karşılaşmalarından günümüze geldi",
+    "location_or_function": "Okullardan dünya çapındaki arenalara kadar şampiyonu belirlemek için düzenlenir",
+    "distinctive_feature": "Katılımcılar çeyrek final, yarı final ve final gibi aşamalardan geçerek tek bir birinci belirler.",
+    "fascinating_detail": "Tek eleme sisteminde sadece bir maç kaybeden ekip veda ettiği için her karşılaşma sürprizlere açık büyük bir heyecana sahne olur."
+  },
+  {
+    "tr": "Şampiyona",
+    "en": "Championship",
+    "ku": "Şampiyona",
+    "description": "Şampiyona, bir spor dalında ülke, kıta veya dünya genelindeki en iyiyi belirlemek için düzenlenen en üst düzey resmi yarışmadır. Kazanan sporcu veya takım bir sonraki döneme kadar en iyi unvanını taşır.",
+    "classification_or_origin": "Resmi zirve organizasyonu, federasyonlar tarafından düzenlenir",
+    "location_or_function": "Ulusal, Avrupa veya Dünya düzeyinde en yüksek unvanı belirler",
+    "distinctive_feature": "Ön elemeleri geçmeyi başaran en yetenekli sporcuların büyük finalde karşı karşıya geldiği zirve yarışıdır.",
+    "fascinating_detail": "Bazı büyük organizasyonlarda art arda üç kez zirveye çıkan takımlar, ödülü sonsuza kadar kendi müzelerinde saklama hakkı kazanır."
+  },
+  {
+    "tr": "Stadyum",
+    "en": "Stadium",
+    "ku": "Stadyûm",
+    "description": "Stadyum, on binlerce izleyicinin spor karşılaşmalarını rahatça izleyebilmesi için basamaklı tribünlerle çevrilmiş dev açık veya yarı kapalı spor alanıdır. Büyük maçlarda coşkulu tezahüratlarla yankılanır.",
+    "classification_or_origin": "Spor mimarisi, Antik Yunan'daki 'stadion' koşu alanından türemiştir",
+    "location_or_function": "Futbol maçları, atletizm yarışları ve büyük açılış törenlerine ev sahipliği yapar",
+    "distinctive_feature": "Ortadaki çim saha veya koşu alanını çepeçevre saran çok katlı seyirci tribünleri ve dev projektörleri vardır.",
+    "fascinating_detail": "Kuzey Kore ve Hindistan'daki en büyük örnekleri yüz binden fazla seyirciyi aynı anda ağırlayabilir."
+  },
+  {
+    "tr": "Antrenman",
+    "en": "Sports training",
+    "ku": "Perwerdehiya werzîşê",
+    "description": "Antrenman, sporcuların güçlenmek, yeni teknikler öğrenmek ve yarışmalara hazır olmak için düzenli olarak yaptığı planlı çalışmalardır. Isınma hareketleriyle başlar ve esneme hareketleriyle tamamlanır.",
+    "classification_or_origin": "Spor hazırlık süreci, bilimsel egzersiz yöntemlerine dayanır",
+    "location_or_function": "Sahalarda, salonlarda ve pistlerde beceri ile dayanıklılığı geliştirmek için yapılır",
+    "distinctive_feature": "Sadece maç günlerinde değil, kasları ve zihni adım adım geliştirmek için her hafta düzenli olarak tekrarlanır.",
+    "fascinating_detail": "Bilim insanları iyi bir uyku ve dinlenmenin de bu sürecin en az koşmak kadar önemli bir parçası olduğunu kanıtlamıştır."
+  },
+  {
+    "tr": "Hakem",
+    "en": "Referee",
+    "ku": "Hakem",
+    "description": "Hakem, bir spor karşılaşmasının adil, güvenli ve kurallara uygun biçimde oynanmasını sağlayan tarafsız görevlidir. Düdüğü, el işaretleri ve kartlarıyla oyunun düzenini korur.",
+    "classification_or_origin": "Spor görevlisi, modern kurallı sporların vazgeçilmez hakemi",
+    "location_or_function": "Sahada veya kenarda kuralları uygular, faulleri ve sayıları onaylar",
+    "distinctive_feature": "İki takımdan da farklı renkte forma giyer ve kararlarını düdük sesi ya da renkli kartlarla bildirir.",
+    "fascinating_detail": "Futboldaki sarı ve kırmızı kart fikri, 1966 yılında trafik ışıklarından esinlenen İngiliz Ken Aston tarafından ortaya atılmıştır."
+  },
+  {
+    "tr": "Taraftar",
+    "en": "Sports fan",
+    "ku": "Alîgir",
+    "description": "Taraftar, sevdiği bir takımı veya sporcuyu coşkulu alkışlar, bayraklar ve marşlarla destekleyen tutkulu spor izleyicisidir. Tribünlerde yarattığı enerji sporculara büyük moral verir.",
+    "classification_or_origin": "Spor kültürü, antik arenalardan günümüz tribünlerine uzanır",
+    "location_or_function": "Tribünlerde ve ekran başında takımına destek ve coşku verir",
+    "distinctive_feature": "Tuttuğu kulübün renklerinde atkı ve forma giyerek maç boyunca tezahüratlarla takıma moral sağlar.",
+    "fascinating_detail": "Meksika dalgası adı verilen ve tribünlerde sırayla ayağa kalkıp oturularak yapılan neşeli görsel şölen ilk kez 1986 Dünya Kupası'nda ünlendi."
+  },
+  {
+    "tr": "Pist",
+    "en": "Running track",
+    "ku": "Pîst",
+    "description": "Pist, koşu, bisiklet, buz pateni veya otomobil yarışlarının güvenli ve standart ölçülerde yapılması için özel olarak hazırlanmış yarış yoludur. Kulvar çizgileri her sporcunun kendi şeridinde kalmasını sağlar.",
+    "classification_or_origin": "Spor yüzeyi, uluslararası yarışma standartlarına göre inşa edilir",
+    "location_or_function": "Atletizm stadyumlarında, velodromlarda ve yarış merkezlerinde yer alır",
+    "distinctive_feature": "Atletizmde oval biçiminde, kiremit kırmızısı yumuşak kauçuk kaplamalı ve tam 400 metre uzunluğundadır.",
+    "fascinating_detail": "Dış şeritlerde koşan atletler virajda daha uzun mesafe katetmesin diye başlangıç çizgileri merdiven gibi öne kaydırılır."
+  },
+  {
+    "tr": "Kale (Spor)",
+    "en": "Goal (sports)",
+    "ku": "Qele (Werzîş)",
+    "description": "Kale, futbol, hentbol, hokey ve su topu gibi takım sporlarında takımların topu içine göndererek gol atmaya çalıştığı direkli ve fileli hedeftir. Önünde duran kaleci bu alanı korumakla görevlidir.",
+    "classification_or_origin": "Spor sahası hedefi, takım oyunlarının puan kazanma noktası",
+    "location_or_function": "Sahanın iki kısa kenarının tam ortasında yer alır",
+    "distinctive_feature": "İki dik direk, bir üst çubuk ve topun içeri girdiğini gösteren arkadaki fileden oluşur.",
+    "fascinating_detail": "Standart bir futbol sahasındaki genişliği tam 7,32 metre, yüksekliği ise 2,44 metredir ve 1863 yılından beri değişmemiştir."
+  },
+  {
+    "tr": "Ağ",
+    "en": "Net (sports)",
+    "ku": "Tor",
+    "description": "Ağ, voleybol, tenis ve badminton gibi oyunlarda sahayı ikiye bölen, basketbol ve futbolda ise topun sayı olduğunu gösteren örgülü iplerden yapılmış spor ekipmanıdır.",
+    "classification_or_origin": "Spor ekipmanı, balıkçı tekniklerinden esinlenerek sporlara uyarlandı",
+    "location_or_function": "Kort ortasında sınır çizer veya pota ile direklerin arkasında topu yakalar",
+    "distinctive_feature": "Göz göz örülmüş sağlam iplerden oluşur; hem sahanın diğer yanını görmeyi sağlar hem topu durdurur.",
+    "fascinating_detail": "Futbol direklerinin arkasına ilk kez 1891 yılında bir mühendisin aklına gelerek takıldı; öncesinde gol olup olmadığı sıkça tartışılıyordu."
+  },
+  {
+    "tr": "Skor",
+    "en": "Score (game)",
+    "ku": "Skor",
+    "description": "Skor, bir spor karşılaşmasında takımların veya oyuncuların o ana kadar kazandığı sayıların ya da gollerin toplam durumudur. Stadyumlardaki büyük ışıklı panolar herkese güncel durumu anlık gösterir.",
+    "classification_or_origin": "Yarışma ölçütü, müsabakanın sonucunu belirleyen sayısal kayıt",
+    "location_or_function": "Maç boyunca kimin önde olduğunu ve kazananı belirler",
+    "distinctive_feature": "İki rakibin puanlarını yan yana sayılarla gösteren ve maç sonunda kazananı ilan eden sonuç bilgisidir.",
+    "fascinating_detail": "Eskiden bu sözcük, çobanların ve hakemlerin sayıları unutmamak için tahta bir çubuğa bıçakla çentik atmasından doğmuştur."
+  },
+  {
+    "tr": "Rekor",
+    "en": "World record",
+    "ku": "Rekor",
+    "description": "Rekor, bir spor dalında o güne kadar ulaşılmış en hızlı süre, en uzun mesafe veya en yüksek puan anlamına gelen olağanüstü başarıdır. Sporcular her yarışta bu sınırı biraz daha ileri taşımaya çalışır.",
+    "classification_or_origin": "Spor başarısı ölçütü, resmi hakem ve hassas kronometrelerle onaylanır",
+    "location_or_function": "İnsan yeteneğinin sınırlarını ve spor tarihinin zirve anlarını belgeler",
+    "distinctive_feature": "Resmi kurallara uygun bir yarışta daha önce kaydedilmiş tüm dereceleri geride bırakan en iyi performanstır.",
+    "fascinating_detail": "Usain Bolt'un 2009 yılında 100 metreyi yalnızca 9,58 saniyede koşması hâlâ kırılamamış en ünlü atletizm başarısıdır."
+  },
+  {
+    "tr": "Atletizm",
+    "en": "Athletics",
+    "ku": "Atletîzm",
+    "description": "Atletizm, koşma, atlama ve atma gibi insanın temel fiziksel yeteneklerini ölçen yarışmaların tamamına verilen isimdir. Olimpiyat Oyunları'nın kalbi ve tüm sporların anası olarak kabul edilir.",
+    "classification_or_origin": "Temel sporlar topluluğu, Antik Yunan Olimpiyatları kökenli",
+    "location_or_function": "Stadyum pistlerinde ve saha içi çim alanlarında çok sayıda dalda yapılır",
+    "distinctive_feature": "Sürat koşularından yüksek atlamaya ve disk atmaya kadar onlarca farklı bireysel branşı tek çatı altında toplar.",
+    "fascinating_detail": "Olimpiyatların 'Daha Hızlı, Daha Yüksek, Daha Güçlü' sloganı doğrudan bu spor dalının ruhunu yansıtır."
+  },
+  {
+    "tr": "Kros",
+    "en": "Cross country running",
+    "ku": "Kros",
+    "description": "Kros, düz stadyum pistleri yerine çim, toprak, tepeler ve orman yolları gibi doğal arazilerde yapılan dayanıklılık koşusudur. Farklı zeminler ve hava koşulları yarışı daha heyecanlı hale getirir.",
+    "classification_or_origin": "Doğa koşusu dalı, 19. yüzyıl İngiltere okulları kökenli",
+    "location_or_function": "Sonbahar ve kış aylarında parklarda, çayırlarda ve doğal parkurlarda yapılır",
+    "distinctive_feature": "Sporcular çamurlu yollar, küçük yokuşlar ve çim düzlükler boyunca doğayla iç içe koşar.",
+    "fascinating_detail": "Bireysel bir yarış gibi görünse de en hızlı bitiren takım arkadaşlarının sıralamaları toplanarak takım şampiyonu da seçilir."
+  },
+  {
+    "tr": "Dekatlon",
+    "en": "Decathlon",
+    "ku": "Dekatlon",
+    "description": "Dekatlon, tek bir atletin iki gün boyunca tam on farklı atletizm dalında yarıştığı çok zorlu bir çoklu yarışmadır. Hem hızlı koşmak hem yükseğe atlamak hem de uzağa atmak gerekir.",
+    "classification_or_origin": "Çoklu atletizm dalı, 1912 Stockholm Olimpiyatları'ndan beri olimpik",
+    "location_or_function": "İki güne yayılan on farklı pist ve saha etkinliğinden toplam puan toplanır",
+    "distinctive_feature": "Dört koşu, üç atlama ve üç atma yarışında birden yüksek başarı gösteren en çok yönlü atlet kazanır.",
+    "fascinating_detail": "Bu zorlu onlu yarışı olimpiyatlarda kazanan sporcuya geleneksel olarak 'Dünyanın En Büyük Atleti' unvanı verilir."
+  },
+  {
+    "tr": "Maraton",
+    "en": "Marathon",
+    "ku": "Maraton",
+    "description": "Maraton, tam 42 kilometre 195 metre uzunluğundaki parkurda yapılan dünyanın en ünlü uzun mesafe yol koşusudur. Büyük bir sabır, güçlü bir kalp ve aylarca süren hazırlık gerektirir.",
+    "classification_or_origin": "Uzun mesafe yol koşusu, Antik Yunan efsanesinden esinlenmiştir",
+    "location_or_function": "Büyük şehirlerin sokaklarında ve olimpiyatların kapanış gününde koşulur",
+    "distinctive_feature": "Tam 42.195 metrelik mesafeyi kesintisiz adımlarla tamamlamaya dayanan büyük dayanıklılık sınavıdır.",
+    "fascinating_detail": "Mesafenin sonundaki 195 metrelik ilginç küsürat, 1908 Londra Olimpiyatları'nda yarış kraliyet sarayının önünden başlasın diye eklenmiştir."
+  },
+  {
+    "tr": "Cirit Atma",
+    "en": "Javelin throw",
+    "ku": "Avêtina cîrîtê",
+    "description": "Cirit Atma, sporcuların kısa bir hızlanma koşusunun ardından ince, uzun ve sivri uçlu bir mızrağı olabildiğince uzağa fırlattığı atletizm dalıdır. Omuz esnekliği ve kusursuz fırlatma açısı çok önemlidir.",
+    "classification_or_origin": "Atletizm atma dalı, Antik Yunan pentatlon oyunlarından günümüze geldi",
+    "location_or_function": "Stadyum içindeki özel koşu yolu ve geniş çim iniş alanında yapılır",
+    "distinctive_feature": "Fırlatılan yaklaşık 2,5 metrelik ince araç, geçerli sayılması için çim zemine sivri ucuyla değmelidir.",
+    "fascinating_detail": "Profesyonel atletler bu aerodinamik aracı neredeyse bir futbol sahasının bir ucundan diğer ucuna, 98 metre uzağa fırlatabilir."
+  },
+  {
+    "tr": "Gülle Atma",
+    "en": "Shot put",
+    "ku": "Avêtina guleyê",
+    "description": "Gülle Atma, sporcuların boyun hizasında tuttukları ağır bir metal küreyi küçük bir dairenin içinden tek elle olabildiğince uzağa iterek fırlattığı güç sporudur. Patlayıcı bacak ve gövde kuvveti gerektirir.",
+    "classification_or_origin": "Atletizm atma dalı, İskoçya'nın geleneksel ağır taş fırlatma oyunlarından doğdu",
+    "location_or_function": "Yaklaşık iki metre çapındaki beton çemberin içinden çim alana doğru yapılır",
+    "distinctive_feature": "Ağır demir küre top gibi savrularak değil, çene yanından güçlü bir itiş hareketiyle ileriye gönderilir.",
+    "fascinating_detail": "Erkek yarışmalarında kullanılan çelik top tam 7,26 kilogram ağırlığındadır; bu neredeyse iki büyük karpuzun ağırlığına eşittir."
+  }
+]

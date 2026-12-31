@@ -1,0 +1,822 @@
+[
+  {
+    "tr": "Gitar",
+    "en": "Guitar",
+    "ku": "Gîtar",
+    "description": "Genellikle altı teli olan, parmaklarla ya da pena ile çalınan çok sevilen bir telli çalgıdır. Kamp ateşlerinin etrafında, konser salonlarında ve evlerde sıcak ezgiler yayar.",
+    "classification_or_origin": "Telli Çalgı (İspanya Kökenli Modern Biçim)",
+    "location_or_function": "Müzik gruplarında ve solo performanslarda hem ritim hem de ezgi çalmak için kullanılır.",
+    "distinctive_feature": "Sekiz rakamına benzeyen ahşap gövdesi, ortadaki ses deliği ve uzun perdeli sapıyla hemen tanınır.",
+    "fascinating_detail": "Akustik türleri ahşap gövdesiyle sesi doğal olarak büyütürken, elektrikli türleri mıknatıslı manyetiklerle sesi hoparlöre iletir."
+  },
+  {
+    "tr": "Piyano",
+    "en": "Piano",
+    "ku": "Piyano",
+    "description": "Siyah ve beyaz tuşlarına basıldığında içindeki küçük keçe çekiçlerin tellere vurmasıyla ses çıkaran görkemli bir çalgıdır. Hem çok yumuşak ninniler hem de güçlü senfoniler çalabilir.",
+    "classification_or_origin": "Tuşlu ve Telli Çalgı (İtalya Kökenli)",
+    "location_or_function": "Konser salonlarında, müzik okullarında ve evlerde tek başına veya orkestrayla birlikte çalınır.",
+    "distinctive_feature": "Standart bir modelinde 52 beyaz ve 36 siyah olmak üzere toplam 88 tuş bulunur.",
+    "fascinating_detail": "İlk icat edildiğinde adı 'hem yumuşak hem güçlü çalabilen' anlamında İtalyanca 'pianoforte' olarak konmuştur."
+  },
+  {
+    "tr": "Keman",
+    "en": "Violin",
+    "ku": "Keman",
+    "description": "Çene ile omuz arasına yerleştirilip at kılından yapılmış bir yayla telleri titreştirilerek çalınan zarif çalgıdır. İnsan sesine en yakın ve en duygulu tınılardan birine sahiptir.",
+    "classification_or_origin": "Yaylı Çalgı (İtalya Kökenli)",
+    "location_or_function": "Senfoni orkestralarının ve oda müziğinin en ince, en parlak melodilerini seslendirir.",
+    "distinctive_feature": "Sadece dört teli vardır ve sapında perde çizgisi bulunmadığı için notalar parmak hafızasıyla basılır.",
+    "fascinating_detail": "Tek bir enstrümanı usta bir yapımcının elde şekillendirmesi için 70'ten fazla ayrı ahşap parça kusursuzca birleştirilir."
+  },
+  {
+    "tr": "Heykel",
+    "en": "Sculpture",
+    "ku": "Peyker",
+    "description": "Taş, mermer, ahşap, kil veya bronz gibi malzemelerin oyulup şekillendirilmesiyle oluşturulan üç boyutlu sanat eseridir. Etrafında dönüp her açıdan inceleyebiliriz.",
+    "classification_or_origin": "Üç Boyutlu Görsel Sanat",
+    "location_or_function": "Müzelerde, parklarda ve meydanlarda önemli insanları, hayvanları veya soyut fikirleri ölümsüzleştirir.",
+    "distinctive_feature": "Düz bir kağıt üzerindeki çizimden farklı olarak gerçek derinliğe, hacme ve dokunulabilir yüzeylere sahiptir.",
+    "fascinating_detail": "İnsanların taş ve fildişinden yonttuğu en eski üç boyutlu figürler 35 bin yıldan daha yaşlıdır."
+  },
+  {
+    "tr": "Tiyatro",
+    "en": "Theater",
+    "ku": "Şano",
+    "description": "Oyuncuların bir hikayeyi sahnede seyircilerin önünde canlı olarak, kostüm, ışık ve dekor eşliğinde canlandırdığı köklü sahne sanatıdır.",
+    "classification_or_origin": "Canlı Sahne Sanatı (Antik Yunan Kökenli)",
+    "location_or_function": "Sahnelerde ve açık hava amfilerinde insanlara hem eğlence hem de farklı hayatları anlama fırsatı sunar.",
+    "distinctive_feature": "Her gösteri canlı oynandığı için hiçbir temsil bir öncekinin tamamen aynısı değildir ve seyirci alkışla hikayeye katılır.",
+    "fascinating_detail": "Antik dönemdeki taş açık hava sahneleri o kadar kusursuz tasarlanmıştır ki mikrofon olmadan bile en arka sıradan fısıltılar duyulabilirdi."
+  },
+  {
+    "tr": "Sinema",
+    "en": "Cinema",
+    "ku": "Sînema",
+    "description": "Hareketli görüntüleri, sesleri, müziği ve oyunculuğu birleştirerek dev perdede hikayeler anlatan modern sanat dalıdır. 'Yedinci sanat' olarak da adlandırılır.",
+    "classification_or_origin": "Görsel-İşitsel Sanat (19. Yüzyıl Sonu)",
+    "location_or_function": "Karanlık salonlarda izleyicileri tarihe, uzaya veya masal diyarlarına yolculuğa çıkarır.",
+    "distinctive_feature": "Saniyede genellikle 24 ayrı hareketsiz fotoğraf karesini art arda hızla göstererek gözümüzde akıcı hareket illüzyonu yaratır.",
+    "fascinating_detail": "1895 yılında Paris'te yapılan ilk gösterimlerde istasyona yaklaşan tren görüntüsünü gören seyirciler şaşkınlıktan yerlerinden sıçramıştı."
+  },
+  {
+    "tr": "Flüt",
+    "en": "Flute",
+    "ku": "Bilûr",
+    "description": "İçine nefes üflenerek ve parmaklarla delikleri kapatıp açarak kuş cıvıltısı gibi berrak sesler çıkarılan nefesli çalgıdır. İlk müzik derslerinin en yakın arkadaşıdır.",
+    "classification_or_origin": "Üflemeli Çalgı (Tarih Öncesi Kökenli)",
+    "location_or_function": "Okul korolarından dev orkestralara kadar hafif, akıcı ve parlak melodiler çalmak için kullanılır.",
+    "distinctive_feature": "İçinde kamış veya titreşen dil yoktur; ses, hava akımının keskin ağız kenarına çarpmasıyla doğrudan oluşur.",
+    "fascinating_detail": "Arkeologların mağaralarda bulduğu yaklaşık 40 bin yıllık kemik örnekleri, bilinen en eski müzik aletlerinden biridir."
+  },
+  {
+    "tr": "Davul",
+    "en": "Drum",
+    "ku": "Dahol",
+    "description": "Silindir biçimli bir kasnağın iki yanına gerilmiş yüzeylere tokmak veya elle vurularak çalınan güçlü ritim çalgısıdır. Bayramların, şenliklerin ve halk oyunlarının kalp atışıdır.",
+    "classification_or_origin": "Vurmalı Çalgı (Evrensel Antik Köken)",
+    "location_or_function": "Müziğe tempo verir, dansçıların adımlarını düzenler ve eskiden uzak mesafelere haber göndermek için kullanılırdı.",
+    "distinctive_feature": "Bir eldeki kalın tokmakla derin tok vuruşlar, diğer eldeki ince çubukla kıvrak ritimler aynı anda çıkarılabilir.",
+    "fascinating_detail": "Anadolu geleneklerinde ramazan gecelerinde sokaklarda maniler söyleyerek insanları sahura uyandıran en ünlü çalgıdır."
+  },
+  {
+    "tr": "Bağlama",
+    "en": "Baglama (Turkish Lute)",
+    "ku": "Tembûr",
+    "description": "Anadolu'nun en köklü telli halk çalgısıdır; uzun sapı ve armut biçimli teknesiyle yüzlerce yıldır ozanların türkülerine eşlik eder. Saz adıyla da yaygın olarak bilinir.",
+    "classification_or_origin": "Anadolu Halk Çalgısı (Orta Asya Kopuz Geleneği)",
+    "location_or_function": "Halk müziğinde, aşık atışmalarında ve şenliklerde hikayeleri ve duyguları ezgiye döker.",
+    "distinctive_feature": "Genellikle üç grup halinde yedi teli vardır ve sapına sarılı hareketli misina perdeleriyle özgün halk ezgileri çalınır.",
+    "fascinating_detail": "Teknesi en iyi sesi vermesi için çoğunlukla dut, ardıç, kestane veya ceviz ağaçlarından özenle oyulur ya da dilimlenerek birleştirilir."
+  },
+  {
+    "tr": "Şiir",
+    "en": "Poetry",
+    "ku": "Helbest",
+    "description": "Duyguları, hayalleri ve doğanın güzelliklerini ritimli, uyaklı ve özenle seçilmiş dizelerle anlatan en eski söz sanatıdır. Kelimelerle yapılan bir müzik gibidir.",
+    "classification_or_origin": "Sözlü ve Yazılı Edebiyat Türü",
+    "location_or_function": "Kitaplarda, şarkı sözlerinde ve sahnelerde az kelimeyle çok derin anlamlar ve duygular uyandırır.",
+    "distinctive_feature": "Düz yazı gibi satır sonuna kadar gitmez; dizeler ve kıtalar halinde ritmik bir düzenle yazılır.",
+    "fascinating_detail": "Yazının henüz icat edilmediği çağlarda insanlar önemli tarih olaylarını unutmamak için kafiyeli dizelerle ezberleyip aktarırdı."
+  },
+  {
+    "tr": "Roman",
+    "en": "Novel",
+    "ku": "Roman",
+    "description": "Pek çok karakterin başından geçen olayları, düşüncelerini ve yaşadıkları dünyayı ayrıntılı biçimde anlatan uzun kurgu kitabıdır. Okurken bambaşka hayatlara misafir oluruz.",
+    "classification_or_origin": "Uzun Kurgu Edebiyat Türü",
+    "location_or_function": "Kütüphanelerde ve okuma köşelerinde hayal gücünü genişletir, empati ve kelime hazinesini geliştirir.",
+    "distinctive_feature": "Kısa hikayelerden farklı olarak geniş bir zaman dilimine yayılır ve birden fazla yan olay örgüsünü içinde barındırır.",
+    "fascinating_detail": "11. yüzyılda Japonya'da Murasaki Shikibu tarafından yazılan 'Genji'nin Hikayesi' dünyanın ilk uzun kurgu eseri kabul edilir."
+  },
+  {
+    "tr": "Destan",
+    "en": "Epic",
+    "ku": "Destan",
+    "description": "Ulusların tarihindeki büyük göçleri, kahramanlıkları, doğal olayları ve unutulmaz mücadeleleri olağanüstü öğelerle anlatan uzun, görkemli halk anlatısıdır.",
+    "classification_or_origin": "Sözlü Halk Edebiyatı Türü",
+    "location_or_function": "Bir toplumun ortak hafızasını, cesaret değerlerini ve tarihini nesilden nesile aktarır.",
+    "distinctive_feature": "Sıradan günlük olaylar yerine olağanüstü güçlere sahip kahramanları ve tüm toplumu etkileyen büyük serüvenleri işler.",
+    "fascinating_detail": "Mezopotamya'da kil tabletlere yazılmış 4 bin yıllık Gılgamış anlatısı, günümüze ulaşan en eski kahramanlık öyküsüdür."
+  },
+  {
+    "tr": "Dans",
+    "en": "Dance",
+    "ku": "Reqis",
+    "description": "Müziğin ritmine uyarak bedeni zarif, enerjik ve uyumlu hareketlerle ifade etme sanatıdır. Dünyanın her kültüründe sevinçleri ve hikayeleri paylaşmanın en canlı yoludur.",
+    "classification_or_origin": "Ritmik Hareket ve Sahne Sanatı",
+    "location_or_function": "Kutlamalarda, sahnelerde ve spor salonlarında bedensel dengeyi geliştirir ve duyguları sözsüz anlatır.",
+    "distinctive_feature": "Hiç kelime kullanmadan sadece adımlar, duruşlar ve ritimle sevinçten hüzne kadar her duyguyu gösterebilir.",
+    "fascinating_detail": "Sadece insanlar değil, bal arıları da kovan arkadaşlarına çiçeklerin yönünü ve uzaklığını özel bir 'sallanma hareketi' ile tarif eder."
+  },
+  {
+    "tr": "Bale",
+    "en": "Ballet",
+    "ku": "Bale",
+    "description": "Klasik müzik eşliğinde son derece zarif duruşlar, yüksek sıçramalar ve parmak ucu dönüşleriyle hikaye anlatan köklü bir sahne dansı sanatıdır.",
+    "classification_or_origin": "Klasik Sahne Dansı (Rönesans İtalyası ve Fransa)",
+    "location_or_function": "Opera ve konser sahnelerinde Kuğu Gölü veya Fındıkkıran gibi masalsı eserleri sözsüz olarak canlandırır.",
+    "distinctive_feature": "Özel sertleştirilmiş saten pabuçlar sayesinde sanatçılar ağırlıklarını tamamen ayak parmaklarının ucunda taşıyabilir.",
+    "fascinating_detail": "Hareketlerin neredeyse tüm uluslararası isimleri 17. yüzyılda Fransa'da sistemleştirildiği için bugün hâlâ Fransızca olarak söylenir."
+  },
+  {
+    "tr": "Opera",
+    "en": "Opera",
+    "ku": "Opera",
+    "description": "Tiyatro oyununun baştan sona canlı bir orkestra eşliğinde güçlü şarkıcılar tarafından ezgiyle söylendiği görkemli sahne sanatıdır.",
+    "classification_or_origin": "Müzikli Sahne Sanatı (16. Yüzyıl Sonu İtalya)",
+    "location_or_function": "Akustiği özel tasarlanmış büyük salonlarda müzik, drama, kostüm ve dekoru tek sahnede birleştirir.",
+    "distinctive_feature": "Sanatçılar mikrofon kullanmadan, özel nefes ve ses teknikleriyle yüzlerce kişilik salonun en arkasına seslerini ulaştırır.",
+    "fascinating_detail": "İtalyancada 'eserler' anlamına gelen bu sanat dalının en ünlü yapılarından biri olan Sidney binasının çatısı dev yelkenlere benzer."
+  },
+  {
+    "tr": "Resim",
+    "en": "Painting",
+    "ku": "Wêne",
+    "description": "Çizgiler, renkler ve şekiller kullanarak gördüğümüz dünyayı ya da hayalimizdeki evrenleri düz bir yüzeye aktarma sanatıdır. Çocukların ilk ve en özgür ifade biçimidir.",
+    "classification_or_origin": "İki Boyutlu Görsel Sanat",
+    "location_or_function": "Kağıtlarda, tuvallerde, kitaplarda ve duvarlarda hayal gücünü görünür kılar.",
+    "distinctive_feature": "Işık, gölge, perspektif ve renk karışımlarıyla düz bir yüzeyde derinlik ve canlılık hissi uyandırır.",
+    "fascinating_detail": "İnsanlar henüz yazı yazmayı bilmezken bile 40 bin yıl önce mağara duvarlarına kömür ve toprak boyalarla hayvan figürleri çizmiştir."
+  },
+  {
+    "tr": "Fotoğraf",
+    "en": "Photograph",
+    "ku": "Wêneya kamerayê",
+    "description": "Işığın bir mercekten geçerek algılayıcıya veya filme düşmesiyle bir anı sonsuza dek donduran görsel sanat ve belgeleme yöntemidir.",
+    "classification_or_origin": "Optik Görsel Sanat (19. Yüzyıl İcadı)",
+    "location_or_function": "Albümlerde, gazetelerde, bilim çalışmalarında ve sergilerde önemli anları ve doğayı kaydeder.",
+    "distinctive_feature": "Kelime Yunancada 'ışıkla çizmek' anlamına gelir; doğru ışık ve kadrajla saniyenin binde birini yakalayabilir.",
+    "fascinating_detail": "Tarihte çekilen ilk kalıcı manzara karesi 1826 yılında elde edildi ve güneş ışığının görüntüyü kaydetmesi tam 8 saat sürdü."
+  },
+  {
+    "tr": "Film",
+    "en": "Movie",
+    "ku": "Fîlm",
+    "description": "Senaryo, kamera çekimleri, kurgu, ses efektleri ve müzikle bir araya getirilmiş hareketli hikaye eseridir. Animasyon, belgesel, macera ve komedi gibi pek çok türü vardır.",
+    "classification_or_origin": "Görsel-İşitsel Anlatı Eseri",
+    "location_or_function": "Sinema salonlarında ve ekranlarda eğlendirir, öğretir ve farklı dünyaları gözler önüne serer.",
+    "distinctive_feature": "Yönetmen, oyuncu, kameraman, kostümcü ve besteci gibi onlarca farklı mesleğin ekip çalışmasıyla ortaya çıkar.",
+    "fascinating_detail": "Tek bir uzun metrajlı animasyon yapımında karakterlerin hareket etmesi için sanatçılar yüz binden fazla ayrı kare çizer veya modeller."
+  },
+  {
+    "tr": "Müzik",
+    "en": "Music",
+    "ku": "Muzîk",
+    "description": "Seslerin ve sessizliklerin ritim, melodi ve uyum içinde düzenlenmesiyle oluşan evrensel sanattır. Farklı diller konuşan insanlar bile aynı ezgide buluşabilir.",
+    "classification_or_origin": "İşitsel Evrensel Sanat",
+    "location_or_function": "Günlük yaşamda, kutlamalarda ve dinlenme anlarında duyguları harekete geçirir ve hafızayı güçlendirir.",
+    "distinctive_feature": "Hem insan sesiyle hem de yüzlerce çeşit enstrümanla üretilebilir; zamana yayılan ses dalgalarından oluşur.",
+    "fascinating_detail": "Bilim insanları bir enstrüman çalmanın beynin neredeyse tüm bölgelerini aynı anda çalıştıran tam bir 'beyin jimnastiği' olduğunu keşfetmiştir."
+  },
+  {
+    "tr": "Şarkı",
+    "en": "Song",
+    "ku": "Stran",
+    "description": "İnsan sesinin bir melodiye eşlik ederek anlamlı sözler söylediği, genellikle birkaç dakikalık kısa ve akılda kalıcı müzik eseridir.",
+    "classification_or_origin": "Sözlü Müzik Formu",
+    "location_or_function": "Sevinçleri, hikayeleri, ninnileri ve arkadaşlığı ezgili sözlerle paylaşmayı sağlar.",
+    "distinctive_feature": "Çoğunlukla tekrar eden akılda kalıcı bir nakarat bölümüne ve ona bağlanan kıtalara sahiptir.",
+    "fascinating_detail": "Kambur balinalar okyanusun altında kilometrelerce öteden duyulabilen ve her yıl değişen uzun, karmaşık ezgili çağrılar söylerler."
+  },
+  {
+    "tr": "Melodi",
+    "en": "Melody",
+    "ku": "Awaz",
+    "description": "Farklı yükseklikteki notaların arka arkaya anlamlı ve akıcı bir sıra izlemesiyle oluşan, mırıldanıp hatırladığımız ana ezgi çizgisidir.",
+    "classification_or_origin": "Temel Müzik Öğesi",
+    "location_or_function": "Bir müzik parçasının kimliğini oluşturur ve dinleyicinin hafızasında kalmasını sağlar.",
+    "distinctive_feature": "Tıpkı kelimelerin birleşip cümle kurması gibi, notaların inişli çıkışlı dizilimiyle müzikal bir cümle yaratır.",
+    "fascinating_detail": "İnsan beyni sevdiği bir ezgiyi o kadar iyi saklar ki bazen sadece ilk üç notasını duyduğumuzda tüm parçayı tanıyabiliriz."
+  },
+  {
+    "tr": "Ritim",
+    "en": "Rhythm",
+    "ku": "Rîtîm",
+    "description": "Seslerin ve vuruşların zaman içinde düzenli aralıklarla tekrarlanmasıyla oluşan akış ve tempodur. Kalp atışımız ve yürüyüş adımlarımız doğamızdaki ilk örnekleridir.",
+    "classification_or_origin": "Temel Müzik ve Hareket Öğesi",
+    "location_or_function": "Müziğe canlılık, hız ve düzen verir; dansçıların ve müzisyenlerin aynı anda uyumlu hareket etmesini sağlar.",
+    "distinctive_feature": "Hiç nota veya enstrüman olmadan bile sadece elleri çırparak veya masaya hafifçe vurarak oluşturulabilir.",
+    "fascinating_detail": "Kakadu papağanları, müzikteki düzenli vuruşları duyup tempo tutarak kafalarını ve ayaklarını uyumlu sallayabilen nadir hayvanlardandır."
+  },
+  {
+    "tr": "Nota",
+    "en": "Musical Note",
+    "ku": "Nota",
+    "description": "Seslerin ne kadar ince ya da kalın olduğunu ve ne kadar uzun çalınacağını kağıt üzerinde gösteren özel müzik alfabesi işaretleridir.",
+    "classification_or_origin": "Müzik Yazım Sistemi (Orta Çağ Avrupa Kökenli)",
+    "location_or_function": "Beş çizgili dizek üzerine yazılarak bir besteyi dünyanın her yerindeki müzisyenlerin aynı şekilde çalmasını sağlar.",
+    "distinctive_feature": "Do, Re, Mi, Fa, Sol, La, Si adında yedi temel basamaktan oluşur ve şekli süresini gösterir.",
+    "fascinating_detail": "Bu yedi ünlü hece adı, yaklaşık bin yıl önce İtalyan müzik öğretmeni Guido d'Arezzo tarafından Latince bir ilahinin ilk hecelerinden türetilmiştir."
+  },
+  {
+    "tr": "Koro",
+    "en": "Choir",
+    "ku": "Koro",
+    "description": "Pek çok şarkıcının bir şef yönetiminde, farklı ses tonlarını harika bir uyumla birleştirerek birlikte şarkı söylediği müzik topluluğudur.",
+    "classification_or_origin": "Toplu Vokal Müzik Grubu",
+    "location_or_function": "Okullarda, konser salonlarında ve festivallerde insan sesinin çok sesli gücünü sergiler.",
+    "distinctive_feature": "İnce ve kalın insan sesleri (soprano, alto, tenor, bas) bir arada tınlayarak tek bir sesten çok daha zengin bir uyum üretir.",
+    "fascinating_detail": "Bir topluluk halinde şarkı söylerken insanların nefes alışları senkronize olur ve kalp atış ritimleri bile birbirine uyum sağlar."
+  },
+  {
+    "tr": "Orkestra",
+    "en": "Orchestra",
+    "ku": "Orkestra",
+    "description": "Yaylı, üflemeli ve vurmalı onlarca farklı çalgıyı çalan müzisyenlerin bir şefin bageti eşliğinde tek bir dev müzik makinesi gibi birlikte çaldığı topluluktur.",
+    "classification_or_origin": "Büyük Çalgı Topluluğu",
+    "location_or_function": "Senfoniler, film müzikleri ve konserlerde yüzlerce yıllık görkemli eserleri seslendirir.",
+    "distinctive_feature": "Büyük bir senfoni topluluğunda 80 ila 100 müzisyen yarım daire düzeninde oturarak aynı anda uyum içinde çalar.",
+    "fascinating_detail": "Her konser başlamadan önce tüm müzisyenler çalgılarını obua enstrümanının çıkardığı tek bir 'La' sesine göre akort eder."
+  },
+  {
+    "tr": "Viyolonsel",
+    "en": "Cello",
+    "ku": "Viyolonsel",
+    "description": "Keman ailesinin büyük, derin ve sıcak sesli üyesidir; oturularak iki diz arasında tutulur ve altındaki metal çubukla yere yaslanarak yayla çalınır. Çello adıyla da tanınır.",
+    "classification_or_origin": "Büyük Yaylı Çalgı (16. Yüzyıl İtalya)",
+    "location_or_function": "Orkestralarda ve solo eserlerde kadifemsi, derin ve huzur verici bas-orta ezgileri seslendirir.",
+    "distinctive_feature": "Omuza değil yere dayanan pik adı verilen çubuğa oturur ve kemandan yaklaşık iki kat daha büyüktür.",
+    "fascinating_detail": "Çıkardığı sıcak ve derin tını aralığının, insanın doğal konuşma sesine en yakın enstrüman tınısı olduğu söylenir."
+  },
+  {
+    "tr": "Trompet",
+    "en": "Trumpet",
+    "ku": "Trompet",
+    "description": "Parlak sarı pirinçten yapılmış, dudakların ağızlıkta titreştirilmesi ve üç piston tuşuna basılmasıyla güçlü, coşkulu sesler çıkaran nefesli çalgıdır.",
+    "classification_or_origin": "Bakır Üflemeli Çalgı (Antik Kökenli)",
+    "location_or_function": "Caz gruplarında, bandolarda ve senfoni orkestralarında parlak, görkemli ve enerjik ezgiler çalar.",
+    "distinctive_feature": "Sadece üç adet parmak tuşuna sahip olmasına rağmen dudak gerginliğini değiştirerek onlarca farklı nota çıkarabilir.",
+    "fascinating_detail": "Kıvrımlı metal borusu tamamen düzleştirilip açılsa yaklaşık 1,5 metre uzunluğunda olur; eski çağlarda kraliyet duyurularında kullanılırdı."
+  },
+  {
+    "tr": "Saksafon",
+    "en": "Saxophone",
+    "ku": "Saksofon",
+    "description": "Parlak metal gövdesi ve yukarı kıvrık J biçimli ucuyla tanınan, caz müziğinin en ünlü ve duygulu nefesli çalgısıdır.",
+    "classification_or_origin": "Kamışlı Üflemeli Çalgı (1840'lar, Belçika)",
+    "location_or_function": "Caz, pop ve bando müziklerinde yumuşak, akıcı ve etkileyici sololar seslendirir.",
+    "distinctive_feature": "Pirinç metalden yapılsa da ağızlığında ince ahşap kamış bulunduğu için tahta üflemeliler ailesinde yer alır.",
+    "fascinating_detail": "Mucidi Adolphe Sax, bakır çalgıların güçlü sesini tahta çalgıların kıvraklığıyla birleştirmek için bu enstrümanı sıfırdan tasarlamıştır."
+  },
+  {
+    "tr": "Klarnet",
+    "en": "Clarinet",
+    "ku": "Klarnet",
+    "description": "Genellikle siyah abanoz ağacından yapılan, tek kamışlı ağızlığı ve metal tuşlarıyla hem neşeli hem de hüzünlü ezgileri ustalıkla çalabilen nefesli çalgıdır.",
+    "classification_or_origin": "Tahta Üflemeli Çalgı (18. Yüzyıl Almanya)",
+    "location_or_function": "Klasik müzikte, cazda, Balkan ve Türk müziğinde çok geniş ses aralığıyla başrol üstlenir.",
+    "distinctive_feature": "Düz silindirik gövdesi ve hafifçe genişleyen çan biçimli alt ucuyla çok kıvrak ve yumuşak bir tınıya sahiptir.",
+    "fascinating_detail": "İsmi İtalyancada 'küçük berrak borazan' anlamına gelen 'clarino' sözcüğünden türemiştir ve neredeyse dört oktav genişliğinde ses verebilir."
+  },
+  {
+    "tr": "Arp",
+    "en": "Harp",
+    "ku": "Çeng",
+    "description": "Üçgen biçimli zarif çerçevesine gerilmiş onlarca teli iki elin parmaklarıyla okşarcasına çalınan, masalsı ve su damlası gibi berrak sesli çalgıdır.",
+    "classification_or_origin": "Antik Telli Çalgı (Mezopotamya ve Mısır Kökenli)",
+    "location_or_function": "Orkestralarda ve solo dinletilerde rüya gibi, büyülü ve huzurlu ses atmosferleri yaratır.",
+    "distinctive_feature": "Konser modellerinde yaklaşık 47 tel bulunur ve çalan kişinin notaları karıştırmaması için bazı teller kırmızı ve maviye boyanır.",
+    "fascinating_detail": "Ayak kısmındaki yedi pedal sayesinde müzisyen ellerini tellerden ayırmadan tüm tellerin ses yüksekliğini anında değiştirebilir."
+  },
+  {
+    "tr": "Akordeon",
+    "en": "Accordion",
+    "ku": "Akordeon",
+    "description": "Ortadaki katlanabilir körüğünü iki kolla açıp kapatırken bir yandaki tuşlara, diğer yandaki düğmelere basılarak çalınan taşınabilir nefesli çalgıdır.",
+    "classification_or_origin": "Körüklü Tuşlu Çalgı (19. Yüzyıl Avrupa)",
+    "location_or_function": "Halk danslarında, sokak müziğinde ve Kafkas ile Avrupa ezgilerinde tek başına küçük bir orkestra gibi çalar.",
+    "distinctive_feature": "Nefes yerine körükle içeri ve dışarı çekilen hava, içerideki minik metal dilleri titreştirerek güçlü ses üretir.",
+    "fascinating_detail": "Sol el tarafındaki düğmelerle aynı anda akor basarken sağ el ile melodi çalabildiği için 'göğüste taşınan piyano' olarak anılır."
+  },
+  {
+    "tr": "Zurna",
+    "en": "Zurna (Traditional Reed Pipe)",
+    "ku": "Zirne",
+    "description": "Açık havada kilometrelerce öteden duyulabilen coşkulu ve güçlü sesiyle tanınan, Anadolu'nun geleneksel çift kamışlı nefesli halk çalgısıdır.",
+    "classification_or_origin": "Geleneksel Halk Üflemeli Çalgısı",
+    "location_or_function": "Düğünlerde, bayramlarda ve halaylarda davulla ayrılmaz bir ikili oluşturarak topluluğu coşturur.",
+    "distinctive_feature": "Koni biçiminde aşağı doğru genişleyen ahşap gövdesi ve ağızlıktaki küçük yuvarlak disk desteğiyle tanınır.",
+    "fascinating_detail": "Usta çalgıcılar 'dairesel nefes' tekniğiyle yanaklarında hava depolayıp burnundan nefes alırken bile sesi hiç kesmeden dakikalarca çalabilir."
+  },
+  {
+    "tr": "Kemençe",
+    "en": "Kemenche",
+    "ku": "Kemençe",
+    "description": "Küçük, ince ve çevik gövdesiyle özellikle Karadeniz'in kıvrak dalgalarını andıran enerjik ezgiler çıkaran üç telli geleneksel yaylı çalgıdır.",
+    "classification_or_origin": "Anadolu ve Karadeniz Yaylı Halk Çalgısı",
+    "location_or_function": "Horon oyunlarına ve Karadeniz türkülerine hız, neşe ve ritmik canlılık kazandırır.",
+    "distinctive_feature": "Omuza değil dize dayalı ya da havada dik tutularak çalınır ve yay tek hamlede birden fazla teli birlikte titreştirebilir.",
+    "fascinating_detail": "Hafif ve yankılı gövdesi çoğunlukla ardıç, erik veya dut ağacından tek parça halinde oyularak yapılır."
+  },
+  {
+    "tr": "Darbuka",
+    "en": "Darbuka (Goblet Drum)",
+    "ku": "Dembil",
+    "description": "Kadeh biçimli gövdesiyle diz üzerine yatırılıp iki elin parmak vuruşlarıyla kıvrak ritimler çıkarılan neşeli vurmalı çalgıdır.",
+    "classification_or_origin": "Ortadoğu ve Anadolu Vurmalı Çalgısı",
+    "location_or_function": "Halk müziği, düğünler ve şenliklerde hareketli ve dans ettiren tempolar oluşturur.",
+    "distinctive_feature": "Merkeze vurulduğunda 'düm' diye tok ve kalın, kenarına vurulduğunda 'tek' diye ince ve keskin ses verir.",
+    "fascinating_detail": "Eskiden yalnızca pişmiş çamurdan ve doğal deriden yapılırken günümüzde bakır, alüminyum ve seramik gövdeli çeşitleri de kullanılır."
+  },
+  {
+    "tr": "Mizah",
+    "en": "Humor",
+    "ku": "Mîzah",
+    "description": "Hayattaki şaşırtıcı, ince ve komik ayrıntıları zekice yakalayıp insanları güldürürken aynı zamanda düşündüren yaratıcı anlatım sanatıdır.",
+    "classification_or_origin": "Sözlü, Yazılı ve Görsel Anlatım Tarzı",
+    "location_or_function": "Fıkralarda, karikatürlerde, kitaplarda ve günlük sohbetlerde neşe yayar ve zorluklara gülümseyerek bakmamızı sağlar.",
+    "distinctive_feature": "Kimseyi incitmeden olayların ters köşesini ve şaşırtıcı yanlarını zarif bir zekayla ortaya koyar.",
+    "fascinating_detail": "Anadolu kültürünün ünlü bilgesi Nasreddin Hoca, 700 yılı aşkın süredir tüm dünyada bu zeki gülümsetme sanatının sembolüdür."
+  },
+  {
+    "tr": "Komedi",
+    "en": "Comedy",
+    "ku": "Komedî",
+    "description": "İzleyicileri güldürmeyi, eğlendirmeyi ve olayların neşeli yanlarını göstermeyi amaçlayan tiyatro, sinema ve edebiyat türüdür.",
+    "classification_or_origin": "Sahne ve Anlatı Türü (Antik Yunan Kökenli)",
+    "location_or_function": "Tiyatrolarda, sinemada ve kitaplarda neşeli yanlış anlamalar ve esprili karakterlerle keyifli vakit geçirttirir.",
+    "distinctive_feature": "Genellikle karmaşık ve gülünç durumların sonunda herkesi rahatlatan mutlu bir sonla biter.",
+    "fascinating_detail": "Eski sessiz film döneminin ustası Charlie Chaplin tek bir kelime bile konuşmadan yalnızca mimikleri ve yürüyüşüyle tüm dünyayı güldürmüştür."
+  },
+  {
+    "tr": "Dram",
+    "en": "Drama",
+    "ku": "Drama",
+    "description": "İnsanların gerçek yaşamda karşılaşabileceği sevinçli, zorlu ve duygusal anları bir arada derinlikli biçimde işleyen sahne ve anlatı türüdür.",
+    "classification_or_origin": "Sahne ve Edebiyat Türü",
+    "location_or_function": "Tiyatro oyunlarında, filmlerde ve dizilerde izleyicilerin karakterlerle güçlü empati kurmasını sağlar.",
+    "distinctive_feature": "Hem hüzünlü hem de umutlu sahneleri gerçek hayata yakın, samimi bir denge içinde sunar.",
+    "fascinating_detail": "Okullarda yapılan yaratıcı canlandırma çalışmaları, çocukların çekingenliğini yenmesine ve başkalarının bakış açısını anlamasına büyük katkı sağlar."
+  },
+  {
+    "tr": "Trajedi",
+    "en": "Tragedy",
+    "ku": "Trajedî",
+    "description": "Kahramanların büyük sınavlarla, zor kararlarla ve acıklı sonlarla yüzleştiği, izleyicide derin duygular ve dersler uyandıran klasik sahne türüdür.",
+    "classification_or_origin": "Klasik Sahne Sanatı (Antik Yunan)",
+    "location_or_function": "Tiyatro ve edebiyatta cesaret, sorumluluk, kader ve vicdan gibi büyük insanlık sorularını düşündürür.",
+    "distinctive_feature": "Ciddi, soylu bir anlatım diline sahiptir ve genellikle hüzünlü ama derin anlamlı bir sonla tamamlanır.",
+    "fascinating_detail": "Tiyatronun ünlü simgesi olan yan yana iki maskeden gülen yüz komediyi, kaşları düşük hüzünlü yüz ise bu türü temsil eder."
+  },
+  {
+    "tr": "Tuval",
+    "en": "Canvas",
+    "ku": "Tuval",
+    "description": "Ressamların üzerine yağlı veya akrilik boya ile resim yapmak için ahşap çerçeveye sıkıca gerdikleri sağlam pamuk ya da keten kumaş yüzeydir.",
+    "classification_or_origin": "Resim Malzemesi",
+    "location_or_function": "Sanat atölyelerinde fırça darbelerini ve kalın boya katmanlarını yüzyıllarca bozulmadan taşır.",
+    "distinctive_feature": "Kağıttan çok daha dayanıklıdır; boyanın emilmemesi için üzerine önce beyaz bir astar tabakası sürülür.",
+    "fascinating_detail": "Rönesans'tan önce resimler ağır ahşap levhalara yapılırdı; kumaş yüzey yaygınlaşınca ressamlar çok daha büyük eserleri kolayca taşıyabildi."
+  },
+  {
+    "tr": "Fırça",
+    "en": "Paintbrush",
+    "ku": "Firçe",
+    "description": "Ucunda yumuşak veya sert kıllar bulunan, boyayı alıp kağıt ya da kumaş yüzeyine ince çizgiler veya geniş renk alanları halinde sürmeye yarayan sanat aracıdır.",
+    "classification_or_origin": "Resim ve El Sanatları Aleti",
+    "location_or_function": "Atölyelerde ve okullarda boyayı kontrollü biçimde yüzeye aktarmak ve dokular oluşturmak için kullanılır.",
+    "distinctive_feature": "Yuvarlak, yassı, yelpaze ve ince uçlu gibi farklı şekilleri her biri bambaşka çizgi ve yaprak dokuları çizer.",
+    "fascinating_detail": "Tarih öncesi ressamlar ilk çizim aletlerini çiğnenmiş bitki sapları, kuş tüyleri ve yumuşak hayvan kıllarıyla kendileri yapmıştı."
+  },
+  {
+    "tr": "Boya",
+    "en": "Paint",
+    "ku": "Boyax",
+    "description": "Doğal ya da yapay renk tozlarının su, yağ veya tutkal gibi bağlayıcılarla karıştırılmasıyla elde edilen, dünyamızı renklendiren sanat malzemesidir.",
+    "classification_or_origin": "Renklendirici Sanat Malzemesi",
+    "location_or_function": "Resimlerde, el sanatlarında ve duvar süslemelerinde yüzeylere canlı renkler ve koruma kazandırır.",
+    "distinctive_feature": "Sadece üç ana rengin — kırmızı, sarı ve mavi — farklı oranlarda karıştırılmasıyla yüzlerce yeni renk tonu doğar.",
+    "fascinating_detail": "Eski yüzyıllarda en değerli lacivert tonu, Afganistan'daki madenlerden çıkarılan lapis lazuli taşının toz haline getirilmesiyle yapılırdı."
+  },
+  {
+    "tr": "Sulu Boya",
+    "en": "Watercolor",
+    "ku": "Boyaxa avî",
+    "description": "Suyla inceltilerek kullanılan, altındaki beyaz kağıdın ışığını geçiren şeffaf, yumuşak ve masalsı renk geçişleri sunan resim tekniğidir.",
+    "classification_or_origin": "Su Bazlı Resim Tekniği",
+    "location_or_function": "Çocuk kitaplarında, doğa çizimlerinde ve okul etkinliklerinde hafif, parlak ve akışkan tablolar oluşturur.",
+    "distinctive_feature": "Beyaz renk genellikle tüpten sürülmez; kağıdın dokunulmayan boş kısımları ışığı ve parlak alanları oluşturur.",
+    "fascinating_detail": "Islak kağıda damlatılan iki farklı renk birbirinin içine kendiliğinden akarak her seferinde eşsiz bulut ve gökyüzü desenleri yaratır."
+  },
+  {
+    "tr": "Yağlı Boya",
+    "en": "Oil Paint",
+    "ku": "Boyaxa rûnî",
+    "description": "Renk pigmentlerinin keten tohumu yağı gibi bitkisel yağlarla karıştırılmasıyla yapılan, çok zengin, parlak ve uzun ömürlü klasik resim malzemesidir.",
+    "classification_or_origin": "Yağ Bazlı Klasik Resim Tekniği",
+    "location_or_function": "Büyük müze tablolarında gerçekçi ışık, derin gölge ve dokulu katmanlar oluşturmak için kullanılır.",
+    "distinctive_feature": "Çok yavaş kuruduğu için ressamlar günler boyunca renkleri tuval üzerinde yumuşakça harmanlayıp düzeltebilir.",
+    "fascinating_detail": "Mona Lisa ve Yıldızlı Gece gibi dünyanın en ünlü tablolarının çoğu bu teknikle yapıldığı için yüzlerce yıldır canlılığını koruyor."
+  },
+  {
+    "tr": "Pastel",
+    "en": "Pastel",
+    "ku": "Pastel",
+    "description": "Tebeşir ya da mum çubuğuna benzeyen, fırçaya gerek kalmadan doğrudan elle tutularak kağıda kadifemsi ve canlı renkler sürülen resim malzemesidir.",
+    "classification_or_origin": "Çubuk Pigment Sanat Malzemesi",
+    "location_or_function": "Portrelerde, manzaralarda ve çocuk resimlerinde hızlı, sıcak ve parmakla harmanlanabilir geçişler sağlar.",
+    "distinctive_feature": "Kuru tebeşirimsi türü parmakla yumuşakça dağıtılabilirken, yağlı türü yoğun ve parlak katmanlar bırakır.",
+    "fascinating_detail": "İsmi İtalyancada 'hamur' anlamına gelen 'pasta' kelimesinden gelir çünkü renk tozları azıcık bağlayıcıyla yoğrulup çubuk yapılır."
+  },
+  {
+    "tr": "Eskiz",
+    "en": "Sketch",
+    "ku": "Eskîz",
+    "description": "Bir sanatçının ya da mimarın aklındaki fikri hızlı ve özgür çizgilerle kağıda aktardığı ilk taslak çizimdir. Büyük eserlerin ilk kıvılcımıdır.",
+    "classification_or_origin": "Hızlı Taslak Çizim Tekniği",
+    "location_or_function": "Defterlerde fikirleri kaydetmek, hareketli hayvanları gözlemlemek ve büyük tabloları planlamak için kullanılır.",
+    "distinctive_feature": "Mükemmel ve bitmiş olması beklenmez; birkaç hızlı kurşun kalem çizgisiyle ana şekli ve duyguyu yakalar.",
+    "fascinating_detail": "Leonardo da Vinci'nin yanından ayırmadığı küçük defterlerindeki binlerce hızlı taslak çizimi arasında helikopter ve bisiklet tasarımları bile vardı."
+  },
+  {
+    "tr": "Portre",
+    "en": "Portrait",
+    "ku": "Portre",
+    "description": "Bir insanın yüzünü, bakışını, duruşunu ve kişiliğini yansıtan resim, fotoğraf ya da heykel eseridir. Sadece dış görünüşü değil, o kişinin ruh halini de anlatır.",
+    "classification_or_origin": "Konulu Görsel Sanat Türü",
+    "location_or_function": "Müzelerde ve aile albümlerinde geçmişten günümüze insanların yüzlerini ve hikayelerini ölümsüzleştirir.",
+    "distinctive_feature": "Odak noktası her zaman bir kişinin — ya da bazen sevilen bir evcil hayvanın — yüz ifadesi ve karakteridir.",
+    "fascinating_detail": "Leonardo da Vinci'nin yaptığı ünlü Mona Lisa tablosu, gülümsemesindeki gizemle bu türün dünyadaki en tanınmış örneğidir."
+  },
+  {
+    "tr": "Manzara",
+    "en": "Landscape",
+    "ku": "Dîmen",
+    "description": "Dağları, denizleri, ormanları, tarlaları ve gökyüzünü konu alan doğa resimleri veya fotoğraflarıdır. İzleyene pencereden ferah bir dünyaya bakıyormuş hissi verir.",
+    "classification_or_origin": "Doğa Konulu Sanat Türü",
+    "location_or_function": "Sanat eserlerinde doğanın mevsimlerini, ışık oyunlarını ve geniş mekan duygusunu gösterir.",
+    "distinctive_feature": "Ön plandaki nesneler büyük ve canlı, ufka doğru uzaklaşan tepeler ise daha küçük ve mavimsi çizilerek derinlik verilir.",
+    "fascinating_detail": "19. yüzyılda metal boya tüpleri icat edilince ressamlar ilk kez atölyeden çıkıp kırların ortasında gün ışığını doğrudan resmedebildi."
+  },
+  {
+    "tr": "Sergi",
+    "en": "Exhibition",
+    "ku": "Pêşangeh",
+    "description": "Resimlerin, heykellerin, fotoğrafların veya el işlerinin insanların gelip incelemesi ve keyif alması için belirli bir düzende sunulmasıdır.",
+    "classification_or_origin": "Kültürel Sanat Etkinliği",
+    "location_or_function": "Salonlarda, okullarda ve açık alanlarda sanatçılarla izleyicileri ortak bir güzellik etrafında buluşturur.",
+    "distinctive_feature": "Çoğunlukla ortak bir tema etrafında seçilmiş eserlerden oluşur ve belirli tarihler arasında ziyaret edilebilir.",
+    "fascinating_detail": "Okullarda yıl sonunda koridorlara asılan çocuk resimleri de tıpkı büyük sanat merkezlerindeki gibi gerçek birer sanat buluşmasıdır."
+  },
+  {
+    "tr": "Galeri",
+    "en": "Art Gallery",
+    "ku": "Galerî",
+    "description": "Çağdaş veya klasik sanat eserlerinin özel aydınlatma altında sergilendiği, sanatseverlerin sessizce gezip eserleri yakından incelediği sergi mekanıdır.",
+    "classification_or_origin": "Sanat Sergileme Mekanı",
+    "location_or_function": "Şehirlerde sanatçıların yeni çalışmalarını halka tanıtmasına ve izleyicilerin ilham almasına aracılık eder.",
+    "distinctive_feature": "Duvarları genellikle sade beyaz tutulur ki izleyicinin tüm dikkati sergilenen eserlerin renk ve biçiminde toplansın.",
+    "fascinating_detail": "Eskiden bu sözcük saraylardaki uzun, aydınlık yürüme koridorları için kullanılırdı; zamanla duvarlarına tablolar asılınca sanat mekanı anlamı kazandı."
+  },
+  {
+    "tr": "Müze",
+    "en": "Museum",
+    "ku": "Muzexane",
+    "description": "Tarihi eserleri, sanat başyapıtlarını, dinozor fosillerini ve bilimsel keşifleri koruyarak gelecek nesillere aktaran zaman yolculuğu mekanıdır.",
+    "classification_or_origin": "Kültür ve Miras Kurumu",
+    "location_or_function": "İnsanlığın ortak tarihini, sanatını ve doğasını korur, araştırır ve ziyaretçilere eğitici biçimde sunar.",
+    "distinctive_feature": "İçindeki eşyalar çok değerli ve eski olduğu için ısı, nem ve ışık seviyeleri özel cihazlarla özenle dengelenir.",
+    "fascinating_detail": "Kelimenin kökeni Antik Yunan'da sanat ve bilim perileri olan 'Musa'ların tapınağı anlamına gelen 'Mouseion' sözcüğüne dayanır."
+  },
+  {
+    "tr": "Edebiyat",
+    "en": "Literature",
+    "ku": "Wêje",
+    "description": "İnsanların duygularını, düşüncelerini ve hayallerini söz ve yazı yoluyla güzel ve etkileyici biçimde anlattığı tüm eserlerin ortak dünyasıdır.",
+    "classification_or_origin": "Dil ve Yazı Sanatı",
+    "location_or_function": "Şiir, masal, hikaye, roman ve tiyatro aracılığıyla kültürleri yaşatır ve hayal gücünü besler.",
+    "distinctive_feature": "Kullandığı tek malzeme dil ve kelimelerdir; buna rağmen okurun zihninde sınırsız görüntüler ve dünyalar kurar.",
+    "fascinating_detail": "Dünyada her yıl milyonlarca yeni kitap yayımlanır ve bu sanat dalında her yıl prestijli Nobel Ödülü verilir."
+  },
+  {
+    "tr": "Hikaye",
+    "en": "Short Story",
+    "ku": "Çîrok",
+    "description": "Genellikle birkaç karakterin başından geçen tek bir olayı ya da kısa bir zaman dilimini akıcı, merak uyandırıcı biçimde anlatan kısa yazı türüdür. Öykü de denir.",
+    "classification_or_origin": "Kısa Kurgu Edebiyat Türü",
+    "location_or_function": "Tek oturuşta keyifle okunur, çocuklara ve yetişkinlere güçlü duygular ve yeni bakış açıları kazandırır.",
+    "distinctive_feature": "Romandan çok daha kısadır; gereksiz ayrıntılara girmeden doğrudan olayın kalbine ve etkileyici bir sona odaklanır.",
+    "fascinating_detail": "Ünlü yazarlar bazen bir dergi sayfasına, hatta tek bir kartpostala sığacak kadar kısa ama unutulmaz anlatılar yazabilmiştir."
+  },
+  {
+    "tr": "Masal",
+    "en": "Fairy Tale",
+    "ku": "Çîrokên efsûnî",
+    "description": "'Bir varmış bir yokmuş...' diye başlayan, konuşan hayvanların, uçan halıların, iyiliksever kahramanların ve sihirli olayların yer aldığı hayal gücü dolu halk anlatısıdır.",
+    "classification_or_origin": "Olağanüstü Sözlü Halk Anlatısı",
+    "location_or_function": "Çocukların hayal gücünü büyütür, iyiliğin, dürüstlüğün ve paylaşmanın önemini eğlenceli yolla öğretir.",
+    "distinctive_feature": "Belirli bir tarih veya haritada yeri yoktur; genellikle tekerlemeyle başlar ve hep iyilerin kazanmasıyla biter.",
+    "fascinating_detail": "Keloğlan, Külkedisi ve Bremen Mızıkacıları gibi anlatılar yüzyıllar boyunca büyükannelerden torunlara kulaktan kulağa aktarılarak günümüze ulaşmıştır."
+  },
+  {
+    "tr": "Deneme",
+    "en": "Essay",
+    "ku": "Ceribandin",
+    "description": "Bir yazarın arkadaşlık, doğa, kitaplar veya mutluluk gibi herhangi bir konuda kendi düşüncelerini samimi ve sohbet eder gibi paylaştığı özgür yazı türüdür.",
+    "classification_or_origin": "Düşünce Edebiyatı Türü (16. Yüzyıl Fransa)",
+    "location_or_function": "Okuyucuya kanıt dayatmadan yeni fikirler üzerinde düşünme ve kendi görüşünü geliştirme keyfi verir.",
+    "distinctive_feature": "Ders kitabı gibi kesin kurallar koymaz; yazar sanki karşısındaki bir dostuyla içtenlikle sohbet ediyormuş gibi yazar.",
+    "fascinating_detail": "Bu yazı türünün ilk ustası Fransız yazar Montaigne, 1580 yılında kitabına 'kendimi ve düşüncelerimi tartıyorum' anlamında bu adı vermiştir."
+  },
+  {
+    "tr": "Biyografi",
+    "en": "Biography",
+    "ku": "Jînenîgarî",
+    "description": "Bilim insanı, sanatçı, sporcu ya da tarihe iz bırakmış bir kişinin gerçek yaşam öyküsünün başka bir yazar tarafından araştırılarak anlatıldığı kitap türüdür.",
+    "classification_or_origin": "Gerçek Yaşam Edebiyatı",
+    "location_or_function": "Başarılı insanların çocukluklarını, zorluklarla nasıl baş ettiklerini ve keşiflerini öğrenmemize ilham verir.",
+    "distinctive_feature": "Tamamen hayal ürünü değildir; mektuplar, günlükler, fotoğraflar ve tarihi belgelere dayanılarak yazılır.",
+    "fascinating_detail": "Kelime Yunancada 'yaşam' anlamına gelen 'bios' ile 'yazmak' anlamına gelen 'graphein' sözcüklerinin birleşiminden oluşur."
+  },
+  {
+    "tr": "Otobiyografi",
+    "en": "Autobiography",
+    "ku": "Xwejînenîgarî",
+    "description": "Bir kişinin kendi çocukluğunu, anılarını, hayallerini ve hayat yolculuğunu bizzat kendi kaleminden birinci tekil ağızla anlattığı yaşam öyküsüdür.",
+    "classification_or_origin": "Birinci Ağız Yaşam Anlatısı",
+    "location_or_function": "Yazarın kendi iç dünyasını, duygularını ve önemli dönüm noktalarını doğrudan ilk elden okura ulaştırır.",
+    "distinctive_feature": "Başkası tarafından değil, hikayenin ana kahramanının kendisi tarafından 'Ben...' diye anlatılır.",
+    "fascinating_detail": "Çocukken tuttuğumuz küçük bir günlük bile yıllar sonra kendi hayat hikayemizi yazmak istediğimizde en değerli hazineye dönüşür."
+  },
+  {
+    "tr": "Mitoloji",
+    "en": "Mythology",
+    "ku": "Mîtolojî",
+    "description": "Eski uygarlıkların gökyüzünü, yıldızları, mevsimleri ve doğa olaylarını açıklamak için anlattığı kahramanlar, yaratıklar ve kadim öyküler bütünüdür.",
+    "classification_or_origin": "Antik Kültür ve İnanç Anlatıları",
+    "location_or_function": "Eski toplumların hayal dünyasını tanımamızı sağlar; bugün hâlâ kitaplara, filmlere ve takımyıldız isimlerine ilham verir.",
+    "distinctive_feature": "Doğa olaylarını sembolik kahramanlar ve olağanüstü evren öyküleriyle ilişkilendiren kadim bir anlatı hazinesidir.",
+    "fascinating_detail": "Güneş sistemimizdeki Mars, Venüs, Jüpiter ve Satürn gibi gezegenlerin neredeyse tamamı adını bu eski Roma ve Yunan öykülerinden almıştır."
+  },
+  {
+    "tr": "Efsane",
+    "en": "Legend",
+    "ku": "Efsane",
+    "description": "Gerçek bir yere, bir dağa, bir kaleye veya tarihi bir kişiye dayanarak zaman içinde ağızdan ağıza büyüyüp olağanüstü detaylar kazanmış halk öyküsüdür.",
+    "classification_or_origin": "Geleneksel Halk Anlatısı",
+    "location_or_function": "Anadolu'daki Kız Kulesi veya Ağrı Dağı gibi pek çok yere gizemli ve unutulmaz bir kültürel anlam katar.",
+    "distinctive_feature": "Masaldan farklı olarak gerçek bir coğrafi mekanla bağlantılıdır ve eskiden insanlar bunun gerçekten yaşandığına inanmıştır.",
+    "fascinating_detail": "Türkiye'nin neredeyse her şehrinde bir gölün, kayanın ya da kalenin nasıl oluştuğunu anlatan kendine özgü kadim bir halk anlatısı vardır."
+  },
+  {
+    "tr": "Folklor",
+    "en": "Folklore",
+    "ku": "Folklor",
+    "description": "Bir halkın yüzyıllar içinde biriktirdiği tüm türküleri, halk oyunlarını, masalları, bilmeceleri, el sanatlarını ve bayram alışkanlıklarını inceleyen ve yaşatan kültür hazinesidir.",
+    "classification_or_origin": "Halk Bilimi ve Yaşayan Miras",
+    "location_or_function": "Toplumun ortak neşesini, bilmecelerini, oyunlarını ve kültürel köklerini gelecek kuşaklara taşır.",
+    "distinctive_feature": "Sadece halk danslarını değil; ninnilerden atasözlerine, geleneksel giysilerden çocuk oyunlarına kadar her şeyi kapsar.",
+    "fascinating_detail": "Terim 1846 yılında İngilizcede 'halk' (folk) ve 'bilgi' (lore) kelimelerinin birleştirilmesiyle ortaya çıkmıştır."
+  },
+  {
+    "tr": "Gelenek",
+    "en": "Tradition",
+    "ku": "Kevneşopî",
+    "description": "Bir toplumda kuşaktan kuşağa sevgiyle aktarılan, bayramlaşmak, misafire ikram sunmak veya baharı kutlamak gibi ortak kültürel alışkanlıklardır.",
+    "classification_or_origin": "Toplumsal Kültürel Miras",
+    "location_or_function": "İnsanları bir araya getirir, geçmişle bugün arasında sıcak bir köprü ve aidiyet duygusu kurar.",
+    "distinctive_feature": "Yazılı bir kanun olmasa da dedelerden torunlara yaşatılarak toplumun ortak kimliğini canlı tutar.",
+    "fascinating_detail": "Anadolu'da baharın gelişini ateşten atlayarak ve dilek tutarak kutlamak binlerce yıldır süren en neşeli toplumsal miraslardandır."
+  },
+  {
+    "tr": "Görenek",
+    "en": "Custom",
+    "ku": "Edêt",
+    "description": "Günlük yaşamda insanlardan görüp öğrenerek sürdürdüğümüz selamlaşma, eve girerken ayakkabı çıkarma ya da büyükleri ziyaret etme gibi pratik toplumsal davranış biçimleridir.",
+    "classification_or_origin": "Günlük Toplumsal Alışkanlık",
+    "location_or_function": "Toplum içinde nezaketi, uyumu ve karşılıklı saygıyı doğal biçimde sürdürmemize yardımcı olur.",
+    "distinctive_feature": "Köklü törenlerden çok, günlük hayatta büyükleri izleyerek öğrendiğimiz pratik nezaket kurallarını ifade eder.",
+    "fascinating_detail": "Selamlaşma biçimleri dünyayı gezdikçe değişir: Türkiye'de el sıkışılırken Japonya'da eğilerek, Tibet'te ise bazen neşeyle dil çıkarılarak selam verilir."
+  },
+  {
+    "tr": "Kültür",
+    "en": "Culture",
+    "ku": "Çand",
+    "description": "Bir toplumun konuştuğu dil, pişirdiği yemekler, dinlediği müzikler, yaptığı sanatlar ve yaşama biçiminin tamamını kapsayan renkli ortak kimliğidir.",
+    "classification_or_origin": "Toplumsal Yaşam Bütünü",
+    "location_or_function": "İnsan topluluklarının bilgi, sanat ve değerlerini biriktirerek dünyayı rengarenk bir mozaik haline getirir.",
+    "distinctive_feature": "Doğuştan gelmez; ailemizden, çevremizden, kitaplardan ve arkadaşlarımızdan yaşayarak öğrendiğimiz her şeyi içerir.",
+    "fascinating_detail": "Dünyada 7 binden fazla dil konuşulur ve her bir topluluğun kendine özgü ninnileri, oyunları ve mutfak hazineleri vardır."
+  },
+  {
+    "tr": "Medeniyet",
+    "en": "Civilization",
+    "ku": "Şaristanî",
+    "description": "İnsanların şehirler, okullar, kütüphaneler, bilimsel icatlar, yasalar ve sanat eserleri kurarak birlikte ulaştığı gelişmiş toplum düzeyidir. Uygarlık olarak da bilinir.",
+    "classification_or_origin": "Tarihsel ve Toplumsal Gelişim Kavramı",
+    "location_or_function": "Farklı kültürlerin bilim, tarım, mimari ve yazı alanındaki birikimlerini tüm insanlığın yararına sunar.",
+    "distinctive_feature": "Tarımın başlaması, yazının icadı, düzenli şehirlerin ve ortak kuralların kurulmasıyla büyük bir sıçrama yapmıştır.",
+    "fascinating_detail": "Mezopotamya, Anadolu, Mısır, İndus ve Çin vadileri insanlık tarihinde ilk büyük şehirlerin ve yazı sistemlerinin doğduğu beşiklerdir."
+  },
+  {
+    "tr": "Mimari",
+    "en": "Architecture",
+    "ku": "Mîmarî",
+    "description": "Evleri, okulları, köprüleri, müzeleri ve parkları hem sağlam hem kullanışlı hem de göze hoş görünecek biçimde tasarlama bilim ve sanatıdır.",
+    "classification_or_origin": "Yapı Tasarım Sanatı ve Mühendisliği",
+    "location_or_function": "İnsanların güvenle yaşayacağı, güneş ışığı alan, doğayla uyumlu mekanlar ve şehirler oluşturur.",
+    "distinctive_feature": "Sanat ile matematiği birleştirir; bir binanın ayakta durması kadar içinde yaşayanları mutlu etmesini de hedefler.",
+    "fascinating_detail": "Büyük yapı ustası Koca Sinan, Süleymaniye Camii'nin akustiğini mükemmelleştirmek için kubbe içine boş toprak küpler yerleştirmiştir."
+  },
+  {
+    "tr": "Hat Sanatı",
+    "en": "Calligraphy",
+    "ku": "Hunera xetê",
+    "description": "Harfleri ve kelimeleri kamış kalem ve özel mürekkeple son derece ölçülü, akıcı ve estetik biçimde yazma sanatıdır. Güzel yazı yazmayı bir resim zarafetine dönüştürür.",
+    "classification_or_origin": "Geleneksel Güzel Yazı Sanatı",
+    "location_or_function": "El yazması kitaplarda, levhalarda ve tarihi yapıların süslemelerinde kelimelere görsel bir müzik katar.",
+    "distinctive_feature": "Harflerin boyu ve kıvrımı, kullanılan kamış kalemin ucundan çıkan tek bir eşkenar dörtgen 'nokta' ölçüsüne göre hesaplanır.",
+    "fascinating_detail": "Ustalar mürekkebi el yapımı is ve doğal zamktan hazırlar; bu sayede yüzlerce yıllık el yazmaları hâlâ ilk günkü kadar canlı görünür."
+  },
+  {
+    "tr": "Ebru Sanatı",
+    "en": "Paper Marbling",
+    "ku": "Hunera ebrûyê",
+    "description": "Özel olarak kıvamlandırılmış suyun yüzeyine damlatılan doğal boyaların şekillendirilip tek hamlede kağıda aktarıldığı büyüleyici geleneksel Türk sanatıdır.",
+    "classification_or_origin": "Geleneksel Su Yüzeyi Boyama Sanatı (UNESCO Mirası)",
+    "location_or_function": "Kitap kapaklarında, tablolarda ve dekoratif süslemelerde lale, karanfil ve bulut benzeri eşsiz desenler üretir.",
+    "distinctive_feature": "Su üzerindeki boyaların hareketi anlık olduğu için aynı desenin birebir kopyasını ikinci kez yapmak imkansızdır.",
+    "fascinating_detail": "Boyaların suyun dibine batmadan yüzeyde yüzebilmesi için suya kitre adı verilen doğal bitki özü, boyalara ise öd sıvısı karıştırılır."
+  },
+  {
+    "tr": "Çini Sanatı",
+    "en": "Tile Art (Iznik Ceramics)",
+    "ku": "Hunera çîniyê",
+    "description": "Pişmiş özel beyaz toprağın üzerine turkuaz, kobalt mavisi ve mercan kırmızısı renklerle çiçek ve geometrik motifler çizilip sırla fırınlanan geleneksel seramik sanatıdır.",
+    "classification_or_origin": "Geleneksel Anadolu Seramik Sanatı",
+    "location_or_function": "Sarayların, camilerin, çeşmelerin duvarlarını ve dekoratif tabakları yüzyıllar boyu solmayan parıltıyla süsler.",
+    "distinctive_feature": "Üzerine sürülen camsı sır tabakası yüksek ısıda eriyip seramiği kapladığı için renkler güneşten ve sudan hiç etkilenmez.",
+    "fascinating_detail": "16. yüzyılda İznik ve Kütahya atölyelerinde yapılan eserlerdeki parlak kırmızı rengin sırrı içinde kuvars taşı kullanılmasıdır."
+  },
+  {
+    "tr": "Minyatür",
+    "en": "Miniature Painting",
+    "ku": "Mînyatûr",
+    "description": "Eski el yazması kitapların sayfalarını süslemek için son derece ince fırçalarla, parlak renklerle ve ışık-gölge kullanmadan yapılan ayrıntılı resim sanatıdır.",
+    "classification_or_origin": "Geleneksel Kitap Resimleme Sanatı",
+    "location_or_function": "Tarihi olayları, masalları, şenlikleri ve şehir haritalarını tek bir sayfada kuş bakışı netliğiyle anlatır.",
+    "distinctive_feature": "Uzaklaşan nesneler küçülmez; bunun yerine hikayede en önemli kişi veya yapı diğerlerinden daha büyük çizilir.",
+    "fascinating_detail": "İsmi Latincede eski kitap başlıklarında kullanılan kırmızı kurşun boyası 'minium' sözcüğünden gelir; bazı detaylar büyüteçle bile hayranlık uyandırır."
+  },
+  {
+    "tr": "Dokuma",
+    "en": "Weaving",
+    "ku": "Ristin",
+    "description": "Dikey ve yatay ipliklerin bir tezgah üzerinde düzenli biçimde bir altından bir üstünden geçirilerek kumaş, örtü ya da kilim haline getirilmesi sanatıdır.",
+    "classification_or_origin": "Antik Tekstil El Sanatı",
+    "location_or_function": "Giysiler, battaniyeler, çantalar ve ev tekstilleri üreterek insanları hem soğuktan korur hem de mekanları güzelleştirir.",
+    "distinctive_feature": "Çözgü adı verilen gergin dikey iplerle atkı adı verilen yatay iplerin ritmik kesişmesiyle sağlam yüzeyler oluşturur.",
+    "fascinating_detail": "1800'lerde geliştirilen delikli kartlı desen tezgahları, yüz yıl sonra modern bilgisayarların çalışma mantığına ilham veren ilk adımlardan biri olmuştur."
+  },
+  {
+    "tr": "Halı",
+    "en": "Carpet",
+    "ku": "Xalîçe",
+    "description": "Tezgahta binlerce yün veya ipek ipliğin tek tek elle düğümlenip kesilmesiyle oluşturulan kalın, yumuşak, sıcak ve desenli yer örtüsüdür.",
+    "classification_or_origin": "Düğümlü Geleneksel Dokuma Sanatı",
+    "location_or_function": "Evlerin zeminini sıcak ve yumuşak tutar, sesi yumuşatır ve üzerindeki sembollerle Anadolu hikayeleri anlatır.",
+    "distinctive_feature": "Düz dokumalardan farklı olarak her sıraya tek tek ilmek düğümlendiği için üzerinde yumuşak, havlı bir tüy tabakası bulunur.",
+    "fascinating_detail": "Sibirya'da buzların içinde donarak korunan 2500 yıllık Pazırık örneği, dünyada bugüne ulaşan en eski düğümlü yer yaygısıdır."
+  },
+  {
+    "tr": "Kilim",
+    "en": "Kilim (Flatwoven Rug)",
+    "ku": "Berik",
+    "description": "İlmek düğümlemeden, yalnızca renkli ipliklerin sıkıca geçirilmesiyle dokunan ince, hafif ve iki yüzü de kullanılabilen geleneksel Anadolu yaygısıdır.",
+    "classification_or_origin": "Düz Geleneksel Dokuma Sanatı",
+    "location_or_function": "Zeminlerde, duvarlarda ve çadırlarda hem dekoratif hem de kolay taşınabilir bir örtü olarak kullanılır.",
+    "distinctive_feature": "Havlı ve tüylü değildir; keskin geometrik desenleri ve iki tarafının da aynı güzellikte görünmesiyle tanınır.",
+    "fascinating_detail": "Üzerindeki eli belinde, koçboynuzu ve su yolu gibi her geometrik motif, dokuyan kişinin mutluluk, bereket veya özlem dileğini anlatan gizli bir dildir."
+  },
+  {
+    "tr": "Çömlekçilik",
+    "en": "Pottery",
+    "ku": "Kûzikvanî",
+    "description": "Islak kil çamurunun döner bir çark üzerinde ellerle şekillendirilip kurutulduktan sonra yüksek ısılı fırında pişirilerek testi, kase ve vazo yapma sanatıdır.",
+    "classification_or_origin": "Antik Toprak ve Seramik Zanaatı",
+    "location_or_function": "Binlerce yıldır su taşımak, yemek saklamak ve sanat eserleri üretmek için doğanın toprağını faydalı kaplara dönüştürür.",
+    "distinctive_feature": "Dönen bir tekerleğin ortasındaki ıslak toprak, ustanın parmaklarının nazik baskısıyla saniyeler içinde yükselip zarif bir kaba dönüşür.",
+    "fascinating_detail": "Nevşehir'in Avanos ilçesindeki Kızılırmak nehrinin kırmızı kiliyle yaklaşık 4 bin yıldır, Hititler döneminden beri kesintisiz bu zanaat yapılmaktadır."
+  },
+  {
+    "tr": "Fresk",
+    "en": "Fresco",
+    "ku": "Fresk",
+    "description": "Henüz kurumamış taze ıslak kireç sıvasının üzerine suyla karıştırılmış doğal toprak boyalarla yapılan kalıcı duvar resmi tekniğidir.",
+    "classification_or_origin": "Klasik Duvar Resmi Tekniği (Antik Akdeniz ve Rönesans)",
+    "location_or_function": "Tarihi binaların, sarayların ve tapınakların geniş duvar ve tavanlarını büyük hikayelerle süsler.",
+    "distinctive_feature": "Sıva kururken boya duvarın içine kimyasal olarak işler; böylece resim sadece üstte durmaz, duvarın kendi parçası haline gelir.",
+    "fascinating_detail": "İsmi İtalyancada 'taze' anlamına gelir; sanatçılar sıva kurumadan o gün boyayabilecekleri kadar küçük bölümleri hızla tamamlamak zorundadır."
+  },
+  {
+    "tr": "Vitray",
+    "en": "Stained Glass",
+    "ku": "Vîtray",
+    "description": "Renkli cam parçalarının bir yapboz gibi özenle kesilip kurşun veya bakır şeritlerle birleştirilmesiyle oluşturulan ışıklı pencere sanatıdır.",
+    "classification_or_origin": "Işıklı Cam Sanatı (Orta Çağ Kökenli)",
+    "location_or_function": "Tarihi yapıların pencerelerinde, kubbelerde ve dekoratif lambalarda güneş ışığını rengarenk tablolara dönüştürür.",
+    "distinctive_feature": "Güneş gün içinde hareket ettikçe iç mekana düşen renkli ışık desenleri de canlı bir tablo gibi yer değiştirir.",
+    "fascinating_detail": "Cam ustaları erimiş cama minik miktarda metal tozları ekler: örneğin kobalt derin mavi, altın tozu ise parlak yakut kırmızısı cam oluşturur."
+  },
+  {
+    "tr": "Hattat",
+    "en": "Calligrapher",
+    "ku": "Xetat",
+    "description": "Güzel yazı sanatını yıllar süren sabırlı eğitimle ustalaşarak icra eden, kamış kalemle harflere zarafet ve ruh kazandıran sanatçıdır.",
+    "classification_or_origin": "Geleneksel Yazı Sanatçısı",
+    "location_or_function": "Atölyelerde özenli el yazması eserler, sanat levhaları ve mimari yazı tasarımları ortaya koyar.",
+    "distinctive_feature": "Sadece güzel yazmakla kalmaz; kullanacağı kamış kalemin ucunu da özel bıçaklarla kendi eline göre milimetrik açıyla yontar.",
+    "fascinating_detail": "Eskiden bu zanaatı öğrenmek isteyen bir çırak, tek bir harfi ustasının onayını alana kadar aylarca her gün defalarca tekrar çizerek sabır geliştirirdi."
+  },
+  {
+    "tr": "Şövale",
+    "en": "Easel",
+    "ku": "Şovale",
+    "description": "Ressamların çizim yaparken tuvali veya resim tahtasını göz hizasında, hafif eğimli ve sağlam biçimde tutmasına yarayan genellikle üç ayaklı ahşap sehpadır.",
+    "classification_or_origin": "Resim Atölyesi Ekipmanı",
+    "location_or_function": "Atölyelerde, parklarda ve sergilerde sanatçının rahatça ayakta veya oturarak resim yapmasını sağlar.",
+    "distinctive_feature": "Yüksekliği ve eğimi ayarlanabildiği için ressam geriye adım atıp çalışmasına uzaktan kolayca bakabilir.",
+    "fascinating_detail": "Kelime Fransızcada 'küçük at' anlamına gelen sözcükten türemiştir çünkü tuvali sırtında bir at gibi güvenle taşır."
+  },
+  {
+    "tr": "Palet",
+    "en": "Palette",
+    "ku": "Palet",
+    "description": "Ressamların boya renklerini yan yana koyup fırçayla yeni ara tonlar karıştırmak için kullandığı, genellikle başparmak delikli düz ahşap ya da plastik levhadır.",
+    "classification_or_origin": "Resim Karıştırma Aracı",
+    "location_or_function": "Sanatçının bir elinde taşınarak boyama sırasında renklere hızlıca ulaşmasını ve özgün tonlar elde etmesini sağlar.",
+    "distinctive_feature": "Kenarındaki yuvarlak delikten başparmak geçirildiğinde kol üzerinde tüy gibi dengeli durur.",
+    "fascinating_detail": "Zamanla bu sözcük sadece o levha için değil, bir tablonun, filmin veya mevsimin sahip olduğu tüm renk uyumu için de kullanılmaya başlamıştır."
+  },
+  {
+    "tr": "Halay",
+    "en": "Halay (Circle Folk Dance)",
+    "ku": "Govend",
+    "description": "İnsanların el ele veya omuz omuza vererek uzun bir zincir oluşturup davul ve zurna eşliğinde ritmik adımlarla oynadığı neşeli Anadolu halk oyunudur.",
+    "classification_or_origin": "Geleneksel Anadolu Halk Dansı",
+    "location_or_function": "Düğünlerde, bayramlarda ve kutlamalarda birlik, beraberlik ve paylaşım coşkusunu büyütür.",
+    "distinctive_feature": "En öndeki lider elinde renkli bir mendil sallayarak zincirin hızını, dönüşlerini ve figürlerini yönetir.",
+    "fascinating_detail": "Genellikle ağır ve vakur adımlarla başlar, müzik hızlandıkça tüm katılımcılar omuz omuza yüksek enerjiyle hızlanarak aynı ritimde buluşur."
+  },
+  {
+    "tr": "Horon",
+    "en": "Horon (Black Sea Folk Dance)",
+    "ku": "Horon",
+    "description": "Karadeniz bölgesinin fırtınalı dalgalarını ve canlı hamsi balıklarını andıran, çok hızlı omuz titreşimleri ve çevik ayak hareketleriyle oynanan enerjik halk oyunudur.",
+    "classification_or_origin": "Karadeniz Halk Dansı",
+    "location_or_function": "Yayla şenliklerinde ve kutlamalarda kemençe ya da tulum eşliğinde toplu coşku yaratır.",
+    "distinctive_feature": "Oyuncular sıkıca el ele tutuşup kollarını yukarı indirip kaldırarak saniyede birkaç kez titreyen baş döndürücü bir tempo yakalar.",
+    "fascinating_detail": "Kısa bir bölümünü oynayan dansçılar bile yüksek hız ve zıplamalar sayesinde neredeyse yoğun bir koşu antrenmanı kadar enerji harcar."
+  },
+  {
+    "tr": "Zeybek",
+    "en": "Zeybek (Aegean Folk Dance)",
+    "ku": "Zeybek",
+    "description": "Ege bölgesine özgü, kolların bir kartal kanadı gibi iki yana açıldığı, ağır, vakur ve heybetli adımlarla diz vurularak oynanan kahramanlık halk oyunudur.",
+    "classification_or_origin": "Ege Bölgesi Halk Dansı",
+    "location_or_function": "Törenlerde ve şenliklerde tek başına ya da daire düzeninde cesaret, gurur ve özgürlüğü simgeler.",
+    "distinctive_feature": "Genellikle dokuz zamanlı özgün bir ritme sahiptir; oyuncuların tek dizini yere sertçe vurması en etkileyici hareketidir.",
+    "fascinating_detail": "Ege dağlarında süzülen kartalın geniş kanat açışından ve kararlı bakışından esinlenerek ortaya çıktığı anlatılır."
+  },
+  {
+    "tr": "Vals",
+    "en": "Waltz",
+    "ku": "Vals",
+    "description": "Üç zamanlı (bir-iki-üç) akıcı bir ritimle çiftlerin salon boyunca zarif daireler çizerek süzüldüğü klasik eşli dans türüdür.",
+    "classification_or_origin": "Klasik Salon Dansı (18. Yüzyıl Avusturya ve Almanya)",
+    "location_or_function": "Balolarda, düğünlerde ve klasik müzik konserlerinde zarif, rüya gibi bir dönüş hareketi sunar.",
+    "distinctive_feature": "Her üç vuruşun birincisi vurgulu çalınır; çiftler hem kendi eksenlerinde hem de salonun etrafında sürekli dönerek ilerler.",
+    "fascinating_detail": "İsmi Almancada 'yuvarlanmak, dönmek' anlamına gelen 'walzen' sözcüğünden gelir ve Johann Strauss'un eserleriyle tüm dünyada ün kazanmıştır."
+  },
+  {
+    "tr": "Tango",
+    "en": "Tango",
+    "ku": "Tango",
+    "description": "Keskin duraksamalar, uyumlu yürüyüş adımları ve tutkulu müzik eşliğinde iki kişinin mükemmel bir dengeyle birlikte hareket ettiği etkileyici eşli dans türüdür.",
+    "classification_or_origin": "Eşli Müzik ve Dans Türü (19. Yüzyıl Arjantin ve Uruguay)",
+    "location_or_function": "Dans salonlarında ve sahnelerde bandoneon, piyano ve keman eşliğinde duygulu, dramatik bir hikaye anlatır.",
+    "distinctive_feature": "Çiftlerin adımları doğaçlama ilerler; bir adım aniden durup ardından zarif ve keskin bir dönüşle devam edebilir.",
+    "fascinating_detail": "Güney Amerika'daki Rio de la Plata kıyılarında doğan bu müzik ve dans kültürü, 2009 yılında UNESCO Dünya Kültür Mirası listesine alınmıştır."
+  }
+]

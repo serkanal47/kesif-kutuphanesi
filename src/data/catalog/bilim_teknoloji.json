@@ -1,0 +1,912 @@
+[
+  {
+    "tr": "Bilgisayar",
+    "en": "Computer",
+    "ku": "Kombers",
+    "description": "Bilgileri işleyen, saklayan ve matematiksel hesaplamaları saniyeler içinde yapabilen akıllı bir elektronik makinedir. Ödev yapmaktan oyun oynamaya ve bilim araştırmalarına kadar her alanda kullanılır.",
+    "classification_or_origin": "Elektronik Bilgi İşlem Cihazı",
+    "location_or_function": "Evlerde, okullarda ve laboratuvarlarda bilgi işleme ve üretme",
+    "distinctive_feature": "Verileri yalnızca 0 ve 1 rakamlarından oluşan ikili sistemle anlayıp işler.",
+    "fascinating_detail": "İlk üretilen modellerden biri olan ENIAC, tam bir sınıf büyüklüğünde bir odayı kaplıyordu ve neredeyse 30 ton ağırlığındaydı."
+  },
+  {
+    "tr": "Telefon",
+    "en": "Telephone",
+    "ku": "Telefon",
+    "description": "Uzak mesafelerdeki insanların birbirleriyle sesli ve görüntülü konuşmasını sağlayan iletişim aracıdır. Günümüzde ceplere sığan akıllı modelleriyle adeta küçük bir bilgi merkezine dönüşmüştür.",
+    "classification_or_origin": "İletişim Teknolojisi Cihazı",
+    "location_or_function": "Dünyanın her yerinde anlık sesli ve dijital iletişim kurma",
+    "distinctive_feature": "İnsan sesini elektrik veya radyo sinyallerine çevirip uzak noktalara iletir.",
+    "fascinating_detail": "1876 yılında Alexander Graham Bell bu icatla ilk konuşmayı yaptığında, yan odadaki yardımcısına 'Bay Watson, buraya gelin, sizi görmek istiyorum' demiştir."
+  },
+  {
+    "tr": "Tablet",
+    "en": "Tablet computer",
+    "ku": "Tablet",
+    "description": "Dokunmatik geniş bir ekrana sahip, hafif ve taşınabilir bir akıllı cihazdır. Kitap okumak, dijital çizim yapmak ve ders videoları izlemek için çok pratiktir.",
+    "classification_or_origin": "Taşınabilir Dokunmatik Cihaz",
+    "location_or_function": "Eğitimde, çizimde ve günlük yaşamda mobil bilgi erişimi",
+    "distinctive_feature": "Fiziksel tuş takımı yerine parmak hareketlerini veya dijital kalemi algılayan düz bir yüzeye sahiptir.",
+    "fascinating_detail": "Adını binlerce yıl önce insanların üzerine yazı yazdığı ince kil veya taş levhalardan alır."
+  },
+  {
+    "tr": "Televizyon",
+    "en": "Television",
+    "ku": "Televîzyon",
+    "description": "Uzaklarda çekilen görüntüleri ve sesleri sinyaller aracılığıyla evlerimizdeki ekrana taşıyan yayın cihazıdır. Haberleri, belgeselleri ve çizgi filmleri izlememizi sağlar.",
+    "classification_or_origin": "Görsel-İşitsel Yayın Cihazı",
+    "location_or_function": "Evlerde haber, belgesel ve eğlence yayınlarını görüntüleme",
+    "distinctive_feature": "Saniyede onlarca sabit kareyi art arda göstererek insan gözünde akıcı hareket hissi yaratır.",
+    "fascinating_detail": "İlk yayınlar yalnızca siyah ve beyaz tonlardaydı; renkli yayınların yaygınlaşması ise icadından onlarca yıl sonra gerçekleşti."
+  },
+  {
+    "tr": "Teleskop",
+    "en": "Telescope",
+    "ku": "Teleskop",
+    "description": "Çok uzaktaki yıldızları, gezegenleri ve galaksileri yakından görmemizi sağlayan güçlü bir gözlem aracıdır. Mercekler veya aynalar kullanarak gökyüzünden gelen ışığı toplar.",
+    "classification_or_origin": "Optik Gökbilim Aleti",
+    "location_or_function": "Gözlemevlerinde ve uzay yörüngesinde evreni inceleme",
+    "distinctive_feature": "İnsan gözünün toplayabileceğinden kat kat fazla ışığı odaklayarak sönük gök cisimlerini görünür kılar.",
+    "fascinating_detail": "Galileo Galilei bu aleti 1609 yılında gökyüzüne çevirdiğinde Ay yüzeyindeki kraterleri ve Jüpiter'in dört büyük uydusunu ilk kez keşfetmiştir."
+  },
+  {
+    "tr": "Mikroskop",
+    "en": "Microscope",
+    "ku": "Mîkroskop",
+    "description": "Çıplak gözle görülemeyecek kadar minik canlıları, hücreleri ve kristalleri yüzlerce kez büyüten bilim aracıdır. Laboratuvarların en önemli keşif aletlerinden biridir.",
+    "classification_or_origin": "Laboratuvar Gözlem Aleti",
+    "location_or_function": "Biyoloji ve tıp laboratuvarlarında gözle görülmeyen yapıları inceleme",
+    "distinctive_feature": "Işık veya elektron demetleri kullanarak milimetreden binlerce kat küçük ayrıntıları netleştirir.",
+    "fascinating_detail": "Tek bir damla gölet suyuna bu aletle bakıldığında içinde hızla yüzen yüzlerce minik tek hücreli canlı görülebilir."
+  },
+  {
+    "tr": "Kamera",
+    "en": "Camera",
+    "ku": "Kamera",
+    "description": "Işığı merceğinden geçirerek anıları fotoğraflara veya hareketli videolara dönüştüren görüntü kayıt cihazıdır. Bilim insanları bu araçla doğayı ve uzayı bile kaydeder.",
+    "classification_or_origin": "Optik Görüntü Kayıt Cihazı",
+    "location_or_function": "Fotoğrafçılık, sinema ve bilimsel belgelemede anları kaydetme",
+    "distinctive_feature": "Mercekten giren ışık ışınlarını ışığa duyarlı bir sensör veya film üzerine odaklar.",
+    "fascinating_detail": "Dünyada çekilen ilk kalıcı fotoğraf 1826 yılında kaydedildi ve ışığın yüzeye işlemesi tam sekiz saat sürdü."
+  },
+  {
+    "tr": "Kulaklık",
+    "en": "Headphones",
+    "ku": "Guhdank",
+    "description": "Müzik, sesli kitap veya konuşma seslerini yalnızca takan kişinin duyabilmesi için doğrudan kulaklara ileten ses aracıdır. Çevreyi rahatsız etmeden dinleme imkanı sunar.",
+    "classification_or_origin": "Kişisel Ses Donanımı",
+    "location_or_function": "Müzik dinleme, yabancı dil çalışma ve sesli görüşme yapma",
+    "distinctive_feature": "İki küçük ses dönüştürücü sürücü sayesinde sağ ve sol taraftan ayrı ses kanalları verebilir.",
+    "fascinating_detail": "Bazı gelişmiş modeller çevredeki gürültüyü dinleyip tam tersi yönde ses dalgaları üreterek dış ortamı sessizleştirebilir."
+  },
+  {
+    "tr": "Hoparlör",
+    "en": "Loudspeaker",
+    "ku": "Dengder",
+    "description": "Elektrik sinyallerini titreşime çevirerek odadaki herkesin duyabileceği yüksek ses dalgaları üreten cihazdır. Konser salonlarından evlerdeki radyolara kadar pek çok yerde bulunur.",
+    "classification_or_origin": "Akustik Ses Cihazı",
+    "location_or_function": "Ses sinyallerini güçlendirerek havaya ve geniş alanlara yayma",
+    "distinctive_feature": "İçindeki mıknatıs ve bobin etkileşimiyle esnek bir koniyi ileri geri titreştirerek ses üretir.",
+    "fascinating_detail": "Çok yüksek sesli bas notaları çalarken önündeki ince kağıt parçalarının rüzgar esmiş gibi hareket ettiği gözlemlenebilir."
+  },
+  {
+    "tr": "Robot",
+    "en": "Robot",
+    "ku": "Robot",
+    "description": "Programlanabilen ve sensörleri sayesinde çevresini algılayarak çeşitli görevleri kendi başına yerine getirebilen akıllı makinedir. Fabrikalardan Mars yüzeyine kadar zorlu işlerde insanlara yardım eder.",
+    "classification_or_origin": "Mekatronik ve Otomasyon Sistemi",
+    "location_or_function": "Üretim, uzay keşfi, tıp ve tehlikeli görevlerde insanlara destek olma",
+    "distinctive_feature": "Motorlar, algılayıcılar ve yazılım komutlarını birleştirerek fiziksel eylemler gerçekleştirebilir.",
+    "fascinating_detail": "Bu kelime ilk kez 1920 yılında Çek yazar Karel Čapek'in bir tiyatro oyununda 'ağır iş yapan işçi' anlamındaki kökten türetilmiştir."
+  },
+  {
+    "tr": "İnternet",
+    "en": "Internet",
+    "ku": "Înternet",
+    "description": "Dünyanın dört bir yanındaki milyarlarca cihazı birbirine bağlayarak bilgi, mesaj ve görüntü paylaşımını sağlayan dev iletişim sistemidir. Saniyeler içinde başka kıtalardaki kütüphanelere ulaşmamızı sağlar.",
+    "classification_or_origin": "Küresel Bilgi ve İletişim Ağı",
+    "location_or_function": "Dünya genelinde kesintisiz veri, haber ve eğitim içeriği paylaşma",
+    "distinctive_feature": "Verileri küçük paketlere bölüp deniz altı kabloları ve uydular üzerinden hedefe ulaştırır.",
+    "fascinating_detail": "Kıtalar arasındaki dijital trafiğin neredeyse tamamı uydular yerine okyanus tabanına döşenmiş ince fiber optik kablolardan geçer."
+  },
+  {
+    "tr": "Yazılım",
+    "en": "Software",
+    "ku": "Nermalav",
+    "description": "Elektronik cihazların ne yapacağını ve nasıl çalışacağını adım adım tarif eden dijital komutlar bütünüdür. Oyunlar, çizim araçları ve hesap makineleri hep bu görünmez talimatlarla çalışır.",
+    "classification_or_origin": "Dijital Komut ve Bilgi Sistemi",
+    "location_or_function": "Elektronik makinelerin belleklerinde çalışarak görevleri yönetme",
+    "distinctive_feature": "Ellerimizle dokunamadığımız halde ekranlarda gördüğümüz her işlemi ve etkileşimi yönlendirir.",
+    "fascinating_detail": "Ay'a giden Apollo 11 uzay aracının uçuş komutları, Margaret Hamilton önderliğindeki ekip tarafından insan boyunu aşan kağıt yığınları halinde hazırlanmıştı."
+  },
+  {
+    "tr": "Donanım",
+    "en": "Computer hardware",
+    "ku": "Hişkalav",
+    "description": "Elektronik cihazları oluşturan ve elimizle dokunabildiğimiz tüm fiziksel parçalara verilen genel addır. İşlemci, bellek kartları, ekran ve tuşlar bu parçaların başında gelir.",
+    "classification_or_origin": "Fiziksel Elektronik Bileşenler",
+    "location_or_function": "Dijital sistemlerin çalışması için gereken somut yapıyı oluşturma",
+    "distinctive_feature": "Devre kartları, metal bağlantılar ve plastik kasalardan oluşan somut ve elle tutulabilir yapıdadır.",
+    "fascinating_detail": "Modern bir işlemci parçasının içinde, tırnak ucu kadar bir alana milyarlarca mikroskobik elektronik anahtar sığdırılabilir."
+  },
+  {
+    "tr": "Yapay Zeka",
+    "en": "Artificial intelligence",
+    "ku": "Zîrekiya Çêkirî",
+    "description": "Makinelerin verilerden öğrenmesini, dil anlamasını, resim tanımasını ve problem çözmesini sağlayan ileri teknoloji alanıdır. Çeviri yapmaktan hastalıkları erken teşhis etmeye kadar birçok işe yardım eder.",
+    "classification_or_origin": "İleri Bilişim ve Öğrenme Teknolojisi",
+    "location_or_function": "Akıllı asistanlarda, tıp araştırmalarında ve otonom sistemlerde karar destek sağlama",
+    "distinctive_feature": "Önceden tek tek ezberletilmemiş yeni durumları, milyonlarca örnekten çıkardığı örüntülerle yorumlayabilir.",
+    "fascinating_detail": "1997 yılında bu teknolojiyle geliştirilen Deep Blue adlı sistem, dünya satranç şampiyonu Garry Kasparov'u yenerek bilim dünyasında büyük yankı uyandırdı."
+  },
+  {
+    "tr": "Drone",
+    "en": "Unmanned aerial vehicle",
+    "ku": "Dron",
+    "description": "İçinde pilot bulunmadan uzaktan kumandayla veya önceden yüklenen uçuş planıyla havalanabilen insansız hava aracıdır. Doğa çekimleri, haritalama ve arama kurtarma çalışmalarında kullanılır.",
+    "classification_or_origin": "İnsansız Hava Aracı",
+    "location_or_function": "Gökyüzünden görüntüleme, tarım takibi ve acil yardım ulaştırma",
+    "distinctive_feature": "Genellikle dört veya daha fazla pervaneyi farklı hızlarda döndürerek havada sabit asılı kalabilir.",
+    "fascinating_detail": "NASA'nın Ingenuity adlı minik uzay modeli, Mars'ın çok ince atmosferinde uçarak başka bir gezegende motorlu uçuş yapan ilk araç oldu."
+  },
+  {
+    "tr": "Uydu",
+    "en": "Satellite",
+    "ku": "Peyk",
+    "description": "Dünya'nın veya başka bir gezegenin etrafında belirli bir yörüngede dönmek üzere uzaya gönderilen teknolojik araçtır. Hava durumu tahmini, navigasyon ve kıtalararası yayın için çok önemlidir.",
+    "classification_or_origin": "Uzay ve Yörünge Teknolojisi",
+    "location_or_function": "Dünya yörüngesinde gözlem, konum belirleme ve haberleşme sağlama",
+    "distinctive_feature": "Güneş panelleriyle kendi enerjisini üreterek uzay boşluğunda yıllarca yörüngede dönebilir.",
+    "fascinating_detail": "1957 yılında fırlatılan Sputnik 1, yalnızca bir plaj topu büyüklüğündeydi ve Dünya'ya radyo sinyalleri gönderen ilk insan yapımı uzay aracıydı."
+  },
+  {
+    "tr": "Lazer",
+    "en": "Laser",
+    "ku": "Lazer",
+    "description": "Tek bir renkte, çok düzenli ve dağılmadan dümdüz ilerleyen son derece güçlü bir ışık demeti üreten teknolojidir. Market barkod okuyucularından hassas göz ameliyatlarına kadar pek çok yerde kullanılır.",
+    "classification_or_origin": "Optik ve Fotonik Teknolojisi",
+    "location_or_function": "Tıp, sanayi kesimi, ölçüm ve iletişim sistemlerinde hassas odaklanma",
+    "distinctive_feature": "Normal lambaların aksine ışık dalgalarını aynı fazda ve tek doğrultuda yoğunlaştırır.",
+    "fascinating_detail": "Bilim insanları bu ışık demetini Ay yüzeyine yerleştirilen özel aynalara gönderip geri dönüş süresini ölçerek Ay'ın uzaklığını milimetrik hassasiyetle hesaplar."
+  },
+  {
+    "tr": "Batarya",
+    "en": "Electric battery",
+    "ku": "Batarya",
+    "description": "Kimyasal enerjiyi depolayıp gerektiğinde elektrik enerjisine dönüştürerek cihazların kablosuz çalışmasını sağlayan güç kaynağıdır. Elektrikli araçlardan taşınabilir cihazlara kadar her yerde enerji sunar.",
+    "classification_or_origin": "Enerji Depolama Birimi",
+    "location_or_function": "Taşınabilir elektronik cihazlara ve elektrikli araçlara elektrik sağlama",
+    "distinctive_feature": "İçindeki artı ve eksi kutuplar arasında elektron akışı oluşturarak elektrik üretir.",
+    "fascinating_detail": "Alessandro Volta, 1800 yılında çinko ve bakır diskleri tuzlu suya batırılmış kartonlarla üst üste dizerek tarihin ilk sürekli elektrik kaynağını yaptı."
+  },
+  {
+    "tr": "Kablo",
+    "en": "Electrical cable",
+    "ku": "Kablo",
+    "description": "Elektrik enerjisini veya dijital verileri bir noktadan diğerine güvenle taşıyan, dışı yalıtkan malzemeyle kaplı iletken tel demetidir. Cihazları prize veya birbirine bağlar.",
+    "classification_or_origin": "İletim ve Bağlantı Elemanı",
+    "location_or_function": "Evlerde, sokaklarda ve cihazlar arasında enerji ve sinyal taşıma",
+    "distinctive_feature": "İçindeki bakır teller veya cam lifler, dışındaki koruyucu kılıf sayesinde güvenle akım geçirir.",
+    "fascinating_detail": "Fiber optik türleri elektrik yerine incecik cam lifler içinden ışık darbeleri göndererek saniyede binlerce film boyutunda veri taşıyabilir."
+  },
+  {
+    "tr": "Ekran",
+    "en": "Display device",
+    "ku": "Dîmender",
+    "description": "Dijital bilgileri, yazıları, renkli resimleri ve videoları gözümüzle görebilmemiz için ışığa dönüştüren görüntüleme yüzeyidir. Saatlerden dev sinema duvarlarına kadar pek çok boyutta üretilir.",
+    "classification_or_origin": "Görsel Çıkış Donanımı",
+    "location_or_function": "Elektronik cihazlarda kullanıcıya görsel bilgi ve arayüz sunma",
+    "distinctive_feature": "Piksel adı verilen milyonlarca minik kırmızı, yeşil ve mavi ışık noktasının birleşimiyle görüntü kurar.",
+    "fascinating_detail": "Büyüteçle çok yakından bakıldığında bembeyaz görünen bir alanın aslında yan yana yanan minik kırmızı, yeşil ve mavi noktalardan oluştuğu görülür."
+  },
+  {
+    "tr": "Klavye",
+    "en": "Computer keyboard",
+    "ku": "Klavye",
+    "description": "Harf, rakam ve özel işaret tuşlarına basarak dijital cihazlara yazı yazmamızı ve komut vermemizi sağlayan giriş aracıdır. Yazarlar ve programcılar için vazgeçilmezdir.",
+    "classification_or_origin": "Metin Giriş Donanımı",
+    "location_or_function": "Yazı yazma, kısayol kullanma ve dijital cihazlara komut iletme",
+    "distinctive_feature": "Her tuşun altında basıldığını algılayıp karşılık gelen karakter sinyalini gönderen bir anahtar bulunur.",
+    "fascinating_detail": "Pek çok tuş takımında F ve J harflerinin üzerinde küçük kabartmalar bulunur; bunlar parmakların bakmadan doğru yere konmasına yardım eder."
+  },
+  {
+    "tr": "Fare",
+    "en": "Computer mouse",
+    "ku": "Mişkê Kombersê",
+    "description": "Masada elimizle hareket ettirerek ekrandaki işaretçiyi yönlendirmemizi ve simgelere tıklamamızı sağlayan küçük kontrol cihazıdır. Çizim yapmayı ve menülerde gezinmeyi çok kolaylaştırır.",
+    "classification_or_origin": "İşaretçi Giriş Donanımı",
+    "location_or_function": "Ekran üzerindeki imleci kontrol etme, seçme ve sürükleme",
+    "distinctive_feature": "Altındaki optik sensör masadaki yüzeyi saniyede binlerce kez tarayarak hareketin yönünü ve hızını ölçer.",
+    "fascinating_detail": "Douglas Engelbart'ın 1964 yılında tasarladığı ilk prototip tamamen ahşaptan yapılmıştı ve altında iki metal tekerlek bulunuyordu."
+  },
+  {
+    "tr": "Veri",
+    "en": "Data",
+    "ku": "Dane",
+    "description": "Ölçümler, sayılar, kelimeler, sesler veya görüntüler halinde kaydedilen ham bilgi parçacıklarıdır. Bilim insanları ve makineler bu ham kayıtları işleyerek anlamlı sonuçlara ulaşır.",
+    "classification_or_origin": "Bilişim ve Bilgi Kavramı",
+    "location_or_function": "Dijital belleklerde saklanarak analiz, karar ve iletişim üretme",
+    "distinctive_feature": "Tek başına ham bir sayı veya kayıt iken düzenlenip yorumlandığında değerli bir bilgiye dönüşür.",
+    "fascinating_detail": "Günümüzde dünyada her tek gün içinde üretilen dijital kayıt miktarı, insanlık tarihinin eski çağlarında binlerce yılda yazılan kitaplardan çok daha fazladır."
+  },
+  {
+    "tr": "Sunucu",
+    "en": "Server",
+    "ku": "Pêşkêşker",
+    "description": "Web sitelerini, oyun dünyalarını ve dosyaları saklayarak bağlanan kullanıcılara kesintisiz olarak ileten çok güçlü bir sistemdir. Dev veri merkezlerinde yüzlercesi yan yana çalışır.",
+    "classification_or_origin": "Ağ ve Veri Merkezi Sistemi",
+    "location_or_function": "Veri merkezlerinde web sitelerini ve dijital hizmetleri kullanıcılara ulaştırma",
+    "distinctive_feature": "Kişisel cihazların aksine günün yirmi dört saati kapanmadan aynı anda binlerce isteğe yanıt verecek biçimde tasarlanır.",
+    "fascinating_detail": "Çok yoğun çalıştıkları için aşırı ısınan bu makinelerin bulunduğu bazı veri merkezleri, soğutma enerjisinden tasarruf etmek için kuzeydeki soğuk ülkelere kurulur."
+  },
+  {
+    "tr": "Ağ",
+    "en": "Computer network",
+    "ku": "Tor",
+    "description": "Birden fazla elektronik cihazın kablolar veya kablosuz sinyaller aracılığıyla birbirine bağlanıp dosya ve kaynak paylaşmasını sağlayan iletişim yapısıdır. Okuldaki yazıcıya herkesin bağlanabilmesi bunun sayesinde olur.",
+    "classification_or_origin": "Bilişim İletişim Altyapısı",
+    "location_or_function": "Ev, okul ve şirketlerde cihazlar arasında veri ve donanım paylaşma",
+    "distinctive_feature": "Bağlı her cihaza benzersiz bir adres vererek gönderilen mesajların yanlış yere gitmesini engeller.",
+    "fascinating_detail": "1969 yılında ARPANET üzerinden iki üniversite arasında gönderilen ilk mesaj 'LOGIN' olacaktı ama sistem yalnızca ilk iki harfi, yani 'LO'yu iletebildi."
+  },
+  {
+    "tr": "Bulut",
+    "en": "Cloud computing",
+    "ku": "Ewrê Dîjîtal",
+    "description": "Fotoğraflarımızı, belgelerimizi ve projelerimizi kendi cihazımız yerine uzak veri merkezlerinde güvenle saklayıp her yerden ulaşmamızı sağlayan teknolojidir. Cihaz bozulsa bile yedeklenen dosyalar kaybolmaz.",
+    "classification_or_origin": "Uzaktan Depolama ve Bilişim Hizmeti",
+    "location_or_function": "İnternet üzerinden dosya yedekleme, ortak çalışma ve işlem gücü kullanma",
+    "distinctive_feature": "Dosyalar gökyüzünde değil, dünyanın farklı yerlerindeki yüksek güvenlikli dev veri merkezlerinde tutulur.",
+    "fascinating_detail": "Mühendisler ağ şemalarını çizerken karmaşık uzak sistemleri göstermek için kabarık bir gökyüzü şekli çizdikleri için bu hizmete o benzetmeden doğan ad verilmiştir."
+  },
+  {
+    "tr": "Algoritma",
+    "en": "Algorithm",
+    "ku": "Algorîtma",
+    "description": "Bir problemi çözmek veya bir işi tamamlamak için izlenen net, sıralı ve mantıklı adımlar listesidir. Yemek tarifleri ve oyun kuralları da günlük hayattaki birer adım listesine benzer.",
+    "classification_or_origin": "Matematik ve Bilişim Yöntemi",
+    "location_or_function": "Programlamada, harita rota bulmada ve problem çözmede yol gösterme",
+    "distinctive_feature": "Başlangıçtan sonuca ulaşana kadar her adımda tam olarak ne yapılacağını belirsizliğe yer bırakmadan tanımlar.",
+    "fascinating_detail": "Bu kavram adını dokuzuncu yüzyılda yaşamış büyük matematikçi Harezmî'nin Latinceye çevrilen isminden alır."
+  },
+  {
+    "tr": "Kod",
+    "en": "Source code",
+    "ku": "Kod",
+    "description": "İnsanların makinelere görev verebilmek için özel kurallara sahip programlama dilleriyle yazdığı satırlardır. Oyun karakterlerinin zıplamasından roketlerin yörüngeye oturmasına kadar her şey bu satırlarla planlanır.",
+    "classification_or_origin": "Programlama Dili Metni",
+    "location_or_function": "Dijital uygulamalar, oyunlar ve robot davranışları oluşturma",
+    "distinctive_feature": "İnsanların okuyabileceği özel sözcük ve sembollerden oluşur, ardından makinenin anlayacağı sinyallere çevrilir.",
+    "fascinating_detail": "Tarihin ilk makine talimat dizisini 1843 yılında, henüz modern elektrikli cihazlar bile yokken matematikçi Ada Lovelace kaleme almıştır."
+  },
+  {
+    "tr": "Program",
+    "en": "Computer program",
+    "ku": "Bername",
+    "description": "Belirli bir görevi yerine getirmek üzere hazırlanıp bir araya getirilmiş çalışabilir dijital talimat paketidir. Müzik çalmaktan üç boyutlu model tasarlamaya kadar farklı işler için özel türleri vardır.",
+    "classification_or_origin": "Çalışabilir Dijital Araç",
+    "location_or_function": "Cihazlarda belirli hesaplama, tasarım veya düzenleme işlerini yürütme",
+    "distinctive_feature": "Girdileri alıp içindeki kurallara göre işleyerek kullanıcıya düzenli bir çıktı sunar.",
+    "fascinating_detail": "1947 yılında bir makinede çalışan talimatlar bozulduğunda sorunun devrelere sıkışan gerçek bir güve olduğu görüldü ve yazılım hatalarına 'bug' (böcek) denmeye başlandı."
+  },
+  {
+    "tr": "Uygulama",
+    "en": "Application software",
+    "ku": "Sepan",
+    "description": "Akıllı cihazlarda doğrudan kullanıcıların günlük işlerini kolaylaştırmak için tasarlanmış pratik dijital araçtır. Hava durumuna bakmak, dil öğrenmek veya çizim yapmak için kullanılır.",
+    "classification_or_origin": "Son Kullanıcı Dijital Aracı",
+    "location_or_function": "Akıllı cihazlarda eğitim, eğlence, harita ve iletişim işlerini kolaylaştırma",
+    "distinctive_feature": "Tek bir simgeye dokunularak açılır ve belirli bir ihtiyaca odaklanan sade bir arayüz sunar.",
+    "fascinating_detail": "Dünya genelindeki dijital mağazalarda bugün milyonlarca farklı seçenek bulunur ve bunların pek çoğu çocuklara kodlama veya müzik öğretmek için hazırlanmıştır."
+  },
+  {
+    "tr": "İşletim Sistemi",
+    "en": "Operating system",
+    "ku": "Pergala Xebitandinê",
+    "description": "Bir cihazdaki tüm donanım parçalarını ve kurulu yazılımları uyum içinde yöneten ana kontrol merkezidir. Tıpkı bir orkestra şefi gibi ekranın, sesin ve belleğin birbiriyle anlaşmasını sağlar.",
+    "classification_or_origin": "Temel Sistem Yazılımı",
+    "location_or_function": "Cihaz açıldığı andan itibaren bellek, dosya ve donanım kaynaklarını yönetme",
+    "distinctive_feature": "Kullanıcı ile cihazın karmaşık elektronik devreleri arasında köprü görevi görür.",
+    "fascinating_detail": "Bu ana yönetim katmanı olmasaydı, ekrana tek bir harf yazdırmak için bile kullanıcıların donanımın her parçasına tek tek teknik komut göndermesi gerekirdi."
+  },
+  {
+    "tr": "Tarayıcı",
+    "en": "Web browser",
+    "ku": "Gerok",
+    "description": "Web sayfalarını açmamızı, okumamızı ve siteler arasında gezinmemizi sağlayan dijital penceredir. Sayfaların arkasındaki karmaşık metinleri renkli görsellere ve düğmelere dönüştürür.",
+    "classification_or_origin": "Web Erişim Yazılımı",
+    "location_or_function": "Web adreslerine bağlanarak metin, resim ve video içeriklerini görüntüleme",
+    "distinctive_feature": "HTML, CSS ve JavaScript gibi web dillerini anında yorumlayıp etkileşimli sayfalara çevirir.",
+    "fascinating_detail": "Tim Berners-Lee tarafından 1990 yılında yazılan ilk örnek yalnızca metinleri gösterebiliyordu ve adını Dünya Çapında Ağ anlamına gelen WorldWideWeb koymuştu."
+  },
+  {
+    "tr": "Arama Motoru",
+    "en": "Search engine",
+    "ku": "Motora Lêgerînê",
+    "description": "Milyarlarca web sayfası arasından merak ettiğimiz konuyla en ilgili bilgileri saniyeden kısa sürede bulup sıralayan akıllı sistemdir. Dijital dünyanın dev kütüphane rehberi gibidir.",
+    "classification_or_origin": "Web Bilgi Erişim Sistemi",
+    "location_or_function": "Anahtar kelimelerle dünya genelindeki dijital içerikleri bulma ve listeleme",
+    "distinctive_feature": "Web sayfalarını sürekli gezen otomatik dizinleyicilerle içerikleri önceden kategorize eder.",
+    "fascinating_detail": "Bir sorgu yazdığımızda sonuçlar göz kırpmamızdan daha kısa bir sürede, genellikle yarım saniyenin altında önümüze gelir."
+  },
+  {
+    "tr": "Sosyal Medya",
+    "en": "Social media",
+    "ku": "Medyaya Civakî",
+    "description": "İnsanların çevrimiçi ortamda fotoğraf, video, düşünce ve proje paylaşarak iletişim kurduğu dijital platformlardır. Bilinçli ve güvenli kullanıldığında öğrenme ve kültür paylaşımı için faydalıdır.",
+    "classification_or_origin": "Çevrimiçi İletişim Platformu",
+    "location_or_function": "Kullanıcıların içerik üretmesi, topluluk kurması ve etkileşimde bulunması",
+    "distinctive_feature": "İçeriklerin tek yönlü değil, katılımcıların yorum ve paylaşımlarıyla çift yönlü aktığı dijital bir ağdır.",
+    "fascinating_detail": "Kişisel bilgileri yabancılarla paylaşmamak ve ekran süresini dengede tutmak bu platformları kullanmanın en önemli dijital vatandaşlık kurallarıdır."
+  },
+  {
+    "tr": "E-posta",
+    "en": "Email",
+    "ku": "E-name",
+    "description": "Mektupları, ödev dosyalarını ve fotoğrafları kağıt kullanmadan saniyeler içinde dünyanın öbür ucuna göndermemizi sağlayan dijital mektup sistemidir. Adreslerinde genellikle '@' işareti bulunur.",
+    "classification_or_origin": "Dijital Mektup ve İletişim Hizmeti",
+    "location_or_function": "Kişiler ve kurumlar arasında hızlı yazılı mesaj ve dosya gönderme",
+    "distinctive_feature": "Gönderici ile alıcı adresini ayırmak için 1971 yılından beri '@' sembolünü kullanır.",
+    "fascinating_detail": "Mühendis Ray Tomlinson tarihin ilk dijital mektubunu kendisine gönderdi ve içinde rastgele tuşlara basarak yazdığı 'QWERTYUIOP' gibi harfler olduğunu söyledi."
+  },
+  {
+    "tr": "Şifre",
+    "en": "Password",
+    "ku": "Şîfre",
+    "description": "Dijital hesaplarımızı ve kişisel bilgilerimizi başkalarının izinsiz erişiminden koruyan gizli karakter dizisidir. Evimizin kapısındaki özel anahtar gibi yalnızca sahibinin bilmesi gerekir.",
+    "classification_or_origin": "Dijital Kimlik Doğrulama Aracı",
+    "location_or_function": "Hesaplara, cihazlara ve özel dosyalara güvenli giriş sağlama",
+    "distinctive_feature": "Büyük-küçük harf, rakam ve semboller birlikte kullanıldığında tahmin edilmesi çok zorlaşır.",
+    "fascinating_detail": "Eski Roma döneminde askerler nöbet değişiminde dost olduklarını kanıtlamak için her gece değişen gizli parolalar kullanırdı."
+  },
+  {
+    "tr": "Güvenlik",
+    "en": "Computer security",
+    "ku": "Ewlehî",
+    "description": "Dijital cihazları, ağları ve kişisel bilgileri zararlı yazılımlardan ve izinsiz erişimlerden koruma çalışmalarıdır. İnternette güvenle gezinebilmemiz için güçlü önlemler içerir.",
+    "classification_or_origin": "Siber Koruma ve Savunma Alanı",
+    "location_or_function": "Verileri, hesapları ve dijital altyapıları tehditlere karşı koruma",
+    "distinctive_feature": "Doğrulama duvarları, düzenli güncellemeler ve bilinçli kullanım alışkanlıklarını bir arada uygular.",
+    "fascinating_detail": "İki aşamalı doğrulama adı verilen yöntemde, gizli sözcüğün yanında tek kullanımlık bir onay kodu da istenerek hesaplar çok daha iyi korunur."
+  },
+  {
+    "tr": "Virüs",
+    "en": "Computer virus",
+    "ku": "Vîrusa Kombersê",
+    "description": "İzinsiz olarak cihazlara bulaşıp kendini kopyalayarak dosyalara zarar verebilen veya sistemleri yavaşlatabilen kötü amaçlı bir yazılımdır. Bilinmeyen bağlantılara tıklamamak ondan korunmaya yardım eder.",
+    "classification_or_origin": "Zararlı Yazılım Türü",
+    "location_or_function": "Güvenli olmayan dosyalar veya bağlantılar yoluyla sistemlere sızma",
+    "distinctive_feature": "Tıpkı biyolojik mikroplar gibi başka dosyalara tutunarak bir cihazdan diğerine yayılabilir.",
+    "fascinating_detail": "1971 yılında deney amaçlı yazılan 'Creeper' adlı ilk kendi kendini kopyalayan program, ekranlarda sadece 'Ben Creeper, yakalayabilirsen yakala!' yazısını gösteriyordu."
+  },
+  {
+    "tr": "Antivirüs",
+    "en": "Antivirus software",
+    "ku": "Antîvîrus",
+    "description": "Cihazlardaki dosyaları ve indirilen içerikleri tarayarak zararlı yazılımları tespit edip temizleyen koruyucu programdır. Dijital cihazların bağışıklık sistemi gibi çalışır.",
+    "classification_or_origin": "Siber Koruma Yazılımı",
+    "location_or_function": "Cihazları düzenli tarayarak kötü amaçlı kodları engelleme ve karantinaya alma",
+    "distinctive_feature": "Bilinen tehdit imzalarını veritabanıyla karşılaştırır ve şüpheli dosya davranışlarını anında durdurur.",
+    "fascinating_detail": "Tarihin ilk koruyucu temizleme aracı 'Reaper' adını taşıyordu ve yalnızca ağda dolaşan ilk deneysel zararlı yazılımı silmek için üretilmişti."
+  },
+  {
+    "tr": "Hacker",
+    "en": "Security hacker",
+    "ku": "Haker",
+    "description": "Bilgisayar sistemlerinin ve ağların nasıl çalıştığını derinlemesine bilen, güvenlik açıklarını keşfedebilen uzman kişidir. İyi niyetli olanlar şirketlerin sistemlerini daha güvenli hale getirmek için çalışır.",
+    "classification_or_origin": "Bilişim ve Siber Güvenlik Uzmanı",
+    "location_or_function": "Sistem açıklarını inceleme ve siber savunmayı güçlendirme",
+    "distinctive_feature": "Yazılım ve ağların alışılmış sınırlarının ötesini düşünerek gizli zayıf noktaları bulabilir.",
+    "fascinating_detail": "Etik kurallara uyarak sistemleri koruyan uzmanlara 'beyaz şapkalı' denir ve büyük teknoloji şirketleri buldukları her açık için onlara ödül verir."
+  },
+  {
+    "tr": "Şifreleme",
+    "en": "Encryption",
+    "ku": "Şîfrekirin",
+    "description": "Önemli mesajları ve verileri yalnızca doğru anahtara sahip kişinin okuyabileceği karmaşık bir koda dönüştürme yöntemidir. Banka işlemleri ve özel mesajlar bu sayede gizli kalır.",
+    "classification_or_origin": "Kriptografi ve Veri Gizleme Tekniği",
+    "location_or_function": "İletişim sırasında bilgilerin başkaları tarafından okunmasını önleme",
+    "distinctive_feature": "Anlamlı bir metni matematiksel kurallarla rastgele görünen işaretlere çevirir ve yalnızca özel anahtarla geri açar.",
+    "fascinating_detail": "Jül Sezar iki bin yıl önce generallerine gizli emirler yollarken alfabedeki her harfi üç sıra ileri kaydırarak bilinen en eski gizli yazı yöntemlerinden birini kullanmıştır."
+  },
+  {
+    "tr": "Kripto",
+    "en": "Cryptocurrency",
+    "ku": "Krîpto",
+    "description": "Matematiksel şifreleme yöntemleriyle güvence altına alınmış, fiziksel kağıt veya madeni hali olmayan tamamen dijital varlık sistemidir. İnternet üzerinden aracı olmadan aktarılabilir.",
+    "classification_or_origin": "Dijital Finans ve Kriptografi Teknolojisi",
+    "location_or_function": "Dağıtık dijital ağlarda kayıtlı değer aktarımı yapma",
+    "distinctive_feature": "Merkezi bir banka yerine karmaşık matematiksel şifre doğrulaması yapan bilgisayar ağları tarafından korunur.",
+    "fascinating_detail": "Adını Yunancada 'gizli' anlamına gelen sözcükten alır çünkü tüm güvenlik temeli gizli dijital anahtarlara dayanır."
+  },
+  {
+    "tr": "Blockchain",
+    "en": "Blockchain",
+    "ku": "Zincîra Blokan",
+    "description": "Bilgilerin birbirine sıkıca bağlı dijital kutular halinde, dünyadaki pek çok cihazda aynı anda saklandığı değiştirilemez kayıt defteridir. Kayıtların güvenilir ve şeffaf kalmasını sağlar.",
+    "classification_or_origin": "Dağıtık Dijital Kayıt Teknolojisi",
+    "location_or_function": "Finans, tedarik takibi ve dijital belgelerde güvenli kayıt tutma",
+    "distinctive_feature": "Her yeni veri paketi bir öncekinin matematiksel özetini taşıdığı için geçmiş kayıtları gizlice değiştirmek neredeyse imkansızdır.",
+    "fascinating_detail": "Bu sistem yalnızca dijital paralar için değil, çiftlikten markete kadar meyvelerin hangi yoldan geldiğini şeffaf biçimde takip etmek için de kullanılmaktadır."
+  },
+  {
+    "tr": "Sanal Gerçeklik",
+    "en": "Virtual reality",
+    "ku": "Rastiya Xeyalî",
+    "description": "Özel bir gözlük takıldığında kullanıcıyı tamamen bilgisayar tarafından oluşturulmuş üç boyutlu bir dünyanın içine taşıyan teknolojidir. Odanızdan çıkmadan uzay istasyonunu veya antik kentleri gezebilirsiniz.",
+    "classification_or_origin": "Üç Boyutlu Simülasyon Teknolojisi",
+    "location_or_function": "Eğitim, müze gezileri, pilot eğitimi ve etkileşimli oyunlar",
+    "distinctive_feature": "Baş hareketlerini anında algılayarak gözlüğün içindeki görüntüyü her yönde gerçek zamanlı olarak günceller.",
+    "fascinating_detail": "Astronotlar ve cerrahlar gerçek görevlerden önce zorlu hareketleri risksiz bir şekilde defalarca denemek için bu üç boyutlu gözlüklerle antrenman yapar."
+  },
+  {
+    "tr": "Artırılmış Gerçeklik",
+    "en": "Augmented reality",
+    "ku": "Rastiya Zêdekirî",
+    "description": "Gerçek dünyayı kameradan veya özel camlardan görürken onun üzerine dijital yazılar, yön okları ya da üç boyutlu nesneler ekleyen teknolojidir. Masaüstünde yürüyen dijital bir dinozor görmek bunun güzel bir örneğidir.",
+    "classification_or_origin": "Hibrit Görsel Teknoloji",
+    "location_or_function": "Eğitim, müze rehberliği, navigasyon ve etkileşimli uygulamalarda gerçek ortama bilgi ekleme",
+    "distinctive_feature": "Çevreyi tamamen kapatmaz; gerçek ortam ile dijital grafikleri aynı görüntüde üst üste birleştirir.",
+    "fascinating_detail": "Gökyüzüne tutulan bazı astronomi uygulamaları bu teknoloji sayesinde yıldızların ve gezegenlerin adlarını doğrudan gökyüzünün üzerinde gösterir."
+  },
+  {
+    "tr": "Metaverse",
+    "en": "Metaverse",
+    "ku": "Metaverse",
+    "description": "İnsanların dijital karakterleriyle bir araya gelip gezebildiği, öğrenebildiği ve ortak etkinliklere katılabildiği birbirine bağlı üç boyutlu çevrimiçi evrenler fikridir. Geleceğin etkileşimli internet vizyonlarından biridir.",
+    "classification_or_origin": "Etkileşimli Üç Boyutlu Dijital Evren",
+    "location_or_function": "Çevrimiçi toplantılar, sanal sergiler ve ortak dijital deneyimler oluşturma",
+    "distinctive_feature": "Kullanıcılar yalnızca ekrana bakmak yerine dijital avatarlarıyla üç boyutlu mekanların içinde dolaşabilir.",
+    "fascinating_detail": "Bu terim ilk kez 1992 yılında yazar Neal Stephenson'ın 'Snow Crash' adlı bilim kurgu romanında hayal edilerek ortaya atılmıştır."
+  },
+  {
+    "tr": "3D Yazıcı",
+    "en": "3D printing",
+    "ku": "Çapkerê 3D",
+    "description": "Dijital ortamda tasarlanmış bir modeli erimiş plastik, reçine veya metal gibi malzemeleri incecik katmanlar halinde üst üste ekleyerek gerçek bir nesneye dönüştüren makinedir. Oyuncaklardan protez ellere kadar pek çok şey üretebilir.",
+    "classification_or_origin": "Katmanlı Üretim Teknolojisi",
+    "location_or_function": "Mühendislik, tıp, tasarım ve okullarda prototip ve parça üretme",
+    "distinctive_feature": "Kağıda mürekkep basmak yerine malzemeyi aşağıdan yukarıya katman katman örerek üç boyutlu katı cisimler yapar.",
+    "fascinating_detail": "Uluslararası Uzay İstasyonu'nda bulunan özel bir model sayesinde astronotlar kırılan bir aletin yedeğini Dünya'dan beklemeden uzayda basabilmiştir."
+  },
+  {
+    "tr": "Nanoteknoloji",
+    "en": "Nanotechnology",
+    "ku": "Nanoteknolojî",
+    "description": "Maddeleri metrenin milyarda biri kadar küçücük atom ve molekül ölçeğinde inceleyip yeni özellikler kazandıran bilim ve mühendislik dalıdır. Su tutmayan kumaşlar ve çok güçlü hafif malzemeler bu sayede üretilir.",
+    "classification_or_origin": "Atomik Ölçekli Mühendislik Bilimi",
+    "location_or_function": "Tıp, elektronik, tekstil ve malzeme biliminde ultra küçük tasarımlar geliştirme",
+    "distinctive_feature": "Bir insan saç telinin kalınlığından yaklaşık yüz bin kat daha küçük boyutlardaki yapılarla çalışır.",
+    "fascinating_detail": "Nilüfer çiçeğinin yapraklarındaki mikroskobik çıkıntılardan esinlenen bilim insanları, çamur tutmayan ve kendi kendini temizleyen yüzeyler geliştirdi."
+  },
+  {
+    "tr": "Biyoteknoloji",
+    "en": "Biotechnology",
+    "ku": "Biyoteknolojî",
+    "description": "Canlı hücreleri, bakterileri veya doğadaki biyolojik süreçleri kullanarak ilaç, gıda ve çevre dostu malzemeler geliştiren bilim alanıdır. Sağlık ve tarım alanında büyük çözümler sunar.",
+    "classification_or_origin": "Uygulamalı Yaşam Bilimi",
+    "location_or_function": "Tıp, tarım ve çevre korumada canlı sistemlerden yararlanarak ürün geliştirme",
+    "distinctive_feature": "Biyoloji bilgisini mühendislik yöntemleriyle birleştirerek canlı organizmaların doğal becerilerini faydalı işlere yönlendirir.",
+    "fascinating_detail": "Binlerce yıl önce insanların süt mayalayıp yoğurt ve peynir yapması aslında bu bilim dalının en eski ve en lezzetli örneklerinden biridir."
+  },
+  {
+    "tr": "Genetik",
+    "en": "Genetics",
+    "ku": "Genetîk",
+    "description": "Göz rengi, boy uzunluğu veya yaprak şekli gibi özelliklerin anne ve babadan yavrulara nasıl aktarıldığını inceleyen bilim dalıdır. Canlıların içindeki yaşam şifresini anlamaya çalışır.",
+    "classification_or_origin": "Kalıtım ve Yaşam Bilimi",
+    "location_or_function": "Canlıların DNA yapısını, kalıtsal özelliklerini ve çeşitliliğini araştırma",
+    "distinctive_feature": "Tüm canlıların hücrelerinde bulunan DNA molekülündeki kalıtım talimatlarını ve bunların nesilden nesile geçişini inceler.",
+    "fascinating_detail": "Bilim insanı Gregor Mendel bu alanın temel yasalarını 1800'lü yıllarda bahçesinde binlerce bezelye bitkisi yetiştirip gözlemleyerek keşfetti."
+  },
+  {
+    "tr": "Klonlama",
+    "en": "Cloning",
+    "ku": "Klonkirin",
+    "description": "Bir canlı hücrenin veya organizmanın genetik olarak tamamen aynı kopyasını oluşturma işlemidir. Doğada tek yumurta ikizleri ve bazı bitkilerin filizlenmesi bu sürecin doğal örnekleridir.",
+    "classification_or_origin": "Biyolojik Kopyalama Yöntemi",
+    "location_or_function": "Araştırma laboratuvarlarında ve tarımda genetik kopya inceleme",
+    "distinctive_feature": "Oluşan yeni yapı, kopyalandığı kaynakla birebir aynı DNA dizilimine sahip olur.",
+    "fascinating_detail": "1996 yılında İskoçya'da dünyaya gelen koyun Dolly, yetişkin bir hücreden laboratuvar ortamında kopyalanan ilk memeli canlı olarak tarihe geçti."
+  },
+  {
+    "tr": "Kök Hücre",
+    "en": "Stem cell",
+    "ku": "Şaneya Bingehîn",
+    "description": "Vücutta kas, kemik, sinir veya kan gibi pek çok farklı hücre türüne dönüşebilen özel ve çok yetenekli ana hücredir. Hasarlı dokuların yenilenmesinde büyük rol oynar.",
+    "classification_or_origin": "Temel Biyolojik Hücre Türü",
+    "location_or_function": "Canlı vücudunda büyüme, onarım ve yeni dokular üretme",
+    "distinctive_feature": "Henüz tek bir görevle sınırlanmamıştır; vücudun ihtiyacına göre farklı uzmanlaşmış hücrelere dönüşebilir.",
+    "fascinating_detail": "Denizyıldızları ve semenderler gibi bazı canlılar bu özel hücrelerin olağanüstü gücü sayesinde kopan uzuvlarını yeniden büyütebilir."
+  },
+  {
+    "tr": "Aşı",
+    "en": "Vaccine",
+    "ku": "Vaksîn",
+    "description": "Vücudumuzun bağışıklık sistemine zararlı mikropları önceden tanıtarak hastalıklara karşı hazırlıklı olmasını sağlayan koruyucu tıp ürünüdür. Hastalanmadan önce koruma kalkanı oluşturur.",
+    "classification_or_origin": "Koruyucu Tıp ve Bağışıklık Ürünü",
+    "location_or_function": "Sağlık merkezlerinde bulaşıcı hastalıklardan insanları koruma",
+    "distinctive_feature": "Zayıflatılmış ya da etkisizleştirilmiş mikrop parçalarıyla bağışıklık hücrelerine güvenli bir antrenman yaptırır.",
+    "fascinating_detail": "Bu koruyucu yöntem sayesinde geçmişte milyonlarca insanı etkileyen çiçek hastalığı 1980 yılında yeryüzünden tamamen silinmiştir."
+  },
+  {
+    "tr": "Antibiyotik",
+    "en": "Antibiotic",
+    "ku": "Antîbiyotîk",
+    "description": "Vücutta enfeksiyon oluşturan zararlı bakterileri yok eden veya çoğalmalarını durduran güçlü bir ilaç grubudur. Yalnızca doktor önerisiyle ve doğru sürede kullanılması gerekir.",
+    "classification_or_origin": "Tıbbi İlaç Grubu",
+    "location_or_function": "Bakterilerin yol açtığı enfeksiyon hastalıklarını tedavi etme",
+    "distinctive_feature": "Yalnızca bakterilere karşı etkilidir; soğuk algınlığı gibi virüs kaynaklı hastalıklarda işe yaramaz.",
+    "fascinating_detail": "Alexander Fleming 1928 yılında laboratuvarındaki bir petri kabında büyüyen küfün etrafındaki bakterileri yok ettiğini fark ederek ilk örneği olan penisilini tesadüfen keşfetti."
+  },
+  {
+    "tr": "Röntgen",
+    "en": "X-ray",
+    "ku": "Rontgen",
+    "description": "İnsan gözünün göremediği özel ışınlar kullanarak vücudun içindeki kemikleri ve dişleri fotoğraflayan tıbbi görüntüleme yöntemidir. Doktorlar kırık veya çatlakları bu sayede acısız biçimde görür.",
+    "classification_or_origin": "Tıbbi Görüntüleme Teknolojisi",
+    "location_or_function": "Hastanelerde kemik, akciğer ve diş yapısını inceleme",
+    "distinctive_feature": "Yumuşak dokulardan kolayca geçen yüksek enerjili ışınlar sert kemiklerde tutularak beyaz gölge oluşturur.",
+    "fascinating_detail": "1895 yılında Alman fizikçi Wilhelm Conrad bu ışınları tesadüfen keşfettiğinde çektiği ilk görüntüde eşinin el kemikleri ve parmağındaki yüzük açıkça görünüyordu."
+  },
+  {
+    "tr": "Tomografi",
+    "en": "CT scan",
+    "ku": "Tomografî",
+    "description": "Vücudun çevresinden pek çok açıdan görüntüler alıp bunları bilgisayarda birleştirerek iç organların kesit kesit ve üç boyutlu haritasını çıkaran cihazdır. Detaylı teşhis için doktorlara büyük kolaylık sağlar.",
+    "classification_or_origin": "İleri Tıbbi Görüntüleme Sistemi",
+    "location_or_function": "Hastanelerde iç organları ve dokuları ince dilimler halinde inceleme",
+    "distinctive_feature": "Tek bir düz fotoğraf yerine vücudu ince sanal dilimlere ayırarak iç yapıyı her açıdan gösterir.",
+    "fascinating_detail": "Arkeologlar bile bu hastane cihazını kullanarak antik Mısır mumyalarının sargılarını hiç açmadan içlerindeki eşyaları ve kemikleri inceleyebilmektedir."
+  },
+  {
+    "tr": "Ultrason",
+    "en": "Ultrasound",
+    "ku": "Ultrason",
+    "description": "İnsan kulağının duyamayacağı kadar yüksek frekanslı ses dalgalarını vücuda gönderip yankılarından görüntü oluşturan güvenli inceleme yöntemidir. Anne karnındaki bebekleri izlemek için sıkça kullanılır.",
+    "classification_or_origin": "Ses Dalgalı Tıbbi Görüntüleme",
+    "location_or_function": "Hastanelerde radyasyon kullanmadan iç organları ve bebek gelişimini izleme",
+    "distinctive_feature": "Işın yerine yüksek frekanslı ses dalgalarının dokulardan yansımasını ölçerek canlı görüntü üretir.",
+    "fascinating_detail": "Bu tıbbi teknolojinin çalışma mantığı, yarasaların ve yunusların karanlıkta ses yankısıyla yön bulmasına çok benzer."
+  },
+  {
+    "tr": "Radar",
+    "en": "Radar",
+    "ku": "Radar",
+    "description": "Radyo dalgaları gönderip bunların uçak, gemi veya yağmur bulutu gibi nesnelerden geri dönüşünü ölçerek konum ve hız belirleyen sistemdir. Hava trafiği kontrolü ve meteorolojide çok önemlidir.",
+    "classification_or_origin": "Radyo Dalgalı Algılama Sistemi",
+    "location_or_function": "Havalimanları, gemiler ve meteoroloji istasyonlarında mesafe ve hareket izleme",
+    "distinctive_feature": "Karanlıkta, siste ve kilometrelerce uzakta bile radyo dalgalarının yankısıyla nesneleri saptayabilir.",
+    "fascinating_detail": "Meteoroloji istasyonlarındaki dev kubbelerin içinde dönen bu sistemler, yaklaşan fırtınaları ve dolu bulutlarını saatler öncesinden ekranda renkli olarak gösterebilir."
+  },
+  {
+    "tr": "Sonar",
+    "en": "Sonar",
+    "ku": "Sonar",
+    "description": "Su altında ses dalgaları gönderip bunların deniz tabanından, batıklardan veya balık sürülerinden yansımasını dinleyerek harita çıkaran teknolojidir. Denizaltılar karanlık sularda bununla yolunu bulur.",
+    "classification_or_origin": "Su Altı Akustik Algılama Sistemi",
+    "location_or_function": "Gemilerde ve denizaltılarda derinlik ölçme ve su altı nesnelerini bulma",
+    "distinctive_feature": "Işığın ulaşamadığı derin okyanus sularında radyo dalgaları yerine çok daha uzağa giden ses dalgalarını kullanır.",
+    "fascinating_detail": "Okyanus tabanındaki dev su altı dağları ve Mariana Çukuru'nun derinliği bu yankı ölçüm tekniği sayesinde keşfedilmiştir."
+  },
+  {
+    "tr": "GPS",
+    "en": "Global Positioning System",
+    "ku": "GPS",
+    "description": "Dünya yörüngesinde dönen uydulardan gelen sinyalleri kullanarak yeryüzündeki herhangi bir noktanın tam konumunu belirleyen navigasyon sistemidir. Araçlarda, telefonlarda ve gemilerde yolumuzu bulmamıza yardım eder.",
+    "classification_or_origin": "Uydu Tabanlı Konumlandırma Sistemi",
+    "location_or_function": "Dünya üzerinde her noktada anlık konum, hız ve rota belirleme",
+    "distinctive_feature": "Aynı anda en az dört uydudan gelen hassas zaman sinyallerini karşılaştırarak konumu metreler içinde hesaplar.",
+    "fascinating_detail": "Uydulardaki atom saatleri uzayda Dünya'ya göre çok az farklı hızda aktığı için sistemin doğru çalışmasında Einstein'ın görelilik kuramı hesaba katılır."
+  },
+  {
+    "tr": "Pusula",
+    "en": "Compass",
+    "ku": "Qiblename",
+    "description": "Dünya'nın manyetik alanını kullanarak her zaman kuzey yönünü gösteren mıknatıslı yön bulma aracıdır. Yüzlerce yıl boyunca denizcilerin ve kaşiflerin okyanuslarda kaybolmamasını sağlamıştır.",
+    "classification_or_origin": "Manyetik Yön Bulma Aleti",
+    "location_or_function": "Denizcilik, doğa yürüyüşü ve haritacılıkta yön tayin etme",
+    "distinctive_feature": "Serbestçe dönebilen ince mıknatıslı ibresi Dünya'nın manyetik kutuplarına hizalanır.",
+    "fascinating_detail": "İlk örnekleri iki bin yıldan uzun süre önce antik Çin'de mıknatıs taşından yontulan küçük bir kaşık şeklinde yapılmıştı."
+  },
+  {
+    "tr": "Harita",
+    "en": "Map",
+    "ku": "Nexşe",
+    "description": "Yeryüzünün tamamını veya bir bölümünü belirli bir oranda küçülterek düz bir yüzeyde ya da ekranda gösteren çizimdir. Ülkeleri, dağları, nehirleri ve yolları kolayca anlamamızı sağlar.",
+    "classification_or_origin": "Coğrafi Gösterim ve Kartografya Aracı",
+    "location_or_function": "Yol bulma, coğrafya öğrenme ve yeryüzü şekillerini inceleme",
+    "distinctive_feature": "Gerçek mesafeleri koruyabilmek için ölçek ve lejant adı verilen işaret anahtarları kullanır.",
+    "fascinating_detail": "Ünlü Osmanlı denizcisi Piri Reis'in 1513 yılında ceylan derisi üzerine çizdiği eser, Amerika kıtasının kıyılarını gösteren en eski ve en değerli çizimlerden biridir."
+  },
+  {
+    "tr": "Koordinat",
+    "en": "Geographic coordinate system",
+    "ku": "Koordînat",
+    "description": "Bir noktanın harita, grafik veya yeryüzü üzerindeki yerini sayılarla kesin olarak belirten adres sistemidir. Gemiler ve kurtarma ekipleri bu sayılar sayesinde kimsenin yaşamadığı yerleri bile şaşmadan bulur.",
+    "classification_or_origin": "Matematiksel ve Coğrafi Konum Sistemi",
+    "location_or_function": "Haritacılık, geometri ve navigasyonda kesin yer tanımlama",
+    "distinctive_feature": "İki veya daha fazla sayısal eksenin kesiştiği tek bir noktayı sıfır hata ile tanımlar.",
+    "fascinating_detail": "Satranç tahtasında bir taşın yerini 'e4' diye söylemek de bu sayısal yer belirleme fikrinin çok eğlenceli bir örneğidir."
+  },
+  {
+    "tr": "Enlem",
+    "en": "Latitude",
+    "ku": "Hêlîpan",
+    "description": "Dünya üzerindeki bir yerin Ekvator çizgisinin ne kadar kuzeyinde veya güneyinde olduğunu derece cinsinden gösteren açısal uzaklıktır. Bir bölgenin iklimi büyük ölçüde bu değere bağlıdır.",
+    "classification_or_origin": "Coğrafi Konum Ölçüsü",
+    "location_or_function": "Dünya haritasında kuzey-güney yönündeki konumu belirleme",
+    "distinctive_feature": "0 derece çizgisinden başlayarak kuzey ve güney uçlarına doğru 90 dereceye kadar büyür.",
+    "fascinating_detail": "Bu değer arttıkça Güneş ışınları yere daha eğik gelir ve hava genellikle daha serin olur."
+  },
+  {
+    "tr": "Boylam",
+    "en": "Longitude",
+    "ku": "Hêlîlar",
+    "description": "Dünya üzerindeki bir noktanın Londra yakınlarındaki Başlangıç Meridyeni'ne göre ne kadar doğuda veya batıda olduğunu gösteren açısal ölçüdür. Dünya'daki saat dilimleri bu ölçüye göre düzenlenir.",
+    "classification_or_origin": "Coğrafi Konum Ölçüsü",
+    "location_or_function": "Dünya haritasında doğu-batı konumunu ve yerel saati hesaplama",
+    "distinctive_feature": "Başlangıç çizgisinden doğuya ve batıya doğru 180'er derece uzanarak tam bir çember tamamlar.",
+    "fascinating_detail": "Eski çağlarda denizciler açık okyanusta bu doğu-batı ölçüsünü hesaplamakta çok zorlandığı için 18. yüzyılda bunu çözen hassas deniz saati mucidine büyük bir ödül verildi."
+  },
+  {
+    "tr": "Ekvator",
+    "en": "Equator",
+    "ku": "Ekwator",
+    "description": "Dünya'yı Kuzey Yarım Küre ve Güney Yarım Küre olarak tam ortadan iki eşit parçaya böldüğü varsayılan hayali çemberdir. Bu çizgi boyunca yılın her günü hava sıcak olur ve gece ile gündüz neredeyse eşittir.",
+    "classification_or_origin": "Temel Coğrafi Hayali Çizgi",
+    "location_or_function": "Dünya'nın orta kuşağını ve sıfır derece başlangıç çizgisini belirleme",
+    "distinctive_feature": "Yaklaşık 40 bin kilometre uzunluğuyla gezegenimizin etrafındaki en geniş paralel dairesidir.",
+    "fascinating_detail": "Güney Amerika'daki Ekvador ülkesi adını bu çizgiden alır ve oradaki bir anıtta bir ayağınız kuzeyde, diğer ayağınız güney yarım kürede durabilirsiniz."
+  },
+  {
+    "tr": "Kutup",
+    "en": "Geographical pole",
+    "ku": "Cemser",
+    "description": "Dünya'nın kendi ekseni etrafında döndüğü en kuzeydeki ve en güneydeki iki uç noktadır. Bu bölgelerde yıl boyunca buzullar görülür ve aylarca süren gündüzler ile geceler yaşanır.",
+    "classification_or_origin": "Coğrafi Eksen Uç Noktası",
+    "location_or_function": "Dünya'nın dönme ekseninin kuzey ve güney uçlarını oluşturma",
+    "distinctive_feature": "Dünya'nın tüm boylam çizgilerinin bir araya gelip kesiştiği 90 derece noktasıdır.",
+    "fascinating_detail": "Kuzeydeki buzlu bölgede bembeyaz dev ayılar yaşarken, güneydeki Antarktika kıtasında penguenler yaşar; bu iki hayvan doğada hiç karşılaşmaz."
+  },
+  {
+    "tr": "Meridyen",
+    "en": "Meridian (geography)",
+    "ku": "Merîdyen",
+    "description": "Bir kutup noktasından başlayıp diğer kutup noktasına kadar uzanan ve Dünya'yı dilimler gibi saran hayali yarım çemberlerdir. Zaman farklarını hesaplamak için haritalara çizilir.",
+    "classification_or_origin": "Coğrafi Referans Yay Çizgisi",
+    "location_or_function": "Haritalarda doğu-batı dilimlerini ve saat farklarını belirleme",
+    "distinctive_feature": "Karpuz dilimleri gibi iki uç noktada birleşirler ve ardışık iki tanesi arasında tam dört dakikalık zaman farkı vardır.",
+    "fascinating_detail": "Sıfır derece kabul edilen başlangıç çizgisi İngiltere'deki Greenwich Gözlemevi'nden geçer ve ziyaretçiler çizginin iki yanında aynı anda fotoğraf çektirebilir."
+  },
+  {
+    "tr": "Saat",
+    "en": "Clock",
+    "ku": "Saet",
+    "description": "Zamanın geçişini saniye, dakika ve saat birimleriyle düzenli biçimde ölçüp gösteren alettir. Okula gitmekten roket fırlatmaya kadar günlük yaşamın ritmini düzenler.",
+    "classification_or_origin": "Zaman Ölçme Aleti",
+    "location_or_function": "Evlerde, bileklerde ve laboratuvarlarda zamanı takip etme",
+    "distinctive_feature": "Güneş gölgesinden sarkaçlara, kuvars kristallerinden atom titreşimlerine kadar düzenli ritimlerle zamanı sayar.",
+    "fascinating_detail": "Günümüzdeki en hassas atomik zaman ölçerler, milyarlarca yıl boyunca çalışsalar bile tek bir saniye bile şaşmaz."
+  },
+  {
+    "tr": "Takvim",
+    "en": "Calendar",
+    "ku": "Salname",
+    "description": "Yılları, mevsimleri, ayları, haftaları ve günleri düzenli bir sistemle gösteren zaman çizelgesidir. Doğum günlerimizi, bayramları ve tarım mevsimlerini planlamamızı sağlar.",
+    "classification_or_origin": "Zaman Düzenleme Sistemi",
+    "location_or_function": "Günleri, ayları ve yılları tarih sırasına göre takip etme",
+    "distinctive_feature": "Dünya'nın Güneş etrafındaki ve Ay'ın Dünya etrafındaki düzenli hareketlerine dayanarak zamanı böler.",
+    "fascinating_detail": "Dünya'nın Güneş etrafındaki bir turu tam 365 gün değil, yaklaşık 365 gün 6 saat sürdüğü için her dört yılda bir şubat ayına fazladan 29. gün eklenir."
+  },
+  {
+    "tr": "Kronometre",
+    "en": "Stopwatch",
+    "ku": "Kronometre",
+    "description": "Bir olayın başlangıcı ile bitişi arasında geçen süreyi saniyenin yüzde biri kadar büyük bir hassasiyetle ölçen özel zaman sayacıdır. Spor yarışlarında ve fizik deneylerinde kullanılır.",
+    "classification_or_origin": "Hassas Süre Ölçme Aleti",
+    "location_or_function": "Yarışlarda, deneylerde ve egzersizlerde geçen net süreyi ölçme",
+    "distinctive_feature": "Günün kaç olduğunu göstermek yerine istendiğinde sıfırlanıp başlatılabilen ve durdurulabilen bir sayaçtır.",
+    "fascinating_detail": "Olimpiyat yüzme ve koşu yarışlarında birincilik ile ikincilik arasındaki fark bazen göz kırpmasından bile kısa, yalnızca saniyenin yüzde biri kadar olabilir."
+  },
+  {
+    "tr": "Termometre",
+    "en": "Thermometer",
+    "ku": "Germîpîv",
+    "description": "Bir maddenin, havanın veya insan vücudunun sıcaklığını derece cinsinden ölçen bilim ve sağlık aletidir. Ateşimiz çıktığında veya dışarı çıkarken nasıl giyineceğimizi bilmek için kullanırız.",
+    "classification_or_origin": "Sıcaklık Ölçme Aleti",
+    "location_or_function": "Meteoroloji, tıp ve laboratuvarlarda sıcaklık derecesi belirleme",
+    "distinctive_feature": "Isınan sıvıların genleşmesi veya elektronik sensörlerin değişimi yoluyla sıcaklık değerini gösterir.",
+    "fascinating_detail": "Santigrat ölçeğini bulan Anders Celsius ilk başta suyun kaynama noktasını 0, donma noktasını 100 yapmıştı; sonradan bilim insanları bunu bugünkü ters haline çevirdi."
+  },
+  {
+    "tr": "Barometre",
+    "en": "Barometer",
+    "ku": "Barometre",
+    "description": "Atmosferdeki havanın yeryüzüne uyguladığı basıncı ölçen meteoroloji aletidir. Hava basıncının düşmesi çoğu zaman yağmur veya fırtınanın yaklaştığını haber verir.",
+    "classification_or_origin": "Hava Basıncı Ölçme Aleti",
+    "location_or_function": "Meteoroloji istasyonlarında ve gemilerde hava durumu değişimini öngörme",
+    "distinctive_feature": "Görünmez hava sütununun ağırlığındaki küçük değişimleri ölçerek fırtınalı ya da güneşli havayı önceden sezer.",
+    "fascinating_detail": "Evangelista Torricelli 1643 yılında cıva dolu cam bir tüpü ters çevirerek havanın da ağırlığı olduğunu bu aletle kanıtladı."
+  },
+  {
+    "tr": "Anemometre",
+    "en": "Anemometer",
+    "ku": "Bapîv",
+    "description": "Rüzgarın esme hızını ve bazen de yönünü ölçen özel hava durumu aletidir. Genellikle uçlarında yarım küre şeklinde küçük kepçeler bulunan dönen kollara sahiptir.",
+    "classification_or_origin": "Rüzgar Hızı Ölçme Aleti",
+    "location_or_function": "Havalimanları, rüzgar santralleri ve meteoroloji kulelerinde rüzgar hızını ölçme",
+    "distinctive_feature": "Rüzgar estikçe daha hızlı dönen üç veya dört küçük kepçenin dönüş sayısını hıza çevirir.",
+    "fascinating_detail": "Bu aletle şimdiye kadar yeryüzünde kaydedilen en şiddetli fırtına esintilerinden biri saatte 400 kilometreyi aşarak hızlı trenlerden bile süratli ölçülmüştür."
+  },
+  {
+    "tr": "Mikrometre",
+    "en": "Micrometer",
+    "ku": "Mîkrometre",
+    "description": "Bir kağıt yaprağı veya saç teli gibi çok ince nesnelerin kalınlığını milimetrenin yüzde biri hassasiyetle ölçebilen vidalı ölçüm aletidir. Mühendisler ve makine ustaları tarafından sıkça kullanılır.",
+    "classification_or_origin": "Hassas Uzunluk Ölçüm Aleti",
+    "location_or_function": "Mühendislik atölyelerinde ve laboratuvarlarda çok ince kalınlıkları ölçme",
+    "distinctive_feature": "İnce dişli bir vida mekanizması sayesinde gözle fark edilemeyecek kadar küçük kalınlık farklarını net biçimde gösterir.",
+    "fascinating_detail": "Sıradan bir cetvelle ölçemeyeceğimiz tek bir insan saç telinin kalınlığı bu hassas aletle kolayca yaklaşık 0,07 milimetre olarak ölçülebilir."
+  },
+  {
+    "tr": "Işık Yılı",
+    "en": "Light-year",
+    "ku": "Sala Ronahiyê",
+    "description": "Işığın uzay boşluğunda bir yıl boyunca katettiği devasa mesafeyi ifade eden gökbilim uzunluk birimidir. Yıldızlar ve galaksiler arasındaki uzaklıklar kilometreyle yazılamayacak kadar büyük olduğu için kullanılır.",
+    "classification_or_origin": "Astronomik Uzunluk Birimi",
+    "location_or_function": "Gökbilimde yıldızlar ve galaksiler arasındaki devasa mesafeleri ölçme",
+    "distinctive_feature": "Adında zaman sözcüğü geçse de zamanı değil, yaklaşık 9,5 trilyon kilometrelik bir mesafeyi anlatır.",
+    "fascinating_detail": "Güneş'ten sonra bize en yakın yıldız olan Proxima Centauri'den çıkan parlaklık, saniyede 300 bin kilometre hızla bile gezegenimize dört yıldan fazla sürede ulaşır."
+  },
+  {
+    "tr": "Astronomi",
+    "en": "Astronomy",
+    "ku": "Stêrnasî",
+    "description": "Yıldızları, gezegenleri, uyduları, galaksileri ve evrenin tamamını gözlemleyip inceleyen en eski doğa bilimlerinden biridir. Gökyüzünün sırlarını bilimsel yöntemlerle aydınlatır.",
+    "classification_or_origin": "Temel Uzay ve Gök Bilimi",
+    "location_or_function": "Gözlemevlerinde ve uzay araştırmalarında evrenin yapısını ve geçmişini inceleme",
+    "distinctive_feature": "İncelediği nesnelere çoğu zaman dokunamadan, onların yaydığı ışık ve radyo dalgalarını analiz ederek bilgi toplar.",
+    "fascinating_detail": "Gece gökyüzündeki uzak yıldızlara baktığımızda onların şimdiki halini değil, ışıkları bize ulaşana kadar geçen yıllar önceki geçmiş hallerini görürüz."
+  },
+  {
+    "tr": "Fizik",
+    "en": "Physics",
+    "ku": "Fîzîk",
+    "description": "Maddenin, enerjinin, ışığın, sesin, elektriğin ve hareketin doğadaki kurallarını araştıran temel bilim dalıdır. Bir elmanın neden yere düştüğünden gökkuşağının nasıl oluştuğuna kadar her şeyi açıklar.",
+    "classification_or_origin": "Temel Doğa Bilimi",
+    "location_or_function": "Evrendeki hareket, kuvvet, enerji ve madde yasalarını keşfetme",
+    "distinctive_feature": "Atom altı en küçük parçacıklardan dev galaksilerin dönüşüne kadar doğanın ortak yasalarını matematikle açıklar.",
+    "fascinating_detail": "Bisiklet sürerken dengede kalmamız, uçakların havalanması ve mıknatısların buzdolabına yapışması hep bu bilim dalının keşfettiği ilkelerle açıklanır."
+  },
+  {
+    "tr": "Kimya",
+    "en": "Chemistry",
+    "ku": "Kîmya",
+    "description": "Maddelerin hangi atomlardan oluştuğunu, özelliklerini ve bir araya geldiklerinde nasıl yeni maddelere dönüştüklerini inceleyen bilim dalıdır. Mutfakta kekin kabarmasından pillerin çalışmasına kadar her yerdedir.",
+    "classification_or_origin": "Temel Madde Bilimi",
+    "location_or_function": "Maddelerin yapısını, tepkimelerini ve yeni bileşikler üretmeyi araştırma",
+    "distinctive_feature": "Atomlar arasındaki bağların kurulması ve kopmasıyla bir maddenin bambaşka bir maddeye dönüşmesini inceler.",
+    "fascinating_detail": "Zehirli bir gaz olan klor ile suyla temas edince alev alan sodyum elementi birleştiğinde, yemeklerimize lezzet katan zararsız sofra tuzuna dönüşür."
+  },
+  {
+    "tr": "Biyoloji",
+    "en": "Biology",
+    "ku": "Biyolojî",
+    "description": "Mikroskobik bakterilerden dev balinalara ve ormanlardaki ağaçlara kadar tüm canlıları inceleyen yaşam bilimidir. Canlıların nasıl büyüdüğünü, beslendiğini ve çevreyle nasıl etkileştiğini araştırır.",
+    "classification_or_origin": "Temel Yaşam Bilimi",
+    "location_or_function": "Canlıların yapısını, çeşitliliğini, sağlığını ve doğadaki dengesini inceleme",
+    "distinctive_feature": "Hücrelerden ekosistemlere kadar nefes alan, büyüyen ve çoğalan tüm organizmaların çalışma düzenini araştırır.",
+    "fascinating_detail": "İnsan vücudunda yalnızca kendi hücrelerimiz değil, sindirimimize yardım eden trilyonlarca yararlı mikroskobik canlı da uyum içinde yaşar."
+  },
+  {
+    "tr": "Matematik",
+    "en": "Mathematics",
+    "ku": "Matematîk",
+    "description": "Sayıları, şekilleri, örüntüleri, ölçümleri ve mantıksal ilişkileri inceleyen evrensel bilim dilidir. Mühendislikten müziğe, oyun tasarımından uzay yolculuklarına kadar her alanın temelidir.",
+    "classification_or_origin": "Evrensel Formül ve Örüntü Bilimi",
+    "location_or_function": "Problem çözme, ölçüm yapma, modelleme ve bilimsel hesaplamalar yürütme",
+    "distinctive_feature": "Dünyanın hangi dilini konuşursanız konuşun, sembolleri ve kuralları her ülkede aynı kesinlikle anlaşılır.",
+    "fascinating_detail": "Ayçiçeğinin tohum dizilişi, çam kozalağının spiralleri ve deniz kabuklarının kıvrımları bu bilimin ünlü Fibonacci sayı dizisini takip eder."
+  },
+  {
+    "tr": "Geometri",
+    "en": "Geometry",
+    "ku": "Geometrî",
+    "description": "Noktaları, çizgileri, açıları, üçgenleri, çemberleri ve küp gibi üç boyutlu cisimleri inceleyen matematik dalıdır. Köprülerin, binaların ve sanat desenlerinin tasarımında kullanılır.",
+    "classification_or_origin": "Şekil ve Uzay Matematiği Dalı",
+    "location_or_function": "Mimarlık, mühendislik ve sanatta şekil, alan ve hacim hesaplama",
+    "distinctive_feature": "Nesnelerin boyutlarını, açılarını, simetrisini ve uzayda kapladıkları yeri kurallarla inceler.",
+    "fascinating_detail": "Bal arıları peteklerini altıgen biçiminde örer çünkü bu şekil en az balmumu harcayarak en fazla balı depolamaya izin veren en verimli yapıdır."
+  },
+  {
+    "tr": "Cebir",
+    "en": "Algebra",
+    "ku": "Cebîr",
+    "description": "Bilinmeyen sayıları bulmak için sayıların yerine x ve y gibi harfler ve semboller kullanan matematik dalıdır. Bir tür sayısal bilmece çözme sanatı gibi çalışır.",
+    "classification_or_origin": "Sembolik Matematik Dalı",
+    "location_or_function": "Denklemler kurarak bilinmeyen değerleri ve genel kuralları bulma",
+    "distinctive_feature": "Belirli sayılar yerine harf sembolleri kullanarak tek bir formülle sonsuz farklı durumu ifade edebilir.",
+    "fascinating_detail": "Adı, Harezmî'nin dokuzuncu yüzyılda yazdığı ve denklem çözme yöntemlerini anlattığı kitabın başlığındaki 'el-cebr' kelimesinden gelir."
+  },
+  {
+    "tr": "İstatistik",
+    "en": "Statistics",
+    "ku": "Îstatîstîk",
+    "description": "Çok sayıda veriyi toplama, düzenleme, grafiklerle gösterme ve bunlardan anlamlı sonuçlar çıkarma bilimidir. Bir sınıfta en sevilen spordan hava durumu ortalamalarına kadar her şeyi özetler.",
+    "classification_or_origin": "Veri Analizi ve Matematik Dalı",
+    "location_or_function": "Araştırmalarda verileri grafikleştirme, karşılaştırma ve yorumlama",
+    "distinctive_feature": "Karmaşık bilgi yığınlarını ortalama, tablo ve grafiklere dönüştürerek büyük resmi görünür kılar.",
+    "fascinating_detail": "Ünlü hemşire Florence Nightingale, hastane hijyeninin hayat kurtardığını kanıtlamak için renkli dairesel grafikler çizerek bu alanın öncülerinden biri olmuştur."
+  },
+  {
+    "tr": "Olasılık",
+    "en": "Probability",
+    "ku": "Îhtîmal",
+    "description": "Bir olayın gerçekleşme şansının ne kadar yüksek ya da düşük olduğunu matematiksel sayılarla ölçen alandır. Yazı tura atarken veya yağmur yağma ihtimalini hesaplarken kullanılır.",
+    "classification_or_origin": "Şans ve Belirsizlik Matematiği",
+    "location_or_function": "Hava tahmini, oyunlar ve bilimsel öngörülerde gerçekleşme şansını hesaplama",
+    "distinctive_feature": "İmkansız bir olayı 0, kesin gerçekleşecek bir olayı 1 ile gösterir ve tüm diğer durumları bu ikisinin arasında ölçer.",
+    "fascinating_detail": "Sadece 23 kişinin bulunduğu bir sınıfta iki kişinin doğum gününün aynı güne denk gelme şansı yüzde elliden fazladır."
+  },
+  {
+    "tr": "Mantık",
+    "en": "Logic",
+    "ku": "Mantiq",
+    "description": "Doğru düşünmenin, tutarlı çıkarımlar yapmanın ve geçerli kanıtlar sunmanın kurallarını inceleyen alandır. Hem günlük kararlarımızda hem de bilgisayar devrelerinin çalışmasında temel rol oynar.",
+    "classification_or_origin": "Akıl Yürütme Bilimi",
+    "location_or_function": "Felsefe, matematik ve bilgisayar tasarımında tutarlı çıkarım yapma",
+    "distinctive_feature": "Önermelerin doğru ya da yanlış olmasından yola çıkarak çelişkisiz sonuçlara ulaşmayı kurallaştırır.",
+    "fascinating_detail": "Modern dijital cihazların içindeki tüm karmaşık işlemler aslında 'VE', 'VEYA', 'DEĞİL' adlı basit doğruluk kapılarının birleşimiyle yapılır."
+  },
+  {
+    "tr": "Felsefe",
+    "en": "Philosophy",
+    "ku": "Felsefe",
+    "description": "Evren, bilgi, doğruluk, adalet ve yaşamın anlamı hakkında derin sorular sorup akıl yürüterek yanıtlar arayan düşünce alanıdır. Pek çok modern bilim dalı yüzyıllar önce bu meraklı sorularla doğmuştur.",
+    "classification_or_origin": "Düşünce ve Sorgulama Disiplini",
+    "location_or_function": "Eleştirel düşünme, soru sorma ve kavramların temelini sorgulama",
+    "distinctive_feature": "Hazır cevapları ezberlemek yerine 'Neden?' ve 'Nasıl biliyoruz?' sorularıyla gerçeği araştırmayı teşvik eder.",
+    "fascinating_detail": "Bu sözcük eski Yunancada 'bilgelik sevgisi' anlamına gelir ve bu alanda düşünen ilk kişiler aynı zamanda gökyüzünü ve matematiği de incelerdi."
+  },
+  {
+    "tr": "Diyot",
+    "en": "Diode",
+    "ku": "Diyod",
+    "description": "Elektrik akımının bir devrede yalnızca tek bir yönde akmasına izin verip ters yönden geçişi engelleyen küçük elektronik parçadır. Cihazları yanlış akımdan korur ve ışık yayan türleri aydınlatmada kullanılır.",
+    "classification_or_origin": "Yarı İletken Elektronik Bileşen",
+    "location_or_function": "Elektronik devrelerde akım yönünü kontrol etme ve LED ışık üretme",
+    "distinctive_feature": "Elektrik akımı için tek yönlü bir trafik kapısı gibi çalışır.",
+    "fascinating_detail": "Evlerimizde ve trafik lambalarında kullandığımız enerji tasarruflu LED ampuller aslında elektrik geçtiğinde parlak ışık veren özel birer tek yönlü yarı iletken parçadır."
+  },
+  {
+    "tr": "Transistör",
+    "en": "Transistor",
+    "ku": "Transîstor",
+    "description": "Elektrik sinyallerini çok hızlı biçimde açıp kapatabilen veya güçlendirebilen mikroskobik elektronik anahtardır. Modern dijital çağın en önemli yapı taşlarından biri olarak kabul edilir.",
+    "classification_or_origin": "Temel Yarı İletken Bileşen",
+    "location_or_function": "İşlemcilerde, radyolarda ve akıllı cihazlarda sinyal anahtarlama ve yükseltme",
+    "distinctive_feature": "Hiçbir hareketli mekanik parçası olmadan saniyede milyarlarca kez açılıp kapanabilir.",
+    "fascinating_detail": "1947 yılında icat edildiğinde avuç içine sığacak boyuttaydı; bugün ise tek bir telefon işlemcisinde milyarlarcası bir arada çalışıyor."
+  },
+  {
+    "tr": "Çip",
+    "en": "Integrated circuit",
+    "ku": "Çîp",
+    "description": "Tırnak büyüklüğünde incecik bir silisyum plaka üzerine milyonlarca hatta milyarlarca elektronik devrenin sığdırıldığı minik beyindir. Akıllı cihazlardan oyuncaklara ve arabalara kadar her yerde bulunur.",
+    "classification_or_origin": "Entegre Elektronik Devre",
+    "location_or_function": "Elektronik sistemlerde bilgi işleme, bellek tutma ve kontrol sağlama",
+    "distinctive_feature": "Çok sayıda ayrı devreyi tek bir mikroskobik silisyum parçasında birleştirerek hızı artırıp enerjiyi azaltır.",
+    "fascinating_detail": "Üretiminde kullanılan silisyum maddesi aslında doğada en çok bulunan kum taneciklerinden elde edilip özel yöntemlerle saflaştırılır."
+  },
+  {
+    "tr": "Optik",
+    "en": "Optics",
+    "ku": "Optîk",
+    "description": "Işığın nasıl yayıldığını, aynalardan nasıl yansıdığını ve merceklerden geçerken nasıl kırıldığını inceleyen fizik dalıdır. Gözlükler, fotoğraf makineleri ve gökkuşağı olayları bu alanla açıklanır.",
+    "classification_or_origin": "Işık ve Görme Fiziği Dalı",
+    "location_or_function": "Mercek, ayna, gözlük ve ışık temelli iletişim teknolojilerini geliştirme",
+    "distinctive_feature": "Işık ışınlarının farklı maddelerle karşılaştığında yön değiştirme ve renklere ayrılma davranışını inceler.",
+    "fascinating_detail": "On birinci yüzyılda yaşamış büyük bilim insanı İbnü'l-Heysem, ışığın gözden çıkmadığını, nesnelerden yansıyıp göze girdiğini kanıtlayarak bu bilimin babası sayılmıştır."
+  }
+]

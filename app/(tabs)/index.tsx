@@ -1,7 +1,6 @@
 import {
   CheckCircle2,
   Microscope,
-  ShieldCheck,
   XCircle,
 } from 'lucide-react-native';
 import React, { useCallback, useEffect, useRef, useState } from 'react';
@@ -32,8 +31,6 @@ export default function DiscoveryScreen() {
     getForbiddenNames,
     saveCardToKnown,
     isSaving,
-    isAiReady,
-    requestParentalGate,
     showToast,
     playAudio,
   } = useApp();
@@ -131,20 +128,6 @@ export default function DiscoveryScreen() {
           }}
         />
 
-        {!isAiReady && (
-          <Pressable
-            accessibilityRole="button"
-            onPress={() => requestParentalGate('settings')}
-            style={styles.aiHintBanner}
-          >
-            <ShieldCheck size={18} color={COLORS.indigo600} strokeWidth={2.3} />
-            <Text style={styles.aiHintText}>
-              Canlı yapay zeka görselleri ve çeviriler için Ebeveyn Ayarları&apos;ndan API
-              anahtarı ekleyin. (Çevrimdışı keşif aktif)
-            </Text>
-          </Pressable>
-        )}
-
         <View style={styles.cardStage}>
           {isLoading ? (
             <View style={styles.loadingCard}>
@@ -152,7 +135,7 @@ export default function DiscoveryScreen() {
                 <ActivityIndicator size="large" color={COLORS.sky500} />
               </View>
               <Text style={styles.loadingText}>
-                YAPAY ZEKA YENİ KELİMEYİ{'\n'}ARAŞTIRIYOR...
+                KEŞİF KARTI{'\n'}HAZIRLANIYOR...
               </Text>
             </View>
           ) : currentCard ? (

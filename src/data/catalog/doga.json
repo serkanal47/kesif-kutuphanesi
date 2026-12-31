@@ -1,0 +1,1422 @@
+[
+  {
+    "tr": "Şelale",
+    "en": "Waterfall",
+    "ku": "Sûlav",
+    "description": "Bir akarsuyun yatağındaki dik bir kayalıktan veya yüksek bir basamaktan gürleyerek aşağıya döküldüğü büyüleyici doğa harikasıdır. Döküldüğü yerde serin su zerrecikleri havaya yayılır.",
+    "classification_or_origin": "Akarsu ve Yeryüzü Şekli",
+    "location_or_function": "Dağlık vadilerde suların yüksekten alçak yataklara inişi",
+    "distinctive_feature": "Suyun yerçekimiyle dikey olarak düşerken köpürmesi ve etrafa güçlü bir uğultu yaymasıyla tanınır.",
+    "fascinating_detail": "Venezuela'daki Angel adlı doğa harikası neredeyse bir kilometre yükseklikten dökülür ve suların bir kısmı yere ulaşmadan havada sise dönüşür."
+  },
+  {
+    "tr": "Göl",
+    "en": "Lake",
+    "ku": "Gol",
+    "description": "Karaların ortasındaki geniş çukurluklarda biriken ve dört bir yanı toprakla çevrili durgun su kütlesidir. Pek çok balık, su kuşu ve bitki için güvenli bir yaşam alanı sunar.",
+    "classification_or_origin": "Kara İçi Su Kütlesi",
+    "location_or_function": "Kıtaların iç kısımlarında tatlı veya tuzlu su depolama",
+    "distinctive_feature": "Denizlerin aksine okyanuslara doğrudan açık değildir ve çevresi tamamen kara parçalarıyla kuşatılmıştır.",
+    "fascinating_detail": "Rusya'daki Baykal, 1.600 metreden fazla derinliğiyle yeryüzündeki tüm sıvı tatlı suların yaklaşık beşte birini tek başına barındırır."
+  },
+  {
+    "tr": "Nehir",
+    "en": "River",
+    "ku": "Çem",
+    "description": "Dağlardaki karların erimesiyle ya da pınarlardan doğup uzun yollar boyunca akarak denizlere veya göllere ulaşan büyük akarsudur. Geçtiği topraklara bereket ve canlılık taşır.",
+    "classification_or_origin": "Büyük Akarsu Sistemi",
+    "location_or_function": "Karalardaki tatlı suyu toplayıp denizlere ve tarım alanlarına taşıma",
+    "distinctive_feature": "Eğim boyunca sürekli tek yönde akar ve geçtiği vadileri milyonlarca yılda oyarak şekillendirir.",
+    "fascinating_detail": "Güney Amerika'daki Amazon o kadar geniş ve güçlüdür ki saniyede yaklaşık iki yüz bin metreküp tatlı suyu Atlas Okyanusu'na boşaltır."
+  },
+  {
+    "tr": "Deniz",
+    "en": "Sea",
+    "ku": "Derya",
+    "description": "Kıtaların kıyılarına uzanan, tuzlu sulardan oluşan ve genellikle boğazlarla daha büyük okyanuslara bağlanan engin su alanıdır. Sayısız balık, yosun ve mercan canlısına yuva olur.",
+    "classification_or_origin": "Tuzlu Su Kütlesi",
+    "location_or_function": "Kıyı iklimini yumuşatma, su döngüsünü besleme ve canlılara yaşam alanı sunma",
+    "distinctive_feature": "Okyanuslardan daha küçük olup genellikle kıtalar, adalar veya yarımadalarla kısmen çevrelenmiştir.",
+    "fascinating_detail": "Ülkemizin çevresindeki tuzlu sulardan biri olan Akdeniz'in suyu, sıcak iklimdeki yoğun buharlaşma nedeniyle Atlas Okyanusu'ndan daha tuzludur."
+  },
+  {
+    "tr": "Okyanus",
+    "en": "Ocean",
+    "ku": "Okyanûs",
+    "description": "Dünya yüzeyinin yaklaşık yüzde yetmişini kaplayan ve kıtaları birbirinden ayıran en devasa tuzlu su kütlesidir. Gezegenimizin iklimini düzenler ve soluduğumuz oksijenin büyük bölümünü üretir.",
+    "classification_or_origin": "Küresel Dev Su Kütlesi",
+    "location_or_function": "Dünya iklimini dengeleme ve gezegenin en büyük ekosistemini oluşturma",
+    "distinctive_feature": "Kilometrelerce derinliğe ulaşan karanlık çukurları, dev su altı dağları ve küresel sıcak-soğuk akıntıları barındırır.",
+    "fascinating_detail": "İnsanlık bu engin suların derinliklerinin yüzde seksenden fazlasını henüz hiç ayrıntılı olarak keşfedememiştir; Ay yüzeyini ondan daha iyi haritaladık."
+  },
+  {
+    "tr": "Gökkuşağı",
+    "en": "Rainbow",
+    "ku": "Keskesor",
+    "description": "Yağmur yağarken aynı anda Güneş açtığında havada beliren, kırmızıdan mora yedi rengin dizildiği büyülü ışık yayıdır. Güneş ışığının yağmur damlalarının içinde kırılıp yansımasıyla ortaya çıkar.",
+    "classification_or_origin": "Optik Atmosfer Olayı",
+    "location_or_function": "Yağışlı ve güneşli havalarda gökyüzünde doğal renk tayfı oluşturma",
+    "distinctive_feature": "Yalnızca Güneş arkanızda ve yağmur bulutu önünüzdeyken görülebilen bir ışık yansımasıdır, dokunulamaz.",
+    "fascinating_detail": "Yerden yarım daire gibi görünse de yüksek bir uçaktan bakıldığında aslında tam bir renkli çember şeklinde olduğu görülür."
+  },
+  {
+    "tr": "Güneş Işığı",
+    "en": "Sunlight",
+    "ku": "Tîrêja Rojê",
+    "description": "Güneş'ten yayılıp uzay boşluğunu aşarak gezegenimize ulaşan parlak ve sıcak enerji ışınlarıdır. Bitkilerin besin üretmesini, havanın ısınmasını ve gündüzleri etrafı görmemizi sağlar.",
+    "classification_or_origin": "Doğal Işınım Enerjisi",
+    "location_or_function": "Dünya'yı aydınlatma, ısıtma ve fotosentez için yaşam enerjisi sağlama",
+    "distinctive_feature": "Gözümüze beyaz görünse de bir prizmadan geçirildiğinde tüm tayf renklerini içinde barındırdığı anlaşılır.",
+    "fascinating_detail": "Yıldızımızdan çıkan parlak ışınların 150 milyon kilometrelik uzay yolunu aşıp yüzümüze ulaşması yaklaşık 8 dakika 20 saniye sürer."
+  },
+  {
+    "tr": "Gökyüzü",
+    "en": "Sky",
+    "ku": "Esman",
+    "description": "Başımızı yukarı kaldırdığımızda gördüğümüz, Dünya'yı saran atmosferin ve ötesindeki uçsuz bucaksız uzayın görünümüdür. Gündüzleri masmavi, gün batımında turuncu, geceleri ise yıldızlarla doludur.",
+    "classification_or_origin": "Atmosferik Görünüm Alanı",
+    "location_or_function": "Yeryüzünü koruyan hava tabakası ve gök olaylarının izlendiği üst kubbe",
+    "distinctive_feature": "Gündüzleri mavi görünmesinin nedeni, atmosferdeki gazların mavi dalga boyundaki ışığı diğer renklerden daha fazla saçmasıdır.",
+    "fascinating_detail": "Mars gezegeninde havadaki ince pas rengi tozlar nedeniyle gündüzleri yukarıya bakıldığında mavi yerine pembe ve turuncu tonlar görülür."
+  },
+  {
+    "tr": "Bulut",
+    "en": "Cloud",
+    "ku": "Ewr",
+    "description": "Buharlaşan suların yükseklerde soğuyarak milyarlarca minik su damlacığı veya buz kristali halinde bir araya gelmesiyle oluşan kabarık kütlelerdir. Rüzgarla taşınıp yağmur ve kar olarak yeryüzüne dönerler.",
+    "classification_or_origin": "Atmosferik Yoğuşma Kütlesi",
+    "location_or_function": "Gökyüzünde su buharını taşıma, gölge sağlama ve yağış oluşturma",
+    "distinctive_feature": "Pamuk gibi tüy hafif görünse de içindeki minicik damlacıklar sıcak hava akımları sayesinde havada asılı kalır.",
+    "fascinating_detail": "Ortalama büyüklükteki kabarık bir yaz kümesi aslında yaklaşık 500 ton ağırlığındadır; bu neredeyse yüz filin toplam ağırlığına eşittir."
+  },
+  {
+    "tr": "Dağ",
+    "en": "Mountain",
+    "ku": "Çiya",
+    "description": "Çevresindeki araziden çok daha yüksekte yükselen, dik yamaçlı ve görkemli yeryüzü şeklidir. Yer kabuğundaki dev levhaların çarpışması veya yanardağ faaliyetleriyle milyonlarca yılda oluşur.",
+    "classification_or_origin": "Yüksek Yeryüzü Şekli",
+    "location_or_function": "Akarsuların doğuşuna kaynaklık etme ve farklı iklim kuşakları oluşturma",
+    "distinctive_feature": "Yukarısına çıkıldıkça hava belirgin biçimde soğur, ağaçlar azalır ve yüksek kesimlerde yazın bile kar kalabilir.",
+    "fascinating_detail": "Himalaya sırasındaki Everest, yeryüzü levhaları hala birbirini ittiği için her yıl birkaç milimetre daha yükselmeye devam etmektedir."
+  },
+  {
+    "tr": "Tepe",
+    "en": "Hill",
+    "ku": "Gir",
+    "description": "Çevresine göre hafifçe yükselmiş, eğimi yumuşak ve tırmanması kolay doğal kara kabartısıdır. Üzerinden bakıldığında etraftaki köyler, tarlalar ve ovalar geniş bir açıyla izlenebilir.",
+    "classification_or_origin": "Alçak Yükselti Şekli",
+    "location_or_function": "Kırsal alanlarda yumuşak eğimli yükseltiler ve manzara noktaları oluşturma",
+    "distinctive_feature": "Dağlardan daha alçaktır, genellikle yuvarlak hatlıdır ve sarp kayalık zirveler yerine yürünerek çıkılabilen yumuşak sırtlara sahiptir.",
+    "fascinating_detail": "Eski uygarlıklar şehirlerini sellere karşı korunmak ve uzakları kolayca görebilmek için çoğunlukla bu tür alçak yükseltilerin üzerine kurardı."
+  },
+  {
+    "tr": "Orman",
+    "en": "Forest",
+    "ku": "Daristan",
+    "description": "Geniş bir alanı kaplayan binlerce ağacın, çalıların, mantarların ve sayısız yaban hayvanının bir arada yaşadığı canlı ekosistemdir. Havayı temizlediği için Dünya'nın akciğerleri sayılır.",
+    "classification_or_origin": "Ağaçlık Ekosistem",
+    "location_or_function": "Oksijen üretme, toprağı koruma ve milyonlarca türe barınak sağlama",
+    "distinctive_feature": "Ağaç taçlarının oluşturduğu yeşil gölgelik altında katman katman farklı bitkiler ve hayvanlar uyum içinde yaşar.",
+    "fascinating_detail": "Ağaçlar toprak altındaki kökleri ve mantar ağları aracılığıyla birbirlerine besin ve zararlı böcek uyarı sinyalleri gönderebilir."
+  },
+  {
+    "tr": "Çöl",
+    "en": "Desert",
+    "ku": "Çol",
+    "description": "Yıl boyunca çok az yağış alan, kurak ve çoğu zaman uçsuz bucaksız kum tepeleri veya taşlık düzlüklerle kaplı zorlu coğrafyadır. Buna rağmen kaktüs, deve ve tilki gibi dayanıklı canlılara ev sahipliği yapar.",
+    "classification_or_origin": "Kurak İklim Biyomu",
+    "location_or_function": "Yeryüzünde kurak alanlara özgü dayanıklı canlı çeşitliliğini barındırma",
+    "distinctive_feature": "Gündüzleri çok sıcak olabilen kumlu türlerinde bulut bulunmadığı için geceleri sıcaklık hızla donma noktasına yaklaşabilir.",
+    "fascinating_detail": "Dünyanın en büyük kurak alanı aslında kumlu Sahra değil, yıl boyunca neredeyse hiç yağış almayan buzlarla kaplı Antarktika'dır."
+  },
+  {
+    "tr": "Ada",
+    "en": "Island",
+    "ku": "Girav",
+    "description": "Dört bir yanı deniz, okyanus veya göl sularıyla tamamen çevrili kara parçasıdır. Bazen deniz altındaki yanardağların püskürmesiyle, bazen de suların yükselmesiyle oluşur.",
+    "classification_or_origin": "Suyla Çevrili Kara Parçası",
+    "location_or_function": "Suların ortasında özgün bitki ve hayvan türlerinin gelişmesini sağlama",
+    "distinctive_feature": "Anakara ile kara bağlantısı olmadığı için buradaki canlılar zamanla dünyanın başka yerinde bulunmayan benzersiz özellikler geliştirebilir.",
+    "fascinating_detail": "Grönland, kıta sayılmayan kara parçaları arasında dünyanın en büyüğüdür ve yüzölçümü birçok büyük ülkeden fazladır."
+  },
+  {
+    "tr": "Vadi",
+    "en": "Valley",
+    "ku": "Gelî",
+    "description": "İki dağ veya tepe sırası arasında uzanan, genellikle ortasından bir akarsuyun aktığı uzun ve çukur arazi şeklidir. Korunaklı yapısı ve verimli toprağıyla yerleşime çok elverişlidir.",
+    "classification_or_origin": "Aşınım Yeryüzü Şekli",
+    "location_or_function": "Dağlar arasında akarsulara yatak ve canlılara verimli geçiş yolu sunma",
+    "distinctive_feature": "Akarsuların açtıkları V harfine, eski buzulların kazıdıkları ise geniş tabanlı U harfine benzer.",
+    "fascinating_detail": "Ay ve Mars'ta da yeryüzündekilere benzer dev çukurluklar vardır; Mars'taki Marineris neredeyse tüm Avrupa kıtası kadar uzundur."
+  },
+  {
+    "tr": "Mağara",
+    "en": "Cave",
+    "ku": "Şikeft",
+    "description": "Kayaların sular tarafından aşındırılması veya lavların soğumasıyla yer altında kendiliğinden oluşmuş doğal boşluk ve galerilerdir. Yarasalara ve tarih öncesi çağlarda insanlara sığınak olmuştur.",
+    "classification_or_origin": "Yer Altı Jeolojik Oluşumu",
+    "location_or_function": "Kayalık bölgelerde yer altı suyu kanalları ve doğal barınak oluşturma",
+    "distinctive_feature": "İçerideki sıcaklık dışarıdaki yaz ve kış değişikliklerinden pek etkilenmeden yıl boyu neredeyse sabit kalır.",
+    "fascinating_detail": "Vietnam'daki Son Doong o kadar devasadır ki içinde kendi nehri, ormanı ve hatta tavanından süzülen kendi bulutları vardır."
+  },
+  {
+    "tr": "Yanardağ",
+    "en": "Volcano",
+    "ku": "Volkan",
+    "description": "Yer kabuğunun derinliklerindeki erimiş kayaların, gazların ve küllerin bir bacadan yeryüzüne çıktığı güçlü dağ oluşumudur. Bazıları binlerce yıldır uyur haldeyken bazıları hala aktiftir.",
+    "classification_or_origin": "Tektonik ve Jeolojik Yapı",
+    "location_or_function": "Dünya'nın iç ısısını dışarı aktarma ve zamanla yeni verimli topraklar oluşturma",
+    "distinctive_feature": "Tepesinde huni biçimli bir açıklık bulunur ve harekete geçtiğinde kızgın lav akıntıları ile kül bulutları püskürtebilir.",
+    "fascinating_detail": "Hawaii adalarının tamamı, milyonlarca yıl boyunca okyanus tabanından püskürüp üst üste biriken soğumuş lavlarla oluşmuştur."
+  },
+  {
+    "tr": "Bataklık",
+    "en": "Swamp",
+    "ku": "Avgîr",
+    "description": "Toprağı yılın büyük bölümünde suyla doygun, yumuşak çamurlu ve sığ sulu özel sulak alandır. Kurbağalar, nilüferler, sazlar ve göçmen kuşlar için çok zengin bir yaşam kaynağıdır.",
+    "classification_or_origin": "Sulak Alan Ekosistemi",
+    "location_or_function": "Doğal sünger gibi taşkın sularını emme ve kirli suyu süzüp temizleme",
+    "distinctive_feature": "Su ile kara arasında geçiş oluşturur; zemini yumuşak olduğu için üzerinde yürümek zordur ve oksijensiz çamur barındırır.",
+    "fascinating_detail": "Bu sulak alanlar doğanın dev su filtreleri gibi çalışır ve aynı büyüklükteki birçok ormandan daha fazla karbonu toprağında hapsedebilir."
+  },
+  {
+    "tr": "Buzul",
+    "en": "Glacier",
+    "ku": "Rûbarê Qeşayê",
+    "description": "Yüksek dağlarda veya kutuplarda yüzyıllar boyunca yağan karların sıkışıp dev bir buz nehrine dönüşerek çok yavaşça kaydığı devasa kütlelerdir. Dünya'nın en büyük tatlı su deposudurlar.",
+    "classification_or_origin": "Kriyolojik Buz Kütlesi",
+    "location_or_function": "Kutuplarda ve yüksek zirvelerde tatlı suyu dondurarak saklama",
+    "distinctive_feature": "Sert görünmesine rağmen kendi devasa ağırlığıyla günde birkaç santimetre kayarak altındaki kayaları bile oyar.",
+    "fascinating_detail": "Çok sıkışmış eski buz kristalleri kırmızı ışığı emip mavi ışığı yansıttığı için bu dev kütlelerin yarıkları parlak turkuaz mavi renkte görünür."
+  },
+  {
+    "tr": "Şimşek",
+    "en": "Lightning",
+    "ku": "Birûsk",
+    "description": "Fırtına bulutlarının içinde veya iki bulut arasında biriken elektrik yüklerinin aniden boşalmasıyla gökyüzünü aydınlatan parlak ışık çizgisidir. Kısa bir anlığına geceyi gündüze çevirebilir.",
+    "classification_or_origin": "Atmosferik Elektrik Boşalması",
+    "location_or_function": "Fırtına bulutları arasındaki elektrik dengesini sağlama",
+    "distinctive_feature": "Yeryüzüne inmez; yalnızca gökyüzündeki bulutlar arasında zikzaklar çizerek parlar ve gök gürültüsüne eşlik eder.",
+    "fascinating_detail": "Işık sesten çok daha hızlı yol aldığı için önce gökyüzündeki parlak çizgiyi görür, gök gürültüsünü ise saniyeler sonra duyarız."
+  },
+  {
+    "tr": "Yıldırım",
+    "en": "Cloud-to-ground lightning",
+    "ku": "Birûska Erdê",
+    "description": "Fırtına bulutu ile yeryüzü arasında oluşan çok güçlü ve tehlikeli elektrik boşalmasıdır. Fırtınalı havalarda yüksek ağaçların altında durmamak ve kapalı binalarda kalmak gerekir.",
+    "classification_or_origin": "Bulut-Yer Elektrik Olayı",
+    "location_or_function": "Bulut ile yer yüzeyi arasındaki yüksek elektrik gerilimini boşaltma",
+    "distinctive_feature": "Genellikle çevredeki en yüksek sivri noktalara, paratonerlere veya açık alandaki ağaçlara doğru iner.",
+    "fascinating_detail": "İndiği incecik hava yolunu bir anlığına yaklaşık 30 bin dereceye kadar ısıtır; bu sıcaklık Güneş yüzeyinin neredeyse beş katıdır."
+  },
+  {
+    "tr": "Kar",
+    "en": "Snow",
+    "ku": "Berf",
+    "description": "Bulutlardaki su buharının sıfır derecenin altında doğrudan minicik buz kristallerine dönüşüp süzülerek yere inmesiyle oluşan bembeyaz yağıştır. Kışın yeryüzüne sessiz bir yorgan serer.",
+    "classification_or_origin": "Katı Yağış Türü",
+    "location_or_function": "Kışın toprağı dondan koruma ve baharda eriyerek yer altı sularını besleme",
+    "distinctive_feature": "Her taneciği altı köşeli simetrik bir kristal desene sahiptir ve havayı içine hapsettiği için beyaz görünür.",
+    "fascinating_detail": "Kristallerin büyümesi sıcaklık ve nemdeki minik değişimlere bağlı olduğu için doğada birbirinin tıpatıp aynısı iki tane bulmak neredeyse imkansızdır."
+  },
+  {
+    "tr": "Yağmur",
+    "en": "Rain",
+    "ku": "Baran",
+    "description": "Bulutlardaki minik su damlacıklarının birleşip ağırlaşarak yerçekimiyle gökyüzünden damla damla yeryüzüne düşmesidir. Tarlaları sular, ormanları yeşertir ve nehirleri doldurur.",
+    "classification_or_origin": "Sıvı Yağış Türü",
+    "location_or_function": "Su döngüsünü tamamlayarak karalara yaşam için gereken tatlı suyu ulaştırma",
+    "distinctive_feature": "Sıvı halde yere düşen damlalar, havada süzülürken gözyaşı değil, alt tarafı hafifçe yassılaşmış küçük hamburger ekmeği şeklindedir.",
+    "fascinating_detail": "Kurak bir günün ardından ilk damlalar toprağa düştüğünde duyulan o mis gibi kokuya bilim insanları 'petrikor' adını verir."
+  },
+  {
+    "tr": "Rüzgar",
+    "en": "Wind",
+    "ku": "Ba",
+    "description": "Havanın yüksek basınçlı serin bölgelerden alçak basınçlı sıcak bölgelere doğru yatay hareket etmesiyle oluşan doğal hava akımıdır. Uçurtmaları uçurur, tohumları dağıtır ve elektrik türbinlerini döndürür.",
+    "classification_or_origin": "Atmosferik Hava Akımı",
+    "location_or_function": "Bulutları taşıma, polenleri yayma ve temiz enerji üretimine katkı sağlama",
+    "distinctive_feature": "Gözle görülmez ama yaprakların hışırtısı, bayrakların dalgalanması ve tenimizdeki serinlikle hemen hissedilir.",
+    "fascinating_detail": "Güneş'in Dünya yüzeyini her yerde eşit ısıtmaması bu sürekli esintilerin ve tüm hava dolaşımının asıl motorudur."
+  },
+  {
+    "tr": "Fırtına",
+    "en": "Storm",
+    "ku": "Bahoz",
+    "description": "Çok kuvvetli esen rüzgarların yoğun yağmur, kar, şimşek veya dev deniz dalgalarıyla birleştiği şiddetli hava olayıdır. Doğa güçlerinin ne kadar etkili olabileceğini gösterir.",
+    "classification_or_origin": "Şiddetli Meteorolojik Olay",
+    "location_or_function": "Atmosferdeki büyük ısı ve basınç farklarını hızla dengeleme",
+    "distinctive_feature": "Ağaç dallarını eğen güçlü esintiler, karararak alçalan koyu bulutlar ve ani hava değişimiyle kendini belli eder.",
+    "fascinating_detail": "Jüpiter gezegenindeki Büyük Kırmızı Leke, içine iki Dünya'nın sığabileceği büyüklükte ve yüzlerce yıldır hiç dinmeyen dev bir atmosfer girdabıdır."
+  },
+  {
+    "tr": "Sis",
+    "en": "Fog",
+    "ku": "Mij",
+    "description": "Yeryüzüne çok yakın hava tabakasında su buharının yoğunlaşmasıyla oluşan, adeta yere inmiş bir bulutu andıran beyaz örtüdür. Görüş mesafesini bir kilometrenin altına düşürür.",
+    "classification_or_origin": "Yer Yüzeyi Yoğuşma Olayı",
+    "location_or_function": "Sabahları vadilerde ve kıyılarda nemli, serin hava katmanı oluşturma",
+    "distinctive_feature": "Sürücülerin önünü görmesini zorlaştıran milyarlarca minik su damlacığından oluşur ve Güneş yükselince hızla dağılır.",
+    "fascinating_detail": "Dünyanın en kurak bölgelerinden Şili'deki Atacama'da insanlar dev ince ağlar kurarak bu beyaz örtünün içindeki su damlacıklarını toplayıp içme suyu elde eder."
+  },
+  {
+    "tr": "Toprak",
+    "en": "Soil",
+    "ku": "Ax",
+    "description": "Kayaların milyonlarca yılda ufalanması ve bitki-hayvan kalıntılarının karışmasıyla oluşan, yeryüzünü kaplayan bereketli üst tabakadır. Yediğimiz sebze ve meyvelerin tamamı burada kök salar.",
+    "classification_or_origin": "Canlı ve Mineral Karışımlı Yer Tabakası",
+    "location_or_function": "Bitkileri besleme, suyu süzme ve milyonlarca mikro canlıya yuva olma",
+    "distinctive_feature": "Mineral parçacıkları, hava, su ve humus adı verilen organik maddelerin zengin bir birleşimidir.",
+    "fascinating_detail": "Sadece tek bir çay kaşığı verimli arazinin içinde, gezegenimizdeki tüm insanların sayısından daha fazla yararlı bakteri ve mikro canlı yaşar."
+  },
+  {
+    "tr": "Kaya",
+    "en": "Rock (geology)",
+    "ku": "Zinar",
+    "description": "Bir veya birden fazla mineralin doğada yüksek basınç, ısı ya da birikmeyle sertleşmesi sonucu oluşan katı yer kabuğu kütlesidir. Dağların, vadilerin ve gezegenimizin temel iskeletini oluşturur.",
+    "classification_or_origin": "Katı Jeolojik Mineral Kütlesi",
+    "location_or_function": "Yer kabuğunu oluşturma ve geçmiş çağların jeolojik izlerini saklama",
+    "distinctive_feature": "Volkanik, tortul ve başkalaşım olmak üzere üç ana gruba ayrılır ve milyonlarca yılda birbirine dönüşebilir.",
+    "fascinating_detail": "Kuzey Kanada'da bulunan bazı sert taş parçalarının yaklaşık dört milyar yaşında olduğu, yani neredeyse Dünya kadar eski olduğu saptanmıştır."
+  },
+  {
+    "tr": "Kum",
+    "en": "Sand",
+    "ku": "Xîz",
+    "description": "Kayaların, mercanların ve deniz kabuklarının rüzgar ile dalgalar tarafından binlerce yıl boyunca ufalanmasıyla oluşan incecik taneciklerdir. Sahillerde, nehir kıyılarında ve çöllerde birikir.",
+    "classification_or_origin": "İnce Taneli Mineral Birikintisi",
+    "location_or_function": "Kıyı şeritlerini oluşturma, suyu süzme ve cam üretiminde hammadde olma",
+    "distinctive_feature": "Genellikle kuvars mineralinden oluşan, avuçtan kolayca akabilen milimetrik sert taneciklerden meydana gelir.",
+    "fascinating_detail": "Papağan balıkları mercan kayalıklarını kemirip sindirdikten sonra dışarı ince beyaz tanecikler çıkarır; bazı tropikal beyaz sahillerin büyük kısmı bu sayede oluşmuştur."
+  },
+  {
+    "tr": "Plaj",
+    "en": "Beach",
+    "ku": "Perav",
+    "description": "Deniz, okyanus veya göl kenarında dalgaların taşıdığı kum ya da çakıllarla kaplı, yüzmeye ve yürüyüşe uygun kıyı şerididir. Yaz aylarında insanların ve deniz kaplumbağalarının uğrak yeridir.",
+    "classification_or_origin": "Kıyı Birikim Alanı",
+    "location_or_function": "Su ile kara arasında dinlenme, yumurtlama ve kıyı koruma şeridi oluşturma",
+    "distinctive_feature": "Dalgalar ve gelgitler tarafından şekli her gün yeniden düzenlenen hafif eğimli kıyı düzlüğüdür.",
+    "fascinating_detail": "Dünyadaki tüm sahiller sarı değildir; Hawaii'de soğumuş bazalt lavlarından oluşan simsiyah, Bermuda'da ise ezilmiş mercanlardan oluşan pembe kıyılar vardır."
+  },
+  {
+    "tr": "Yarımada",
+    "en": "Peninsula",
+    "ku": "Nîvgirav",
+    "description": "Üç tarafı deniz, göl veya okyanus sularıyla çevrili olup yalnızca bir kenarından büyük kara parçasına bağlanan coğrafi şekildir. Anadolu, İtalya ve İber bu şeklin en ünlü örneklerindendir.",
+    "classification_or_origin": "Kıyı Kara Formasyonu",
+    "location_or_function": "Denize doğru uzanan kara alanlarında liman ve zengin kıyı iklimi sunma",
+    "distinctive_feature": "Adadan farklı olarak bir kenarı ana karaya bağlıdır, bu yüzden kara yoluyla ulaşılabilir.",
+    "fascinating_detail": "Anadolu toprakları kuzeyde Karadeniz, batıda Ege ve güneyde Akdeniz ile çevrili olduğu için dünyanın en bilinen örneklerinden biridir."
+  },
+  {
+    "tr": "Körfez",
+    "en": "Gulf (geography)",
+    "ku": "Kendav",
+    "description": "Deniz veya okyanus sularının karanın içine doğru geniş ve derin bir biçimde sokularak oluşturduğu girintili su alanıdır. Dalgalardan daha korunaklı olduğu için doğal liman görevi görür.",
+    "classification_or_origin": "Kıyı Su Girintisi",
+    "location_or_function": "Gemiler için korunaklı sular ve kıyı şehirleri için liman alanı sağlama",
+    "distinctive_feature": "Koylardan çok daha büyük ve derindir; üç yanı kara ile sarılıp dar veya geniş bir ağızla açık sulara açılır.",
+    "fascinating_detail": "Meksika'nın doğusundaki dev girinti o kadar büyüktür ki kıyısı binlerce kilometre uzunluğundadır ve sıcak okyanus akıntılarının doğuş noktasıdır."
+  },
+  {
+    "tr": "Kaynak",
+    "en": "Spring (hydrology)",
+    "ku": "Kanî",
+    "description": "Yağmur ve eriyen kar sularının yer altına sızıp kaya tabakalarından süzüldükten sonra kendiliğinden yeryüzüne çıktığı doğal su noktasıdır. Çoğu akarsuyun yaşam serüveni burada başlar.",
+    "classification_or_origin": "Yer Altı Suyu Çıkış Noktası",
+    "location_or_function": "Doğal olarak süzülmüş berrak tatlı suyu yeryüzüne ulaştırma",
+    "distinctive_feature": "Toprak ve kaya katmanlarından süzülerek geldiği için genellikle son derece berrak, serin ve mineralce zengindir.",
+    "fascinating_detail": "Bazı çıkış noktaları derinlerdeki sıcak kayalarla temas ettiği için şifalı sıcak sular fışkırtır, bazıları ise buz gibi soğuktur."
+  },
+  {
+    "tr": "Şafak",
+    "en": "Dawn",
+    "ku": "Berbang",
+    "description": "Güneş henüz ufkun altındayken doğu gökyüzünün yavaş yavaş pembeye, turuncuya ve açık maviye büründüğü sabahın ilk aydınlanma vaktidir. Kuşlar güne en neşeli ötüşleriyle tam bu saatte başlar.",
+    "classification_or_origin": "Günlük Gökyüzü Evresi",
+    "location_or_function": "Geceden gündüze geçişi ve yeni günün doğuşunu haber verme",
+    "distinctive_feature": "Güneş diski henüz görünmeden önce ışınların üst atmosferden yansımasıyla gökyüzünde yumuşak bir parıltı başlar.",
+    "fascinating_detail": "Ekvator yakınlarında bu sabah aydınlanması yalnızca yirmi dakika sürerken, kutuplara yakın ülkelerde haftalarca sürebilir."
+  },
+  {
+    "tr": "Alacakaranlık",
+    "en": "Twilight",
+    "ku": "Hengûr",
+    "description": "Güneş battıktan sonra gökyüzünün tamamen kararmadan önce lacivert, mor ve kızıl renklere büründüğü sakin geçiş zamanıdır. Ne tam gündüz ne de tam gece olan bu saatlerde ilk yıldızlar belirir.",
+    "classification_or_origin": "Atmosferik Işık Geçiş Evresi",
+    "location_or_function": "Gündüz canlılarının dinlenmeye, gece canlılarının ise uyanmaya hazırlandığı geçiş anı",
+    "distinctive_feature": "Güneş ufkun hemen altındayken atmosferin üst tabakalarına vuran ışınların yeryüzünü loş biçimde aydınlatmasıyla oluşur.",
+    "fascinating_detail": "Geyikler, baykuşlar ve ateş böcekleri gibi pek çok hayvan günün bu loş saatlerinde en aktif hale gelir."
+  },
+  {
+    "tr": "Çığ",
+    "en": "Avalanche",
+    "ku": "Aşût",
+    "description": "Dik dağ yamaçlarında biriken dev kar tabakalarının dengesini kaybedip büyük bir hız ve gürültüyle aşağıya doğru kaymasıdır. Kış dağcılığında en çok dikkat edilmesi gereken doğa olaylarından biridir.",
+    "classification_or_origin": "Kış Doğal Afeti",
+    "location_or_function": "Karlı ve dik yamaçlarda biriken kar kütlesinin hızla vadiye inmesi",
+    "distinctive_feature": "Aşağı indikçe yolundaki yeni karları da katarak büyür ve bazen saatte 100 kilometreyi aşan hıza ulaşabilir.",
+    "fascinating_detail": "Sanılanın aksine tek başına bir insanın bağırması bunu nadiren tetikler; asıl neden genellikle ani sıcaklık artışı, yoğun yeni kar veya yamaçtaki titreşimlerdir."
+  },
+  {
+    "tr": "Heyelan",
+    "en": "Landslide",
+    "ku": "Hezaz",
+    "description": "Aşırı yağışlarla ağırlaşan toprak, kaya ve çamur kütlelerinin eğimli yamaçlardan yerçekimi etkisiyle topluca aşağıya kaymasıdır. Yamaçlara ağaç dikmek köklerle toprağı tutarak bunu önlemeye yardım eder.",
+    "classification_or_origin": "Kütle Hareketi Doğal Afeti",
+    "location_or_function": "Eğimli ve bol yağışlı killi arazilerde yamaç dengesinin bozulması",
+    "distinctive_feature": "Toprak tabakasının suya doyarak kayganlaşmasıyla yamacın bir parçasının komple yer değiştirmesiyle gerçekleşir.",
+    "fascinating_detail": "Ağaç kökleri toprağın içinde dev bir ağ gibi örülerek hem fazla suyu emer hem de eğimli arazileri bir arada tutan doğal kalkan görevi görür."
+  },
+  {
+    "tr": "Tsunami",
+    "en": "Tsunami",
+    "ku": "Tsûnamî",
+    "description": "Okyanus tabanında meydana gelen şiddetli depremler veya su altı yanardağ patlamalarıyla oluşan devasa deniz dalgaları dizisidir. Kıyıya yaklaştıkça sığlaşan suda yükselip büyük güç kazanır.",
+    "classification_or_origin": "Sismik Deniz Dalga Afeti",
+    "location_or_function": "Okyanus tabanındaki ani yer hareketlerinin enerjisini kıyıya taşıma",
+    "distinctive_feature": "Açık denizde bir jet uçağı kadar hızlı ilerleyebilir ama alçaktır; ancak kıyıya ulaştığında dev su duvarına dönüşür.",
+    "fascinating_detail": "Japoncada 'liman dalgası' anlamına gelen bu olaydan dakikalar önce deniz suları bazen olağandışı biçimde kıyıdan yüzlerce metre geri çekilir."
+  },
+  {
+    "tr": "Deprem",
+    "en": "Earthquake",
+    "ku": "Erdhej",
+    "description": "Yer kabuğunu oluşturan dev taş levhaların hareket ederken kırılması ve sıkışan enerjinin aniden boşalmasıyla yeryüzünün sarsılmasıdır. Sağlam binalar ve önceden yapılan hazırlıklar bizi güvende tutar.",
+    "classification_or_origin": "Jeolojik Tektonik Olay",
+    "location_or_function": "Yer kabuğundaki fay hatlarında biriken gerilimin sismik dalgalarla boşalması",
+    "distinctive_feature": "Sismograf adı verilen hassas cihazlarla kaydedilen yer altı dalgaları yayarak yüzeyi saniyeler boyunca sallar.",
+    "fascinating_detail": "Dünya üzerinde her gün binlerce küçük sarsıntı gerçekleşir ama bunların büyük çoğunluğu insanın hissedemeyeceği kadar hafiftir."
+  },
+  {
+    "tr": "Hortum",
+    "en": "Tornado",
+    "ku": "Babîsok",
+    "description": "Güçlü fırtına bulutlarının tabanından yere doğru uzanan, hızla dönen huni biçimli şiddetli rüzgar sütunudur. Geçtiği dar koridorda hafif nesneleri havaya kaldırabilecek kadar güçlü emiş yaratır.",
+    "classification_or_origin": "Döner Hava Olayı",
+    "location_or_function": "Sıcak nemli hava ile soğuk kuru havanın çarpıştığı fırtınalarda enerji boşaltma",
+    "distinctive_feature": "Gökyüzünden yere inen, kendi ekseni etrafında büyük hızla dönen dar bir huni bulutu görünümündedir.",
+    "fascinating_detail": "Deniz veya göl üzerinde oluştuğunda suyu yukarı doğru çekerek 'su sütunu' adı verilen etkileyici bir doğa görüntüsü meydana getirir."
+  },
+  {
+    "tr": "Kasırga",
+    "en": "Tropical cyclone",
+    "ku": "Bager",
+    "description": "Sıcak tropikal okyanus sularının üzerinde gelişen, yüzlerce kilometre genişliğinde dönen dev fırtına sistemidir. Çok şiddetli rüzgarlar ve yoğun sağanak yağışlar getirir.",
+    "classification_or_origin": "Dev Tropikal Fırtına Sistemi",
+    "location_or_function": "Sıcak okyanuslardan aldığı ısı enerjisini atmosfere ve kutuplara doğru dağıtma",
+    "distinctive_feature": "Uydu görüntülerinde dev bir spiral gibi görünür ve tam ortasında 'göz' denen şaşırtıcı derecede sakin bir merkez bulunur.",
+    "fascinating_detail": "Kuzey Yarım Küre'de saat yönünün tersine, Güney Yarım Küre'de ise Dünya'nın dönüş etkisiyle saat yönünde döner."
+  },
+  {
+    "tr": "Taşkın",
+    "en": "Flood",
+    "ku": "Lehî",
+    "description": "Şiddetli yağışlar veya hızla eriyen karlar sonucunda akarsu yataklarının kapasitesini aşan suların çevreye ve ovalara yayılmasıdır. Doğal akarsu yataklarını korumak zararlarını azaltır.",
+    "classification_or_origin": "Hidrolojik Doğa Olayı",
+    "location_or_function": "Akarsu havzalarında fazla yağış suyunun alçak düzlükleri kaplaması",
+    "distinctive_feature": "Normalde kuru olan dere kenarlarının ve düzlüklerin kısa sürede yüksek ve hızlı akan sular altında kalmasıyla oluşur.",
+    "fascinating_detail": "Antik Mısır'da Nil'in her yıl düzenli olarak yatağından çıkıp geri çekilmesi, geride bıraktığı bereketli çamurla binlerce yıl boyunca tarımı beslemiştir."
+  },
+  {
+    "tr": "Tundra",
+    "en": "Tundra",
+    "ku": "Tûndra",
+    "description": "Kutup bölgesine çok yakın, yılın büyük bölümünde donmuş topraklara sahip ve ağaç yetişemeyen soğuk düzlüklerdir. Kısa yaz mevsiminde yosunlar, likenler ve rengarenk minik kır çiçekleri açar.",
+    "classification_or_origin": "Soğuk Kutup Altı Biyomu",
+    "location_or_function": "Kuzeyin en soğuk karalarında ren geyiği ve kutup tilkisine yaşam alanı sunma",
+    "distinctive_feature": "Toprağın alt katmanı yıl boyunca sürekli donmuş haldedir, bu yüzden derin köklü büyük ağaçlar burada büyüyemez.",
+    "fascinating_detail": "Kısa süren yaz aylarında Güneş haftalarca batmadığı için bitkiler neredeyse gece gündüz kesintisiz güneş ışığıyla hızla çiçek açar."
+  },
+  {
+    "tr": "Bozkır",
+    "en": "Steppe",
+    "ku": "Step",
+    "description": "Yağışın az olduğu karasal bölgelerde ilkbaharda yeşerip yaz sıcağında sararan kısa otlarla kaplı geniş düzlüklerdir. İç Anadolu'da ve Orta Asya'da çok geniş alanlar kaplar.",
+    "classification_or_origin": "Yarı Kurak Otlak Biyomu",
+    "location_or_function": "Karasal iklimlerde otçul sürüler, gelincikler ve yaban kuşlarına alan sunma",
+    "distinctive_feature": "Ağaçların çok seyrek olduğu, rüzgarla dalgalanan kısa boylu dayanıklı otlarla kaplı uçsuz bucaksız bir bitki örtüsüdür.",
+    "fascinating_detail": "Kurak görünmesine rağmen ilkbahar yağmurlarıyla birlikte yüzlerce farklı yaban çiçeği ve şifalı ot kısa sürede bu düzlükleri renklendirir."
+  },
+  {
+    "tr": "Savan",
+    "en": "Savanna",
+    "ku": "Savana",
+    "description": "Uzun boylu otların ve aralarına serpiştirilmiş şemsiye tepeli akasya ağaçlarının bulunduğu sıcak tropikal otlaklardır. Aslanlar, zürafalar, filler ve zebralar bu geniş arazilerde yaşar.",
+    "classification_or_origin": "Tropikal Otlak Biyomu",
+    "location_or_function": "Afrika ve sıcak kuşaklarda büyük memeli sürülerine yaşam alanı sağlama",
+    "distinctive_feature": "Yılın bir bölümü çok kurak, bir bölümü ise bol yağmurlu geçer ve bu değişim milyonlarca hayvanın büyük göçünü başlatır.",
+    "fascinating_detail": "Burada yaşayan baobab ağaçları kurak aylarda hayatta kalabilmek için dev gövdelerinin içinde binlerce litre su depolayabilir."
+  },
+  {
+    "tr": "Vaha",
+    "en": "Oasis",
+    "ku": "Wahê",
+    "description": "Kurak ve sıcak çölün ortasında yer altı sularının yüzeye çıkmasıyla oluşan yemyeşil, hurma ağaçlı ve bereketli yaşam adacığıdır. Yüzyıllardır çöl yolcularının ve kervanların dinlenme durağı olmuştur.",
+    "classification_or_origin": "Çöl İçi Sulak Alan",
+    "location_or_function": "Kurak çöllerde su, gölge, tarım ve konaklama imkanı sunma",
+    "distinctive_feature": "Çevresi kilometrelerce kuru kumla çevriliyken ortasında berrak bir su birikintisi ve palmiye gölgeleri bulunur.",
+    "fascinating_detail": "Göçmen kuşlar binlerce kilometrelik çölü aşarken dinlenmek ve su içmek için adeta doğal birer istasyon gibi bu yeşil adacıklara iner."
+  },
+  {
+    "tr": "Fiyort",
+    "en": "Fjord",
+    "ku": "Fiyord",
+    "description": "Eski çağlarda dev buzulların oyduğu derin ve dik yamaçlı vadilerin buzlar eridikten sonra deniz sularıyla dolmasıyla oluşan dar su kollarıdır. Norveç kıyıları bu görkemli manzaralarla ünlüdür.",
+    "classification_or_origin": "Buzul Aşınım Kıyı Şekli",
+    "location_or_function": "Yüksek enlem kıyılarında denizin dağların arasına kadar uzanması",
+    "distinctive_feature": "İki yanında yüzlerce metre yükselen dik kayalık duvarlar ve ortasında çok derin, sakin deniz suyu bulunur.",
+    "fascinating_detail": "Norveç'teki Sognefjord 200 kilometreden fazla içeriye uzanır ve bazı noktalarında derinliği 1.300 metreyi aşar."
+  },
+  {
+    "tr": "Kanyon",
+    "en": "Canyon",
+    "ku": "Kanyon",
+    "description": "Bir akarsuyun milyonlarca yıl boyunca sert kaya tabakalarını derince oymasıyla oluşan, çok dik duvarlı ve dar vadi şeklidir. Duvarlarındaki renkli katmanlar Dünya'nın tarih kitabı gibidir.",
+    "classification_or_origin": "Derin Akarsu Aşınım Vadisi",
+    "location_or_function": "Kayalık platolarda akarsuların oyduğu derin doğal geçit oluşturma",
+    "distinctive_feature": "Yamaçları sıradan vadilere göre neredeyse dikeydir ve basamaklı kaya katmanları açıkça seçilir.",
+    "fascinating_detail": "ABD'deki Büyük Örnek tam 446 kilometre uzunluğundadır ve kayalarındaki en alt katmanlar yaklaşık iki milyar yıl öncesinden kalmadır."
+  },
+  {
+    "tr": "Plato",
+    "en": "Plateau",
+    "ku": "Deşta Bilind",
+    "description": "Çevresine göre oldukça yüksekte yer alan ancak üstü tıpkı bir masa gibi düz veya hafif dalgalı geniş kara parçasıdır. Akarsular tarafından derince yarılmış yüksek düzlükler oluşturur.",
+    "classification_or_origin": "Yüksek Düzlük Yeryüzü Şekli",
+    "location_or_function": "Yüksek rakımlarda tarım, hayvancılık ve yerleşim alanları oluşturma",
+    "distinctive_feature": "Ova gibi düz olmasına karşın deniz seviyesinden yüzlerce hatta binlerce metre yüksekte konumlanır.",
+    "fascinating_detail": "Asya'daki Tibet, ortalama 4.500 metre yüksekliğiyle 'Dünyanın Çatısı' olarak anılır ve yeryüzünün en büyük yüksek düzlüğüdür."
+  },
+  {
+    "tr": "Ova",
+    "en": "Plain",
+    "ku": "Deşt",
+    "description": "Çevresine göre alçakta yer alan, eğimi çok az ve genellikle verimli topraklarla kaplı geniş düzlüklerdir. Tahılların, pamuğun, sebze ve meyvelerin en bol yetiştiği bereketli alanlardır.",
+    "classification_or_origin": "Alçak Düzlük Yeryüzü Şekli",
+    "location_or_function": "Tarım üretimi, ulaşım ve yerleşim için elverişli düz arazi sunma",
+    "distinctive_feature": "Göz alabildiğine uzanan düz yapısı sayesinde akarsular burada kıvrılarak ve yavaşça akar.",
+    "fascinating_detail": "Ülkemizdeki Çukurova ve Konya düzlükleri, binlerce yıldır bereketli hasatlarıyla milyonlarca insanın beslenmesine katkı sağlamaktadır."
+  },
+  {
+    "tr": "Uçurum",
+    "en": "Cliff",
+    "ku": "Kendal",
+    "description": "Bir dağ yamacında veya deniz kenarında neredeyse dimdik aşağıya inen çok yüksek ve sarp kayalık duvarıdır. Kartallar ve dağ keçileri yırtıcılardan korunmak için bu yüksek çıkıntıları sever.",
+    "classification_or_origin": "Dik Kayalık Yeryüzü Şekli",
+    "location_or_function": "Dağlık bölgelerde ve kıyılarda doğal yüksek duvar ve kuş yuvası alanı oluşturma",
+    "distinctive_feature": "Üst kenarından aşağıya doğru keskin bir düşüş gösterir ve tutunacak yüzey çok azdır.",
+    "fascinating_detail": "Kanada'daki Thor Dağı'nın kayalık yüzü 1.250 metreyi aşan yüksekliğiyle yeryüzündeki en yüksek kesintisiz dikey duvarlardan biridir."
+  },
+  {
+    "tr": "Resif",
+    "en": "Reef",
+    "ku": "Resîf",
+    "description": "Deniz yüzeyinin hemen altında uzanan, çoğu zaman minik mercan canlılarının iskeletleriyle inşa ettiği renkli kaya ve kireçtaşı sırtlarıdır. Okyanusun en canlı ve en renkli su altı bahçeleridir.",
+    "classification_or_origin": "Deniz Altı Canlı ve Kaya Yapısı",
+    "location_or_function": "Sığ sıcak denizlerde binlerce balık türüne yuva ve kıyılara dalga kalkanı olma",
+    "distinctive_feature": "Deniz tabanının yüzde birinden azını kaplasa da tüm deniz canlılarının yaklaşık dörtte birine ev sahipliği yapar.",
+    "fascinating_detail": "Avustralya açıklarındaki Büyük Set, 2.300 kilometrelik uzunluğuyla uzaydan çıplak gözle seçilebilen canlıların oluşturduğu en büyük yapıdır."
+  },
+  {
+    "tr": "Atol",
+    "en": "Atoll",
+    "ku": "Atol",
+    "description": "Açık okyanusun ortasında halka veya yüzük biçiminde dizilmiş mercan adacıkları ile ortalarındaki durgun turkuaz gölcükten oluşan eşsiz deniz şeklidir. Pasifik ve Hint Okyanusu'nda sık görülür.",
+    "classification_or_origin": "Halka Biçimli Mercan Adası",
+    "location_or_function": "Tropikal okyanuslarda durgun lagün ve kıyı yaşam alanı oluşturma",
+    "distinctive_feature": "Batmış eski bir deniz altı yanardağının çevresinde halka gibi büyüyen mercanlardan meydana gelir.",
+    "fascinating_detail": "Maldivler ülkesi, açık okyanusta inci kolye gibi dizilmiş yirmi altı doğal mercan halkasından oluşur."
+  },
+  {
+    "tr": "Gayzer",
+    "en": "Geyser",
+    "ku": "Gayzer",
+    "description": "Yer altındaki volkanik ısı yüzünden kaynayan suların belirli aralıklarla basınçla gökyüzüne sıcak su ve buhar sütunu halinde fışkırdığı doğal su kaynağıdır. Adeta doğanın sıcak su fıskiyesidir.",
+    "classification_or_origin": "Jeotermal Doğal Su Fıskiyesi",
+    "location_or_function": "Volkanik bölgelerde yer altı basıncını ve ısısını su buharıyla dışarı atma",
+    "distinctive_feature": "Sürekli akmak yerine yer altında basınç biriktirir ve düzenli aralıklarla metrelerce yükseğe fışkırır.",
+    "fascinating_detail": "ABD'deki Yellowstone Parkı'ndaki 'Old Faithful', neredeyse bir saat gibi dakik davranarak ortalama her 90 dakikada bir gökyüzüne sıcak su püskürtür."
+  },
+  {
+    "tr": "Kaplıca",
+    "en": "Hot spring",
+    "ku": "Germav",
+    "description": "Yer altının derinliklerinde doğal olarak ısınıp minerallerle zenginleştikten sonra yeryüzüne sıcak çıkan şifalı su kaynaklarıdır. İnsanlar binlerce yıldır sağlık ve dinlenme için buralara gelir.",
+    "classification_or_origin": "Jeotermal Sıcak Su Kaynağı",
+    "location_or_function": "Fay hatları boyunca yer altından mineral bakımından zengin sıcak su çıkarma",
+    "distinctive_feature": "Soğuk kış günlerinde bile yüzeyinden dumanlar tüter çünkü suları yerin derinliklerindeki sıcak kayalarla ısınır.",
+    "fascinating_detail": "Japonya'daki kar maymunları soğuk kış günlerinde üşümemek için bu doğal sıcak su havuzlarına girip keyifle ısınır."
+  },
+  {
+    "tr": "Çayır",
+    "en": "Meadow",
+    "ku": "Mêrg",
+    "description": "Serin ve nemli bölgelerde yaz boyunca yeşil kalan, uzun ve gür otlar ile renkli kır çiçekleriyle kaplı doğal arazidir. Kelebeklerin, arıların ve otlayan hayvanların en sevdiği yerlerden biridir.",
+    "classification_or_origin": "Gür Otlak Alanı",
+    "location_or_function": "Yüksek yaylalarda ve nemli vadilerde zengin bitki ve böcek yaşamını destekleme",
+    "distinctive_feature": "Bozkırın aksine yazın sararmaz; serin iklimi ve nemli toprağı sayesinde uzun ve sık yeşil otlar barındırır.",
+    "fascinating_detail": "Yalnızca tek bir metrekarelik bakir yeşil alanda onlarca farklı yabani çiçek türü ve yüzlerce faydalı böcek bir arada yaşayabilir."
+  },
+  {
+    "tr": "Mera",
+    "en": "Pasture",
+    "ku": "Çêregeh",
+    "description": "Koyun, keçi, inek ve at gibi otçul hayvanların doğada özgürce dolaşıp taze otlarla beslendiği geniş otlak arazisidir. Köy yaşamının ve doğal hayvancılığın önemli bir parçasıdır.",
+    "classification_or_origin": "Doğal Otlatma Alanı",
+    "location_or_function": "Kırsal bölgelerde çiftlik hayvanlarına doğal ve besleyici ot sağlama",
+    "distinctive_feature": "Çiftçiler ve köyler tarafından hayvanların dengeli beslenmesi için ayrılan, taze bitki örtüsüyle kaplı açık alandır.",
+    "fascinating_detail": "Hayvanların otladığı bu alanları dönüşümlü dinlendirmek, toprağın yenilenmesine ve daha besleyici otların çıkmasına yardım eder."
+  },
+  {
+    "tr": "Çalılık",
+    "en": "Shrubland",
+    "ku": "Devîstan",
+    "description": "Uzun boylu ağaçlar yerine kısa, çok dallı odunsu bitkilerin ve dikenli çalıların sık biçimde bir arada yetiştiği doğal bitki örtüsüdür. Tavşanlar, kirpiler ve küçük kuşlar için güvenli bir saklanma yeridir.",
+    "classification_or_origin": "Kısa Odunsu Bitki Örtüsü",
+    "location_or_function": "Akdeniz kıyıları ve kuru yamaçlarda toprağı koruma ve küçük canlıları barındırma",
+    "distinctive_feature": "Tek bir kalın gövdesi olmayan, tabandan itibaren çok sayıda ince dal veren bodur ve dayanıklı bitkilerden oluşur.",
+    "fascinating_detail": "Akdeniz iklimindeki maki adı verilen bu kısa bitki topluluğu, kalın ve mumlu yaprakları sayesinde kavurucu yaz sıcağında suyunu kaybetmeden yeşil kalır."
+  },
+  {
+    "tr": "Koruluk",
+    "en": "Grove (nature)",
+    "ku": "Darok",
+    "description": "Büyük bir ormandan daha küçük, genellikle ferah gölgelikler sunan ve özenle korunan ağaç topluluğudur. Şehirlerin içinde veya kenarlarında nefes alma ve doğa yürüyüşü alanları oluşturur.",
+    "classification_or_origin": "Küçük Ağaçlık Alan",
+    "location_or_function": "Yerleşim yerlerinin yakınında temiz hava, gölge ve kuşlara yuva sağlama",
+    "distinctive_feature": "Genellikle altı sık çalılarla kapalı olmayan, yürüyüşe elverişli küçük ve düzenli bir ağaç kümesidir.",
+    "fascinating_detail": "İstanbul Boğazı'nın yamaçlarında yüzyıllardır korunan bu küçük yeşil ağaçlık alanlar, ilkbaharda mor erguvan çiçekleriyle muhteşem bir manzara sunar."
+  },
+  {
+    "tr": "Sazlık",
+    "en": "Reed bed",
+    "ku": "Zilistan",
+    "description": "Göl kenarlarında, durgun nehir kıyılarında ve sığ sularda sıkça uzayan kamış ve su otlarıyla kaplı sulak alandır. Ördekler, balıkçıllar ve yusufçuklar için gizli bir yaşam kalesidir.",
+    "classification_or_origin": "Kıyı Sulak Bitki Alanı",
+    "location_or_function": "Su kuşlarına güvenli yuva alanı sağlama ve göl suyunu doğal yoldan süzme",
+    "distinctive_feature": "Rüzgarda hışırdayan uzun, ince ve içi boş gövdeli su kamışlarının suya kök salarak oluşturduğu sık örtüdür.",
+    "fascinating_detail": "Pek çok su kuşu yumurtalarını yırtıcılardan korumak için bu sık kamışların arasına sudan yüksekte asılı sepet gibi yuvalar örer."
+  },
+  {
+    "tr": "Turbalık",
+    "en": "Peatland",
+    "ku": "Erdê Torfê",
+    "description": "Soğuk ve çok nemli sulak alanlarda yosunların ve bitkilerin tam çürümeden binlerce yıl üst üste birikmesiyle oluşan süngerimsi, koyu renkli organik topraktır. İklimin korunmasında dev rol oynar.",
+    "classification_or_origin": "Organik Sulak Alan Ekosistemi",
+    "location_or_function": "Yeryüzündeki karbonu toprağa kilitleyerek iklim dengesini koruma",
+    "distinctive_feature": "Suyla doygun ve oksijensiz ortamı nedeniyle ölü bitkiler çürümez, kalın sünger gibi bir katman oluşturur.",
+    "fascinating_detail": "Dünya karalarının yalnızca yüzde üçünü kaplamasına karşın, gezegendeki tüm ormanların toplamından daha fazla karbonu toprağında saklar."
+  },
+  {
+    "tr": "Kır",
+    "en": "Countryside",
+    "ku": "Beyar",
+    "description": "Şehirlerin gürültüsünden uzakta, tarlaların, kır çiçeklerinin, ağaçların ve açık ufukların hakim olduğu doğal köy ve doğa çevresidir. Temiz havası ve yıldızlı gece gökyüzüyle huzur verir.",
+    "classification_or_origin": "Doğal Açık Kırsal Çevre",
+    "location_or_function": "Kent dışında tarım, doğal yaşam ve açık hava dinlenmesi sunma",
+    "distinctive_feature": "Yüksek binalar ve yoğun trafik yerine geniş yeşil araziler, patikalar ve doğal sesler öne çıkar.",
+    "fascinating_detail": "Şehir ışıklarından uzak bu açık alanlarda gece gökyüzüne bakıldığında Samanyolu galaksisinin parlak kuşağı çıplak gözle bile görülebilir."
+  },
+  {
+    "tr": "Yayla",
+    "en": "Highland",
+    "ku": "Zozan",
+    "description": "Dağların yüksek ve serin kesimlerinde yer alan, yazın gür otlarla ve çiçeklerle kaplanan ferah düzlüklerdir. Sıcak yaz aylarında hem serinlemek hem de sürüleri otlatmak için çıkılır.",
+    "classification_or_origin": "Yüksek Dağ Otlak Alanı",
+    "location_or_function": "Yaz mevsiminde serin iklim, temiz su ve zengin otlak sunma",
+    "distinctive_feature": "Ovalar yazın çok sıcakken yüksek rakımı sayesinde serin kalır ve sık sık bulutların içine bürünür.",
+    "fascinating_detail": "Karadeniz'in yüksek yamaçlarında bulutlar bu serin düzlüklerin altında kaldığında ortaya bembeyaz bir 'bulut denizi' manzarası çıkar."
+  },
+  {
+    "tr": "Boğaz",
+    "en": "Strait",
+    "ku": "Tengav",
+    "description": "İki kara parçasını birbirinden ayıran ve iki büyük denizi veya okyanusu birbirine bağlayan doğal, dar su geçididir. Gemiler kıtalar arası yolculuklarda bu önemli su yollarından geçer.",
+    "classification_or_origin": "Doğal Deniz Geçidi",
+    "location_or_function": "İki deniz arasında su alışverişi, balık göçü ve deniz ulaşımı sağlama",
+    "distinctive_feature": "İnsan yapımı kanalların aksine doğa olaylarıyla kendiliğinden oluşmuş dar bir su yoludur.",
+    "fascinating_detail": "İstanbul'daki geçitte üstteki sular Karadeniz'den Marmara'ya doğru akarken, dipte daha tuzlu olan sular tam tersi yönde akarak iki katlı bir nehir oluşturur."
+  },
+  {
+    "tr": "Kanal",
+    "en": "Channel (geography)",
+    "ku": "Kanal",
+    "description": "Suların belirli bir yatak boyunca aktığı dar geçit veya iki su kütlesini birbirine bağlayan su yoludur. Doğal olarak akarsularca açılabileceği gibi sulama ve gemi geçişi için de düzenlenir.",
+    "classification_or_origin": "Su Geçidi ve Akış Yatağı",
+    "location_or_function": "Su taşımak, tarlaları sulamak ve denizler arasında kısa ulaşım yolu açmak",
+    "distinctive_feature": "Suyu belirli sınırlar içinde tutarak bir noktadan diğerine düzenli ve kontrollü biçimde yönlendirir.",
+    "fascinating_detail": "Panama'daki ünlü su geçidi, dev havuz asansörleri kullanarak gemileri okyanus seviyesinden yükseltip dağlık bölgeden diğer okyanusa geçirir."
+  },
+  {
+    "tr": "Yarık",
+    "en": "Fissure",
+    "ku": "Derz",
+    "description": "Kayalarda, buzullarda veya yer kabuğunda gerilme ve kırılma sonucu oluşan uzun, dar ve derin çatlak açıklığıdır. Bazen yer altındaki sıcak sular veya lavlar bu açıklıklardan yüzeye çıkar.",
+    "classification_or_origin": "Jeolojik Kırık ve Çatlak",
+    "location_or_function": "Yer kabuğundaki gerilme bölgelerinde veya buzullarda derin ayrılma oluşturma",
+    "distinctive_feature": "Genişliğine göre oldukça uzun ve derindir; iki yüzeyi birbirinden ayrılmış keskin kenarlara sahiptir.",
+    "fascinating_detail": "İzlanda'daki Silfra adlı su altı çatlağında dalgıçlar bir elleriyle Kuzey Amerika, diğer elleriyle Avrupa kıta levhasına aynı anda dokunabilir."
+  },
+  {
+    "tr": "Obruk",
+    "en": "Sinkhole",
+    "ku": "Korta Kûr",
+    "description": "Yer altındaki suların kireçtaşı kayalarını zamanla eritip boşluk oluşturması ve tavanın çökmesiyle meydana gelen derin, yuvarlak doğal çukurdur. İçlerinden bazıları berrak yer altı suyuyla doludur.",
+    "classification_or_origin": "Karstik Çökme Şekli",
+    "location_or_function": "Kireçtaşlı arazilerde yer altı mağaralarının çökmesiyle yüzey çukuru oluşturma",
+    "distinctive_feature": "Düz bir arazinin ortasında aniden ortaya çıkan, silindir biçimli ve çok dik duvarlı bir kuyu görünümündedir.",
+    "fascinating_detail": "Konya yakınlarındaki Kızören adlı doğal kuyu o kadar geniştir ki içine birkaç futbol sahası sığabilir ve suyu masmavi bir göle dönüşmüştür."
+  },
+  {
+    "tr": "Krater",
+    "en": "Crater",
+    "ku": "Krater",
+    "description": "Yanardağların tepesinde patlamalarla oluşan huni biçimli çukurluk veya uzaydan gelen göktaşlarının gezegen yüzeyine çarpmasıyla açılan dairesel izdir. Zamanla yağmur sularıyla dolup göle dönüşebilir.",
+    "classification_or_origin": "Volkanik veya Çarpma Çukuru",
+    "location_or_function": "Volkan zirvelerinde çıkış ağzı veya gök cisimlerinde çarpma izi oluşturma",
+    "distinctive_feature": "Genellikle kenarları yüksek bir halka duvarla çevrili, kase biçimli yuvarlak bir çöküntüdür.",
+    "fascinating_detail": "Ay'da rüzgar ve yağmur olmadığı için milyarlarca yıl önce göktaşlarının açtığı bu yuvarlak izler bugün hala ilk günkü gibi durmaktadır."
+  },
+  {
+    "tr": "Lav",
+    "en": "Lava",
+    "ku": "Lav",
+    "description": "Yanardağ patlaması sırasında yeryüzüne çıkıp kırmızı ve turuncu renkte parlayarak akan, son derece sıcak erimiş kaya akıntısıdır. Soğuduğunda koyu renkli sert volkanik kayalara dönüşür.",
+    "classification_or_origin": "Yüzeye Çıkmış Erimiş Kaya",
+    "location_or_function": "Aktif yanardağ yamaçlarında akarak yeni kara parçaları ve verimli topraklar üretme",
+    "distinctive_feature": "Sıcaklığı 700 ile 1.200 derece arasında değişir; karanlıkta kor gibi parlar ve soğudukça taşlaşır.",
+    "fascinating_detail": "Soğuyup parçalanan bu volkanik taşlar minerallerle öylesine zengindir ki zamanla dünyanın en verimli üzüm bağlarına ve kahve tarlalarına dönüşür."
+  },
+  {
+    "tr": "Magma",
+    "en": "Magma",
+    "ku": "Magma",
+    "description": "Dünya'nın derinliklerinde, yer kabuğunun altında çok yüksek sıcaklık ve basınç nedeniyle erimiş halde bulunan kızgın kaya ve gaz karışımıdır. Yeryüzüne çıktığında farklı bir adla anılır.",
+    "classification_or_origin": "Yer Altı Erimiş Kaya Kütlesi",
+    "location_or_function": "Dünya'nın iç katmanlarında volkanik faaliyetleri ve kaya oluşumunu besleme",
+    "distinctive_feature": "Yalnızca yerin derinliklerindeki odalarda bulunurken bu adla anılır ve içinde yüksek basınçlı gazlar barındırır.",
+    "fascinating_detail": "Yer altında milyonlarca yıl boyunca çok yavaş soğuyan bu kızgın eriyik, mutfak tezgahlarında gördüğümüz benekli granit kayasını oluşturur."
+  },
+  {
+    "tr": "Kırağı",
+    "en": "Frost",
+    "ku": "Qirawî",
+    "description": "Çok soğuk ve açık kış gecelerinde havadaki su buharının sıvı hale geçmeden doğrudan çimenler, yapraklar ve camlar üzerinde ince beyaz buz kristallerine dönüşmesidir. Sabahları bahçeleri pudra şekeri serpilmiş gibi gösterir.",
+    "classification_or_origin": "Yüzey Buz Kristali Olayı",
+    "location_or_function": "Sıfırın altındaki sakin gecelerde bitki ve yüzeylerde ince buz örtüsü oluşturma",
+    "distinctive_feature": "Gökyüzünden kar gibi yağmaz; doğrudan soğumuş yüzeylerin üzerinde iğne gibi minik buz kristalleri halinde belirir.",
+    "fascinating_detail": "Soğuk kış sabahlarında pencere camlarında beliren eğrelti otu benzeri muhteşem buz desenleri bu doğrudan donma olayı sayesinde çizilir."
+  },
+  {
+    "tr": "Çiy",
+    "en": "Dew",
+    "ku": "Xunav",
+    "description": "Serin ve açık gecelerde havadaki su buharının yapraklar, çiçekler ve örümcek ağları üzerinde minik parlak su damlacıklarına dönüşmesidir. Sabah güneşinde tıpkı minik elmas boncuklar gibi parlar.",
+    "classification_or_origin": "Yüzey Su Yoğuşması",
+    "location_or_function": "Yağmur yağmadığı gecelerde bitkilere ve böceklere sabah nemi sağlama",
+    "distinctive_feature": "Sıcaklık donma noktasının üzerindeyken soğuyan yüzeylerde kendiliğinden beliren berrak sıvı damlacıklardır.",
+    "fascinating_detail": "Namib Çölü'nde yaşayan bazı böcekler sabahları kanatlarını havaya kaldırarak bu minik damlacıkları toplar ve tek içme suyu kaynağı olarak kullanır."
+  },
+  {
+    "tr": "Dolu",
+    "en": "Hail",
+    "ku": "Zîpik",
+    "description": "Güçlü fırtına bulutlarının içindeki dikey rüzgarlar tarafından defalarca yukarı çekilip donan su damlalarının sert buz topları halinde yere yağmasıdır. Genellikle sıcak bahar ve yaz fırtınalarında görülür.",
+    "classification_or_origin": "Buz Taneli Yağış Türü",
+    "location_or_function": "Şiddetli dikey hava akımlı fırtına bulutlarında oluşan katı yağış",
+    "distinctive_feature": "Ortadan ikiye kesildiğinde soğan gibi iç içe geçmiş saydam ve beyaz buz halkaları görülür.",
+    "fascinating_detail": "Şimdiye kadar ABD'de kaydedilen en büyük buz tanelerinden biri yaklaşık 20 santimetre çapında, neredeyse bir voleybol topu büyüklüğündeydi."
+  },
+  {
+    "tr": "Sulusepken",
+    "en": "Rain and snow mixed",
+    "ku": "Şilope",
+    "description": "Kış ve erken ilkbaharda hava sıcaklığı tam donma noktası civarındayken kar tanelerinin yarı eriyip yağmurla karışık olarak yere düşmesidir. Yere ulaştığında tutmayıp hızla ıslak bir örtü oluşturur.",
+    "classification_or_origin": "Karışık Yağış Türü",
+    "location_or_function": "Sıfır dereceye yakın geçiş havalarında sıvı ve katı yağışı bir arada indirme",
+    "distinctive_feature": "Ne tam kuru kar ne de saf yağmurdur; yumuşak, ağır ve ıslak buzlu damlalar halinde yağar.",
+    "fascinating_detail": "Yükseklerde kar olarak yola çıkan tanecikler, yere yakın ılık bir hava tabakasından geçerken kısmen eriyerek bu geçiş yağışına dönüşür."
+  },
+  {
+    "tr": "Muson",
+    "en": "Monsoon",
+    "ku": "Mûson",
+    "description": "Özellikle Güney ve Güneydoğu Asya'da yazın denizden karaya bol yağmur getiren, kışın ise karadan denize kuru esen mevsimlik dev rüzgar sistemidir. Milyonlarca insanın pirinç tarlaları bu yağışları bekler.",
+    "classification_or_origin": "Mevsimlik Rüzgar ve Yağış Sistemi",
+    "location_or_function": "Asya kıtasında mevsimlere göre yön değiştirerek bol yaz yağmurları taşıma",
+    "distinctive_feature": "Yılda iki kez tamamen yön değiştirir; yazın çok yağışlı, kışın ise oldukça kurak mevsimler yaratır.",
+    "fascinating_detail": "Hindistan'daki Mawsynram köyü bu mevsimlik yağmurlar sayesinde yılda on metreden fazla yağış alarak dünyanın en yağışlı yerleşim yeri olmuştur."
+  },
+  {
+    "tr": "Poyraz",
+    "en": "Northeast wind",
+    "ku": "Bayê Bakurê Rojhilat",
+    "description": "Ülkemizde ve çevresinde kuzeydoğu yönünden esen, kışın dondurucu soğuk ve kar, yazın ise ferahlatıcı serinlik getiren güçlü rüzgardır. Denizciler ve balıkçılar onun estiği günleri yakından takip eder.",
+    "classification_or_origin": "Yerel Soğuk Rüzgar",
+    "location_or_function": "Karadeniz, Marmara ve Ege'de kuzeydoğudan serin ve kuru hava taşıma",
+    "distinctive_feature": "Kuzeydoğudan estiği için yaz sıcağını kırıp havayı berraklaştırırken kışın sert soğuklara yol açar.",
+    "fascinating_detail": "Adı, eski Yunan mitolojisinde kuzey rüzgarlarını temsil eden 'Boreas' sözcüğünün yüzyıllar içinde Türkçeleşmiş halidir."
+  },
+  {
+    "tr": "Lodos",
+    "en": "Lodos",
+    "ku": "Bayê Başûrê Rojava",
+    "description": "Türkiye'nin batı ve güney bölgelerinde güneybatıdan esen, kışın bile havayı aniden ısıtıp karları eriten ve genellikle ardından yağmur getiren kuvvetli rüzgardır. Denizde büyük dalgalar oluşturabilir.",
+    "classification_or_origin": "Yerel Sıcak Rüzgar",
+    "location_or_function": "Akdeniz ve Ege'den kuzeye doğru ılık ve nemli hava kütlesi taşıma",
+    "distinctive_feature": "Güneybatıdan estiği için kış ortasında bile sıcaklığı hızla yükseltir ve deniz ulaşımını zorlaştırabilir.",
+    "fascinating_detail": "Ülkemizde 'gözü yaşlı rüzgar' diye anılır çünkü şiddetli esişinin hemen ardından çoğu zaman bol sağanak yağış bırakır."
+  },
+  {
+    "tr": "Meltem",
+    "en": "Sea breeze",
+    "ku": "Sîrwa",
+    "description": "Yaz aylarında gündüz denizden karaya, gece ise karadan denize doğru hafifçe esen tatlı ve serinletici rüzgardır. Sıcak yaz günlerinde kıyı şehirlerine nefes aldırır.",
+    "classification_or_origin": "Günlük Yerel Rüzgar",
+    "location_or_function": "Deniz kıyıları ve dağ vadilerinde gündüz-gece sıcaklık farkıyla serinlik sağlama",
+    "distinctive_feature": "Karaların denizlerden daha çabuk ısınıp daha çabuk soğuması nedeniyle sabah ve akşam yön değiştirir.",
+    "fascinating_detail": "Yelkenciler ve rüzgar sörfçüleri bu düzenli hafif esintinin öğleden sonra hızlanmasını bekleyerek suya açılır."
+  },
+  {
+    "tr": "Işık",
+    "en": "Light",
+    "ku": "Ronahî",
+    "description": "Gözlerimizin çevremizdeki şekilleri ve renkleri görebilmesini sağlayan, evrendeki en hızlı hareket eden enerji türüdür. Güneş, yıldızlar, ateş ve lambalar bu enerjinin başlıca kaynaklarıdır.",
+    "classification_or_origin": "Elektromanyetik Enerji Dalgası",
+    "location_or_function": "Evreni aydınlatma, renkleri görünür kılma ve fotosenteze enerji verme",
+    "distinctive_feature": "Boşlukta saniyede yaklaşık 300 bin kilometre hızla düz çizgiler boyunca yayılır.",
+    "fascinating_detail": "Saniyede ulaştığı inanılmaz hız sayesinde tek bir saniye içinde Dünya'nın etrafını tam yedi buçuk kez dolanabilir."
+  },
+  {
+    "tr": "Gölge",
+    "en": "Shadow",
+    "ku": "Sî",
+    "description": "Işığın düz çizgi halinde ilerlerken saydam olmayan bir cisimle karşılaşıp arkasına geçememesi sonucu oluşan karanlık şekildir. Sıcak yaz günlerinde ağaçların altında bize serin bir sığınak sunar.",
+    "classification_or_origin": "Optik Işık Engelleme Olayı",
+    "location_or_function": "Işık kaynağının karşısında serin alanlar oluşturma ve zaman takibi sağlama",
+    "distinctive_feature": "Güneş gökyüzünde yükseldikçe kısalır, sabah ve akşam saatlerinde ise uzayıp yön değiştirir.",
+    "fascinating_detail": "Eski insanlar yere diktikleri bir çubuğun karanlık izinin gün boyu hareketini takip ederek tarihin ilk güneş saatlerini icat etmiştir."
+  },
+  {
+    "tr": "Karanlık",
+    "en": "Darkness",
+    "ku": "Tarîtî",
+    "description": "Bir ortamda görünür ışığın bulunmaması veya çok az olması durumudur. Gece olduğunda canlıların uyuyup dinlenmesini sağlar ve uzak yıldızların gökyüzünde parlamasına imkan tanır.",
+    "classification_or_origin": "Işık Yokluğu Durumu",
+    "location_or_function": "Gece döngüsünde canlıların uyku ritmini düzenleme ve yıldızları görünür kılma",
+    "distinctive_feature": "Kendi başına bir madde ya da enerji değildir; yalnızca ışığın ulaşmadığı yerde ortaya çıkan bir eksikliktir.",
+    "fascinating_detail": "Baykuşlar, kediler ve derin deniz balıkları gibi pek çok canlı gözlerindeki özel tabaka sayesinde ışığın çok az olduğu ortamlarda bile rahatça yolunu bulur."
+  },
+  {
+    "tr": "Aydınlık",
+    "en": "Daylight",
+    "ku": "Ronî",
+    "description": "Güneş ışınlarının veya başka bir ışık kaynağının bir ortamı netçe görülebilecek biçimde doldurması durumudur. Doğa uyanır, çiçekler yapraklarını açar ve renkler tüm canlılığıyla görünür.",
+    "classification_or_origin": "Doğal Işık Bolluğu Durumu",
+    "location_or_function": "Gündüz saatlerinde görmeyi sağlama, biyolojik saati düzenleme ve canlılık verme",
+    "distinctive_feature": "Renklerin tüm tonlarını ve nesnelerin ince ayrıntılarını gözümüzün net biçimde seçmesine olanak tanır.",
+    "fascinating_detail": "İnsan beyni sabahları doğal gün parıltısını aldığında uyanıklık hormonlarını harekete geçirir ve bu da gün boyu daha enerjik hissetmemize yardım eder."
+  },
+  {
+    "tr": "Mehtap",
+    "en": "Moonlight",
+    "ku": "Heyvşev",
+    "description": "Gece gökyüzünde dolunay ya da parlak Ay'ın yeryüzüne, denizlere ve dağlara vurarak oluşturduğu gümüşi ve huzurlu ışıltıdır. Özellikle deniz yüzeyinde parıldayan uzun bir gümüş yol çizdiğinde masalsı görünür.",
+    "classification_or_origin": "Yansıyan Gece Işığı",
+    "location_or_function": "Geceleri deniz ve karalara yumuşak gümüşi bir görünürlük kazandırma",
+    "distinctive_feature": "Ay kendi ışığını üretmez; bu sakin gece parıltısı aslında Güneş ışığının Ay yüzeyinden yansıyıp bize ulaşmasıdır.",
+    "fascinating_detail": "Yumurtadan yeni çıkan yavru deniz kaplumbağaları gece karanlığında suyun üzerindeki bu gümüş parıltıyı takip ederek denize doğru yönlerini bulur."
+  },
+  {
+    "tr": "Yakut",
+    "en": "Ruby",
+    "ku": "Yaqût",
+    "description": "İçindeki krom elementi sayesinde göz alıcı koyu kırmızı renkte parlayan, doğadaki en nadir ve en değerli taşlardan biridir. Aşırı sert yapısıyla hem takılarda hem de hassas lazer teknolojisinde kullanılır.",
+    "classification_or_origin": "Değerli Mineral Taşı (Korund)",
+    "location_or_function": "Kayaçların derinliklerinde kristalleşme, mücevher ve optik lazer yapımı",
+    "distinctive_feature": "Elmastan sonra doğada bulunan en sert minerallerden biridir ve canlı kırmızı tonuyla hemen ayırt edilir.",
+    "fascinating_detail": "1960 yılında bilim insanı Theodore Maiman tarafından üretilen tarihin ilk çalışan lazer cihazında bu parlak kırmızı kristal kullanılmıştır."
+  },
+  {
+    "tr": "Zümrüt",
+    "en": "Emerald",
+    "ku": "Zumrûd",
+    "description": "Derin ve canlı orman yeşili rengiyle binlerce yıldır hayranlık uyandıran çok değerli bir kristal taştır. Beril mineral ailesine aittir ve yeşil rengini yapısındaki eser miktarda krom ile vanadyumdan alır.",
+    "classification_or_origin": "Değerli Mineral Taşı (Beril)",
+    "location_or_function": "Yer kabuğundaki damarlarda milyonlarca yılda kristal oluşturma",
+    "distinctive_feature": "İçinde 'bahçe' adı verilen doğal küçük izler barındırması onun gerçek ve doğal olduğunun en bilinen işaretidir.",
+    "fascinating_detail": "Eski Mısır kraliçesi Kleopatra'nın bu yeşil taşa büyük hayranlığı vardı ve ülkesindeki antik madenler yüzyıllar boyu işletilmiştir."
+  },
+  {
+    "tr": "Safir",
+    "en": "Sapphire",
+    "ku": "Safîr",
+    "description": "Genellikle gece gökyüzü gibi derin mavi rengiyle bilinen, son derece sert ve parlak bir değerli taştır. Çizilmeye karşı dayanıklı olduğu için lüks saat camlarında ve uzay araçlarının pencerelerinde de kullanılır.",
+    "classification_or_origin": "Değerli Mineral Taşı (Korund)",
+    "location_or_function": "Mücevherat, çizilmez saat camı ve hassas bilimsel optik pencereler",
+    "distinctive_feature": "Yakutla tamamen aynı mineral ailesindendir ancak yapısındaki demir ve titanyum nedeniyle mavi başta olmak üzere farklı renkler alır.",
+    "fascinating_detail": "Süpermarketlerdeki barkod tarayıcıların cam pencereleri günde binlerce ürün sürtülmesine rağmen çizilmesin diye sentetik olarak üretilen bu taşla kaplanır."
+  },
+  {
+    "tr": "Elmas",
+    "en": "Diamond",
+    "ku": "Elmas",
+    "description": "Yerin çok derinliklerinde yüksek sıcaklık ve muazzam basınç altında saf karbon atomlarının sıkışmasıyla oluşan, doğada bilinen en sert maddedir. Işığı muhteşem biçimde kırarak parıldar.",
+    "classification_or_origin": "Saf Karbon Kristal Minerali",
+    "location_or_function": "Mücevherat ve sanayide en sert taşları kesen delici uçlar üretme",
+    "distinctive_feature": "Sertlik ölçeğinde 10 üzerinden 10 puan alır ve yalnızca kendi türünden başka bir kristal tarafından çizilebilir.",
+    "fascinating_detail": "Kurşun kalemlerin yumuşacık ucu olan grafit ile bu dünyanın en sert kristali aslında tamamen aynı atomdan, yani karbondan oluşur; fark sadece atomların dizilişidir."
+  },
+  {
+    "tr": "Altın",
+    "en": "Gold",
+    "ku": "Zêr",
+    "description": "Sarı parlak rengiyle hiç paslanmayan, çok kolay şekil verilebilen ve elektriği mükemmel ileten kıymetli bir doğal metaldir. Yüzyıllardır takılarda kullanıldığı gibi bugün akıllı telefon devrelerinde de yer alır.",
+    "classification_or_origin": "Soy Doğal Metal Elementi",
+    "location_or_function": "Elektronik devreler, astronot kaskı siperlikleri ve kuyumculuk",
+    "distinctive_feature": "Havayla veya suyla tepkimeye girip kararmaz; binlerce yıl deniz dibinde kalsa bile ilk günkü parlaklığını korur.",
+    "fascinating_detail": "O kadar esnek ve dövülebilirdir ki yalnızca bir gramı dövülerek bir metrekarelik incecik şeffaf bir yaprak haline getirilebilir."
+  },
+  {
+    "tr": "Gümüş",
+    "en": "Silver",
+    "ku": "Zîv",
+    "description": "Beyazımsı ayna gibi parlak rengiyle bilinen, tüm metaller arasında elektriği ve ısıyı en iyi ileten değerli bir elementtir. Aynalarda, güneş panellerinde, takılarda ve tıbbi araçlarda kullanılır.",
+    "classification_or_origin": "Değerli İletken Metal Elementi",
+    "location_or_function": "Güneş panelleri, elektronik iletkenler, aynalar ve kuyumculuk",
+    "distinctive_feature": "Diğer tüm metallerden daha yüksek elektrik iletkenliğine ve ışığı yansıtma gücüne sahiptir.",
+    "fascinating_detail": "Doğal olarak mikropların çoğalmasını engelleme özelliği taşıdığı için eski çağlarda insanlar suyu taze tutmak amacıyla su testilerinin içine bundan küçük paralar atardı."
+  },
+  {
+    "tr": "Bakır",
+    "en": "Copper",
+    "ku": "Sifir",
+    "description": "Kızıl-turuncu sıcak rengiyle dikkat çeken, insanlığın işlediği en eski metallerden biridir. Elektriği çok iyi ilettiği için evlerimizdeki kabloların ve motorların içinde en çok kullanılan metaldir.",
+    "classification_or_origin": "İletken Doğal Metal Elementi",
+    "location_or_function": "Elektrik kabloları, elektronik devreler, mutfak kapları ve çatı kaplamaları",
+    "distinctive_feature": "Kızılımsı doğal rengi, açık havada uzun yıllar oksijen ve nemle temas ettiğinde koruyucu yeşil bir tabakaya dönüşür.",
+    "fascinating_detail": "New York'taki ünlü Özgürlük Heykeli ilk yapıldığında parlak kahverengi-kızıldı; bugün gördüğümüz yeşil rengini bu metalin havayla oksitlenmesi sonucu aldı."
+  },
+  {
+    "tr": "Demir",
+    "en": "Iron",
+    "ku": "Hesin",
+    "description": "Yer kabuğunda bolca bulunan, güçlü ve dayanıklı yapısıyla köprülerin, tren raylarının, gemilerin ve gökdelenlerin ana yapı taşını oluşturan çok önemli metaldir. Kanımızın kırmızı renginde bile bu element vardır.",
+    "classification_or_origin": "Manyetik Metal Elementi",
+    "location_or_function": "Çelik üretimi, inşaat, makine yapımı ve canlılarda oksijen taşıma",
+    "distinctive_feature": "Mıknatıslar tarafından güçlü biçimde çekilir ve nemli havada oksijenle birleşerek pas oluşturur.",
+    "fascinating_detail": "Mars gezegeninin kızıl renkte görünmesinin sebebi, yüzeyindeki tozların bu metalin paslanmış bileşikleriyle dolu olmasıdır."
+  },
+  {
+    "tr": "Kömür",
+    "en": "Coal",
+    "ku": "Komir",
+    "description": "Yüz milyonlarca yıl önce bataklıklarda yaşamış dev eğrelti otları ve ağaçların toprak altında yüksek basınçla sıkışıp taşlaşmasıyla oluşan siyah enerji kaynağıdır. Fosil yakıtlar grubuna girer.",
+    "classification_or_origin": "Organik Tortul Kayaç ve Fosil Yakıt",
+    "location_or_function": "Yer altındaki maden damarlarında tarih öncesi bitki enerjisini barındırma",
+    "distinctive_feature": "Koyu siyah veya kahverengi, yanıcı ve karbon bakımından çok zengin katı bir kayaçtır.",
+    "fascinating_detail": "Bazı parçalarına yakından bakıldığında milyonlarca yıl önce yaşamış antik eğrelti otu yapraklarının taşlaşmış izleri hala seçilebilir."
+  },
+  {
+    "tr": "Mermer",
+    "en": "Marble",
+    "ku": "Mermer",
+    "description": "Kireçtaşının yer altında çok yüksek sıcaklık ve basınç altında başkalaşım geçirerek kristalleşmesiyle oluşan parlak, damarlı ve pürüzsüz doğal taştır. Antik tapınaklar ve ünlü heykeller bununla yontulmuştur.",
+    "classification_or_origin": "Başkalaşım (Metamorfik) Kayacı",
+    "location_or_function": "Heykeltıraşlık, mimari sütunlar, hamamlar ve dayanıklı zemin döşemeleri",
+    "distinctive_feature": "Cilalandığında ayna gibi parlar ve içindeki farklı mineraller beyaz, pembe, yeşil veya siyah doğal damar desenleri oluşturur.",
+    "fascinating_detail": "Ülkemizdeki Marmara Adası adını bu ünlü beyaz taştan alır ve dünyanın en kaliteli ocaklarından biri binlerce yıldır Anadolu'da bulunur."
+  },
+  {
+    "tr": "Kil",
+    "en": "Clay",
+    "ku": "Gîl",
+    "description": "Kayaların zamanla çok ince toz haline gelmesiyle oluşan, ıslandığında hamur gibi kolayca şekil alan ve fırınlandığında taş gibi sertleşen doğal topraktır. Çömlek, testi, tuğla ve seramik yapımının temelidir.",
+    "classification_or_origin": "İnce Taneli Mineral Toprak",
+    "location_or_function": "Çömlekçilik, seramik sanatı, heykel ve doğal su geçirmez tabaka oluşturma",
+    "distinctive_feature": "Suyu içine hapsedip yapışkan ve esnek bir kıvama gelir, kuruyup pişirildiğinde ise kalıcı sertlik kazanır.",
+    "fascinating_detail": "İnsanlık tarihinin ilk yazıları beş bin yıldan uzun süre önce Sümerler tarafından henüz ıslakken bu yumuşak toprak tabletlere kazınmıştır."
+  },
+  {
+    "tr": "Çamur",
+    "en": "Mud",
+    "ku": "Herî",
+    "description": "Toprak, kil veya kumun yağmur ve akarsu sularıyla karışarak yumuşak, ıslak ve yapışkan bir kıvama gelmiş halidir. Kırlangıçlar yuvalarını, bazı geleneksel evler ise kerpiç duvarlarını bununla yapar.",
+    "classification_or_origin": "Su ve Toprak Karışımı",
+    "location_or_function": "Yağış sonrası dere kenarlarında kuş yuvası ve doğal serinletici örtü oluşturma",
+    "distinctive_feature": "Suyun oranına göre kaygan ve akışkan olur, güneşte kuruduğunda ise çatlayıp sertleşir.",
+    "fascinating_detail": "Filler ve gergedanlar kavurucu Afrika güneşinden yanmamak ve sineklerden korunmak için vücutlarını doğal güneş kremi gibi bununla kaplar."
+  },
+  {
+    "tr": "Toz",
+    "en": "Dust",
+    "ku": "Toz",
+    "description": "Topraktan, kayalardan, polenlerden ve hatta uzaydan gelen, rüzgarla kilometrelerce taşınabilecek kadar hafif ve minicik katı parçacıklardır. Güneş ışığı pencereden süzüldüğünde havada dans ettikleri görülür.",
+    "classification_or_origin": "Mikroskobik Katı Parçacıklar",
+    "location_or_function": "Atmosferde bulut damlacıklarının tutunmasına ve kıtalar arası mineral taşınmasına katkı sağlama",
+    "distinctive_feature": "Gözle zor seçilen hafif tanecikleri en küçük hava akımıyla bile havalanıp uzun mesafeler aşabilir.",
+    "fascinating_detail": "Sahra Çölü'nden rüzgarla kalkan milyonlarca ton ince mineral parçacığı Atlas Okyanusu'nu aşarak Amazon yağmur ormanlarını doğal gübre gibi besler."
+  },
+  {
+    "tr": "Fosil",
+    "en": "Fossil",
+    "ku": "Fosîl",
+    "description": "Milyonlarca yıl önce yaşamış dinozorların, deniz canlılarının veya antik bitkilerin tortul kayalar içinde taşlaşarak günümüze kadar korunmuş kalıntı veya ayak izleridir. Dünya'nın eski çağlarının en güçlü kanıtlarıdır.",
+    "classification_or_origin": "Taşlaşmış Tarih Öncesi Kalıntı",
+    "location_or_function": "Tortul kaya katmanlarında geçmiş yaşam formlarının tarihini belgeleme",
+    "distinctive_feature": "Canlının kemik, kabuk veya yaprak dokusu binlerce yıl içinde yer altı mineralleriyle yer değiştirerek tamamen taşa dönüşür.",
+    "fascinating_detail": "Himalaya Dağları'nın en yüksek zirvelerinde bile eski deniz kabuklularının taşlaşmış izleri bulunmuştur; bu da o dağların milyonlarca yıl önce deniz tabanı olduğunu kanıtlar."
+  },
+  {
+    "tr": "Kıta",
+    "en": "Continent",
+    "ku": "Parzemîn",
+    "description": "Okyanuslarla birbirinden ayrılan, üzerinde pek çok ülkenin, dağ sırasının ve iklim kuşağının bulunduğu dev ana kara parçasıdır. Dünya üzerinde Asya, Afrika, Avrupa, Amerika, Okyanusya ve Antarktika yer alır.",
+    "classification_or_origin": "Dev Ana Kara Kütlesi",
+    "location_or_function": "Yeryüzündeki büyük karasal ekosistemleri ve insan medeniyetlerini barındırma",
+    "distinctive_feature": "Dünya kabuğundaki dev tektonik levhalar üzerinde yer alır ve tırnak büyüme hızıyla her yıl birkaç santimetre kayar.",
+    "fascinating_detail": "Yaklaşık 250 milyon yıl önce günümüzdeki tüm dev kara parçaları 'Pangea' adı verilen tek bir süper kara halinde birbirine bitişikti."
+  },
+  {
+    "tr": "Takımada",
+    "en": "Archipelago",
+    "ku": "Komgirav",
+    "description": "Bir deniz veya okyanus bölgesinde birbirine yakın konumlanmış çok sayıda adanın birlikte oluşturduğu topluluktur. Genellikle su altı yanardağ zincirlerinin veya batmış dağ sıralarının ürünüdür.",
+    "classification_or_origin": "Ada Topluluğu Coğrafi Şekli",
+    "location_or_function": "Okyanus ve denizlerde zengin mercan yaşamı ile denizcilik rotaları oluşturma",
+    "distinctive_feature": "Tek bir izole ada yerine aynı deniz alanında küme ya da zincir halinde sıralanmış onlarca hatta binlerce adadan oluşur.",
+    "fascinating_detail": "Endonezya on yedi binden fazla adayı barındıran dünyanın en kalabalık ada zinciri ülkesidir."
+  },
+  {
+    "tr": "Kumsal",
+    "en": "Sandy beach",
+    "ku": "Perava Xîzî",
+    "description": "Deniz veya göl kıyısında iri taşlar yerine ayaklarımızın altında yumuşacık hissedilen ince kum taneleriyle kaplı geniş kıyı şerididir. Kumdan kaleler yapmak ve deniz kabuğu toplamak için harika bir yerdir.",
+    "classification_or_origin": "Kumlu Kıyı Oluşumu",
+    "location_or_function": "Kıyılarda dalga enerjisini yumuşatma ve deniz kaplumbağalarına yuvalama alanı sunma",
+    "distinctive_feature": "Kayalık kıyılardan farklı olarak rüzgar ve dalgaların binlerce yılda öğüttüğü ince taneli yumuşak bir zeminle örtülüdür.",
+    "fascinating_detail": "Ülkemizdeki Patara ve İztuzu gibi uzun yumuşak kıyılar, nesli tehlike altındaki Caretta caretta kaplumbağalarının her yaz yumurta bıraktığı kutsal yuvalardır."
+  },
+  {
+    "tr": "Falez",
+    "en": "Sea cliff",
+    "ku": "Zinarê Peravê",
+    "description": "Deniz dalgalarının binlerce yıl boyunca kıyıdaki yüksek kayalıkların altını aşındırıp çökertmesiyle oluşan dimdik kıyı duvarıdır. Antalya kıyıları bu görkemli kayalık manzaralarıyla ünlüdür.",
+    "classification_or_origin": "Dalga Aşınım Kıyı Şekli",
+    "location_or_function": "Yüksek kıyı şeritlerinde denize bakan dik doğal taş duvarlar oluşturma",
+    "distinctive_feature": "Denizin hemen kenarından neredeyse dikey biçimde yükselir ve alt kesiminde dalgaların oyduğu küçük oyuklar bulunur.",
+    "fascinating_detail": "Antalya'da Düden Çayı bu yüksek kıyı duvarlarından doğrudan Akdeniz'in masmavi sularına dökülerek eşsiz bir deniz şelalesi oluşturur."
+  },
+  {
+    "tr": "Pınar",
+    "en": "Natural spring",
+    "ku": "Kaniya Avê",
+    "description": "Dağ eteklerinden veya kayaların arasından doğal olarak fışkırıp şırıl şırıl akan berrak, serin ve içilebilir tatlı su gözüdür. Doğada yürüyen gezginler ve yaban hayvanları için en temiz su durağıdır.",
+    "classification_or_origin": "Doğal Tatlı Su Gözü",
+    "location_or_function": "Kırsal alanlarda ve dağ yamaçlarında temiz yer altı suyunu yüzeye çıkarma",
+    "distinctive_feature": "İnsan eliyle kuyu kazılmadan toprağın altından kendiliğinden süzülerek çıkan soğuk ve taze su akıntısıdır.",
+    "fascinating_detail": "Kayalık katmanlar doğal bir süzgeç görevi gördüğü için buradan çıkan sular genellikle kristal berraklığında olur ve yıl boyu serinliğini korur."
+  },
+  {
+    "tr": "Zirve",
+    "en": "Summit",
+    "ku": "Lûtke",
+    "description": "Bir dağın veya tepenin ulaşılabilen en yüksek tepe noktasıdır. Dağcılar zorlu tırmanışların ardından buraya ulaştıklarında bulutların üzerinden eşsiz bir manzara izlerler.",
+    "classification_or_origin": "En Yüksek Dağ Noktası",
+    "location_or_function": "Dağ kütlelerinin en üst kotunu ve rakım ölçüm noktasını belirleme",
+    "distinctive_feature": "Çevresindeki her yönden daha yüksekte bulunur; havası incedir, rüzgarı serttir ve oksijeni daha azdır.",
+    "fascinating_detail": "Ülkemizin en yüksek noktası olan Ağrı Dağı'nın doruğu 5.137 metre yüksekliğindedir ve sıcak yaz günlerinde bile bembeyaz kar şapkasını korur."
+  },
+  {
+    "tr": "Çimen",
+    "en": "Grass",
+    "ku": "Çîmen",
+    "description": "Parkları, bahçeleri ve çayırları yemyeşil bir halı gibi kaplayan ince, uzun yapraklı ve sık büyüyen dayanıklı bitki türüdür. Üzerinde koşup oyun oynadığımız yumuşak doğal zemini oluşturur.",
+    "classification_or_origin": "Otsu Yer Örtücü Bitki",
+    "location_or_function": "Toprağı erozyondan koruma, havayı serinletme ve oksijen üretme",
+    "distinctive_feature": "Uçlarından biçildiğinde ya da hayvanlarca otlandığında büyüme noktası tabanda olduğu için hızla yeniden uzar.",
+    "fascinating_detail": "Yeni biçildiğinde havaya yayılan o ferah koku, aslında bitkinin zarar gördüğünde diğer yaprakları uyarmak için salgıladığı doğal bir kimyasal sinyaldir."
+  },
+  {
+    "tr": "Yaprak",
+    "en": "Leaf",
+    "ku": "Pel",
+    "description": "Bitkilerin ve ağaçların dallarında büyüyen, güneş ışığını kullanarak havadaki karbondioksit ve sudan besin ile oksijen üreten yeşil organıdır. Doğanın en çalışkan minik güneş panelleridir.",
+    "classification_or_origin": "Temel Bitki Organı",
+    "location_or_function": "Fotosentez yaparak bitkiye besin ve atmosfere oksijen üretme",
+    "distinctive_feature": "İçindeki klorofil maddesi sayesinde yeşil görünür ve alt yüzeyindeki mikroskobik gözeneklerle nefes alır.",
+    "fascinating_detail": "Sonbaharda günler kısalınca yeşil renk çekilir ve içinde gizli duran sarı, turuncu ve kırmızı pigmentler ortaya çıkarak ormanları renk şölenine çevirir."
+  },
+  {
+    "tr": "Dal",
+    "en": "Branch",
+    "ku": "Çiqil",
+    "description": "Ağacın veya çalının ana gövdesinden yana ve yukarı doğru uzanarak yaprakları, çiçekleri ve meyveleri Güneş'e doğru taşıyan odunsu kollardır. Kuşların yuvalarını kurduğu güvenli kollar oluşturur.",
+    "classification_or_origin": "Odunsu Bitki Yapısı",
+    "location_or_function": "Yaprakları ışığa ulaştırma, su taşıma ve kuşlara yuva desteği sağlama",
+    "distinctive_feature": "Gövdeden ayrıldıkça giderek incelen ve çatallanan fraktal benzeri bir düzenle her yöne dağılır.",
+    "fascinating_detail": "Rüzgarlı tepelerde büyüyen ağaçların bu odunsu uzantıları, rüzgara karşı kırılmamak için daha kalın ve esnek dokular geliştirir."
+  },
+  {
+    "tr": "Kök",
+    "en": "Root",
+    "ku": "Kok",
+    "description": "Bitkinin toprak altında yayılan, onu fırtınalara karşı yere sımsıkı bağlayan ve topraktan su ile mineralleri emen gizli yaşam ağıdır. Bir ağacın yer altındaki görünmeyen yarısı gibidir.",
+    "classification_or_origin": "Yer Altı Bitki Organı",
+    "location_or_function": "Bitkiyi toprağa sabitleme, su-mineral emme ve besin depolama",
+    "distinctive_feature": "Güneş ışığına değil, yerçekimine ve nemli toprak tabakalarına doğru aşağıya uzanır; uçlarında su emen incecik tüycükler vardır.",
+    "fascinating_detail": "Güney Afrika'daki bir yabani incir ağacının su bulmak için yerin tam 120 metre derinliğine kadar uzanan yer altı ağı keşfedilmiştir."
+  },
+  {
+    "tr": "Tohum",
+    "en": "Seed",
+    "ku": "Tov",
+    "description": "İçinde minicik bir bebek bitki ile onun ilk büyüme döneminde ihtiyaç duyacağı besini koruyan sert kabuklu mucizevi yaşam paketidir. Uygun su, sıcaklık ve toprakla buluştuğunda filizlenir.",
+    "classification_or_origin": "Bitki Üreme Yapısı",
+    "location_or_function": "Yeni bitkilerin doğmasını, rüzgar ve hayvanlarla uzaklara taşınmasını sağlama",
+    "distinctive_feature": "Koruyucu dış kabuğu sayesinde kuraklığa ve soğuğa dayanarak yıllarca uyku halinde bekleyebilir.",
+    "fascinating_detail": "Bilim insanları antik kazılarda bulunan yaklaşık iki bin yıllık bir hurma çekirdeğini ekmeyi başardılar ve içinden sağlıklı bir ağaç filizlendi."
+  },
+  {
+    "tr": "Tomurcuk",
+    "en": "Bud",
+    "ku": "Bişkoj",
+    "description": "Bitki dallarının üzerinde gelecekte yeni bir yaprak, dal veya çiçeğe dönüşmek üzere sıkıca sarılıp korunan minik sürgün kabartısıdır. İlkbaharın geldiğini müjdeleyen en güzel doğa işaretidir.",
+    "classification_or_origin": "Gelişim Aşamasındaki Bitki Sürgünü",
+    "location_or_function": "Kışın soğuktan korunarak baharda yeni yaprak ve çiçekleri açığa çıkarma",
+    "distinctive_feature": "Dışındaki koruyucu pullar, içinde katlanmış duran narin genç dokuları kış ayazından ve böceklerden saklar.",
+    "fascinating_detail": "Ağaçlar baharda açacakları bu minik yaşam paketlerini aslında aylar öncesinden, daha geçen yazın sonunda hazırlayıp kış boyu uykuda bekletir."
+  },
+  {
+    "tr": "Çiçek",
+    "en": "Flower",
+    "ku": "Kulîlk",
+    "description": "Bitkilerin tohum ve meyve oluşturabilmek için açtığı rengarenk, güzel kokulu ve zarif üreme yapısıdır. Parlak renkleri ve hoş kokularıyla arıları, kelebekleri ve kuşları kendine davet eder.",
+    "classification_or_origin": "Bitki Üreme ve Çekim Organı",
+    "location_or_function": "Tozlaşmayı sağlayarak bitkinin meyve ve yeni tohumlar üretmesini başlatma",
+    "distinctive_feature": "Taç yapraklarının canlı renkleri ve tatlı özsuyu sayesinde tozlaştırıcı böcekleri mıknatıs gibi çeker.",
+    "fascinating_detail": "Endonezya ormanlarında açan Rafflesia, çapı bir metreyi aşan dev boyutuyla dünyanın en büyük tekli bitki açılımıdır."
+  },
+  {
+    "tr": "Polen",
+    "en": "Pollen",
+    "ku": "Polen",
+    "description": "Çiçeklerin erkek organlarında üretilen, genellikle sarı renkli ve mikroskobik boyutlardaki toz tanecikleridir. Arılar, kelebekler veya rüzgarla başka çiçeklere taşındığında meyve ve tohum oluşumu başlar.",
+    "classification_or_origin": "Bitkisel Üreme Tozu",
+    "location_or_function": "Çiçekler arasında taşınarak bitkilerin tozlaşmasını ve üremesini sağlama",
+    "distinctive_feature": "Çıplak gözle ince sarı toz gibi görünse de mikroskop altında dikenli, küresel veya oyuklu muhteşem geometrik şekillere sahiptir.",
+    "fascinating_detail": "Bal arılarının arka bacaklarında bu besleyici altın tozu kovana taşımak için özel olarak gelişmiş minik sepetçikler bulunur."
+  },
+  {
+    "tr": "Nektar",
+    "en": "Nectar",
+    "ku": "Nektar",
+    "description": "Çiçeklerin derinliklerinde arıları, kelebekleri ve sinek kuşlarını ödüllendirmek için ürettiği tatlı, şekerli ve besleyici doğal sıvıdır. Bal arılarının bal yapmak için topladığı ana ham maddedir.",
+    "classification_or_origin": "Şekerli Bitki Salgısı",
+    "location_or_function": "Tozlaşmaya yardım eden böcek ve kuşlara yüksek enerjili doğal besin sunma",
+    "distinctive_feature": "Su, doğal meyve şekerleri ve hoş kokulu aromalardan oluşan enerjik bir bitki özüdür.",
+    "fascinating_detail": "Sadece tek bir küçük kavanoz bal üretebilmek için bal arılarının yaklaşık iki milyon farklı çiçeği ziyaret edip bu tatlı özü toplaması gerekir."
+  },
+  {
+    "tr": "Ağaç Kabuğu",
+    "en": "Bark (botany)",
+    "ku": "Qalikê Darê",
+    "description": "Ağaçların gövdesini ve dallarını dıştan saran, onları güneş yanığından, soğuktan, böceklerden ve hastalıklardan koruyan sert veya pürüzlü koruyucu dış zırhtır. Tıpkı bizim cildimiz gibi çalışır.",
+    "classification_or_origin": "Koruyucu Odunsu Dış Katman",
+    "location_or_function": "Ağacın içindeki besin taşıyan canlı dokuları dış etkenlerden koruma",
+    "distinctive_feature": "Gövde her yıl kalınlaştıkça dış tabaka çatlayarak her ağaç türüne özgü eşsiz desenler ve dokular oluşturur.",
+    "fascinating_detail": "Tarçın baharatı, tropikal bir ağaç türünün kurutulup rulo haline getirilmiş mis kokulu iç koruyucu tabakasından elde edilir."
+  },
+  {
+    "tr": "Sarmaşık",
+    "en": "Ivy",
+    "ku": "Lavlavk",
+    "description": "Kendi başına dik durmak yerine duvarlara, kayalara veya ağaç gövdelerine tutunarak yukarıya doğru tırmanan esnek ve çoğu zaman yıl boyu yeşil kalan bitkidir. Güneş ışığına ulaşmak için yükseklere tırmanır.",
+    "classification_or_origin": "Tırmanıcı Odunsu Bitki",
+    "location_or_function": "Ormanlarda ve duvar yüzeylerinde dikey yeşil örtü ve böceklere sığınak oluşturma",
+    "distinctive_feature": "Gövdesindeki minicik tutunma kökçikleri veya kıvrılan sülükleriyle dik yüzeylere düşmeden yapışıp uzar.",
+    "fascinating_detail": "Sıcak yaz günlerinde taş duvarları serin bir yeşil battaniye gibi kaplayarak binaların aşırı ısınmasını doğal yoldan azaltabilir."
+  },
+  {
+    "tr": "Yosun",
+    "en": "Moss",
+    "ku": "Kevz",
+    "description": "Nemli ormanlarda taşların, toprağın ve ağaç gövdelerinin üzerini yumuşacık kadife bir halı gibi kaplayan, çiçeksiz ve köksüz çok eski bir bitki grubudur. Suyu bir sünger gibi emip saklar.",
+    "classification_or_origin": "İlkel Çiçeksiz Bitki",
+    "location_or_function": "Gölgeli ve nemli alanlarda toprağı koruma, nem tutma ve minik canlıları barındırma",
+    "distinctive_feature": "Gerçek kökleri ve çiçekleri yoktur; suyu ve besini doğrudan minicik yeşil yapraklarının yüzeyinden emer.",
+    "fascinating_detail": "Kuzey Yarım Küre'de Güneş güneyden vurduğu için ağaçların daha nemli ve gölgeli kalan kuzey taraflarında daha sık yetişerek doğada yön bulmaya ipucu verir."
+  },
+  {
+    "tr": "Liken",
+    "en": "Lichen",
+    "ku": "Lîken",
+    "description": "Tek bir canlı gibi görünse de aslında bir mantar ile bir alg ya da siyanobakterinin dayanışma içinde birlikte yaşadığı olağanüstü bir ortaklık organizmasıdır. Çıplak kayalarda ve kutup soğuğunda bile büyür.",
+    "classification_or_origin": "Ortak Yaşam (Simbiyotik) Organizması",
+    "location_or_function": "Kayaları yavaşça parçalayarak toprağa dönüştürme ve temiz havayı gösterme",
+    "distinctive_feature": "Mantar su ve koruma sağlarken, ortağı olan yeşil alg güneş ışığıyla ikisi için de besin üretir.",
+    "fascinating_detail": "Hava kirliliğine karşı son derece hassastır; bir ormanda ağaç gövdelerinde bolca görülmesi o bölgenin havasının çok temiz olduğunun kanıtıdır."
+  },
+  {
+    "tr": "Gölet",
+    "en": "Pond",
+    "ku": "Bîrk",
+    "description": "Gölden daha küçük ve sığ olan, güneş ışığının genellikle tabanına kadar ulaşabildiği sakin tatlı su birikintisidir. Kurbağalar, nilüferler, su kaplumbağaları ve yusufçuklar için harika bir yuvadır.",
+    "classification_or_origin": "Küçük Durgun Su Alanı",
+    "location_or_function": "Kırsal alanlarda ve parklarda su canlılarına sakin yaşam ortamı sunma",
+    "distinctive_feature": "Sığ olduğu için su bitkileri yalnızca kıyıda değil, ortadaki tabanda bile güneş ışığı alıp kök salabilir.",
+    "fascinating_detail": "Bahçeye küçük bir su alanı yapıldığında birkaç hafta içinde kurbağalar ve yusufçuklar kilometrelerce öteden gelip burayı kendiliğinden keşfeder."
+  },
+  {
+    "tr": "Çay",
+    "en": "Stream",
+    "ku": "Cihok",
+    "description": "Dereden daha büyük, büyük nehirden ise daha küçük olan, yılın büyük bölümünde şırıldayarak akan berrak akarsudur. Köylerin ve vadilerin kenarından geçerek tarlaları sular ve büyük nehirleri besler.",
+    "classification_or_origin": "Orta Boyutlu Akarsu",
+    "location_or_function": "Vadilerdeki pınar ve dere sularını toplayıp daha büyük nehirlere ulaştırma",
+    "distinctive_feature": "Taşlı yataklarda berrak ve canlı bir sesle akar, sığ olduğu için alabalıkların ve yengeçlerin sıkça görüldüğü sulardır.",
+    "fascinating_detail": "Su içindeki çakıllara çarpıp köpürdükçe havadan bolca oksijen emer ve bu sayede berrak soğuk sularda yaşayan balıklara nefes olur."
+  },
+  {
+    "tr": "Irmak",
+    "en": "Large river",
+    "ku": "Rûbar",
+    "description": "Çok sayıda dere ve kolun birleşmesiyle büyüyüp yüzlerce hatta binlerce kilometre yol katederek denizlere dökülen çok geniş ve gür akarsudur. Kızılırmak ve Yeşilırmak ülkemizin en tanınmış örneklerindendir.",
+    "classification_or_origin": "Çok Büyük Akarsu Sistemi",
+    "location_or_function": "Geniş havzaların suyunu toplayarak denizlere taşıma ve verimli ovalar oluşturma",
+    "distinctive_feature": "Yatağı çok geniştir, yıl boyunca hiç kurumadan güçlü debisiyle akmaya devam eder.",
+    "fascinating_detail": "Ülkemizin sınırları içinde doğup yine ülkemizden denize dökülen en uzun akarsu olan Kızılırmak, tam 1.355 kilometre yol kat eder."
+  },
+  {
+    "tr": "Girdap",
+    "en": "Whirlpool",
+    "ku": "Gerînek",
+    "description": "Zıt yönlerden gelen su akıntılarının çarpışması veya suyun dar bir boşluğa hızla çekilmesiyle oluşan, kendi etrafında spiral çizerek dönen su burgacıdır. Küvetin tıkacı açıldığında bile minik bir örneği görülür.",
+    "classification_or_origin": "Döner Su Akımı Olayı",
+    "location_or_function": "Nehirlerde, dar deniz geçitlerinde ve gelgit boğazlarında su enerjisini döndürme",
+    "distinctive_feature": "Ortası çukur bir huni şeklini alarak çevresindeki suyu merkeze doğru spiral hareketle çeker.",
+    "fascinating_detail": "Norveç kıyısındaki Saltstraumen geçidinde gelgit suları dar boğazdan geçerken çapı on metreyi bulabilen dünyanın en güçlü doğal su burgaçları oluşur."
+  },
+  {
+    "tr": "Dalga",
+    "en": "Wind wave",
+    "ku": "Pêl",
+    "description": "Rüzgarın deniz, okyanus veya göl yüzeyini itmesiyle oluşan, kıyıya doğru ritmik biçimde yükselip alçalan hareketli su tepeleridir. Kıyıya ulaştıklarında beyaz köpüklerle kırılıp sakinleştirici bir ses çıkarırlar.",
+    "classification_or_origin": "Yüzey Su Hareketi",
+    "location_or_function": "Rüzgar enerjisini su yüzeyinde taşıma, denizi oksijenlendirme ve kıyıyı şekillendirme",
+    "distinctive_feature": "İleriye doğru akan su değil enerjidir; açık denizdeki bir mantar bu hareket geçerken ileri gitmez, sadece yerinde yukarı aşağı inip çıkar.",
+    "fascinating_detail": "Portekiz'in Nazare kıyılarında su altındaki derin kanyonun etkisiyle kışın apartman boyunu aşan 25 metrelik dev sörf su duvarları oluşur."
+  },
+  {
+    "tr": "Akıntı",
+    "en": "Ocean current",
+    "ku": "Herikîn",
+    "description": "Denizlerin ve okyanusların içinde rüzgar, sıcaklık ve tuzluluk farkları nedeniyle belirli bir yönde durmadan ilerleyen dev su nehirleridir. Sıcak ve soğuk suları dünyaya dağıtarak iklimi düzenlerler.",
+    "classification_or_origin": "Sürekli Deniz ve Okyanus Hareketi",
+    "location_or_function": "Okyanuslarda ısı, besin ve deniz canlılarını kıtalar arasında taşıma",
+    "distinctive_feature": "Suyun içinde görünmez otoyollar gibi sürekli aynı doğrultuda hareket eder ve gemilerin hızını etkiler.",
+    "fascinating_detail": "Deniz kaplumbağaları ve balık sürüleri okyanusları aşarken yorulmamak için bu doğal su otoyollarına binip binlerce kilometre yol alır."
+  },
+  {
+    "tr": "Gelgit",
+    "en": "Tide",
+    "ku": "Med û Cezîr",
+    "description": "Ay'ın ve Güneş'in çekim kuvveti nedeniyle okyanus ve deniz sularının gün içinde düzenli olarak yükselip kıyıya doğru ilerlemesi ve sonra tekrar geri çekilmesidir. Kıyı ekosisteminin günlük saatidir.",
+    "classification_or_origin": "Astronomik Deniz Seviyesi Hareketi",
+    "location_or_function": "Okyanus kıyılarında günde iki kez su seviyesini yükseltip alçaltma",
+    "distinctive_feature": "Su çekildiğinde deniz tabanındaki midyeler ve yengeç havuzları ortaya çıkar, birkaç saat sonra sular tekrar her yeri örter.",
+    "fascinating_detail": "Kanada'daki Fundy Körfezi'nde suların yükseldiği an ile alçaldığı an arasında neredeyse beş katlı bir bina kadar, 16 metrelik seviye farkı oluşur."
+  },
+  {
+    "tr": "Opal",
+    "en": "Opal",
+    "ku": "Opal",
+    "description": "Işık vurduğunda içinde mavi, yeşil, turuncu ve kırmızı renklerin aynı anda dans ettiği gökkuşağı parıltılı eşsiz değerli taştır. Yapısında silis mineraliyle birlikte az miktarda su barındırır.",
+    "classification_or_origin": "Su İçeren Mineraloid Değerli Taş",
+    "location_or_function": "Kurak kayaç çatlaklarında silisli suların katılaşmasıyla oluşma",
+    "distinctive_feature": "Düzenli kristal yapısı yoktur; mikroskobik kürecikleri ışığı kırarak bakış açısına göre değişen gökkuşağı parıltıları üretir.",
+    "fascinating_detail": "Dünyadaki en göz alıcı örneklerinin yüzde doksanından fazlası Avustralya'nın kurak iç bölgelerinden çıkarılır ve Mars gezegeninde de izlerine rastlanmıştır."
+  },
+  {
+    "tr": "Ametist",
+    "en": "Amethyst",
+    "ku": "Ametîst",
+    "description": "Açık leylak renginden derin kraliyet moruna kadar değişen göz alıcı mor tonlarıyla bilinen kuvars ailesinden yarı değerli kristal taştır. Sıklıkla volkanik kayaların içindeki içi boş taş kürelerde büyür.",
+    "classification_or_origin": "Mor Kuvars Kristal Minerali",
+    "location_or_function": "Volkanik kaya boşluklarında altıgen prizma kristaller oluşturma",
+    "distinctive_feature": "İçindeki çok az miktarda demir elementi ve doğal ışınım etkisi sayesinde benzersiz mor rengini kazanır.",
+    "fascinating_detail": "Dışarıdan sıradan gri bir kaya gibi görünen 'jeot' adlı yuvarlak taşlar kırıldığında içinden yüzlerce parlak mor kristalden oluşan doğal bir hazine çıkar."
+  },
+  {
+    "tr": "Kuvars",
+    "en": "Quartz",
+    "ku": "Kuwars",
+    "description": "Dünya kabuğunda en bol bulunan, cam gibi parlak ve sert kristaller oluşturan çok yönlü bir mineraldir. Sahillerdeki kumların çoğunu oluşturduğu gibi hassas saatlerin içinde de zamanı ölçer.",
+    "classification_or_origin": "Silisyum Dioksit Minerali",
+    "location_or_function": "Kayaçların yapısında bulunma, cam yapımı ve elektronik saat kristalleri üretme",
+    "distinctive_feature": "Elektrik verildiğinde saniyede tam 32.768 kez kusursuz bir ritimle titreşerek saatlerin şaşmadan çalışmasını sağlar.",
+    "fascinating_detail": "Doğada saf hali kristal gibi saydamdır ancak içindeki minik eser elementlere göre pembe, dumanlı, sarı veya mor renklere bürünebilir."
+  },
+  {
+    "tr": "Kehribar",
+    "en": "Amber",
+    "ku": "Kehrîbar",
+    "description": "Milyonlarca yıl önce yaşamış çam türü ağaçların yapışkan reçinesinin toprak altında taşlaşıp fosilleşmesiyle oluşan bal rengi değerli organik taştır. Çok hafiftir ve güneş ışığında sıcak bir parıltı yayar.",
+    "classification_or_origin": "Fosilleşmiş Ağaç Reçinesi",
+    "location_or_function": "Tarih öncesi ormanların reçinesini ve içine sıkışmış minik canlıları koruma",
+    "distinctive_feature": "Taş gibi sert olmasına rağmen mineral değil organik kökenlidir; yün kumaşa sürtüldüğünde küçük kağıtları çekecek kadar statik elektrik üretir.",
+    "fascinating_detail": "Bazen milyonlarca yıl önce bu yapışkan reçineye yakalanan antik sinekler, karıncalar ve çiçek yaprakları en küçük tüylerine kadar bozulmadan içinde korunur."
+  },
+  {
+    "tr": "Obsidyen",
+    "en": "Obsidian",
+    "ku": "Obsîdyen",
+    "description": "Yanardağdan çıkan kızgın lavın kristal oluşturmaya fırsat bulamadan çok hızlı soğumasıyla meydana gelen, ayna gibi parlak simsiyah doğal volkanik camdır. Kırıldığında son derece keskin kenarlar oluşturur.",
+    "classification_or_origin": "Doğal Volkanik Cam Kayacı",
+    "location_or_function": "Volkanik bölgelerde hızla soğuyan lavların camsı yapı oluşturması",
+    "distinctive_feature": "Kayaç olmasına karşın pürüzsüz camsı bir yüzeye ve midye kabuğu gibi kavisli kırılma yüzeyine sahiptir.",
+    "fascinating_detail": "Taş Devri'nde insanlar henüz metali keşfetmeden binlerce yıl önce bu doğal siyah camdan son derece keskin ok uçları ve aynalar yapmıştır."
+  },
+  {
+    "tr": "Granit",
+    "en": "Granite",
+    "ku": "Granît",
+    "description": "Erimiş kayaların yer altında çok yavaş soğuyup iri mineral tanecikleri oluşturmasıyla meydana gelen, benekli görünümlü ve aşırı dayanıklı bir kayaçtır. Dağların çekirdeğinde, anıtlarda ve tezgahlarda sıkça kullanılır.",
+    "classification_or_origin": "Derinlik Volkanik (Magmatik) Kayacı",
+    "location_or_function": "Kıtasal yer kabuğunun temelini oluşturma ve dayanıklı yapı malzemesi sunma",
+    "distinctive_feature": "İçindeki kuvars, feldispat ve mika kristalleri çıplak gözle bile pembe, beyaz ve siyah benekler halinde kolayca seçilir.",
+    "fascinating_detail": "ABD'deki ünlü Yosemite Vadisi'nin dik duvarları ve Rushmore Dağı'ndaki dev anıtlar bu son derece sert benekli kayaçtan oluşur."
+  },
+  {
+    "tr": "Kireçtaşı",
+    "en": "Limestone",
+    "ku": "Kevirê Kilsê",
+    "description": "Eski denizlerde yaşamış mercanların, midyelerin ve mikroskobik kabuklu canlıların milyonlarca yıl boyunca deniz dibinde birikip taşlaşmasıyla oluşan açık renkli kayaçtır. Mağaralar ve Pamukkale travertenleri bununla ilişkilidir.",
+    "classification_or_origin": "Kimyasal ve Organik Tortul Kayaç",
+    "location_or_function": "Deniz tabanlarında birikme, mağara oluşumu ve yapı taşı sağlama",
+    "distinctive_feature": "Hafif asitli yağmur sularında yavaşça çözünebildiği için muhteşem yer altı mağaralarının ve obrukların oluşmasına yol açar.",
+    "fascinating_detail": "Mısır'daki dev Gize Piramitleri'nin büyük bölümü, antik deniz canlılarının kalıntılarından oluşan bu dayanıklı açık renkli taş bloklarla inşa edilmiştir."
+  },
+  {
+    "tr": "Kumtaşı",
+    "en": "Sandstone",
+    "ku": "Kevirê Xîzî",
+    "description": "Eski sahillerde, çöllerde veya nehir yataklarında biriken ince kum tanelerinin milyonlarca yılda doğal minerallerle birbirine yapışıp sertleşmesiyle oluşan katmanlı kayaçtır. Sarı, kızıl ve turuncu tonlarda şeritler gösterir.",
+    "classification_or_origin": "Kırıntılı Tortul Kayaç",
+    "location_or_function": "Kanyon duvarları, doğal kaya kemerleri ve mimari yapı taşları oluşturma",
+    "distinctive_feature": "Dokunulduğunda zımpara kağıdı gibi hafif pürüzlü hissedilir ve rüzgarın oluşturduğu dalgalı çizgiler taş üzerinde katman katman görünür.",
+    "fascinating_detail": "Ürdün'deki ünlü antik Petra kenti, gül kurusu rengindeki bu kolay işlenebilir kayalıkların doğrudan oyulmasıyla yapılmıştır."
+  },
+  {
+    "tr": "Bazalt",
+    "en": "Basalt",
+    "ku": "Bazalt",
+    "description": "Yanardağlardan çıkan akışkan lavların yeryüzünde veya okyanus tabanında hızla soğuyup sertleşmesiyle oluşan koyu gri-siyah renkli, çok sağlam ve ağır volkanik kayaçtır. Okyanus tabanlarının büyük kısmı bundan oluşur.",
+    "classification_or_origin": "Yüzey Volkanik (Magmatik) Kayacı",
+    "location_or_function": "Okyanus tabanı kabuğunu oluşturma ve sağlam taş yol-yapı malzemesi sunma",
+    "distinctive_feature": "Yavaş ve düzenli biçimde büzüşerek soğuduğunda tıpkı bir bal peteği gibi kusursuz altıgen taş sütunlara ayrılabilir.",
+    "fascinating_detail": "Ay'ın yüzeyinde çıplak gözle gördüğümüz koyu renkli geniş lekeler, milyarlarca yıl önce soğuyup katılaşmış bu koyu volkanik taş düzlükleridir."
+  },
+  {
+    "tr": "Pomza",
+    "en": "Pumice",
+    "ku": "Kevirê Pomzayê",
+    "description": "Yanardağ patlaması sırasında içi bol gaz kabarcığı dolu kızgın lavın aniden soğuyup donmasıyla oluşan, sünger gibi delikli ve şaşırtıcı derecede hafif volkanik taştır. Kapadokya ve Nevşehir çevresinde bolca bulunur.",
+    "classification_or_origin": "Gözenekli Volkanik Kayaç",
+    "location_or_function": "Volkanik arazilerde hafif yalıtım malzemesi, temizlik ve tarım toprağı katkısı",
+    "distinctive_feature": "İçindeki sayısız minik hava boşluğu sayesinde suyun üzerinde batmadan yüzebilen dünyadaki tek kayaç türüdür.",
+    "fascinating_detail": "Okyanus altı yanardağları patladığında bu hafif taşlar su yüzeyinde kilometrelerce uzanan dev 'yüzen taş salları' oluşturup deniz canlılarını başka adalara taşıyabilir."
+  },
+  {
+    "tr": "Balçık",
+    "en": "Mire",
+    "ku": "Lîç",
+    "description": "Göl tabanlarında, bataklıklarda ve yavaş akan nehir diplerinde çok ince kil, çamur ve çürümüş bitki kalıntılarının suya doygun biçimde biriktiği koyu renkli, yoğun kıvamlı ve kaygan örtüdür. Pek çok su solucanı burada yaşar.",
+    "classification_or_origin": "Suya Doygun İnce Çökelti",
+    "location_or_function": "Sulak alan tabanlarında besin depolama ve su canlılarına gizlenme ortamı sağlama",
+    "distinctive_feature": "Sıradan çamurdan çok daha ince taneli, ağır ve yapışkandır; içine basıldığında ayakları kolayca içine çeker.",
+    "fascinating_detail": "Kaplumbağalar ve bazı kurbağa türleri dondurucu kış aylarında gölet tabanındaki bu yumuşak ve koruyucu tabakanın içine gömülerek kış uykusuna yatar."
+  },
+  {
+    "tr": "Çakıl",
+    "en": "Gravel",
+    "ku": "Xîç",
+    "description": "Kum tanelerinden daha iri olan, akarsu veya deniz dalgalarıyla taşınmış küçük taş parçalarının bir araya gelerek oluşturduğu gevşek kaya yığınıdır. Bahçe yollarında ve suların süzülmesinde sıkça kullanılır.",
+    "classification_or_origin": "İri Taneli Gevşek Kaya Birikintisi",
+    "location_or_function": "Dere yatakları ve sahillerde su geçişini kolaylaştırma ve zemin sağlamlaştırma",
+    "distinctive_feature": "İki milimetreden birkaç santimetreye kadar değişen küçük taş kırıntılarının toplu halde oluşturduğu su geçirgen katmandır.",
+    "fascinating_detail": "Yağmur suyu bu küçük taşların arasındaki boşluklardan kolayca sızıp yer altına iner; bu yüzden şehir bahçelerinde su birikmesini önlemek için kullanılır."
+  },
+  {
+    "tr": "Çakıl Taşı",
+    "en": "Pebble",
+    "ku": "Kevirê Xîçê",
+    "description": "Nehir akıntılarının veya deniz dalgalarının yüzyıllar boyunca birbirine sürterek tüm keskin köşelerini törpülediği, avuç içine sığan pürüzsüz ve yuvarlak küçük taştır. Islandığında renkleri ve desenleri çok canlı görünür.",
+    "classification_or_origin": "Suyla Yuvarlanmış Küçük Kaya Parçası",
+    "location_or_function": "Sahillerde ve dere kenarlarında pürüzsüz doğal taş çeşitliliği oluşturma",
+    "distinctive_feature": "Kırık kayaların aksine pürüzsüz, oval ve yuvarlak hatlıdır; bu pürüzsüzlüğü suyun içindeki uzun yolculuğuna borçludur.",
+    "fascinating_detail": "Antarktika'da yaşayan Gentoo penguenleri, eşlerine hediye etmek ve yuvalarını inşa etmek için sahildeki en pürüzsüz ve en güzel yuvarlak taşları özenle seçer."
+  },
+  {
+    "tr": "Sarkıt",
+    "en": "Stalactite",
+    "ku": "Stalakît",
+    "description": "Mağaraların tavanından damla damla süzülen kireçli suların binlerce yıl boyunca bıraktığı minerallerin üst üste birikmesiyle aşağıya doğru uzanan buz saçağı biçimli taş oluşumudur. Mağaraları büyülü saraylara çevirir.",
+    "classification_or_origin": "Karstik Mağara Tavan Oluşumu",
+    "location_or_function": "Kireçtaşı mağaralarının tavanında mineral birikimiyle aşağı doğru büyüme",
+    "distinctive_feature": "Daima tavandan aşağıya doğru sarkar ve ortasında su damlalarının geçtiği ince bir kılcal kanal bulunur.",
+    "fascinating_detail": "Büyümesi o kadar yavaştır ki yalnızca bir parmak kalınlığı kadar uzaması doğada bazen yüzlerce hatta binlerce yıl sürebilir."
+  },
+  {
+    "tr": "Dikit",
+    "en": "Stalagmite",
+    "ku": "Stalagmît",
+    "description": "Mağara tavanından yere düşen kireçli su damlalarının tabanda bıraktığı minerallerin binlerce yıl üst üste yığılmasıyla yerden yukarıya doğru yükselen kule biçimli taş oluşumudur. Üstündeki eşi ile birleştiğinde sütun olur.",
+    "classification_or_origin": "Karstik Mağara Taban Oluşumu",
+    "location_or_function": "Mağara zemininde damlayan minerallerin birikerek yukarı yükselmesi",
+    "distinctive_feature": "Tavandan sarkan eşinin aksine mağara zemininden yukarıya doğru büyür ve tepesi genellikle daha yuvarlak ve kalındır.",
+    "fascinating_detail": "Bilim insanları bu yerden yükselen mağara taşlarının içindeki halkaları inceleyerek binlerce yıl önceki kuraklıkları ve yağış dönemlerini ağaç halkaları gibi okuyabilir."
+  },
+  {
+    "tr": "Kıyı",
+    "en": "Coast",
+    "ku": "Qerax",
+    "description": "Kara parçalarının deniz, okyanus veya büyük göl sularıyla buluştuğu sınır şerididir. Bazen ince kumlu bir sahil, bazen dik kayalıklar, bazen de yemyeşil ormanların suya değdiği sakin koylar şeklindedir.",
+    "classification_or_origin": "Kara-Su Sınır Bölgesi",
+    "location_or_function": "Kara ve deniz ekosistemlerinin kesiştiği zengin yaşam ve liman kuşağı oluşturma",
+    "distinctive_feature": "Dalgalar, gelgitler ve rüzgarlar nedeniyle haritadaki çizgisi tarih boyunca sürekli yavaşça değişip yeniden şekillenir.",
+    "fascinating_detail": "Kanada, binlerce adası ve girintili çıkıntılı koyları sayesinde 200 bin kilometreyi aşan uzunluğuyla dünyanın en uzun deniz sınırına sahip ülkesidir."
+  },
+  {
+    "tr": "Ufuk",
+    "en": "Horizon",
+    "ku": "Aso",
+    "description": "Açık bir denizde veya geniş bir ovada uzaklara baktığımızda yeryüzü ile gökyüzünün birleşiyormuş gibi göründüğü uzak sınır çizgisidir. Güneş her sabah bu çizgiden doğar, akşam yine onun ardında batar.",
+    "classification_or_origin": "Görsel Coğrafi Sınır Çizgisi",
+    "location_or_function": "Dünya'nın küresel kıvrımı nedeniyle görüş alanımızın bittiği noktayı belirleme",
+    "distinctive_feature": "Ona doğru ne kadar yürürsek veya gemiyle ilerlersek ilerleyelim hep bizden aynı uzaklıkta kalır, hiç yakalanamaz.",
+    "fascinating_detail": "Dünya'nın yuvarlak olması nedeniyle deniz kenarında duran bir kişi yaklaşık 5 kilometre uzağı görebilir; ancak yüksek bir kuleye çıktığında bu sınır çok daha uzağa açılır."
+  },
+  {
+    "tr": "Alüvyon",
+    "en": "Alluvium",
+    "ku": "Alûvyon",
+    "description": "Akarsuların dağlardan ve vadilerden koparıp taşıdığı ince kum, kil, çakıl ve mineralce çok zengin verimli toprak birikintisidir. Nehirlerin hızı yavaşladığında tabana çökerek tarıma en uygun ovaları yaratır.",
+    "classification_or_origin": "Akarsu Taşıma Toprak Birikintisi",
+    "location_or_function": "Nehir kenarlarında ve ovalarda minerallerle dolu bereketli tarım toprağı oluşturma",
+    "distinctive_feature": "Farklı bölgelerin kayalarından gelen pek çok minerali bir arada taşıdığı için bitkilerin büyümesi için olağanüstü verimlidir.",
+    "fascinating_detail": "Mezopotamya, Mısır ve Çukurova gibi insanlık tarihinin en eski ve zengin tarım uygarlıkları hep bu akarsu toprağının biriktiği yerlerde doğmuştur."
+  },
+  {
+    "tr": "Delta",
+    "en": "River delta",
+    "ku": "Delta",
+    "description": "Büyük bir nehrin denize veya göle döküldüğü ağız kısmında, taşıdığı verimli toprakları yıllar içinde biriktirerek oluşturduğu yelpaze veya üçgen biçimli bereketli ovadır. Hem tarım hem de göçmen kuşlar için cennettir.",
+    "classification_or_origin": "Akarsu Birikim Kıyı Ovası",
+    "location_or_function": "Nehir ağızlarında denize doğru uzanan verimli tarım ve sulak kuş cenneti oluşturma",
+    "distinctive_feature": "Akarsu denize kavuşmadan önce burada pek çok küçük kola ayrılır ve yukarıdan bakıldığında üçgen bir yelpazeyi andırır.",
+    "fascinating_detail": "Adını, eski Yunan tarihçisi Herodot'un Nil Nehri'nin denize döküldüğü bu üçgen ovayı Yunan alfabesindeki üçgen biçimli 'Δ' harfine benzetmesinden alır."
+  }
+]

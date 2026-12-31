@@ -1,0 +1,532 @@
+[
+  {
+    "tr": "Güneş",
+    "en": "Sun",
+    "ku": "Roj",
+    "description": "Güneş, sistemimizin tam merkezinde yer alan, Dünya'mıza ısı ve ışık vererek yaşamı mümkün kılan dev ve parlak yıldızdır. Çekim gücü sayesinde tüm gezegenleri kendi etrafında düzenli yörüngelerde tutar.",
+    "classification_or_origin": "G-tipi sarı cüce yıldız, yaklaşık 4,6 milyar yaşında",
+    "location_or_function": "Sistemimizin merkezinde yer alır, fotosentez ve iklimin enerji kaynağıdır",
+    "distinctive_feature": "Çoğunluğu hidrojen ve helyum gazından oluşan, çekirdeği milyonlarca derece sıcaklıktaki dev ateş küresidir.",
+    "fascinating_detail": "İçine yaklaşık bir milyon üç yüz bin adet Dünya sığabilecek kadar devasa bir hacme sahiptir."
+  },
+  {
+    "tr": "Dünya",
+    "en": "Earth",
+    "ku": "Erd",
+    "description": "Dünya, Güneş'e uzaklık bakımından üçüncü sırada yer alan ve evrende üzerinde yaşam olduğu bilinen tek mavi gezegendir. Sıvı su okyanusları, koruyucu atmosferi ve yemyeşil doğasıyla eşsiz bir yuvadır.",
+    "classification_or_origin": "Karasal gezegen, yaklaşık 4,5 milyar yaşında",
+    "location_or_function": "Güneş'e üçüncü sıradaki yaşam kuşağında bulunan evimiz",
+    "distinctive_feature": "Yüzeyinin yaklaşık yüzde yetmiş biri mavi okyanuslarla kaplıdır ve nefes alınabilir oksijenli bir havaya sahiptir.",
+    "fascinating_detail": "Kendi etrafında dönerken aynı zamanda uzayda saatte yaklaşık yüz yedi bin kilometre hızla yıldızının çevresinde yol alır."
+  },
+  {
+    "tr": "Ay",
+    "en": "Moon",
+    "ku": "Heyv",
+    "description": "Ay, geceleri gökyüzümüzü gümüş gibi aydınlatan ve gezegenimizin etrafında dönen tek doğal uydumuzdur. Güneş ışığını yansıttığı için her gece hilalden dolunaya kadar farklı şekillerde görünür.",
+    "classification_or_origin": "Doğal uydu, yaklaşık 4,5 milyar yıl önce oluştu",
+    "location_or_function": "Dünya çevresinde döner, denizlerdeki gelgit hareketlerini düzenler",
+    "distinctive_feature": "Yüzeyi göktaşı çarpmalarıyla oluşmuş binlerce yuvarlak krater ve gri toz tabakasıyla kaplıdır.",
+    "fascinating_detail": "Üzerinde rüzgar ve yağmur olmadığı için astronotların 1969'da bıraktığı ayak izleri milyonlarca yıl boyunca silinmeden kalacaktır."
+  },
+  {
+    "tr": "Mars",
+    "en": "Mars",
+    "ku": "Behram",
+    "description": "Mars, toprağındaki demir oksit yani pas nedeniyle gökyüzünde kızıl renkte parlayan komşu gezegenimizdir. Üzerinde bilim insanlarının uzaktan yönettiği tekerlekli keşif robotları dolaşarak eski su izlerini aramaktadır.",
+    "classification_or_origin": "Karasal gezegen, Güneş'ten dördüncü sırada",
+    "location_or_function": "Dünya'nın dış komşusu, gelecekteki insanlı uzay görevlerinin başlıca hedefi",
+    "distinctive_feature": "Pas rengindeki kızıl çölleri, kutup buzulları ve Phobos ile Deimos adlı iki küçük uydusu vardır.",
+    "fascinating_detail": "Burada bulunan Olympus Mons yanardağı yaklaşık 22 kilometre yüksekliğiyle Everest Dağı'nın neredeyse üç katıdır."
+  },
+  {
+    "tr": "Jüpiter",
+    "en": "Jupiter",
+    "ku": "Bercîs",
+    "description": "Jüpiter, sistemimizdeki diğer tüm gezegenlerin toplamından bile iki kat daha ağır olan en büyük gaz devidir. Renkli bulut şeritleri ve yüzyıllardır dinmeyen dev kırmızı fırtınasıyla göz kamaştırır.",
+    "classification_or_origin": "Gaz devi gezegen, Güneş'ten beşinci sırada",
+    "location_or_function": "Dış gezegenlerin ilki, güçlü çekimiyle iç gezegenleri kuyruklu yıldızlardan korur",
+    "distinctive_feature": "Üzerinde basılacak katı bir zemini yoktur ve yüzeyinde Dünya'dan bile büyük dev kırmızı bir fırtına girdabı döner.",
+    "fascinating_detail": "Devasa boyutuna rağmen kendi etrafında tüm gezegenlerden daha hızlı döner; burada bir gün yalnızca yaklaşık on saat sürer."
+  },
+  {
+    "tr": "Satürn",
+    "en": "Saturn",
+    "ku": "Keywan",
+    "description": "Satürn, etrafını saran milyarlarca buz ve kaya parçasından oluşmuş göz alıcı parlak halkalarıyla uzayın en zarif gezegenidir. Jüpiter'den sonra sistemimizin ikinci en büyük gaz devidir.",
+    "classification_or_origin": "Halkalı gaz devi gezegen, Güneş'ten altıncı sırada",
+    "location_or_function": "Dış uzay sistemimizde yüzden fazla uydusu ve dev buz halkalarıyla döner",
+    "distinctive_feature": "Teleskopla bakıldığında bile kolayca seçilebilen geniş, yassı ve ışıl ışıl buz halkalarıyla çevrilidir.",
+    "fascinating_detail": "Yoğunluğu sudan bile daha azdır; yani onu içine alabilecek kadar dev bir okyanus olsaydı suyun üstünde yüzebilirdi."
+  },
+  {
+    "tr": "Yıldız",
+    "en": "Star",
+    "ku": "Stêrk",
+    "description": "Yıldız, kendi çekirdeğindeki nükleer tepkimelerle muazzam bir ısı ve ışık üreten, gece gökyüzünde pırlanta gibi parlayan dev plazma küresidir. Uzaklıklarına ve sıcaklıklarına göre mavi, beyaz, sarı veya kırmızı renkte parlarlar.",
+    "classification_or_origin": "Kendi ışığını üreten gök cismi, toz ve gaz bulutlarından doğar",
+    "location_or_function": "Evreni aydınlatır, ısıtır ve gezegen sistemlerinin oluşumuna öncülük eder",
+    "distinctive_feature": "Gezegenlerin aksine ışığı başkasından yansıtmaz, kendi enerjisini üreterek milyarlarca yıl parıldar.",
+    "fascinating_detail": "En sıcak olanları kırmızı değil mavi renkte parlar; kırmızı görünenler ise nispeten daha serin olanlardır."
+  },
+  {
+    "tr": "Galaksi",
+    "en": "Galaxy",
+    "ku": "Galaksî",
+    "description": "Galaksi, kütleçekimi sayesinde bir arada tutulan milyarlarca yıldız, gezegen, gaz ve toz bulutundan oluşan dev bir uzay adasıdır. Evrende sarmal, eliptik ve düzensiz şekillerde yüz milyarlarca örneği bulunur.",
+    "classification_or_origin": "Dev kozmik yıldız sistemi, gökada olarak da bilinir",
+    "location_or_function": "Evrenin temel yapı taşlarından biri, yıldızları ve gezegenleri barındırır",
+    "distinctive_feature": "Merkezinde genellikle dev bir kara delik bulunur ve çevresinde fırıldak gibi dönen dev yıldız kolları uzanır.",
+    "fascinating_detail": "En yakın büyük komşumuz olan Andromeda, yaklaşık bir trilyon yıldız içerir ve karanlık gecelerde çıplak gözle bile hafif bir bulut gibi seçilebilir."
+  },
+  {
+    "tr": "Samanyolu",
+    "en": "Milky Way",
+    "ku": "Kadiz",
+    "description": "Samanyolu, Güneş'imizin, Dünya'mızın ve yaklaşık iki yüz milyar başka yıldızın içinde yaşadığı dev çubuklu sarmal gökadamızdır. Şehir ışıklarından uzak karanlık yaz gecelerinde gökyüzünde süt beyazı bir nehir gibi uzanır.",
+    "classification_or_origin": "Çubuklu sarmal gökada, yaklaşık 13,6 milyar yaşında",
+    "location_or_function": "Güneş Sistemi'mizin içinde bulunduğu dev yıldız evimiz",
+    "distinctive_feature": "Büyük kıvrımlı sarmal kollara sahiptir ve bizim sistemimiz bu kolların kenarına yakın bir bölgede yer alır.",
+    "fascinating_detail": "Güneş'in bu dev gökadanın merkezi etrafında tek bir tam tur atması yaklaşık 230 milyon yıl sürer."
+  },
+  {
+    "tr": "Kara Delik",
+    "en": "Black hole",
+    "ku": "Çala Reş",
+    "description": "Kara Delik, uzayda kütleçekimi o kadar olağanüstü güçlü olan bir bölgedir ki içine yaklaşan hiçbir madde, hatta evrendeki en hızlı şey olan ışık bile dışarı kaçamaz. Çok büyük yıldızların ömrünü tamamlamasıyla oluşur.",
+    "classification_or_origin": "Aşırı yoğun astrofiziksel gök cismi, yıldız çökmesiyle oluşur",
+    "location_or_function": "Gökyüzünde yıldızların çevresinde ve gökadaların merkezlerinde bulunur",
+    "distinctive_feature": "Doğrudan görünmez ama etrafında dönen parlak sıcak gaz diski ve ışığı bükmesiyle varlığı anlaşılır.",
+    "fascinating_detail": "2019 yılında bilim insanları dünya çapında teleskopları birleştirerek bu gizemli gök cisminin etrafındaki parlak halkayı ilk kez fotoğrafladı."
+  },
+  {
+    "tr": "Meteor",
+    "en": "Meteor",
+    "ku": "Meteor",
+    "description": "Meteor, uzaydan yüksek hızla gelip Dünya'nın atmosferine giren küçük bir taş veya toz parçasının havaya sürtünerek alev alıp gökyüzünde parlak bir çizgi çizmesidir. Halk arasında buna 'yıldız kayması' denir.",
+    "classification_or_origin": "Atmosferik gök olayı, kuyruklu yıldız ve asteroit parçacıklarından kaynaklanır",
+    "location_or_function": "Dünya'nın üst atmosferinde saniyeler içinde parlayıp buharlaşır",
+    "distinctive_feature": "Gece gökyüzünde aniden belirip bir saniyeden kısa sürede sönen ince ve parlak bir ışık şeridi oluşturur.",
+    "fascinating_detail": "Gökyüzünde kocaman bir ışık gibi görünse de bu parlak çizgiyi oluşturan uzay parçası çoğu zaman yalnızca bir kum tanesi büyüklüğündedir."
+  },
+  {
+    "tr": "Kuyruklu Yıldız",
+    "en": "Comet",
+    "ku": "Stêrka Bidûvik",
+    "description": "Kuyruklu Yıldız, donmuş buz, kaya ve uzay tozundan oluşan, Güneş'e yaklaştıkça ısınarak arkasında milyonlarca kilometrelik parlak bir gaz izi bırakan gezgin gök cismidir. Bilim insanları ona 'kirli kartopu' da der.",
+    "classification_or_origin": "Buzlu küçük gök cismi, Güneş Sistemi'nin dış buz kuşaklarından gelir",
+    "location_or_function": "Uzun elips yörüngelerde dolaşır, sistemin oluşumundan kalma buzları taşır",
+    "distinctive_feature": "Güneş'e yaklaştığında buzu buharlaşarak etrafında ışıldayan bir hale ve her zaman Güneş'in ters yönüne uzanan uzun bir iz oluşturur.",
+    "fascinating_detail": "En ünlü örneği olan Halley, yaklaşık yetmiş altı yılda bir Dünya'mızın yakınından geçerek gökyüzünde muhteşem bir gösteri sunar."
+  },
+  {
+    "tr": "Venüs",
+    "en": "Venus",
+    "ku": "Gelawêj",
+    "description": "Venüs, boyut olarak Dünya'ya çok benzeyen ancak kalın karbondioksit bulutları yüzünden sistemimizin en sıcak gezegeni olan göz alıcı komşumuzdur. Gündoğumu ve günbatımında gökyüzünde en parlak gezegen olarak ışıldar.",
+    "classification_or_origin": "Karasal gezegen, Güneş'ten ikinci sırada",
+    "location_or_function": "Dünya'ya en yakın gezegen, halk arasında Çoban Yıldızı olarak bilinir",
+    "distinctive_feature": "Yoğun sera etkisi yüzünden yüzeyi kurşunu bile eritebilecek kadar, 460 derece sıcaklıktadır.",
+    "fascinating_detail": "Diğer gezegenlerin çoğunun aksine kendi etrafında ters yönde ve çok yavaş döner; yani burada Güneş batıdan doğup doğudan batar."
+  },
+  {
+    "tr": "Merkür",
+    "en": "Mercury (planet)",
+    "ku": "Tîr",
+    "description": "Merkür, Güneş'e en yakın ve aynı zamanda sistemimizdeki en küçük kayalık gezegendir. Hızlı yörüngesi sayesinde Güneş etrafındaki bir turunu yalnızca seksen sekiz Dünya gününde tamamlar.",
+    "classification_or_origin": "Karasal gezegen, Güneş'ten birinci sırada",
+    "location_or_function": "Sistemimizin en içteki ve en hızlı dönen gezegeni",
+    "distinctive_feature": "İncecik atmosferi ısıyı tutamadığı için gündüzleri kavurucu sıcak, geceleri ise dondurucu soğuk olur.",
+    "fascinating_detail": "Yüzeyi Ay gibi bol kraterlidir ve soğudukça içi hafifçe büzüldüğü için kabuğunda dev kırışıklık uçurumları oluşmuştur."
+  },
+  {
+    "tr": "Uranüs",
+    "en": "Uranus",
+    "ku": "Ûranûs",
+    "description": "Uranüs, atmosferindeki metan gazı nedeniyle yumuşak camgöbeği mavi renkte parlayan gizemli bir buz devidir. İnce koyu halkaları ve neredeyse tamamen yan yatmış dönüş ekseniyle diğer tüm gezegenlerden ayrılır.",
+    "classification_or_origin": "Buz devi gezegen, Güneş'ten yedinci sırada",
+    "location_or_function": "Dış sistemde yer alır, teleskopla keşfedilen ilk gezegendir",
+    "distinctive_feature": "Diğer gezegenler topaç gibi dik dönerken o ekseni 98 derece eğik olduğu için yörüngesinde varil gibi yuvarlanarak ilerler.",
+    "fascinating_detail": "Yan yatık duruşu nedeniyle bir kutbunda kırk iki yıl boyunca kesintisiz gündüz, diğer kutbunda ise kırk iki yıl gece yaşanır."
+  },
+  {
+    "tr": "Neptün",
+    "en": "Neptune",
+    "ku": "Neptûn",
+    "description": "Neptün, Güneş'e en uzak sekizinci gezegenimiz olup derin lacivert rengi ve ses hızını aşan dev rüzgarlarıyla bilinen buz devidir. Güneş'e çok uzak olduğu için bir yılı tam 165 Dünya yılına eşittir.",
+    "classification_or_origin": "Buz devi gezegen, Güneş'ten sekizinci ve son sırada",
+    "location_or_function": "Güneş Sistemi'nin en dış gezegeni, fırtınalı mavi dünya",
+    "distinctive_feature": "Sistemimizdeki en şiddetli fırtınalara sahiptir; rüzgarları saatte iki bin kilometreyi aşabilir.",
+    "fascinating_detail": "1846 yılında gökyüzüne bakılarak değil, önce matematik hesaplamalarıyla varlığı tahmin edilip sonra teleskopla bulunan ilk gezegendir."
+  },
+  {
+    "tr": "Plüton",
+    "en": "Pluto",
+    "ku": "Plûton",
+    "description": "Plüton, Neptün'ün ötesindeki buzlu Kuiper Kuşağı'nda dönen ve yüzeyinde dev kalp şeklinde parlak bir buzul ovası taşıyan sevimli cüce gezegendir. 2015'te New Horizons uzay aracı sayesinde yakından tanınmıştır.",
+    "classification_or_origin": "Cüce gezegen, 1930'da keşfedildi, 2006'da cüce gezegen sınıfına alındı",
+    "location_or_function": "Kuiper Kuşağı'nın en bilinen buzlu üyesi",
+    "distinctive_feature": "Yüzeyinde azot buzundan oluşan kocaman beyaz bir kalp şekli ve su buzundan yüksek dağlar bulunur.",
+    "fascinating_detail": "Adını 1930 yılında henüz on bir yaşında olan İngiliz öğrenci Venetia Burney'in önerisiyle almıştır."
+  },
+  {
+    "tr": "Göktaşı",
+    "en": "Meteorite",
+    "ku": "Kevirê esmanî",
+    "description": "Göktaşı, uzaydan gelip Dünya atmosferindeki yüksek sıcaklığa dayanarak yanmadan yeryüzüne kadar ulaşmayı başaran gerçek uzay kayasıdır. Bilim insanları bu taşları inceleyerek diğer gezegenlerin yapısını öğrenir.",
+    "classification_or_origin": "Uzay kökenli kayaç veya demir-nikel parçası",
+    "location_or_function": "Çöllerde, Antarktika buzullarında ve bilim müzelerinde bulunur",
+    "distinctive_feature": "Atmosferden geçerken dışı eriyip soğuduğu için genellikle koyu siyah ince bir yanık kabuğa ve yüksek demir ağırlığına sahiptir.",
+    "fascinating_detail": "Bazen bu taşların içinde Dünya'daki herhangi bir kayadan çok daha eski, Güneş Sistemi'nin doğumundan kalma minik elmas tanecikleri bulunur."
+  },
+  {
+    "tr": "Güneş Sistemi",
+    "en": "Solar System",
+    "ku": "Pergala Rojê",
+    "description": "Güneş Sistemi, merkezdeki yıldızımızın çekim gücü etrafında uyum içinde dönen sekiz gezegen, yüzlerce uydu, cüce gezegenler, asteroitler ve kuyruklu yıldızlardan oluşan büyük kozmik ailemizdir.",
+    "classification_or_origin": "Gezegen sistemi, yaklaşık 4,6 milyar yıl önce gaz ve toz bulutundan doğdu",
+    "location_or_function": "Samanyolu'nun Orion kolunda yer alan sekiz gezegenli komşuluğumuz",
+    "distinctive_feature": "İç kısımda dört kayalık gezegen, dış kısımda ise iki gaz devi ve iki buz devi düzenli elips yörüngelerde döner.",
+    "fascinating_detail": "Toplam kütlesinin yüzde doksan dokuz virgül sekizini yalnızca merkezdeki tek yıldız oluşturur; tüm gezegenler geriye kalan küçücük paydır."
+  },
+  {
+    "tr": "Evren",
+    "en": "Universe",
+    "ku": "Gerdûn",
+    "description": "Evren, bildiğimiz tüm galaksileri, yıldızları, gezegenleri, zamanı, uzayı ve canlıları kapsayan her şeyin bütünüdür. Yaklaşık 13,8 milyar yıl önce Büyük Patlama ile başlamış ve o günden beri durmadan genişlemektedir.",
+    "classification_or_origin": "Tüm uzay, zaman, madde ve enerjinin bütünü, 13,8 milyar yaşında",
+    "location_or_function": "Var olan her şeyin içinde bulunduğu sonsuz keşif alanı",
+    "distinctive_feature": "Gözlemlenebilir sınırları içinde yüz milyarlarca galaksi barındırır ve her saniye biraz daha büyür.",
+    "fascinating_detail": "İçindeki görünür yıldızlar ve gezegenler toplam yapının yalnızca yüzde beşini oluşturur; geri kalanı gizemli karanlık madde ve enerjidir."
+  },
+  {
+    "tr": "Kozmos",
+    "en": "Cosmos",
+    "ku": "Kozmos",
+    "description": "Kozmos, evreni yalnızca boş bir uzay olarak değil, matematiksel yasalarla işleyen düzenli, uyumlu ve estetik bir bütün olarak anlatan bilim ve felsefe kavramıdır. Yıldızların ve galaksilerin kusursuz ahengini ifade eder.",
+    "classification_or_origin": "Astronomi ve felsefe kavramı, Antik Yunanca kökenli",
+    "location_or_function": "Evrenin düzenli işleyişini ve doğa yasalarının uyumunu tanımlar",
+    "distinctive_feature": "Kaosun tam tersi olarak gök cisimlerinin belirli fizik kuralları ve düzenli yörüngelerle hareket etmesini vurgular.",
+    "fascinating_detail": "Antik Yunancada hem 'düzenli evren' hem de 'süs ve güzellik' anlamına gelir; hatta 'kozmetik' kelimesi de aynı kökten türemiştir."
+  },
+  {
+    "tr": "Yörünge",
+    "en": "Orbit",
+    "ku": "Rêgeh",
+    "description": "Yörünge, bir gezegenin yıldızı etrafında veya bir uydunun gezegeni etrafında kütleçekimi sayesinde sürekli izlediği kavisli uzay yoludur. Tıpkı görünmez bir yarış pisti gibi gök cisimlerinin uzaya savrulmasını önler.",
+    "classification_or_origin": "Fizik ve astronomi hareketi, Kepler ve Newton yasalarıyla açıklanır",
+    "location_or_function": "Gezegenlerin, uyduların ve uzay istasyonlarının uzaydaki düzenli rotası",
+    "distinctive_feature": "Gök cisminin ileriye doğru hızı ile merkezdeki kütleçekiminin mükemmel dengesi sayesinde oluşan elips biçimli kapalı yoldur.",
+    "fascinating_detail": "Gezegenlerin yolları kusursuz bir çember değil, hafifçe basık yumurta biçimli elipslerdir; bu yüzden yıl içinde yıldızlarına bazen yaklaşır bazen uzaklaşırlar."
+  },
+  {
+    "tr": "Uydu (Doğal)",
+    "en": "Natural satellite",
+    "ku": "Peyka xwezayî",
+    "description": "Doğal Uydu, bir yıldız yerine doğrudan bir gezegenin veya cüce gezegenin etrafında dönen gök cismidir. Dünya'nın yalnızca bir tane varken, Jüpiter ve Satürn'ün onlarca farklı boyutta göksel yoldaşı bulunur.",
+    "classification_or_origin": "Astronomik gök cismi, gezegenlerin çevresinde döner",
+    "location_or_function": "Gezegen yörüngelerinde döner, gelgitleri ve eksen dengesini etkiler",
+    "distinctive_feature": "İnsan yapımı değildir; bir gezegenin kütleçekimine bağlı kalarak onunla birlikte yıldızın çevresinde dolaşır.",
+    "fascinating_detail": "Jüpiter'in yoldaşı Ganymede, sistemimizdeki Merkür gezegeninden bile daha büyük bir çapa sahiptir."
+  },
+  {
+    "tr": "Uzay İstasyonu",
+    "en": "Space station",
+    "ku": "Îstgeha Esmanî",
+    "description": "Uzay İstasyonu, astronotların aylar boyunca içinde yaşayıp yerçekimsiz ortamda bilimsel deneyler yaptığı, Dünya yörüngesinde dönen dev yörüngesel laboratuvardır. Uluslararası iş birliğinin gökyüzündeki en parlak örneğidir.",
+    "classification_or_origin": "Yörüngesel insanlı uzay aracı, ISS 1998'den beri yörüngede",
+    "location_or_function": "Dünya'dan yaklaşık 400 kilometre yüksekte tıp, bitki ve fizik deneyleri yapılır",
+    "distinctive_feature": "Bir futbol sahası büyüklüğünde olup elektrik ihtiyacını dev kanat gibi açılan güneş panellerinden karşılar.",
+    "fascinating_detail": "Dünya'nın etrafında o kadar hızlı döner ki içindeki astronotlar her gün tam on altı kez gün doğumu ve gün batımı izlerler."
+  },
+  {
+    "tr": "Astronot",
+    "en": "Astronaut",
+    "ku": "Astronot",
+    "description": "Astronot, Dünya atmosferinin dışına çıkarak roketleri yönetmek, bilimsel deneyler yürütmek ve evreni keşfetmek üzere uzun yıllar özel eğitim alan uzay kaşifidir. Cesaret, bilim sevgisi ve ekip çalışması en önemli nitelikleridir.",
+    "classification_or_origin": "Uzay bilimi ve keşif mesleği, 1961'de ilk insanlı uçuşla başladı",
+    "location_or_function": "Uzay araçlarında, yörünge laboratuvarlarında ve Ay görevlerinde çalışır",
+    "distinctive_feature": "Boşlukta hayatta kalmak için oksijen sağlayan, sıcaklığı düzenleyen basınçlı özel bir kıyafet ve kask giyer.",
+    "fascinating_detail": "Yerçekimsiz ortamda omurgaları biraz gevşediği için uzayda birkaç ay geçiren kaşiflerin boyu geçici olarak yaklaşık beş santimetre uzar."
+  },
+  {
+    "tr": "Uzay Mekiği",
+    "en": "Space Shuttle",
+    "ku": "Mekîka Esmanî",
+    "description": "Uzay Mekiği, roket gibi dikey fırlatılıp yörüngeye çıktıktan sonra görevini bitirince uçak gibi kanatlarıyla piste iniş yapabilen yeniden kullanılabilir efsanevi uzay aracıdır. Hubble Teleskobu gibi pek çok uyduyu yörüngeye taşımıştır.",
+    "classification_or_origin": "Yeniden kullanılabilir uzay aracı, NASA tarafından 1981-2011 arasında kullanıldı",
+    "location_or_function": "Mürettebatı ve bilimsel uyduları Dünya ile yörünge arasında gidip getirirdi",
+    "distinctive_feature": "Uçağa benzeyen üçgen kanatları ve atmosfere dönerken aşırı ısıya dayanan binlerce siyah seramik ısı kalkanı karosu vardır.",
+    "fascinating_detail": "İniş sırasında motorlarını hiç çalıştırmadan dev bir planör gibi sessizce süzülerek havaalanı pistine teker koyardı."
+  },
+  {
+    "tr": "Roket",
+    "en": "Rocket",
+    "ku": "Roket",
+    "description": "Roket, güçlü motorlarından aşağıya doğru hızla sıcak gaz püskürterek Dünya'nın yerçekimini aşan ve uyduları ya da astronotları uzaya taşıyan yüksek teknolojili fırlatma aracıdır. Havasız uzay boşluğunda bile çalışabilir.",
+    "classification_or_origin": "Uzay fırlatma aracı, 20. yüzyıl modern uzay mühendisliği",
+    "location_or_function": "Uzay üslerinden fırlatılarak insanları, teleskopları ve keşif araçlarını uzaya ulaştırır",
+    "distinctive_feature": "Uçaklardan farklı olarak kendi oksijenini de depolar ve boşalan yakıt kademelerini yükseldikçe sırayla bırakır.",
+    "fascinating_detail": "Dünya'nın yerçekiminden tamamen kurtulup başka gezegenlere gitmek için saniyede en az on bir kilometre hıza ulaşması gerekir."
+  },
+  {
+    "tr": "Teleskop",
+    "en": "Telescope",
+    "ku": "Teleskop",
+    "description": "Teleskop, mercekler veya dev aynalar yardımıyla uzak gök cisimlerinden gelen zayıf ışığı toplayıp büyüterek gezegenleri, yıldızları ve galaksileri görmemizi sağlayan harika bir bilim aracıdır.",
+    "classification_or_origin": "Optik ve uzay gözlem aleti, 1608'de icat edildi, Galileo ile göğe çevrildi",
+    "location_or_function": "Dağ zirvelerinde, ev balkonlarında ve uzay yörüngesinde gökyüzünü inceler",
+    "distinctive_feature": "İnsan gözünden yüzlerce kat daha fazla ışık toplayarak çıplak gözle seçilemeyen soluk gök cisimlerini netleştirir.",
+    "fascinating_detail": "Işık uzayda belirli bir hızla yol aldığı için çok uzak galaksilere bakan dev aletler aslında milyonlarca yıl önceki geçmişi izleyen zaman makineleri gibidir."
+  },
+  {
+    "tr": "Gözlemevi",
+    "en": "Observatory",
+    "ku": "Çavdêrîxane",
+    "description": "Gözlemevi, astronomların gökyüzünü en berrak biçimde inceleyebilmesi için dev teleskopları barındıran, dönebilen kubbeli özel bilim merkezidir. Işık kirliliğinden uzak yüksek dağ tepelerine kurulur.",
+    "classification_or_origin": "Astronomi araştırma binası, antik rasathanelerden modern bilim merkezlerine",
+    "location_or_function": "Bulutsuz yüksek zirveler; yıldız haritalama ve gök olayı araştırmaları",
+    "distinctive_feature": "Üstünde ortadan yarık biçiminde açılıp 360 derece dönebilen yarım küre biçimli beyaz metal bir kubbe bulunur.",
+    "fascinating_detail": "Türkiye'nin en yüksek bilimsel merkezi, Erzurum'da üç bin yüz yetmiş metre rakımlı Karakaya Tepeleri üzerinde yer alan Doğu Anadolu tesisidir."
+  },
+  {
+    "tr": "Işık Yılı",
+    "en": "Light-year",
+    "ku": "Sala Ronahiyê",
+    "description": "Işık Yılı, kulağa zaman gibi gelse de aslında evrendeki akıl almaz uzaklıkları ölçmek için kullanılan bir mesafe birimidir. Işığın uzay boşluğunda bir tam yıl boyunca hiç durmadan katettiği muazzam yolu ifade eder.",
+    "classification_or_origin": "Astronomik uzunluk birimi, yaklaşık 9,46 trilyon kilometre",
+    "location_or_function": "Yıldızlar ve galaksiler arasındaki dev mesafeleri kolayca ifade etmek için kullanılır",
+    "distinctive_feature": "Zamanı değil uzunluğu ölçer ve yaklaşık dokuz buçuk trilyon kilometrelik devasa bir mesafeye karşılık gelir.",
+    "fascinating_detail": "Güneş'imizden sonra bize en yakın yıldız olan Proxima Centauri bile yaklaşık dört virgül iki birim uzaklıktadır."
+  },
+  {
+    "tr": "Süpernova",
+    "en": "Supernova",
+    "ku": "Sûpernova",
+    "description": "Süpernova, çok büyük kütleli bir yıldızın yakıtını bitirip ömrünün sonunda tüm galaksiyi aydınlatacak kadar şiddetle patlaması olayıdır. Bu muhteşem patlama uzaya yeni gezegenler oluşturacak elementler saçar.",
+    "classification_or_origin": "Dev yıldız patlaması, yıldız evriminin son aşaması",
+    "location_or_function": "Evrene demir, altın ve oksijen gibi ağır elementleri dağıtan kozmik fabrika",
+    "distinctive_feature": "Birkaç hafta boyunca içinde bulunduğu yüz milyar yıldızlı tüm galaksiden daha parlak ışıldayabilir.",
+    "fascinating_detail": "Kanımızdaki demir ve takılardaki altın atomları milyarlarca yıl önce gerçekleşmiş bu tür dev yıldız patlamalarının içinde üretilmiştir."
+  },
+  {
+    "tr": "Nebula",
+    "en": "Nebula",
+    "ku": "Nebûla",
+    "description": "Nebula, uzayda dev renkli bulutlar gibi süzülen, hidrojen gazı ve kozmik tozdan oluşmuş büyüleyici gök oluşumudur. Yeni yıldızların ve gezegenlerin doğduğu bir 'yıldız kreşi' olarak bilinir.",
+    "classification_or_origin": "Yıldızlararası gaz ve toz bulutu, Latincede bulut anlamında",
+    "location_or_function": "Galaksilerin sarmal kollarında yeni yıldızların doğmasını sağlar",
+    "distinctive_feature": "İçindeki genç yıldızların ışığıyla aydınlandığında pembe, mavi, mor ve altın tonlarında muhteşem desenler oluşturur.",
+    "fascinating_detail": "Orion takımyıldızındaki en parlak örneği o kadar büyüktür ki karanlık bir gecede dürbünle bile küçük puslu bir bulut gibi görülebilir."
+  },
+  {
+    "tr": "Pulsar",
+    "en": "Pulsar",
+    "ku": "Pûlsar",
+    "description": "Pulsar, çok hızlı dönen ve kutuplarından uzaya deniz feneri gibi düzenli radyo veya ışık demetleri yayan son derece yoğun nötron yıldızıdır. Evrenin en hassas kozmik saatleri arasında yer alır.",
+    "classification_or_origin": "Hızla dönen manyetik nötron yıldızı, 1967'de Jocelyn Bell Burnell keşfetti",
+    "location_or_function": "Süpernova kalıntılarında bulunur, uzayda hassas zaman ve yön referansıdır",
+    "distinctive_feature": "Kendi ekseni etrafında saniyede yüzlerce kez dönebilir ve her dönüşte Dünya'ya düzenli bir sinyal nabzı gönderir.",
+    "fascinating_detail": "İlk keşfedildiğinde sinyalleri o kadar düzenliydi ki bilim insanları kısa bir süre bunun uzaylılardan gelen bir mesaj olabileceğini düşünüp şakayla 'LGM-1' adını vermişlerdi."
+  },
+  {
+    "tr": "Kuasar",
+    "en": "Quasar",
+    "ku": "Kûasar",
+    "description": "Kuasar, çok uzak galaksilerin merkezinde bulunan süper kütleli kara deliklerin etrafındaki gazları hızla yutarken çıkardığı olağanüstü parlak ışık kaynağıdır. Evrenin bilinen en parlak gök cisimlerindendir.",
+    "classification_or_origin": "Aktif galaksi çekirdeği, erken evrenin en güçlü enerji kaynakları",
+    "location_or_function": "Milyarlarca ışık yılı uzaktaki genç galaksilerin merkezlerinde parlar",
+    "distinctive_feature": "Küçücük bir bölge olmasına rağmen yüzlerce normal galaksinin toplamından bile daha parlak enerji yayabilir.",
+    "fascinating_detail": "Bizden milyarlarca ışık yılı uzakta oldukları için onların ışığı Dünya'ya ulaştığında aslında evrenin çok genç olduğu dönemleri görürüz."
+  },
+  {
+    "tr": "Karanlık Madde",
+    "en": "Dark matter",
+    "ku": "Madeya Tarî",
+    "description": "Karanlık Madde, ışığı hiç yaymayan, yansıtmayan veya soğurmayan ama güçlü kütleçekimiyle galaksileri bir arada tutan gizemli ve görünmez uzay maddesidir. Modern astronominin en büyük bulmacalarından biridir.",
+    "classification_or_origin": "Görünmez kozmik madde türü, evrenin yaklaşık yüzde yirmi yedisi",
+    "location_or_function": "Galaksilerin etrafında görünmez bir iskelet oluşturarak dağılmalarını önler",
+    "distinctive_feature": "Teleskoplarla doğrudan görülemez ama yıldızların hızları ve ışığın bükülmesi üzerindeki çekim etkisiyle varlığı kanıtlanır.",
+    "fascinating_detail": "Bilim insanları bu görünmez çekim gücü olmasaydı hızla dönen galaksilerin yıldızlarının tıpkı dönen bir şemsiyedeki su damlaları gibi uzaya savrulacağını hesaplamıştır."
+  },
+  {
+    "tr": "Yerçekimi",
+    "en": "Gravity",
+    "ku": "Kêşeya erdê",
+    "description": "Yerçekimi, kütlesi olan her şeyin birbirini çekmesini sağlayan görünmez doğa kuvvetidir. Ayaklarımızın yere sağlam basmasını, zıplayınca tekrar geri inmemizi ve gezegenlerin yörüngede kalmasını o sağlar.",
+    "classification_or_origin": "Temel doğa kuvveti, Isaac Newton ve Albert Einstein tarafından açıklandı",
+    "location_or_function": "Evrenin her yerinde etkilidir, gök cisimlerini küre şeklinde ve yörüngede tutar",
+    "distinctive_feature": "Bir gök cisminin kütlesi ne kadar büyükse uyguladığı bu görünmez çekme kuvveti de o kadar güçlü olur.",
+    "fascinating_detail": "Ay'daki çekim kuvveti Dünya'dakinin yalnızca altıda biri kadar olduğu için orada aynı güçle zıplasanız altı kat daha yükseğe çıkabilirsiniz."
+  },
+  {
+    "tr": "Atmosfer",
+    "en": "Atmosphere",
+    "ku": "Atmosfer",
+    "description": "Atmosfer, Dünya'mızı ince ve koruyucu bir battaniye gibi çepeçevre saran gaz katmanıdır. Bize nefes alacak oksijen sağlar, hava olaylarını oluşturur ve göktaşlarını yanarak küçültüp gezegenimizi korur.",
+    "classification_or_origin": "Gezegensel gaz tabakası, yüzde 78 azot ve yüzde 21 oksijen içerir",
+    "location_or_function": "Dünya yüzeyinden uzaya doğru katmanlar halinde yükselerek yaşamı korur",
+    "distinctive_feature": "Troposfer, stratosfer ve termosfer gibi farklı sıcaklıklara sahip beş ana katmandan oluşur.",
+    "fascinating_detail": "Gündüzleri gökyüzünün masmavi görünmesinin nedeni, güneş ışığındaki mavi rengin bu gaz tabakasındaki moleküller tarafından her yöne saçılmasıdır."
+  },
+  {
+    "tr": "Ozon Tabakası",
+    "en": "Ozone layer",
+    "ku": "Çîna Ozonê",
+    "description": "Ozon Tabakası, Dünya atmosferinin üst katmanlarında bulunan ve Güneş'ten gelen zararlı morötesi ışınları süzen doğal bir güneş gözlüğü gibidir. Yeryüzündeki tüm canlıların ve bitkilerin sağlıklı yaşamasını korur.",
+    "classification_or_origin": "Stratosfer gaz kuşağı, üç oksijen atomlu moleküllerden oluşur",
+    "location_or_function": "Yerden yaklaşık 15 ile 35 kilometre yükseklikte doğal kalkan görevi görür",
+    "distinctive_feature": "Üç oksijen atomunun birleşmesiyle oluşan moleküller zararlı radyasyonun neredeyse tamamını emerek aşağıya geçirmez.",
+    "fascinating_detail": "Dünyadaki tüm ülkeler zararlı spreyleri yasaklayan Montreal Protokolü'nde anlaştığı için bu koruyucu kalkan yıllar içinde başarıyla kendini onarmaya başlamıştır."
+  },
+  {
+    "tr": "Gündönümü",
+    "en": "Solstice",
+    "ku": "Rojveger",
+    "description": "Gündönümü, Dünya'nın eğik ekseni nedeniyle yılda iki kez, 21 Haziran ve 21 Aralık tarihlerinde yaşanan en uzun gündüz ile en uzun gece anıdır. Yaz ve kış mevsimlerinin astronomik başlangıcını işaretler.",
+    "classification_or_origin": "Mevsimsel astronomi olayı, yılda iki kez gerçekleşir",
+    "location_or_function": "Kuzey ve Güney Yarımküre'de yaz ile kış başlangıçlarını belirler",
+    "distinctive_feature": "Güneş gökyüzünde ulaşabileceği en yüksek ya da en alçak noktaya gelir ve gün uzunluğu zirveye ulaşır.",
+    "fascinating_detail": "Latince kökenli 'solstice' sözcüğü 'Güneş'in durması' anlamına gelir çünkü o günlerde Güneş birkaç gün boyunca gökte aynı noktada duruyormuş gibi görünür."
+  },
+  {
+    "tr": "Ekinoks",
+    "en": "Equinox",
+    "ku": "Şevrojwekhevî",
+    "description": "Ekinoks, yılda iki kez 21 Mart ve 23 Eylül tarihlerinde Güneş ışınlarının Ekvator'a tam dik düşmesiyle tüm dünyada gece ve gündüz sürelerinin eşitlendiği özel astronomi günüdür. İlkbahar ve sonbaharı başlatır.",
+    "classification_or_origin": "Mevsimsel astronomi olayı, ilkbahar ve sonbahar dönüm noktası",
+    "location_or_function": "Dünya genelinde 12 saat gündüz ve 12 saat gece dengesini oluşturur",
+    "distinctive_feature": "Yılın yalnızca bu iki gününde Güneş dünyanın her yerinden tam doğudan doğar ve tam batıdan batar.",
+    "fascinating_detail": "Antik uygarlıklar bu özel günleri tarım takvimi olarak kullanmış ve tapınaklarını tam bu günün güneş ışığına göre hizalamışlardır."
+  },
+  {
+    "tr": "Güneş Tutulması",
+    "en": "Solar eclipse",
+    "ku": "Rojgirtin",
+    "description": "Güneş Tutulması, Ay'ın yörüngesinde hareket ederken Dünya ile Güneş'in tam arasına girerek gündüz ortasında Güneş'in ışığını kısa süreliğine örtmesiyle oluşan nefes kesici gök olayıdır. Bu olaya kesinlikle çıplak gözle değil, özel filtreli gözlükle bakılmalıdır.",
+    "classification_or_origin": "Astronomik hizalanma olayı, yalnızca Yeni Ay evresinde olur",
+    "location_or_function": "Dünya üzerinde dar bir şerit boyunca gündüzü birkaç dakikalığına geceye çevirir",
+    "distinctive_feature": "Tam örtülme anında gündüz vakti hava kararır, kuşlar sessizleşir ve yıldızımızın etrafındaki parlak beyaz taç tabakası görünür.",
+    "fascinating_detail": "Yıldızımız uydumuzdan 400 kat büyük ama aynı zamanda 400 kat daha uzak olduğu için gökyüzünde ikisi şaşırtıcı biçimde neredeyse aynı boyda görünür."
+  },
+  {
+    "tr": "Ay Tutulması",
+    "en": "Lunar eclipse",
+    "ku": "Heyvgirtin",
+    "description": "Ay Tutulması, Dünya'nın Güneş ile uydumuzun tam arasına girmesiyle gezegenimizin kocaman gölgesinin Dolunay üzerine düşmesi olayıdır. Özel bir gözlüğe gerek olmadan gece gökyüzünden güvenle izlenebilir.",
+    "classification_or_origin": "Astronomik gölge olayı, yalnızca Dolunay evresinde gerçekleşir",
+    "location_or_function": "Dünya'nın gece yaşanan yarısının tamamından saatlerce izlenebilir",
+    "distinctive_feature": "Gezegenimizin gölgesine tam girdiğinde tamamen kararmaz, bakır kırmızısı sıcak bir renge bürünür.",
+    "fascinating_detail": "Kızıl görünmesinin sebebi, Dünya'nın atmosferinden süzülen tüm gün doğumu ve gün batımı ışıklarının aynı anda üzerine yansımasıdır."
+  },
+  {
+    "tr": "Kutup Işıkları",
+    "en": "Aurora",
+    "ku": "Ronahiyên Qutbê",
+    "description": "Kutup Işıkları, Güneş'ten gelen yüklü parçacıkların Dünya'nın manyetik alanı tarafından kuzey ve güney kutuplarına yönlendirilip atmosfer gazlarıyla çarpışması sonucu gece gökyüzünde oluşan büyülü renk perdeleridir.",
+    "classification_or_origin": "Manyetosferik gök olayı, kuzeyde Aurora Borealis, güneyde Aurora Australis",
+    "location_or_function": "Norveç, İzlanda, Kanada ve Antarktika gökyüzünde görsel şölen sunar",
+    "distinctive_feature": "Karanlık gece göğünde yeşil, mor, pembe ve mavi renkli dev ışıklı tül perdeler gibi dalgalanarak dans eder.",
+    "fascinating_detail": "Yeşil rengi oksijen gazı, mor ve mavi tonları ise azot gazı oluşturur; ayrıca Jüpiter ve Satürn'ün kutuplarında da benzer ışık dansları yaşanır."
+  },
+  {
+    "tr": "Takımyıldız",
+    "en": "Constellation",
+    "ku": "Komstêrk",
+    "description": "Takımyıldız, eski insanların gece gökyüzünde birbirine yakın görünen yıldızları hayali çizgilerle birleştirerek hayvan, kahraman veya nesne şekillerine benzettiği yıldız gruplarıdır. Denizcilere ve gezginlere yön bulmada rehberlik etmiştir.",
+    "classification_or_origin": "Gökyüzü haritalama sistemi, uluslararası 88 resmi bölgeye ayrılır",
+    "location_or_function": "Astronomların gökyüzündeki gök cisimlerinin adresini bulmasına yarar",
+    "distinctive_feature": "Yıldızları Dünya'dan bakınca yan yanaymış gibi görünse de aslında uzayda birbirlerinden çok farklı uzaklıklarda yer alırlar.",
+    "fascinating_detail": "Dünya kendi ekseni etrafında ve Güneş çevresinde döndükçe mevsimlere göre gece gökyüzünde farklı gruplar sahneye çıkar."
+  },
+  {
+    "tr": "Büyük Ayı",
+    "en": "Ursa Major",
+    "ku": "Hirça Mezin",
+    "description": "Büyük Ayı, Kuzey Yarımküre gökyüzünde yıl boyunca en kolay tanınan ve içinde ünlü yedi yıldızlı kepçe şeklini barındıran görkemli takımyıldızdır. Yön bulmak isteyen herkesin ilk öğrendiği gökyüzü haritasıdır.",
+    "classification_or_origin": "Kuzey gökyüzü takımyıldızı, gökteki üçüncü en büyük yıldız bölgesi",
+    "location_or_function": "Kuzey gökyüzünde yer alır, Kutup Yıldızı'nı bulmak için işaretçi görevi görür",
+    "distinctive_feature": "En parlak yedi yıldızı, gökyüzünde uzun saplı büyük bir cezve veya kepçe biçimi oluşturur.",
+    "fascinating_detail": "Kepçesinin uçtaki iki yıldızını düz bir çizgiyle beş kat ileriye uzattığınızda doğrudan kuzeyi gösteren yıldızı kolayca bulursunuz."
+  },
+  {
+    "tr": "Küçük Ayı",
+    "en": "Ursa Minor",
+    "ku": "Hirça Biçûk",
+    "description": "Küçük Ayı, Kuzey Yarımküre'de yılın her gecesi görülebilen ve sapının en ucunda ünlü Kutup Yıldızı'nı taşıyan minik kepçe şeklindeki takımyıldızdır. Tarih boyunca denizcilerin en güvenilir pusulası olmuştur.",
+    "classification_or_origin": "Kuzey kutbu çevresi takımyıldızı, antik çağdan beri bilinir",
+    "location_or_function": "Kuzey gök kutbunu işaret ederek yön bulmayı sağlar",
+    "distinctive_feature": "Yedi yıldızdan oluşan daha küçük ve biraz daha soluk bir kepçe şeklindedir; sapının ucundaki yıldız hep kuzeyde sabit durur.",
+    "fascinating_detail": "Gece boyunca diğer tüm yıldızlar dönerken bu küçük kepçe sapının ucundaki sabit nokta etrafında dev bir saat ibresi gibi döner."
+  },
+  {
+    "tr": "Orion",
+    "en": "Orion (constellation)",
+    "ku": "Oryon",
+    "description": "Orion, kış gecelerinde gökyüzünü süsleyen, ortasında yan yana dizilmiş üç parlak yıldızdan oluşan kemeriyle hemen tanınan en görkemli takımyıldızlardan biridir. Avcı takımyıldızı olarak da adlandırılır.",
+    "classification_or_origin": "Ekvatoral takımyıldız, dünyanın hem kuzeyinden hem güneyinden görülür",
+    "location_or_function": "Kış gökyüzünün en belirgin yıldız rehberi ve yıldız doğum bölgesi",
+    "distinctive_feature": "İki parlak omuz yıldızı, iki ayak yıldızı ve tam ortada cetvelle çizilmiş gibi düz sıradaki üç kemer yıldızıyla tanınır.",
+    "fascinating_detail": "Sol üst omzundaki dev kırmızı yıldız Betelgeuse o kadar büyüktür ki Güneş'imizin yerine konsaydı Dünya'yı ve Mars'ı içine alırdı."
+  },
+  {
+    "tr": "Kutup Yıldızı",
+    "en": "Polaris",
+    "ku": "Stêrka Bakur",
+    "description": "Kutup Yıldızı, Dünya'nın kuzey dönme ekseniyle neredeyse tam aynı hizada bulunduğu için gece boyunca yerini hiç değiştirmeden daima kuzeyi gösteren sadık rehber yıldızdır. Bilimsel adı Polaris'tir.",
+    "classification_or_origin": "Üçlü yıldız sistemi, Dünya'dan yaklaşık 430 ışık yılı uzakta",
+    "location_or_function": "Kuzey Yarımküre'de pusulasız yön bulmak için kullanılan doğal işaret",
+    "distinctive_feature": "Gökyüzündeki diğer tüm yıldızlar gece ilerledikçe hareket ederken o tek başına aynı noktada sabit parlar.",
+    "fascinating_detail": "Yaygın inanışın aksine gökyüzünün en parlak yıldızı değildir; çıplak gözle görülen en parlak yıldızlar arasında yaklaşık ellinci sıradadır."
+  },
+  {
+    "tr": "Exoplanet",
+    "en": "Exoplanet",
+    "ku": "Gerstêrka Derve",
+    "description": "Exoplanet, Güneş Sistemi'mizin dışında, uzaktaki başka yıldızların etrafında dönen ötegezegenlere verilen bilimsel addır. Bilim insanları uzay teleskoplarıyla bunların arasında Dünya gibi yaşanabilir dünyalar aramaktadır.",
+    "classification_or_origin": "Güneş dışı gezegen, ilk kesin keşif 1990'larda yapıldı",
+    "location_or_function": "Samanyolu'ndaki diğer yıldızların çevresinde dönen uzak dünyalar",
+    "distinctive_feature": "Kendi yıldızının önünden geçerken yıldızın ışığında oluşturduğu minicik kararma ölçülerek keşfedilir.",
+    "fascinating_detail": "Bugüne kadar beş binden fazla yeni dünya keşfedildi; bazıları tamamen elmas açısından zengin, bazılarında ise erimiş cam yağmurları yağıyor olabilir."
+  },
+  {
+    "tr": "Yıldız Tozu",
+    "en": "Cosmic dust",
+    "ku": "Toza Stêrkan",
+    "description": "Yıldız Tozu, ömrünü tamamlayan yıldızların uzaya savurduğu ve zamanla birleşerek yeni yıldızları, gezegenleri ve hatta canlıların yapı taşlarını oluşturan mikroskobik kozmik taneciklerdir.",
+    "classification_or_origin": "Kozmik madde, yıldız rüzgarları ve süpernovalardan üretilir",
+    "location_or_function": "Galaksiler arasında süzülür, yeni gezegen ve yaşam moleküllerinin ham maddesidir",
+    "distinctive_feature": "İnsan saç telinden binlerce kat ince karbon, silikat ve demir zerrelerinden oluşur.",
+    "fascinating_detail": "Vücudumuzdaki kalsiyum, karbon ve demir atomları milyarlarca yıl önce yaşamış eski yıldızların uzaya saçtığı bu taneciklerden gelmektedir."
+  },
+  {
+    "tr": "Gökadası Kümesi",
+    "en": "Galaxy cluster",
+    "ku": "Koma Galaksiyan",
+    "description": "Gökadası Kümesi, yüzlerce hatta binlerce galaksinin güçlü kütleçekimiyle bir arada toplandığı evrendeki en büyük kozmik şehirlerdir. Aralarındaki boşluk çok sıcak gazlar ve görünmez karanlık maddeyle doludur.",
+    "classification_or_origin": "Büyük ölçekli evren yapısı, kütleçekimine bağlı dev galaksi topluluğu",
+    "location_or_function": "Evrenin kozmik ağını oluşturan dev düğüm noktalarıdır",
+    "distinctive_feature": "Muazzam kütlesi nedeniyle arkasındaki uzak galaksilerin ışığını dev bir büyüteç merceği gibi bükebilir.",
+    "fascinating_detail": "Bizim yaşadığımız Samanyolu, Andromeda ile birlikte Yerel Grup adı verilen daha küçük bir ailenin parçası olup dev Başak topluluğunun komşusudur."
+  },
+  {
+    "tr": "Uzay Yürüyüşü",
+    "en": "Extravehicular activity",
+    "ku": "Meşa Esmanî",
+    "description": "Uzay Yürüyüşü, bir astronotun basınçlı özel kıyafetini giyerek uzay aracının ya da istasyonun dışına çıkıp boşlukta süzülerek tamir ve bilimsel montaj çalışmaları yapmasıdır. Mühendislik ve cesaret gerektiren heyecan verici bir görevdir.",
+    "classification_or_origin": "İnsanlı uzay görevi faaliyeti, ilk kez 1965'te Aleksey Leonov gerçekleştirdi",
+    "location_or_function": "Uzay istasyonu dışındaki güneş panellerini, kameraları ve teleskopları onarmak için yapılır",
+    "distinctive_feature": "Astronot uzaya sürüklenmemek için istasyona sağlam bir güvenlik halatıyla bağlı kalır ve elleriyle tutamaklardan ilerler.",
+    "fascinating_detail": "Astronotlar bu zorlu görevlere hazırlanmak için gerçek uzay kıyafetleriyle Dünya'daki dev yüzme havuzlarının dibinde saatlerce pratik yaparlar."
+  },
+  {
+    "tr": "Işık Hızı",
+    "en": "Speed of light",
+    "ku": "Leza Ronahiyê",
+    "description": "Işık Hızı, fotonların uzay boşluğunda saniyede yaklaşık 300 bin kilometre yol aldığı, evrendeki ulaşılabilir en yüksek hız sınırıdır. Hiçbir madde bu olağanüstü kozmik sınırı geçemez.",
+    "classification_or_origin": "Evrensel fizik sabiti, 'c' sembolüyle gösterilir",
+    "location_or_function": "Evrendeki zaman, mesafe ve uzay iletişiminin temel sınırını belirler",
+    "distinctive_feature": "Saniyede tam 299.792 kilometre yol alarak göz kırpma süresinde bile akıl almaz uzaklıklara ulaşır.",
+    "fascinating_detail": "Bu hızla hareket edebilseydiniz yalnızca tek bir saniye içinde Dünya'nın Ekvator çizgisi etrafında tam yedi buçuk kez tur atabilirdiniz."
+  }
+]

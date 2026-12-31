@@ -1,0 +1,422 @@
+[
+  {
+    "tr": "Domates",
+    "en": "Tomato",
+    "ku": "Firingî",
+    "description": "Domates, kırmızı ve sulu yapısıyla salataların, çorbaların ve sosların en sevilen sebzesidir. Güneşli sıcak havaları sever ve yaz aylarında bolca olgunlaşır.",
+    "classification_or_origin": "Patlıcangiller familyası, Güney Amerika kökenli",
+    "location_or_function": "Salata, çorba, salça ve sıcak yemeklerde kullanılır",
+    "distinctive_feature": "Parlak kırmızı ince kabuğu ve içinde çok sayıda küçük çekirdeği bulunur.",
+    "fascinating_detail": "Botanik bilimine göre tohumlu bir meyve sayılır ama mutfaklarda hep sebze olarak kullanılır."
+  },
+  {
+    "tr": "Salatalık",
+    "en": "Cucumber",
+    "ku": "Xiyar",
+    "description": "Salatalık, serinletici ve çıtır yapısıyla özellikle yaz sofralarının vazgeçilmez sebzesidir. Büyük bölümü sudan oluştuğu için vücudun su ihtiyacına destek olur.",
+    "classification_or_origin": "Kabakgiller familyası, Güney Asya kökenli",
+    "location_or_function": "Kahvaltılarda, cacıkta, turşuda ve taze salatalarda yenir",
+    "distinctive_feature": "Dışı koyu yeşil, içi açık renkli, uzun silindir biçiminde ve bol suludur.",
+    "fascinating_detail": "Ağırlığının yaklaşık yüzde doksan beşi sudan oluştuğu için doğal bir serinleticidir."
+  },
+  {
+    "tr": "Havuç",
+    "en": "Carrot",
+    "ku": "Gêzer",
+    "description": "Havuç, toprağın altında büyüyen tatlı ve kütür kütür bir kök sebzedir. İçerdiği A vitamini sayesinde göz sağlığını korumaya yardımcı olur.",
+    "classification_or_origin": "Maydanozgiller familyası, Orta Asya kökenli kök sebze",
+    "location_or_function": "Çiğ olarak, salatalarda, çorbalarda ve keklerde tüketilir",
+    "distinctive_feature": "Koniyi andıran parlak turuncu bir köke ve üstünde tüylü yeşil yapraklara sahiptir.",
+    "fascinating_detail": "Yüzlerce yıl önce ilk yetiştirilen türleri turuncu değil, mor ve sarı renkteydi."
+  },
+  {
+    "tr": "Patates",
+    "en": "Potato",
+    "ku": "Kartol",
+    "description": "Patates, toprağın altında yumru şeklinde yetişen ve dünyada en çok tüketilen besleyici sebzelerden biridir. Haşlama, püre ve fırın yemekleriyle çok çeşitli tariflere uyar.",
+    "classification_or_origin": "Patlıcangiller familyası, And Dağları kökenli yumru sebze",
+    "location_or_function": "Enerji veren temel mutfak besini olarak tüm dünyada pişirilir",
+    "distinctive_feature": "İnce kahverengimsi kabuğunun altında nişasta bakımından zengin sarımsı beyaz bir içi vardır.",
+    "fascinating_detail": "1995 yılında uzay mekiğinde yetiştirilen ilk sebze olarak tarihe geçmiştir."
+  },
+  {
+    "tr": "Soğan",
+    "en": "Onion",
+    "ku": "Pîvaz",
+    "description": "Soğan, kat kat yapraklardan oluşan ve yemeklere güçlü bir lezzet katan temel bir mutfak sebzesidir. Hem çiğ olarak salatalarda hem de pişirilerek yemeklerin tabanında kullanılır.",
+    "classification_or_origin": "Nergisgiller familyası, Orta Asya kökenli soğanlı bitki",
+    "location_or_function": "Neredeyse tüm tencere yemeklerine tat ve koku verir",
+    "distinctive_feature": "Kağıdı andıran kuru dış kabuğunun altında iç içe geçmiş beyaz halkalar yer alır.",
+    "fascinating_detail": "Doğranırken havaya karışan doğal kükürtlü bileşikler gözlerin yaşarmasına yol açar."
+  },
+  {
+    "tr": "Biber",
+    "en": "Bell pepper",
+    "ku": "Îsot",
+    "description": "Biber, tatlıdan çok acıya kadar pek çok farklı çeşidi bulunan renkli ve vitamin dolu bir sebzedir. C vitamini bakımından oldukça zengin olduğu için bağışıklığı destekler.",
+    "classification_or_origin": "Patlıcangiller familyası, Orta ve Güney Amerika kökenli",
+    "location_or_function": "Dolma, kızartma, salata ve baharat yapımında kullanılır",
+    "distinctive_feature": "İçi boşluklu yapısında beyaz çekirdekler taşır ve yeşil, sarı, turuncu ya da kırmızı renkte olabilir.",
+    "fascinating_detail": "Acı türlerindeki kapsaisin maddesi, kuşlar tarafından hissedilmediği için kuşlar acı çekmeden yiyebilir."
+  },
+  {
+    "tr": "Patlıcan",
+    "en": "Eggplant",
+    "ku": "Bacanê reş",
+    "description": "Patlıcan, parlak mor kabuğu ve yumuşak iç dokusuyla Türk mutfağının en sevilen yaz sebzelerinden biridir. Karnıyarık, imambayıldı ve közleme gibi yemeklerin başrolündedir.",
+    "classification_or_origin": "Patlıcangiller familyası, Hindistan kökenli",
+    "location_or_function": "Közlenerek, fırınlanarak veya tencere yemeklerinde pişirilir",
+    "distinctive_feature": "Süngerimsi açık renkli iç dokusu ve koyu mor parlak kabuğuyla kolayca tanınır.",
+    "fascinating_detail": "Bazı eski çeşitleri küçük ve beyaz olduğu için İngilizcede 'yumurta bitkisi' anlamına gelen bir ad almıştır."
+  },
+  {
+    "tr": "Sarımsak",
+    "en": "Garlic",
+    "ku": "Sîr",
+    "description": "Sarımsak, küçük dişlerden oluşan keskin kokulu ve çok faydalı bir sebzedir. Yemeklere eşsiz bir aroma katmasının yanında doğal bir koruyucu besin olarak bilinir.",
+    "classification_or_origin": "Nergisgiller familyası, Orta Asya kökenli",
+    "location_or_function": "Çorba, sos, yoğurtlu meze ve et yemeklerine lezzet katar",
+    "distinctive_feature": "Beyaz ince bir zarın içinde bir araya toplanmış çok sayıda küçük dişten oluşur.",
+    "fascinating_detail": "Antik Mısır'da piramitleri inşa eden işçilere güç vermesi için düzenli olarak dağıtıldığı kayıtlara geçmiştir."
+  },
+  {
+    "tr": "Pırasa",
+    "en": "Leek",
+    "ku": "Pirase",
+    "description": "Pırasa, kış aylarında yetişen, uzun silindir gövdeli ve hafif tatlımsı bir sebzedir. Zeytinyağlı yemeklerde ve börek içlerinde sıkça tercih edilir.",
+    "classification_or_origin": "Nergisgiller familyası, Akdeniz ve Yakın Doğu kökenli",
+    "location_or_function": "Kış mevsiminde zeytinyağlı yemek, çorba ve böreklerde kullanılır",
+    "distinctive_feature": "Alt kısmı beyaz, üst yaprakları ise uzun şeritler halinde koyu yeşil olan katmanlı bir gövdesi vardır.",
+    "fascinating_detail": "Galler ülkesinin ulusal sembollerinden biridir ve binlerce yıldır kutlamalarda simge olarak taşınır."
+  },
+  {
+    "tr": "Ispanak",
+    "en": "Spinach",
+    "ku": "Îspenax",
+    "description": "Ispanak, demir ve vitaminlerle dolu koyu yeşil yapraklı çok sağlıklı bir kış sebzesidir. Böreklerde, yemeklerde ve taze salatalarda afiyetle yenir.",
+    "classification_or_origin": "Horozibiğigiller familyası, İran kökenli yapraklı sebze",
+    "location_or_function": "Kas ve kan sağlığını destekleyen kış yemekleri ve böreklerde kullanılır",
+    "distinctive_feature": "Yumuşak, etli ve koyu yeşil yaprakları kısa saplar üzerinde demet halinde büyür.",
+    "fascinating_detail": "Ünlü çizgi film kahramanı Temel Reis sayesinde dünya çapında çocukların en çok tanıdığı yeşil sebze olmuştur."
+  },
+  {
+    "tr": "Lahana",
+    "en": "Cabbage",
+    "ku": "Kelem",
+    "description": "Lahana, geniş yaprakları birbirinin üzerine sıkıca sarılarak top şeklini alan dayanıklı bir kış sebzesidir. Beyaz ve mor çeşitleriyle sarma, turşu ve salatalarda kullanılır.",
+    "classification_or_origin": "Turpgiller familyası, Avrupa kökenli yapraklı sebze",
+    "location_or_function": "Sarma, kapuska, turşu ve kış salatalarının temel malzemesidir",
+    "distinctive_feature": "İri ve yuvarlak başını oluşturan yapraklar merkezde sıkıca kat kat dizilir.",
+    "fascinating_detail": "Mor çeşidinin suyu asitli veya bazlı sıvılarla karıştığında pembe, mavi ya da yeşile dönerek doğal deney malzemesi olur."
+  },
+  {
+    "tr": "Karnabahar",
+    "en": "Cauliflower",
+    "ku": "Qernabîhar",
+    "description": "Karnabahar, küçük beyaz bulutları andıran çiçek başlarından oluşan besleyici bir kış sebzesidir. Fırında, haşlamada ve çorbalarda kolayca hazırlanır.",
+    "classification_or_origin": "Turpgiller familyası, Akdeniz kökenli çiçek sebzesi",
+    "location_or_function": "Kış sofralarında fırın, haşlama ve çorba yemeklerinde tüketilir",
+    "distinctive_feature": "Geniş yeşil yaprakların ortasında sıkıca birleşmiş bembeyaz çiçek tomurcukları bulunur.",
+    "fascinating_detail": "En çok beyaz rengiyle bilinse de doğada mor, turuncu ve parlak yeşil çeşitleri de yetişir."
+  },
+  {
+    "tr": "Brokoli",
+    "en": "Broccoli",
+    "ku": "Brokolî",
+    "description": "Brokoli, minik yeşil ağaçlara benzeyen görüntüsüyle çocukların hemen ilgisini çeken süper sağlıklı bir sebzedir. C vitamini ve lif bakımından son derece zengindir.",
+    "classification_or_origin": "Turpgiller familyası, İtalya kökenli çiçek sebzesi",
+    "location_or_function": "Buharda pişirilerek, çorba yapılarak veya salatalara eklenerek yenir",
+    "distinctive_feature": "Kalın yeşil bir sapın tepesinde yoğun ve koyu yeşil küçük çiçek tomurcukları yer alır.",
+    "fascinating_detail": "Adı İtalyancada 'küçük filiz' veya 'dalcık' anlamına gelen bir sözcükten türemiştir."
+  },
+  {
+    "tr": "Fasulye",
+    "en": "Green bean",
+    "ku": "Fasûlî",
+    "description": "Fasulye, hem taze yeşil kabuğuyla hem de kuru taneleriyle sofralarımızda sıkça yer alan besleyici bir baklagildir. Protein ve lif açısından güçlü bir kaynaktır.",
+    "classification_or_origin": "Baklagiller familyası, Amerika kıtası kökenli",
+    "location_or_function": "Zeytinyağlı taze yemeklerde ve sıcak kuru baklagil yemeklerinde pişirilir",
+    "distinctive_feature": "Uzun yeşil kılıflarının içinde sıralanmış böbrek biçimli tohumlar taşır.",
+    "fascinating_detail": "Tırmanıcı türlerinin gövdeleri bir desteğe sarıldığında her zaman saat yönünün tersine döner."
+  },
+  {
+    "tr": "Bezelye",
+    "en": "Pea",
+    "ku": "Polik",
+    "description": "Bezelye, yeşil kılıfların içinde inci gibi dizilmiş tatlı ve yuvarlak tohumlardan oluşan bir sebzedir. Pilavlara, garnitürlere ve tencere yemeklerine renk katar.",
+    "classification_or_origin": "Baklagiller familyası, Yakın Doğu ve Akdeniz kökenli",
+    "location_or_function": "Garnitür, çorba, pilav ve sebze yemeklerinde kullanılır",
+    "distinctive_feature": "Hafif tatlı, parlak yeşil ve tam yuvarlak taneleri tek bir kabuk içinde yan yana dizilir.",
+    "fascinating_detail": "Bilim insanı Gregor Mendel, kalıtım ve genetik yasalarını bu bitkinin tanelerini inceleyerek keşfetmiştir."
+  },
+  {
+    "tr": "Mercimek",
+    "en": "Lentil",
+    "ku": "Nîsk",
+    "description": "Mercimek, küçük disk şeklindeki taneleriyle çorbaların ve köftelerin baş tacı olan çok besleyici bir baklagildir. Kırmızı, yeşil ve sarı renkli çeşitleri bulunur.",
+    "classification_or_origin": "Baklagiller familyası, Yakın Doğu kökenli bakliyat",
+    "location_or_function": "Protein deposu çorba, salata ve yemeklerin ana malzemesidir",
+    "distinctive_feature": "İki yüzü hafif bombeli minik mercek şeklindeki kuru taneleri kısa sürede pişer.",
+    "fascinating_detail": "Gözlük ve teleskop camlarına verilen 'mercek' adı, şeklinin bu küçük taneye benzemesinden gelir."
+  },
+  {
+    "tr": "Nohut",
+    "en": "Chickpea",
+    "ku": "Nok",
+    "description": "Nohut, yüksek protein ve lif içeriğiyle vücuda uzun süre enerji veren yuvarlak taneli bir baklagildir. Yemeklerde, humusta ve kavrularak leblebi yapımında kullanılır.",
+    "classification_or_origin": "Baklagiller familyası, Güneydoğu Anadolu ve Orta Doğu kökenli",
+    "location_or_function": "Sulu yemek, humus, pilav üstü ve atıştırmalık leblebi yapımında değerlendirilir",
+    "distinctive_feature": "Krem rengi yuvarlak tanelerinin bir ucunda gagayı andıran küçük bir çıkıntı vardır.",
+    "fascinating_detail": "İnsanların yaklaşık on bin yıl önce tarımını yapmaya başladığı en eski kültür bitkilerinden biridir."
+  },
+  {
+    "tr": "Turp",
+    "en": "Radish",
+    "ku": "Tivir",
+    "description": "Turp, hafif acımsı ve ferah tadıyla kış salatalarına çıtırlık katan bir kök sebzedir. Kırmızı, siyah ve beyaz çeşitleri toprağın altında hızla büyür.",
+    "classification_or_origin": "Turpgiller familyası, Doğu Akdeniz ve Asya kökenli kök sebze",
+    "location_or_function": "Salatalarda rendelenerek veya dilimlenerek çiğ tüketilir",
+    "distinctive_feature": "Dış kabuğu kırmızı, mor ya da siyah olabilirken içi bembeyaz ve çıtırdır.",
+    "fascinating_detail": "Tohumu ekildikten sonra yalnızca üç dört hafta içinde hasat edilebilecek kadar hızlı büyür."
+  },
+  {
+    "tr": "Pancar",
+    "en": "Beetroot",
+    "ku": "Silq",
+    "description": "Pancar, koyu bordo rengi ve hafif tatlı lezzetiyle toprağın altında yetişen çok sağlıklı bir kök sebzedir. Salatalara, turşulara ve çorbalara canlı bir renk verir.",
+    "classification_or_origin": "Horozibiğigiller familyası, Akdeniz kıyıları kökenli kök sebze",
+    "location_or_function": "Haşlanarak salata, turşu ve doğal gıda renklendiricisi olarak kullanılır",
+    "distinctive_feature": "Kesildiğinde elleri bile boyayabilen yoğun koyu kırmızı mor bir özsuya sahiptir.",
+    "fascinating_detail": "Doğal rengi o kadar güçlüdür ki eski çağlarda kumaş boyamak ve boya üretmek için bile kullanılmıştır."
+  },
+  {
+    "tr": "Kereviz",
+    "en": "Celery",
+    "ku": "Kerewîz",
+    "description": "Kereviz, hem yumru kökü hem de çıtır yeşil saplarıyla tüketilen aromatik bir kış sebzesidir. Kendine özgü hoş kokusuyla zeytinyağlı yemeklere ve çorbalara derinlik katar.",
+    "classification_or_origin": "Maydanozgiller familyası, Akdeniz havzası kökenli",
+    "location_or_function": "Zeytinyağlı yemeklerde, çorbalarda ve taze salatalarda kullanılır",
+    "distinctive_feature": "Pürüzlü krem renkli yuvarlak bir kök yumrusu ve kokulu uzun yeşil sapları bulunur.",
+    "fascinating_detail": "Antik Yunan'da spor müsabakalarını kazanan atletlere bu bitkinin yapraklarından örülmüş taçlar verilirdi."
+  },
+  {
+    "tr": "Enginar",
+    "en": "Artichoke",
+    "ku": "Engînar",
+    "description": "Enginar, kat kat yeşil yaprakların koruduğu yumuşak çanak kısmıyla bilinen bahar sebzesidir. Özellikle Ege mutfağında zeytinyağlı yemeklerin yıldızıdır.",
+    "classification_or_origin": "Papatyagiller familyası, Akdeniz kökenli çiçek tomurcuğu",
+    "location_or_function": "İlkbaharda zeytinyağlı yemek ve dolma olarak hazırlanır",
+    "distinctive_feature": "Kozalağı andıran sıkı yaprakların ortasında yenilebilir etli bir kalp bölümü bulunur.",
+    "fascinating_detail": "Aslında henüz açmamış dev bir çiçek tomurcuğudur; toplanmazsa göz alıcı parlak mor bir çiçeğe dönüşür."
+  },
+  {
+    "tr": "Kuşkonmaz",
+    "en": "Asparagus",
+    "ku": "Mêrûj",
+    "description": "Kuşkonmaz, ilkbaharda topraktan mızrak gibi yükselen ince ve çıtır filizleriyle tanınan bir sebzedir. Fırında, ızgarada veya çorbalarda kısa sürede pişer.",
+    "classification_or_origin": "Kuşkonmazgiller familyası, Avrupa ve Batı Asya kökenli",
+    "location_or_function": "Izgara, sote, omlet ve sebze çorbalarında kullanılır",
+    "distinctive_feature": "Uzun, düz yeşil gövdesinin ucunda küçük pullu bir tomurcuk başı bulunur.",
+    "fascinating_detail": "Uygun sıcaklıktaki bahar günlerinde tek bir günde neredeyse on beş santimetre uzayabilir."
+  },
+  {
+    "tr": "Bamya",
+    "en": "Okra",
+    "ku": "Bamye",
+    "description": "Bamya, küçük ve ince tüylü yeşil meyveleriyle yaz aylarında yetişen geleneksel bir sebzedir. Limonlu sulu yemeğiyle Anadolu mutfağında çok sevilir.",
+    "classification_or_origin": "Ebegümecigiller familyası, Doğu Afrika kökenli",
+    "location_or_function": "Taze veya kurutulmuş olarak tencere yemeklerinde pişirilir",
+    "distinctive_feature": "Beş köşeli kesiti, ucu sivri külah biçimi ve içinde dizili küçük beyaz tohumları vardır.",
+    "fascinating_detail": "Kesildiğinde çıkan doğal jölemsi madde, yemeklerin suyunu kıvamlı hale getirmek için kullanılır."
+  },
+  {
+    "tr": "Marul",
+    "en": "Lettuce",
+    "ku": "Xas",
+    "description": "Marul, gevrek ve taze yeşil yapraklarıyla salataların temelini oluşturan serinletici bir sebzedir. Hafifliği ve yüksek su oranıyla sindirimi rahatlatır.",
+    "classification_or_origin": "Papatyagiller familyası, Doğu Akdeniz kökenli yapraklı sebze",
+    "location_or_function": "Taze salatalarda, sandviçlerde ve dürüm içi yeşillik olarak yenir",
+    "distinctive_feature": "Geniş, hafif kıvrımlı yeşil yaprakları orta damarı boyunca gevrek bir yapı taşır.",
+    "fascinating_detail": "Ayçiçeği ve papatya ile aynı botanik aileden gelen uzak bir akrabadır."
+  },
+  {
+    "tr": "Roka",
+    "en": "Arugula",
+    "ku": "Roka",
+    "description": "Roka, hafif biberimsi ve keskin tadıyla salatalara canlılık katan yeşil yapraklı bir sebzedir. Özellikle balık sofralarının ve peynirli salataların vazgeçilmez eşlikçisidir.",
+    "classification_or_origin": "Turpgiller familyası, Akdeniz kökenli yeşillik",
+    "location_or_function": "Çiğ salatalarda, sandviçlerde ve pizzaların üzerinde servis edilir",
+    "distinctive_feature": "Kenarları girintili çıkıntılı koyu yeşil yaprakları ısırıldığında hafif acımsı bir aroma bırakır.",
+    "fascinating_detail": "Antik Roma döneminde yalnızca yemeklerde değil, tohumlarından elde edilen aromatik yağlar için de yetiştirilirdi."
+  },
+  {
+    "tr": "Tere",
+    "en": "Garden cress",
+    "ku": "Tûzik",
+    "description": "Tere, ferah ve hafif keskin tadıyla kahvaltılara ve salatalara tazelik veren bir yeşilliktir. C vitamini ve mineraller bakımından oldukça zengindir.",
+    "classification_or_origin": "Turpgiller familyası, Batı Asya kökenli yeşillik",
+    "location_or_function": "Kahvaltı tabaklarında ve yeşil salatalarda taze olarak tüketilir",
+    "distinctive_feature": "İnce sapları üzerindeki küçük yeşil yaprakları hafif hardalımsı bir tat verir.",
+    "fascinating_detail": "Nemli pamuk üzerinde bile birkaç gün içinde filizlenebildiği için okul fen deneylerinin gözde bitkisidir."
+  },
+  {
+    "tr": "Maydanoz",
+    "en": "Parsley",
+    "ku": "Bexdenûs",
+    "description": "Maydanoz, taze kokusu ve canlı yeşil yapraklarıyla çorbalardan köftelere kadar pek çok yemeği süsleyen bir yeşilliktir. Bol miktarda C vitamini içerir.",
+    "classification_or_origin": "Maydanozgiller familyası, Akdeniz kökenli aromatik ot",
+    "location_or_function": "Salata, börek içi, köfte ve çorba süslemelerinde kullanılır",
+    "distinctive_feature": "İnce sapların ucunda üç parçalı, kenarları tırtıklı parlak yeşil yaprakları vardır.",
+    "fascinating_detail": "Çiğ yapraklarını çiğnemek, soğan ve sarımsak gibi keskin kokuları hafifletmeye yardımcı olur."
+  },
+  {
+    "tr": "Dereotu",
+    "en": "Dill",
+    "ku": "Şêwit",
+    "description": "Dereotu, incecik tüy gibi yaprakları ve mis gibi ferah kokusuyla bilinen bir yeşilliktir. Cacığa, zeytinyağlı kabak yemeklerine ve poğaçalara çok yakışır.",
+    "classification_or_origin": "Maydanozgiller familyası, Akdeniz ve Batı Asya kökenli ot",
+    "location_or_function": "Yoğurtlu mezelerde, poğaçalarda, salatalarda ve turşularda kullanılır",
+    "distinctive_feature": "İplik kadar ince, narin yeşil yaprakları ve şemsiye biçimli sarı çiçekleri vardır.",
+    "fascinating_detail": "Eski İskandinav dillerindeki adı 'yatıştırmak' anlamına gelir çünkü çayı bebeklerin karnını rahatlatmak için kullanılırdı."
+  },
+  {
+    "tr": "Nane",
+    "en": "Mint",
+    "ku": "Pûng",
+    "description": "Nane, yapraklarına dokunulduğu anda bile etrafa serin ve ferah bir koku yayan aromatik bir bitkidir. Hem taze yaprakları hem de kurutulmuş hali mutfakta çok kullanılır.",
+    "classification_or_origin": "Ballıbabagiller familyası, Avrupa ve Asya kökenli kokulu bitki",
+    "location_or_function": "Çay, limonata, cacık, çorba ve tatlılara ferahlık katar",
+    "distinctive_feature": "Dört köşeli gövdesi ve hafif damarlı yaprakları içindeki mentol sayesinde serinlik hissi verir.",
+    "fascinating_detail": "İçindeki doğal mentol maddesi dildeki soğuk algılayıcıları harekete geçirdiği için oda sıcaklığında bile buz gibi hissettirir."
+  },
+  {
+    "tr": "Fesleğen",
+    "en": "Basil",
+    "ku": "Rihan",
+    "description": "Fesleğen, tatlı ve büyüleyici kokusuyla hem saksılarda hem de yemeklerde çok sevilen bir bitkidir. Domates soslarına ve makarnalara eşsiz bir lezzet verir.",
+    "classification_or_origin": "Ballıbabagiller familyası, Hindistan ve Güney Asya kökenli",
+    "location_or_function": "Makarna sosu, salata ve balkonlarda güzel kokulu süs bitkisi olarak yetiştirilir",
+    "distinctive_feature": "Kaşık gibi hafif çukur, parlak yeşil ve yumuşak yaprakları dokununca yoğun koku yayar.",
+    "fascinating_detail": "Pencere kenarına konulduğunda keskin aroması sayesinde sivrisinekleri uzak tutmaya yardımcı olur."
+  },
+  {
+    "tr": "Kekik",
+    "en": "Thyme",
+    "ku": "Catir",
+    "description": "Kekik, güneşli dağ yamaçlarında doğal olarak yetişen, minik yapraklı ve çok güçlü kokulu bir bitkidir. Izgara yemeklere, çorbalara ve bitki çaylarına enfes bir tat verir.",
+    "classification_or_origin": "Ballıbabagiller familyası, Akdeniz kökenli aromatik çalı",
+    "location_or_function": "Baharat olarak yemeklerde ve kışın sıcak bitki çayı yapımında kullanılır",
+    "distinctive_feature": "Odunsu ince dallarının üzerinde çok küçük, gri-yeşil yapraklar ve pembe-mor minik çiçekler bulunur.",
+    "fascinating_detail": "Bal arıları bu bitkinin çiçeklerini çok sever ve ondan dünyanın en aromatik ballarından biri üretilir."
+  },
+  {
+    "tr": "Biberiye",
+    "en": "Rosemary",
+    "ku": "Rûzmarî",
+    "description": "Biberiye, çam iğnesine benzeyen yapraklarıyla dört mevsim yeşil kalan çok hoş kokulu bir bitkidir. Fırın patateslere ve sebze yemeklerine harika bir aroma kazandırır.",
+    "classification_or_origin": "Ballıbabagiller familyası, Akdeniz kıyıları kökenli",
+    "location_or_function": "Fırın yemeklerinde baharat, bahçelerde ise kokulu çalı olarak kullanılır",
+    "distinctive_feature": "İğneyi andıran dar yapraklarının üst yüzü koyu yeşil, alt yüzü ise gümüş rengindedir.",
+    "fascinating_detail": "Latince adı 'denizin çiyi' anlamına gelir çünkü deniz kıyısındaki nemli rüzgarlarla susuzluğa dayanarak büyür."
+  },
+  {
+    "tr": "Semizotu",
+    "en": "Purslane",
+    "ku": "Pirpar",
+    "description": "Semizotu, etli ve sulu küçük yapraklarıyla yaz aylarında yetişen çok besleyici bir sebzedir. Yoğurtlu salatası ve zeytinyağlı yemeği sofraların en hafif lezzetlerindendir.",
+    "classification_or_origin": "Semizotugiller familyası, Asya ve Akdeniz kökenli",
+    "location_or_function": "Yoğurtlu salatalarda ve yazlık zeytinyağlı yemeklerde kullanılır",
+    "distinctive_feature": "Kırmızımsı yayılıcı sapları üzerinde su depolayan kalın, parlak ve kaşık biçimli yaprakları vardır.",
+    "fascinating_detail": "Bitkisel besinler arasında kalp ve beyin dostu omega-3 yağ asitlerini en yüksek oranda barındıran yeşilliklerden biridir."
+  },
+  {
+    "tr": "Pazı",
+    "en": "Chard",
+    "ku": "Silqê pelan",
+    "description": "Pazı, iri ve parlak yeşil yapraklarıyla sarma ve kavurma yemeklerinde kullanılan besleyici bir sebzedir. Dayanıklı yapısı sayesinde yılın büyük bölümünde yetiştirilebilir.",
+    "classification_or_origin": "Horozibiğigiller familyası, Akdeniz kökenli yapraklı sebze",
+    "location_or_function": "Sarma, börek içi ve kavurma yemeklerinde pişirilir",
+    "distinctive_feature": "Büyük ve koyu yeşil yapraklarını taşıyan beyaz, sarı veya kırmızı renkli kalın sapları vardır.",
+    "fascinating_detail": "Gökkuşağı çeşidinde saplar pembe, turuncu ve sarı gibi canlı renklerde büyüyerek bahçeleri süsler."
+  },
+  {
+    "tr": "Hardal",
+    "en": "Mustard plant",
+    "ku": "Xerdel",
+    "description": "Hardal, hem lezzetli yeşil yaprakları hem de sos yapımında kullanılan minik tohumlarıyla tanınan bir bitkidir. Baharda açan parlak sarı çiçekleri tarlaları altın rengine boyar.",
+    "classification_or_origin": "Turpgiller familyası, Akdeniz ve Asya kökenli",
+    "location_or_function": "Tohumlarından sos yapılır, taze yaprakları salata ve yemeklerde yenir",
+    "distinctive_feature": "Küçük yuvarlak tohumları ezilip suyla karıştırıldığında keskin ve yakıcı bir tat ortaya çıkarır.",
+    "fascinating_detail": "Tohumları o kadar küçüktür ki eski masallarda ve deyimlerde minicik şeyleri anlatmak için örnek verilir."
+  },
+  {
+    "tr": "Zencefil",
+    "en": "Ginger",
+    "ku": "Zencefîl",
+    "description": "Zencefil, toprağın altında büyüyen dallı köksapıyla bilinen, sıcak ve keskin aromalı bir bitkidir. Kış çaylarında, kurabiyelerde ve soslarda sıkça kullanılır.",
+    "classification_or_origin": "Zencefilgiller familyası, Güneydoğu Asya kökenli köksap",
+    "location_or_function": "Sıcak bitki çayları, baharatlı kurabiyeler ve yemek soslarında kullanılır",
+    "distinctive_feature": "Bej renkli pürüzlü kabuğu, el parmaklarını andıran kıvrımlı bir köke sahiptir.",
+    "fascinating_detail": "Yüzyıllar boyunca denizciler uzun okyanus yolculuklarında midelerini rahatlatmak için yanlarında bu kökten taşırlardı."
+  },
+  {
+    "tr": "Zerdeçal",
+    "en": "Turmeric",
+    "ku": "Zerdeçal",
+    "description": "Zerdeçal, kökünün içi parlak altın sarısı renkte olan aromatik bir bitkidir. Kurutulup toz haline getirilerek pilavlara, çorbalara ve baharat karışımlarına renk ve lezzet katar.",
+    "classification_or_origin": "Zencefilgiller familyası, Hindistan kökenli köksap",
+    "location_or_function": "Yemeklere altın sarısı renk ve hafif topraksı aroma veren baharat olarak kullanılır",
+    "distinctive_feature": "Dışı açık kahverengi köksapı kesildiğinde içinden göz alıcı turuncu-sarı bir renk çıkar.",
+    "fascinating_detail": "İçindeki kurkumin maddesi o kadar parlak bir doğal boyadır ki eskiden ipek kumaşları sarıya boyamak için kullanılırdı."
+  },
+  {
+    "tr": "Yerelması",
+    "en": "Jerusalem artichoke",
+    "ku": "Sêva erdê",
+    "description": "Yerelması, toprağın altında büyüyen düğümlü yumrularıyla kışın tüketilen hafif tatlı bir sebzedir. Zeytinyağlı yemeği yapıldığı gibi soyulup çiğ olarak da kütür kütür yenebilir.",
+    "classification_or_origin": "Papatyagiller familyası, Kuzey Amerika kökenli yumru sebze",
+    "location_or_function": "Kış mevsiminde zeytinyağlı yemeklerde ve çiğ salatalarda tüketilir",
+    "distinctive_feature": "Yüzeyi girintili çıkıntılı yumrusunun içi bembeyaz, gevrek ve hafif tatlıdır.",
+    "fascinating_detail": "Ayçiçeğinin yakın akrabasıdır ve toprağın üstünde yaz sonunda boyu iki metreyi aşan sarı çiçekler açar."
+  },
+  {
+    "tr": "Kırmızı Biber",
+    "en": "Red bell pepper",
+    "ku": "Îsota sor",
+    "description": "Kırmızı Biber, dalında güneş görerek tam olgunlaştığı için tatlı ve aromatik hale gelen parlak bir sebzedir. Közlendiğinde ve salatalara doğrandığında sofraya canlılık katar.",
+    "classification_or_origin": "Patlıcangiller familyası, Amerika kökenli olgun sebze",
+    "location_or_function": "Közleme, salata, çorba ve salça yapımında değerlendirilir",
+    "distinctive_feature": "Tam olgunlaştığı için yeşil haline göre belirgin biçimde daha tatlı ve parlak al renklidir.",
+    "fascinating_detail": "Aynı ağırlıktaki bir portakaldan neredeyse iki kat daha fazla C vitamini barındırır."
+  },
+  {
+    "tr": "Yeşil Biber",
+    "en": "Green pepper",
+    "ku": "Îsota kesk",
+    "description": "Yeşil Biber, tam kızarmadan erken dönemde toplanan taze, çıtır ve ferah kokulu bir sebzedir. Kahvaltı sofralarının, menemenin ve kızartmaların vazgeçilmez parçasıdır.",
+    "classification_or_origin": "Patlıcangiller familyası, Amerika kökenli sebze",
+    "location_or_function": "Kahvaltılarda çiğ, menemen ve sıcak yemeklerde pişirilerek yenir",
+    "distinctive_feature": "Erken hasat edildiği için parlak zümrüt renginde, gevrek dokulu ve hafif otsu lezzetlidir.",
+    "fascinating_detail": "Bitki dalında birkaç hafta daha bırakıldığında rengi yavaşça sarı, turuncu ve sonunda kırmızıya dönüşür."
+  },
+  {
+    "tr": "Göbek Marul",
+    "en": "Iceberg lettuce",
+    "ku": "Xasa gogî",
+    "description": "Göbek Marul, yaprakları top gibi sıkıca üst üste sarılan çok gevrek ve sulu bir salata sebzesidir. Uzun süre tazeliğini koruduğu için sandviç ve salatalarda çok sevilir.",
+    "classification_or_origin": "Papatyagiller familyası, Amerika'da geliştirilmiş salata türü",
+    "location_or_function": "Çıtır salata, hamburger ve sandviçlerde taze katman olarak kullanılır",
+    "distinctive_feature": "Açık yeşil yaprakları lahana gibi sıkı bir top oluşturur ve ısırıldığında belirgin bir çıt sesi çıkarır.",
+    "fascinating_detail": "İngilizcede 'buzdağı' anlamına gelen adını, eskiden tren vagonlarında erimeyen buz kalıplarının altında taşınmasından almıştır."
+  },
+  {
+    "tr": "Bakla",
+    "en": "Broad bean",
+    "ku": "Baqil",
+    "description": "Bakla, ilkbaharda erkenden yetişen, iri yeşil kabuklu ve doyurucu bir baklagil sebzesidir. Dereotu ve sarımsaklı yoğurtla pişirilen yemeği baharın habercisidir.",
+    "classification_or_origin": "Baklagiller familyası, Akdeniz ve Yakın Doğu kökenli",
+    "location_or_function": "Bahar yemeklerinde, favada ve çorbalarda protein kaynağı olarak kullanılır",
+    "distinctive_feature": "İçi pamuk gibi yumuşak, kadifemsi kalın yeşil kılıfların içinde yassı iri taneler yetişir.",
+    "fascinating_detail": "Kökleri havadaki azotu toprağa bağlayabildiği için tarlaları doğal yollarla zenginleştiren doğa dostu bir bitkidir."
+  }
+]

@@ -1,0 +1,882 @@
+[
+  {
+    "tr": "Araba",
+    "en": "Car",
+    "ku": "Otomobîl",
+    "description": "Araba, motoru ve dört tekerleği sayesinde insanları yollarda hızla bir yerden başka bir yere götüren kara taşıtıdır. Günlük yolculuklarda ailelerin en sık kullandığı ulaşım araçlarından biridir.",
+    "classification_or_origin": "Motorlu kara taşıtı",
+    "location_or_function": "Karayollarında yolcu ve eşya taşımak için kullanılır",
+    "distinctive_feature": "Direksiyon, gaz pedalı ve dört tekerlek yardımıyla sürücü tarafından kolayca yönlendirilir.",
+    "fascinating_detail": "İlk motorlu modeller 1886 yılında icat edildiğinde saatte yalnızca on altı kilometre hızla gidebiliyordu."
+  },
+  {
+    "tr": "Otobüs",
+    "en": "Bus",
+    "ku": "Otobus",
+    "description": "Otobüs, aynı anda onlarca yolcuyu rahatça taşıyabilen büyük ve uzun bir toplu taşıma aracıdır. Şehirler arası uzun yolculuklarda ve şehir içi ulaşımda önemli rol oynar.",
+    "classification_or_origin": "Toplu taşıma kara aracı",
+    "location_or_function": "Duraklar ve terminaller arasında çok sayıda yolcu taşır",
+    "distinctive_feature": "Geniş pencereleri, sıra sıra koltukları ve alt bölümde büyük bavul bagajı bulunur.",
+    "fascinating_detail": "Tek bir büyük toplu taşıma aracı yoldaki yaklaşık kırk binek taşıtın yerini alarak trafiği azaltır."
+  },
+  {
+    "tr": "Kamyon",
+    "en": "Truck",
+    "ku": "Kamyon",
+    "description": "Kamyon, ağır yükleri ve büyük eşyaları uzun mesafelere taşımak için üretilmiş çok güçlü bir motorlu araçtır. İnşaat malzemelerinden market ürünlerine kadar pek çok şey onunla taşınır.",
+    "classification_or_origin": "Ağır yük kara taşıtı",
+    "location_or_function": "Otoyollarda ve şantiyelerde ağır ticari yük nakliyesi yapar",
+    "distinctive_feature": "Arkasında geniş bir yük kasası, altında ise ağırlığı dengeleyen çok sayıda büyük lastik vardır.",
+    "fascinating_detail": "Madenlerde çalışan dev yük taşıyıcıların yalnızca bir lastiği iki yetişkin insanın boyundan daha uzundur."
+  },
+  {
+    "tr": "Bisiklet",
+    "en": "Bicycle",
+    "ku": "Duçerxe",
+    "description": "Bisiklet, pedallara ayakla basılarak sürülen, çevreyi hiç kirletmeyen iki tekerlekli bir ulaşım ve spor aracıdır. Hem eğlenmek hem de kaslarımızı güçlendirmek için harikadır.",
+    "classification_or_origin": "İnsan gücüyle çalışan kara taşıtı",
+    "location_or_function": "Özel yollarda, parklarda ve sokaklarda ulaşım ile spor için kullanılır",
+    "distinctive_feature": "Motor yerine zincir, dişliler ve ayak gücüyle dönen iki tekerlek üzerinde dengede kalır.",
+    "fascinating_detail": "Hollanda gibi bazı ülkelerde bu iki tekerlekli araçların sayısı ülkede yaşayan insan sayısından bile fazladır."
+  },
+  {
+    "tr": "Motosiklet",
+    "en": "Motorcycle",
+    "ku": "Motosîklet",
+    "description": "Motosiklet, iki tekerlek üzerinde güçlü bir motorla yol alan hızlı ve çevik bir kara taşıtıdır. Sürücüsünün güvenliği için kask ve koruyucu kıyafet giymesi gerekir.",
+    "classification_or_origin": "İki tekerlekli motorlu taşıt",
+    "location_or_function": "Karayollarında hızlı ulaşım ve kurye taşımacılığı sağlar",
+    "distinctive_feature": "Gidon üzerindeki kollarla kontrol edilir ve virajlarda yana doğru eğilerek dönüş yapar.",
+    "fascinating_detail": "Yarış pistleri için tasarlanan en hızlı iki tekerlekli motorlu araçlar saatte üç yüz elli kilometreyi aşabilir."
+  },
+  {
+    "tr": "Tren",
+    "en": "Train",
+    "ku": "Trên",
+    "description": "Tren, çelik raylar üzerinde birbirine bağlı vagonlarla ilerleyen uzun bir demiryolu taşıtıdır. Hem yüzlerce yolcuyu hem de tonlarca yükü güvenle uzak şehirlere ulaştırır.",
+    "classification_or_origin": "Raylı ulaşım sistemi",
+    "location_or_function": "Demiryollarında şehirler ve ülkeler arası yolcu ile yük taşır",
+    "distinctive_feature": "Öndeki güçlü lokomotif, arkasına kenetlenen çok sayıdaki vagonu raylar boyunca çeker.",
+    "fascinating_detail": "Dünyanın en uzun yük katarı Avustralya'da denenmiş ve yedi kilometreden daha uzun bir boya ulaşmıştır."
+  },
+  {
+    "tr": "Taksi",
+    "en": "Taxi",
+    "ku": "Taksî",
+    "description": "Taksi, yolcuları istedikleri adrese doğrudan ve hızlı biçimde ulaştıran özel kiralık ulaşım aracıdır. Üzerindeki ışıklı tabela sayesinde caddede kolayca fark edilir.",
+    "classification_or_origin": "Ticari yolcu taşıtı",
+    "location_or_function": "Şehir içinde kapıdan kapıya ücretli ulaşım hizmeti verir",
+    "distinctive_feature": "İçinde gidilen mesafeye göre ücreti hesaplayan özel bir sayaç bulunur.",
+    "fascinating_detail": "Birçok ülkede kolay fark edilmesi için sarı renge boyanır, Londra'da ise geleneksel olarak siyah renktedir."
+  },
+  {
+    "tr": "Minibüs",
+    "en": "Minibus",
+    "ku": "Mînîbus",
+    "description": "Minibüs, binek araçtan büyük fakat otobüsten daha küçük boyutlu pratik bir yolcu taşıtıdır. Mahalle aralarında ve dar sokaklarda rahatça hareket ederek yolcuları taşır.",
+    "classification_or_origin": "Küçük toplu taşıma aracı",
+    "location_or_function": "Şehir içi hatlarda ve kısa gezilerde yaklaşık on beş yolcu taşır",
+    "distinctive_feature": "Yana doğru kayarak açılan geniş kapısı sayesinde yolcular hızla inip binebilir.",
+    "fascinating_detail": "Türkiye'de belirli bir güzergâhta dolunca hareket eden bu taşıtlara halk arasında dolmuş da denir."
+  },
+  {
+    "tr": "Kamyonet",
+    "en": "Pickup truck",
+    "ku": "Kamyonet",
+    "description": "Kamyonet, ön tarafında sürücü kabini ve arkasında açık ya da kapalı küçük bir yük kasası bulunan taşıttır. Esnaflar, çiftçiler ve nakliyeciler tarafından orta ağırlıktaki eşyalar için kullanılır.",
+    "classification_or_origin": "Hafif ticari yük taşıtı",
+    "location_or_function": "Şehir içinde ve kırsalda eşya, malzeme ve ürün taşır",
+    "distinctive_feature": "Büyük yük taşıtlarının giremediği dar sokaklara sığabilecek kadar kompakt bir kasaya sahiptir.",
+    "fascinating_detail": "İlk açık kasalı yük taşıtları yüz yıldan uzun süre önce binek şasilerin arkasına ahşap kasa eklenerek yapılmıştır."
+  },
+  {
+    "tr": "Traktör",
+    "en": "Tractor",
+    "ku": "Traktor",
+    "description": "Traktör, tarlalarda toprağı sürmek ve ağır tarım makinelerini çekmek için üretilmiş güçlü bir çiftlik aracıdır. Çiftçilerin en büyük yardımcısı olarak tarımda çok büyük kolaylık sağlar.",
+    "classification_or_origin": "Tarım iş makinesi",
+    "location_or_function": "Tarlalarda toprağı işlemek, römork ve ekipman çekmek için kullanılır",
+    "distinctive_feature": "Arka tekerlekleri çamurlu toprakta batmadan tutunabilmesi için ön tekerleklerinden çok daha büyüktür.",
+    "fascinating_detail": "Güçlü motoru sayesinde saatte yavaş ilerlese de kendisinden kat kat ağır pullukları ve yükleri rahatça çeker."
+  },
+  {
+    "tr": "Kepçe",
+    "en": "Backhoe loader",
+    "ku": "Kefçe",
+    "description": "Kepçe, önündeki ve arkasındaki metal kovalarla toprak kazabilen ve kamyonlara yükleyebilen çok yönlü iş makinesidir. Yol çalışmalarında ve bina temellerinin kazılmasında sıkça görülür.",
+    "classification_or_origin": "İnşaat iş makinesi",
+    "location_or_function": "Şantiyelerde kazı yapmak, kum ve toprağı taşımak için kullanılır",
+    "distinctive_feature": "Hidrolik kolları bir insan kolu gibi bükülerek ağır kayaları ve toprağı tek hamlede kaldırır.",
+    "fascinating_detail": "Büyük şantiye modelleri tek bir dolduruşta bir küçük odanın hacmi kadar toprağı yerinden oynatabilir."
+  },
+  {
+    "tr": "Gemi",
+    "en": "Ship",
+    "ku": "Keştî",
+    "description": "Gemi, denizlerde ve okyanuslarda uzun yolculuklar yapabilen çok büyük su taşıtıdır. Kıtalar arasında binlerce konteyner yük veya yüzlerce yolcu taşıyabilir.",
+    "classification_or_origin": "Büyük deniz taşıtı",
+    "location_or_function": "Deniz ve okyanuslarda yük, yolcu ve ticaret taşımacılığı yapar",
+    "distinctive_feature": "Çelik gövdesinin özel tasarımı ve suyun kaldırma kuvveti sayesinde tonlarca ağırlıkla bile batmadan yüzer.",
+    "fascinating_detail": "Dünya ticaretindeki eşyaların yaklaşık yüzde sekseni okyanusları aşan bu dev deniz araçlarıyla taşınır."
+  },
+  {
+    "tr": "Vapur",
+    "en": "Passenger ferry",
+    "ku": "Keştiya rêwiyan",
+    "description": "Vapur, şehir içi deniz hatlarında iki yaka arasında yolcu taşıyan keyifli bir deniz taşıtıdır. Güvertesinde deniz havasını solumak ve martıları izlemek çok sevilen bir yolculuk geleneğidir.",
+    "classification_or_origin": "Şehir içi deniz toplu taşıma aracı",
+    "location_or_function": "Boğazlarda ve körfezlerde iskeleler arasında yolcu taşır",
+    "distinctive_feature": "Hem kapalı sıcak salonları hem de rüzgarı hissedebileceğin açık üst güverteleri bulunur.",
+    "fascinating_detail": "İstanbul Boğazı'nda bu taşıtlar 1851 yılından beri Avrupa ile Asya yakaları arasında her gün sefer yapar."
+  },
+  {
+    "tr": "Kayık",
+    "en": "Rowboat",
+    "ku": "Qeyik",
+    "description": "Kayık, genellikle ahşaptan yapılan ve iki adet kürek çekilerek ilerleyen küçük bir su aracıdır. Sakin göllerde, nehirlerde ve kıyıya yakın denizlerde balık tutmak veya gezmek için kullanılır.",
+    "classification_or_origin": "Kürekli küçük su taşıtı",
+    "location_or_function": "Göl, nehir ve sakin kıyılarda gezinti ile balıkçılık için kullanılır",
+    "distinctive_feature": "Gövdesinin iki yanına takılan tahta küreklerin suya daldırılıp çekilmesiyle sessizce hareket eder.",
+    "fascinating_detail": "İnsanlar motorları icat etmeden binlerce yıl önce ağaç gövdelerini oyarak bunun ilk örneklerini yapmışlardır."
+  },
+  {
+    "tr": "Denizaltı",
+    "en": "Submarine",
+    "ku": "Binavî",
+    "description": "Denizaltı, suyun derinliklerine dalabilen ve uzun süre suyun altında kalabilen özel bir su taşıtıdır. Bilim insanları derin okyanusları keşfetmek için de benzer araçlar kullanır.",
+    "classification_or_origin": "Su altı taşıtı",
+    "location_or_function": "Okyanus derinliklerinde araştırma ve savunma görevleri yapar",
+    "distinctive_feature": "Özel tanklarına su doldurarak ağırlaşıp dibe dalar, o suyu basınçlı havayla boşaltarak yeniden yüzeye çıkar.",
+    "fascinating_detail": "İçindeki insanlar yüzeye bakmak istediklerinde aynalarla çalışan uzun bir periskop borusunu yukarı çıkarırlar."
+  },
+  {
+    "tr": "Uçak",
+    "en": "Airplane",
+    "ku": "Balafir",
+    "description": "Uçak, geniş kanatları ve güçlü motorları sayesinde gökyüzünde hızla süzülen hava taşıtıdır. Günler sürecek uzun kara yolculuklarını sadece birkaç saate indirir.",
+    "classification_or_origin": "Sabit kanatlı hava taşıtı",
+    "location_or_function": "Havalimanları arasında kıtaları ve şehirleri hızla birbirine bağlar",
+    "distinctive_feature": "Kanatlarının özel kavisli yapısı, hava hızla aktığında aracı gökyüzüne doğru kaldıran bir güç üretir.",
+    "fascinating_detail": "Wright Kardeşlerin 1903 yılındaki ilk motorlu uçuşu yalnızca on iki saniye sürmüştü."
+  },
+  {
+    "tr": "Helikopter",
+    "en": "Helicopter",
+    "ku": "Helîkopter",
+    "description": "Helikopter, tepesinde hızla dönen büyük pervanesiyle havalanabilen özel bir hava aracıdır. Uzun bir piste ihtiyaç duymadan olduğu yerden dikey olarak kalkabilir ve havada asılı kalabilir.",
+    "classification_or_origin": "Döner kanatlı hava taşıtı",
+    "location_or_function": "Arama kurtarma, sağlık nakli ve ulaşımı zor yerlere iniş için kullanılır",
+    "distinctive_feature": "Ana pervanenin yarattığı dönme kuvvetini dengelemek için kuyruğunda küçük bir dikey pervane taşır.",
+    "fascinating_detail": "Diğer hava araçlarının aksine geriye ve yanlara doğru da uçarak dar çatı pistlerine rahatça inebilir."
+  },
+  {
+    "tr": "Zeplin",
+    "en": "Zeppelin",
+    "ku": "Zeplîn",
+    "description": "Zeplin, havadan hafif gazla doldurulmuş dev gövdesiyle gökyüzünde süzülen yönlendirilebilir bir hava gemisidir. Altındaki küçük kabinde yolcular ve pilot bulunur.",
+    "classification_or_origin": "Gazlı hava gemisi",
+    "location_or_function": "Geçmişte uzun yolcu uçuşlarında, günümüzde ise gezi ve çekimlerde kullanılır",
+    "distinctive_feature": "Puro biçimindeki dev gövdesinin içinde hafif helyum gazı ve yön veren küçük motorlar bulunur.",
+    "fascinating_detail": "İçindeki gaz havadan hafif olduğu için motorları kapalıyken bile gökyüzünde yavaşça süzülmeye devam edebilir."
+  },
+  {
+    "tr": "Uzay Mekiği",
+    "en": "Space Shuttle",
+    "ku": "Mekîka fezayê",
+    "description": "Uzay Mekiği, astronotları ve uyduları yörüngeye taşıyıp ardından Dünya'ya tekrar inebilen kanatlı uzay aracıdır. Roket gibi dikey fırlatılır fakat dönüşte pistlere planör gibi iner.",
+    "classification_or_origin": "Tekrar kullanılabilen uzay aracı",
+    "location_or_function": "Dünya ile yörünge arasında astronot ve bilimsel ekipman taşır",
+    "distinctive_feature": "Alt yüzeyi, atmosfere girerken oluşan aşırı sıcaklığa dayanması için binlerce özel seramik karoyla kaplıdır.",
+    "fascinating_detail": "Yörüngeye ulaşmak için fırlatmadan sadece sekiz buçuk dakika sonra saatte yirmi sekiz bin kilometre hıza çıkabilir."
+  },
+  {
+    "tr": "Tramvay",
+    "en": "Tram",
+    "ku": "Tramway",
+    "description": "Tramvay, şehir caddelerinin içine döşenmiş raylar üzerinde elektrikle sessizce ilerleyen toplu taşıma aracıdır. Egzoz dumanı çıkarmadığı için şehir havasını temiz tutmaya yardım eder.",
+    "classification_or_origin": "Şehir içi elektrikli raylı taşıt",
+    "location_or_function": "Şehir merkezlerinde caddeler boyunca yolcu taşır",
+    "distinctive_feature": "Tavanındaki metal kol, tepeden geçen elektrik tellerine değerek aracın ihtiyacı olan enerjiyi alır.",
+    "fascinating_detail": "İstanbul İstiklal Caddesi'ndeki nostaljik kırmızı hat, yüz yılı aşkın şehir tarihini günümüzde de yaşatır."
+  },
+  {
+    "tr": "Metro",
+    "en": "Subway",
+    "ku": "Metro",
+    "description": "Metro, büyük şehirlerde genellikle yerin altındaki tünellerden geçerek trafik sıkışıklığına takılmadan yolcu taşıyan hızlı raylı sistemdir. Dakik seferleriyle milyonlarca insanı işine ve okuluna ulaştırır.",
+    "classification_or_origin": "Yer altı raylı toplu taşıma aracı",
+    "location_or_function": "Büyük şehirlerin altında hızlı ve kesintisiz yolcu ulaşımı sağlar",
+    "distinctive_feature": "Yüzeydeki trafik ışıklarına hiç takılmadan derin tünellerdeki istasyonlar arasında elektrikle yol alır.",
+    "fascinating_detail": "Dünyanın en eski yer altı hattı 1863 yılında Londra'da açılmış, İstanbul'daki Tünel ise 1875 yılında dünyanın en eski ikinci yer altı raylı hattı olmuştur."
+  },
+  {
+    "tr": "Teleferik",
+    "en": "Cable car",
+    "ku": "Teleferîk",
+    "description": "Teleferik, iki yüksek nokta arasına gerilmiş kalın çelik halatlara asılı kabinlerle yolcu taşıyan havai ulaşım sistemidir. Dağ zirvelerine çıkarken kuş bakışı muhteşem manzaralar sunar.",
+    "classification_or_origin": "Halatlı havai ulaşım aracı",
+    "location_or_function": "Sarp dağlarda, kayak merkezlerinde ve vadilerde ulaşım sağlar",
+    "distinctive_feature": "Tekerlekleri yerde değil, direkler arasındaki güçlü çelik halatların üzerinde kayarak ilerler.",
+    "fascinating_detail": "Bursa Uludağ hattı, dokuz kilometrelik uzunluğuyla dünyanın tek halatlı en uzun hatları arasında yer alır."
+  },
+  {
+    "tr": "Fayton",
+    "en": "Phaeton carriage",
+    "ku": "Fayton",
+    "description": "Fayton, atların çektiği, açılır kapanır körüklü tentesi olan dört tekerlekli tarihi bir binek aracıdır. Motorlu araçlar yaygınlaşmadan önce şehirlerde en zarif ulaşım biçimiydi.",
+    "classification_or_origin": "Atlı geleneksel kara taşıtı",
+    "location_or_function": "Tarihte şehir içi ulaşımda, günümüzde müze ve filmlerde görülür",
+    "distinctive_feature": "Sürücüsü yüksek ön koltukta oturup dizginleri tutarken yolcular arkadaki yumuşak koltukta yolculuk eder.",
+    "fascinating_detail": "Adını Antik Yunan mitolojisinde güneş arabasını süren kahramandan almış ve Avrupa'dan dünyaya yayılmıştır."
+  },
+  {
+    "tr": "Kızak",
+    "en": "Sled",
+    "ku": "Xizêk",
+    "description": "Kızak, tekerlek yerine altındaki düz ve pürüzsüz kızak ayaklarıyla kar ve buz üzerinde kayarak ilerleyen araçtır. Kışın karlı tepelerden kayarak eğlenmek ya da soğuk kutup bölgelerinde yük taşımak için kullanılır.",
+    "classification_or_origin": "Kar ve buz taşıtı",
+    "location_or_function": "Karlı yamaçlarda eğlence, kutup bölgelerinde ulaşım için kullanılır",
+    "distinctive_feature": "Tekerlekleri yoktur; ince ve kaygan alt ayakları kar üzerinde sürtünmeyi azaltarak hızla kaymasını sağlar.",
+    "fascinating_detail": "Kuzey kutbuna yakın bölgelerde huskylerin çektiği geleneksel modeller kar fırtınalarında bile kilometrelerce yol aşabilir."
+  },
+  {
+    "tr": "Kar Aracı",
+    "en": "Snowmobile",
+    "ku": "Wesayîta berfê",
+    "description": "Kar Aracı, derin kar tabakası üzerinde batmadan hızlıca ilerleyebilen motorlu bir kış taşıtıdır. Kayak merkezlerinde kurtarma ekipleri ve karlı köylerde yaşayan insanlar tarafından kullanılır.",
+    "classification_or_origin": "Motorlu kış taşıtı",
+    "location_or_function": "Kalın karla kaplı dağlarda ulaşım ve acil yardım sağlar",
+    "distinctive_feature": "Önünde yön vermeye yarayan iki kayak, arkasında ise karı kavrayan geniş kauçuk palet bulunur.",
+    "fascinating_detail": "Tekerlekli taşıtların saplanıp kaldığı metrelerce derinlikteki taze karda ağırlığını geniş alana yayarak rahatça ilerler."
+  },
+  {
+    "tr": "Ambulans",
+    "en": "Ambulance",
+    "ku": "Ambûlans",
+    "description": "Ambulans, hasta veya yaralı kişileri en kısa sürede hastaneye ulaştırmak için donatılmış acil sağlık taşıtıdır. İçinde ilk yardım malzemeleri ve kalp izleme cihazları gibi hayat kurtaran araçlar bulunur.",
+    "classification_or_origin": "Acil sağlık taşıtı",
+    "location_or_function": "Hastalara olay yerinde ilk müdahaleyi yapıp hastaneye nakleder",
+    "distinctive_feature": "Çalan sireni ve mavi çakar lambaları sayesinde trafikteki diğer araçlar ona hemen yol verir.",
+    "fascinating_detail": "Ön kaputundaki yazı genellikle ters basılır; böylece öndeki sürücüler dikiz aynasından baktıklarında yazıyı düz okurlar."
+  },
+  {
+    "tr": "İtfaiye Arabası",
+    "en": "Fire engine",
+    "ku": "Erebeya agirkujiyê",
+    "description": "İtfaiye Arabası, yangınları söndürmek ve zor durumdaki insanları ya da hayvanları kurtarmak için tasarlanmış parlak kırmızı acil müdahale aracıdır. Sireni çaldığında tüm trafik ona öncelik tanır.",
+    "classification_or_origin": "Acil yangın müdahale aracı",
+    "location_or_function": "Yangınlara hızla ulaşıp su, köpük ve kurtarma ekipmanı taşır",
+    "distinctive_feature": "Üzerinde yüksek katlara uzanabilen katlanır merdivenler, uzun hortumlar ve büyük bir su deposu yer alır.",
+    "fascinating_detail": "İçindeki güçlü pompalar dakikada binlerce litre suyu yüksek binaların en üst katlarına kadar püskürtebilir."
+  },
+  {
+    "tr": "Polis Arabası",
+    "en": "Police car",
+    "ku": "Erebeya polîsan",
+    "description": "Polis Arabası, güvenlik güçlerinin devriye gezmek ve acil yardım çağrılarına hızla yetişmek için kullandığı resmi görev aracıdır. Üzerindeki kırmızı-mavi tepe lambalarıyla uzaktan hemen tanınır.",
+    "classification_or_origin": "Kamu güvenliği görev aracı",
+    "location_or_function": "Şehir ve otoyollarda güvenliği sağlamak ve trafiği düzenlemek için kullanılır",
+    "distinctive_feature": "İçinde telsiz haberleşme sistemi, yüksek sesli anons hoparlörü ve hız takip cihazları bulunur.",
+    "fascinating_detail": "İlk motorlu devriye aracı 1899 yılında Amerika Birleşik Devletleri'nde elektrikle çalışan bir model olarak göreve başlamıştır."
+  },
+  {
+    "tr": "Tank",
+    "en": "Tank",
+    "ku": "Tank",
+    "description": "Tank, kalın çelik zırhı ve paletleri sayesinde çok engebeli arazilerden geçebilen ağır bir askeri kara aracıdır. Yalnızca savunma görevleri için özel eğitimli personel tarafından kullanılır.",
+    "classification_or_origin": "Paletli ağır zırhlı askeri araç",
+    "location_or_function": "Savunma ve zorlu arazi geçiş görevlerinde kullanılır",
+    "distinctive_feature": "Tekerlek yerine metal paletler üzerinde ilerler ve üst kısmında kendi ekseninde dönebilen bir kule bulunur.",
+    "fascinating_detail": "Ağırlığı onlarca tonu bulsa da geniş paletleri ağırlığı yaydığı için çamurlu arazide batmadan ilerleyebilir."
+  },
+  {
+    "tr": "Zırhlı Araç",
+    "en": "Armored vehicle",
+    "ku": "Wesayîta zirxî",
+    "description": "Zırhlı Araç, dış gövdesi ve camları darbelere karşı çok dayanıklı özel malzemelerle güçlendirilmiş güvenlik taşıtıdır. Bankalar arası değerli nakliyelerde ve güvenlik görevlerinde kullanılır.",
+    "classification_or_origin": "Koruyucu özel kara taşıtı",
+    "location_or_function": "Değerli eşya, para nakliyesi ve güvenlik görevlerinde koruma sağlar",
+    "distinctive_feature": "Normal taşıtlara göre çok kalın kapıları, güçlendirilmiş camları ve patlasa bile gidebilen özel lastikleri vardır.",
+    "fascinating_detail": "Sadece özel cam katmanları bile birkaç santimetre kalınlığında olduğu için normal bir kapıdan çok daha ağırdır."
+  },
+  {
+    "tr": "Karavan",
+    "en": "Campervan",
+    "ku": "Karavan",
+    "description": "Karavan, içinde yatak, küçük mutfak ve oturma alanı bulunan tekerlekli bir evdir. Doğa gezilerini seven aileler onunla istedikleri kamp alanında konaklayabilirler.",
+    "classification_or_origin": "Konaklamalı gezi taşıtı",
+    "location_or_function": "Tatil ve kamp yolculuklarında hem ulaşım hem barınma sağlar",
+    "distinctive_feature": "Kendi su deposu, katlanır masaları ve uyku bölmesiyle yollarda taşınabilir bir yaşam alanı sunar.",
+    "fascinating_detail": "Bazı modern modellerin çatısında güneş panelleri bulunur; böylece doğanın ortasında kendi elektriğini üretebilir."
+  },
+  {
+    "tr": "Yat",
+    "en": "Yacht",
+    "ku": "Yat",
+    "description": "Yat, denizde konforlu geziler ve spor yapmak için özenle tasarlanmış şık bir deniz taşıtıdır. İçinde kamaralar, mutfak ve güneşlenme güvertesi yer alır.",
+    "classification_or_origin": "Gezi ve spor deniz taşıtı",
+    "location_or_function": "Koylarda ve açık denizlerde gezi, tatil ve yarış amacıyla kullanılır",
+    "distinctive_feature": "Hem zarif beyaz gövdesi hem de içinde günlerce yaşamaya elverişli konforlu kamaralarıyla öne çıkar.",
+    "fascinating_detail": "İsmi, 17. yüzyılda Hollanda'da hızlı av ve takip tekneleri için kullanılan eski bir denizcilik kelimesinden gelir."
+  },
+  {
+    "tr": "Yelkenli",
+    "en": "Sailboat",
+    "ku": "Keştiya bawan",
+    "description": "Yelkenli, rüzgarın gücünü geniş kumaş yelkenleriyle yakalayarak denizde süzülen çevre dostu su taşıtıdır. Motor gürültüsü olmadan sadece dalga ve rüzgar sesiyle ilerler.",
+    "classification_or_origin": "Rüzgar enerjili deniz taşıtı",
+    "location_or_function": "Denizlerde spor, yarış ve uzun doğa yolculukları için kullanılır",
+    "distinctive_feature": "Uzun direğine bağlı büyük kumaş kanatların açısını değiştirerek rüzgara karşı bile zikzak çizip ilerleyebilir.",
+    "fascinating_detail": "Dünyanın çevresini hiç yakıt harcamadan yalnızca rüzgar gücüyle kırk günün biraz üzerinde bir sürede dolaşan yarış modelleri vardır."
+  },
+  {
+    "tr": "Sandal",
+    "en": "Small boat",
+    "ku": "Sandal",
+    "description": "Sandal, kıyılarda ve sakin sularda birkaç kişiyi taşıyabilen, kürekle veya küçük motorla kullanılan sade bir teknedir. Özellikle sahil kasabalarında balıkçılar tarafından sıkça tercih edilir.",
+    "classification_or_origin": "Küçük kıyı su taşıtı",
+    "location_or_function": "Sakin koylar, göller ve kıyılarda gezinti ile balıkçılık yapar",
+    "distinctive_feature": "Hafif ve yuvarlak hatlı gövdesi sayesinde kumsala kolayca çekilip bağlanabilir.",
+    "fascinating_detail": "Geçmişte İstanbul Boğazı'nda mehtaplı yaz akşamlarında bu küçük teknelerle yapılan müzikli gezintiler çok ünlüydü."
+  },
+  {
+    "tr": "Kano",
+    "en": "Canoe",
+    "ku": "Kano",
+    "description": "Kano, dar, uzun ve hafif yapısıyla nehirlerde ve göllerde hızla kayabilen bir su sporu aracıdır. İçinde oturan sporcu, elindeki küreği suya daldırarak aracı yönlendirir.",
+    "classification_or_origin": "Kürekli spor su taşıtı",
+    "location_or_function": "Akarsu, göl ve durgun denizlerde spor ile doğa keşfi için kullanılır",
+    "distinctive_feature": "İki ucu sivri ve çok hafif olduğundan tek bir kişi bile onu omuzlayıp su kenarına taşıyabilir.",
+    "fascinating_detail": "İlk örnekleri Kuzey Amerika yerlileri tarafından huş ağacı kabukları dikilerek su geçirmez biçimde üretilmiştir."
+  },
+  {
+    "tr": "Sal",
+    "en": "Raft",
+    "ku": "Kelek",
+    "description": "Sal, kütüklerin, bambuların veya şişme tüplerin yan yana bağlanmasıyla yapılan düz ve sade bir su taşıtıdır. En eski su ulaşım yöntemlerinden biridir ve bugün akarsu sporlarında da kullanılır.",
+    "classification_or_origin": "Düz tabanlı su taşıtı",
+    "location_or_function": "Nehirlerde yük taşımak ve macera dolu rafting sporu yapmak için kullanılır",
+    "distinctive_feature": "Klasik tekneler gibi oyuk bir gövdesi yoktur; yüzen parçaların birbirine sıkıca bağlanmasıyla su üstünde kalır.",
+    "fascinating_detail": "1947 yılında araştırmacı Thor Heyerdahl, balsa ağacından yapılan bir örnekle Pasifik Okyanusu'nda binlerce kilometre yol katetmiştir."
+  },
+  {
+    "tr": "Planör",
+    "en": "Glider",
+    "ku": "Planor",
+    "description": "Planör, motoru olmadan yalnızca hava akımlarını kullanarak gökyüzünde bir kartal gibi süzülen hava aracıdır. Başka bir uçak veya vinç yardımıyla havalandırıldıktan sonra tamamen sessizce uçar.",
+    "classification_or_origin": "Motorsuz hava taşıtı",
+    "location_or_function": "Hava sporları ve pilotluk eğitimi için kullanılır",
+    "distinctive_feature": "Gövdesine göre olağanüstü uzun ve ince kanatları, yükselen sıcak hava akımlarını yakalamasını sağlar.",
+    "fascinating_detail": "Hiç yakıt yakmadan sadece rüzgar ve sıcak hava sütunlarıyla tek seferde üç bin kilometreden fazla uçabilen rekor modelleri vardır."
+  },
+  {
+    "tr": "Balon",
+    "en": "Balloon aircraft",
+    "ku": "Balon",
+    "description": "Balon, havadan daha hafif gaz veya sıcak hava ile şişirilerek gökyüzüne yükselen renkli bir hava aracıdır. Altındaki sepet yolcuları taşırken rüzgarın yönüne doğru huzurla süzülür.",
+    "classification_or_origin": "Havadan hafif hava taşıtı",
+    "location_or_function": "Gökyüzü gezileri ve meteoroloji ölçümleri için kullanılır",
+    "distinctive_feature": "Kanadı veya pervanesi yoktur; yükselmek ve alçalmak için yalnızca içindeki gazın yoğunluğunu değiştirir.",
+    "fascinating_detail": "İnsanların gökyüzüne çıktığı ilk hava aracı 1783 yılında Fransa'da Montgolfier Kardeşler tarafından uçurulmuştur."
+  },
+  {
+    "tr": "Paraşüt",
+    "en": "Parachute",
+    "ku": "Paraşût",
+    "description": "Paraşüt, yüksekten atlayan kişilerin veya bırakılan eşyaların hava direnci sayesinde yere yavaş ve güvenli inmesini sağlayan kumaş araçtır. Rüzgarla dolduğunda dev bir şemsiye gibi açılır.",
+    "classification_or_origin": "Hava frenleme ve süzülme aracı",
+    "location_or_function": "Hava sporlarında, kurtarma ve uzay kapsülü inişlerinde kullanılır",
+    "distinctive_feature": "Çok hafif ama son derece sağlam iplerle bağlı geniş naylon kubbesi, düşüş hızını büyük ölçüde azaltır.",
+    "fascinating_detail": "İlk çizimlerinden biri 1485 yılında ünlü sanatçı ve mucit Leonardo da Vinci'nin not defterinde yer almıştır."
+  },
+  {
+    "tr": "Roket",
+    "en": "Rocket",
+    "ku": "Roket",
+    "description": "Roket, çok güçlü yakıtları yakarak ürettiği itme gücüyle Dünya'nın yerçekimini aşıp uzaya çıkabilen taşıttır. Uyduları, uzay sondalarını ve astronotları gökyüzünün ötesine taşır.",
+    "classification_or_origin": "Uzay fırlatma aracı",
+    "location_or_function": "Uyduları yörüngeye yerleştirmek ve uzay keşifleri yapmak için kullanılır",
+    "distinctive_feature": "Kendi oksijenini yanında taşıdığı için havanın bulunmadığı uzay boşluğunda bile motorlarını çalıştırabilir.",
+    "fascinating_detail": "Yükselirken yükünü hafifletmek için yakıtı biten alt kademelerini sırayla ayırır; modern olanlar ise tekrar dikey inebilir."
+  },
+  {
+    "tr": "Scooter",
+    "en": "Kick scooter",
+    "ku": "Skûter",
+    "description": "Scooter, dar bir basamak üzerinde ayakta durulup gidon tutularak sürülen pratik ve eğlenceli bir taşıttır. Çocuklar için ayakla itilen modelleri, şehir ulaşımı için ise elektrikli modelleri bulunur.",
+    "classification_or_origin": "Kişisel mikromobilite aracı",
+    "location_or_function": "Parklarda, bisiklet yollarında ve kısa şehir içi mesafelerde kullanılır",
+    "distinctive_feature": "Küçük tekerlekleri ve dikey direksiyon çubuğu sayesinde saniyeler içinde katlanıp elde taşınabilir.",
+    "fascinating_detail": "İlk ahşap örnekleri yüz yıldan uzun süre önce çocukların paten tekerleklerini tahta kutulara çivilemesiyle ortaya çıkmıştır."
+  },
+  {
+    "tr": "Kaykay",
+    "en": "Skateboard",
+    "ku": "Kaykay",
+    "description": "Kaykay, altında dört küçük tekerlek bulunan kavisli bir tahta üzerinde denge kurularak sürülen spor aracıdır. Parkurlarda zıplama ve dönüş gibi pek çok yaratıcı hareket yapılabilir.",
+    "classification_or_origin": "Tekerlekli spor aracı",
+    "location_or_function": "Özel pistlerde ve düz zeminlerde spor ile eğlence için kullanılır",
+    "distinctive_feature": "Gidonu yoktur; sürücü vücut ağırlığını sağa veya sola vererek tahtanın yönünü değiştirir.",
+    "fascinating_detail": "1950'lerde denizde dalga olmadığı günlerde karada sörf yapmak isteyen gençler tarafından icat edilmiştir."
+  },
+  {
+    "tr": "Paten",
+    "en": "Roller skates",
+    "ku": "Paten",
+    "description": "Paten, ayakkabı tabanına yerleştirilen tekerlekler veya buz bıçakları sayesinde düz yüzeylerde hızla kaymayı sağlayan spor aracıdır. Denge duygusunu ve bacak kaslarını harika biçimde geliştirir.",
+    "classification_or_origin": "Giyilebilir kayma ve spor aracı",
+    "location_or_function": "Pürüzsüz pistlerde, parklarda ve buz salonlarında spor amaçlı kullanılır",
+    "distinctive_feature": "Doğrudan ayaklara giyilir; tekerlekler tek sıra veya çift sıra halinde dizili olabilir.",
+    "fascinating_detail": "İlk tekerlekli model 1760'larda Belçikalı bir mucit tarafından balo salonunda keman çalarken giyilerek tanıtılmıştır."
+  },
+  {
+    "tr": "Forklift",
+    "en": "Forklift",
+    "ku": "Forklîft",
+    "description": "Forklift, ön tarafındaki iki sağlam metal çatal sayesinde ağır paletleri ve kolileri kaldırıp istifleyen depo aracıdır. Limanlarda, fabrikalarda ve büyük market depolarında işleri çok kolaylaştırır.",
+    "classification_or_origin": "Depo kaldırma ve taşıma aracı",
+    "location_or_function": "Depolarda ve fabrikalarda ağır yükleri yüksek raflara yerleştirir",
+    "distinctive_feature": "Arka tekerleklerinden yön alır; bu sayede çok dar depo koridorlarında bile kendi etrafında rahatça döner.",
+    "fascinating_detail": "Önündeki ağır yükü kaldırırken devrilmemesi için arka kısmında tonlarca ağırlığında gizli bir denge kütlesi taşır."
+  },
+  {
+    "tr": "Vinç",
+    "en": "Crane",
+    "ku": "Vînç",
+    "description": "Vinç, uzun metal kolu, çelik halatları ve kancasıyla çok ağır yükleri gökyüzüne kadar kaldırabilen dev iş makinesidir. Yüksek binaların ve köprülerin yapımında vazgeçilmezdir.",
+    "classification_or_origin": "Ağır kaldırma iş makinesi",
+    "location_or_function": "İnşaat şantiyelerinde ve limanlarda tonlarca ağırlıktaki malzemeleri taşır",
+    "distinctive_feature": "Uzun bom adı verilen kolunun ucundaki makara ve kanca sistemiyle yükleri hem yukarı hem yana taşır.",
+    "fascinating_detail": "Gökdelen tepelerindeki kule modeller, bina yükseldikçe hidrolik bir mekanizmayla kendi gövdesine yeni parçalar ekleyip büyüyebilir."
+  },
+  {
+    "tr": "Buldozer",
+    "en": "Bulldozer",
+    "ku": "Buldozer",
+    "description": "Buldozer, önündeki dev çelik bıçağıyla toprak yığınlarını, molozları ve kayaları iterek zemini düzleştiren çok güçlü paletli iş makinesidir. Yol açma ve büyük şantiye çalışmalarında görev yapar.",
+    "classification_or_origin": "Paletli ağır iş makinesi",
+    "location_or_function": "Şantiyelerde, madenlerde ve yol yapımında zemin temizleme işleri yapar",
+    "distinctive_feature": "Geniş metal paletleri zemine sıkıca tutunur, önündeki kavisli çelik plaka ise önündeki her engeli iter.",
+    "fascinating_detail": "Bazı modellerin arkasında sert kayaları ve donmuş toprağı çatlatabilen dev pençe benzeri dişler bulunur."
+  },
+  {
+    "tr": "Greyder",
+    "en": "Grader",
+    "ku": "Greyder",
+    "description": "Greyder, gövdesinin tam ortasında bulunan uzun ve ayarlanabilir bıçağıyla yolları dümdüz yapan özel bir iş makinesidir. Asfalt dökülmeden önce toprağı tıpkı bir cetvel gibi pürüzsüz hale getirir.",
+    "classification_or_origin": "Yol tesviye iş makinesi",
+    "location_or_function": "Karayolu yapımında zemin düzeltme ve kışın yol açma işlerinde kullanılır",
+    "distinctive_feature": "Ön ve arka tekerleklerinin arasında her açıya dönebilen uzun bir tesviye bıçağı ve uzun bir burnu vardır.",
+    "fascinating_detail": "İyi bir operatör, altındaki dev çelik bıçakla bir yolun yüzeyini birkaç milimetre hassasiyetle düzleştirebilir."
+  },
+  {
+    "tr": "Silindir",
+    "en": "Road roller",
+    "ku": "Sîlîndîr",
+    "description": "Silindir, yol yapımında toprağı, çakılı ve sıcak asfaltı ezerek sıkıştıran çok ağır bir iş makinesidir. Geçtiği yolları sağlam, pürüzsüz ve uzun ömürlü hale getirir.",
+    "classification_or_origin": "Zemin sıkıştırma iş makinesi",
+    "location_or_function": "Yol, pist ve zemin yapımında asfalt ile toprağı düzleştirir",
+    "distinctive_feature": "Ön tekerlekleri yerine çok ağır, düz ve geniş bir çelik tambur bulunur.",
+    "fascinating_detail": "Ağır tamburunun içinde özel bir titreşim mekanizması vardır; bu titreşim zemindeki hava boşluklarını yok ederek yolu taş gibi sağlamlaştırır."
+  },
+  {
+    "tr": "Sedan",
+    "en": "Sedan",
+    "ku": "Sedan",
+    "description": "Sedan, motor, yolcu kabini ve arka bagaj bölümü birbirinden ayrı üç bölmeli klasik binek araç gövde tipidir. Şehir içinde ve uzun aile yolculuklarında konforlu yapısıyla çok tercih edilir.",
+    "classification_or_origin": "Binek otomobil gövde tipi",
+    "location_or_function": "Günlük ulaşım ve uzun karayolu yolculuklarında kullanılır",
+    "distinctive_feature": "Dört kapılı yolcu kabininin arkasında kapağı ayrı açılan kapalı ve düzenli bir bagaj uzantısı bulunur.",
+    "fascinating_detail": "Adı, yüzyıllar önce iki kişinin omuzlarında taşıdığı kapalı ve pencereli soylu sandalyelerinden esinlenilerek verilmiştir."
+  },
+  {
+    "tr": "Spor Araba",
+    "en": "Sports car",
+    "ku": "Otomobîla werzîşê",
+    "description": "Spor Araba, yüksek hız, güçlü yol tutuşu ve akıcı tasarım için üretilmiş alçak gövdeli bir taşıttır. Çoğunlukla iki kapılıdır ve rüzgarı kolayca yaracak biçimde tasarlanır.",
+    "classification_or_origin": "Yüksek performanslı binek taşıtı",
+    "location_or_function": "Yarış pistlerinde ve yüksek performanslı sürüşlerde kullanılır",
+    "distinctive_feature": "Yere çok yakın gövdesi, geniş lastikleri ve rüzgarı yönlendiren arka kanadıyla virajlarda yola sıkıca yapışır.",
+    "fascinating_detail": "Mühendisler tasarım aşamasında gövdeyi dev rüzgar tünellerinde test ederek havanın üzerinden en akıcı biçimde geçmesini sağlarlar."
+  },
+  {
+    "tr": "Limuzin",
+    "en": "Limousine",
+    "ku": "Lîmûzîn",
+    "description": "Limuzin, normal binek araçlardan çok daha uzun gövdeye ve son derece lüks bir iç mekana sahip özel yolcu aracıdır. Özel törenlerde, düğünlerde ve resmi konukların ulaşımında kullanılır.",
+    "classification_or_origin": "Uzun gövdeli lüks yolcu aracı",
+    "location_or_function": "Özel davetlerde ve protokol taşımacılığında kullanılır",
+    "distinctive_feature": "Sürücü bölümü ile arka yolcu salonu arasında genellikle açılıp kapanabilen bir cam bölme bulunur.",
+    "fascinating_detail": "Dünyanın en uzun örneği otuz metreden daha uzundur ve içinde küçük bir havuz ile helikopter pisti bile bulunur."
+  },
+  {
+    "tr": "SUV",
+    "en": "Sport utility vehicle",
+    "ku": "Wesayîta SUV",
+    "description": "SUV, yerden yüksek yapısı ve geniş iç hacmiyle hem şehir yollarında hem de bozuk arazi yollarında rahatça ilerleyebilen bir taşıttır. Aileler geniş bagajı ve yüksek görüş açısı nedeniyle onu sıkça seçer.",
+    "classification_or_origin": "Çok amaçlı arazi ve şehir taşıtı",
+    "location_or_function": "Hem şehir caddelerinde hem de dağlık ve toprak yollarda kullanılır",
+    "distinctive_feature": "Büyük tekerlekleri ve yüksek şasisi sayesinde engebeli yollarda altını vurmadan ilerleyebilir.",
+    "fascinating_detail": "İsmi İngilizcede spor amaçlı çok yönlü araç anlamına gelen üç kelimenin baş harflerinden oluşur."
+  },
+  {
+    "tr": "Çöp Kamyonu",
+    "en": "Garbage truck",
+    "ku": "Kamyona gilêşê",
+    "description": "Çöp Kamyonu, evlerden ve sokaklardaki konteynerlerden atıkları toplayıp geri dönüşüm veya depolama tesislerine götüren temizlik aracıdır. Şehirlerimizin temiz ve sağlıklı kalmasında büyük payı vardır.",
+    "classification_or_origin": "Belediye temizlik ve atık taşıtı",
+    "location_or_function": "Mahallelerden atıkları toplayıp işleme merkezlerine taşır",
+    "distinctive_feature": "Arkasındaki hidrolik mekanizma konteynerleri otomatik olarak kaldırıp döker ve içindeki atıkları sıkıştırır.",
+    "fascinating_detail": "İçindeki güçlü pres sistemi sayesinde toplanan atıkları hacminin dörtte birine kadar sıkıştırarak daha çok sokaktan atık alabilir."
+  },
+  {
+    "tr": "Yolcu Uçağı",
+    "en": "Airliner",
+    "ku": "Balafira rêwiyan",
+    "description": "Yolcu Uçağı, yüzlerce insanı konforlu kabininde bulutların üzerinde çok uzak şehirlere ve ülkelere taşıyan büyük hava taşıtıdır. Kokpitinde iki pilot ve kabininde yolculara yardımcı olan görevliler çalışır.",
+    "classification_or_origin": "Ticari büyük hava taşıtı",
+    "location_or_function": "Uluslararası ve yurt içi havalimanları arasında yolcu taşır",
+    "distinctive_feature": "Uzun gövdesinin iki yanında sıra sıra küçük yuvarlak pencereler ve kanat altında dev jet motorları bulunur.",
+    "fascinating_detail": "Dünyanın en büyük çift katlı ticari modelleri tek seferde sekiz yüzden fazla insanı okyanusların üzerinden geçirebilir."
+  },
+  {
+    "tr": "Savaş Uçağı",
+    "en": "Fighter aircraft",
+    "ku": "Balafira şer",
+    "description": "Savaş Uçağı, hava sahasını korumak ve çok yüksek hızlarda keskin manevralar yapmak için geliştirilmiş ileri teknoloji bir askeri hava aracıdır. Gökyüzünde ses hızından bile hızlı uçabilir.",
+    "classification_or_origin": "Askeri süpersonik hava aracı",
+    "location_or_function": "Ülke hava sahasının korunması ve hava gösterileri için kullanılır",
+    "distinctive_feature": "Sivri burunlu aerodinamik gövdesi, şeffaf kokpit camı ve arkasında alev püskürten çok güçlü motorları vardır.",
+    "fascinating_detail": "Ses hızını aştığında havadaki basınç dalgaları sıkışarak gökyüzünde gök gürültüsüne benzeyen sonik patlama sesi oluşturur."
+  },
+  {
+    "tr": "Jet Ski",
+    "en": "Personal watercraft",
+    "ku": "Cet skî",
+    "description": "Jet Ski, su üzerinde motosiklet gibi gidonla sürülen hızlı ve eğlenceli kişisel deniz aracıdır. Yaz aylarında deniz ve göllerde su sporları yapmak için kullanılır.",
+    "classification_or_origin": "Kişisel motorlu su taşıtı",
+    "location_or_function": "Deniz ve göllerde su sporu, eğlence ve cankurtaran görevlerinde kullanılır",
+    "distinctive_feature": "Dışarıda dönen pervanesi yoktur; altından aldığı suyu arkadan yüksek basınçla püskürterek hızlanır.",
+    "fascinating_detail": "Sürücünün bileğine takılan özel güvenlik ipi, kişi suya düşerse motoru anında otomatik olarak durdurur."
+  },
+  {
+    "tr": "Hoverkraft",
+    "en": "Hovercraft",
+    "ku": "Hoverkraft",
+    "description": "Hoverkraft, altına pompaladığı güçlü hava yastığı sayesinde hem suyun hem karanın hem de buzun birkaç santimetre üzerinden süzülebilen ilginç bir taşıttır. Tekerleği de yoktur, suya da gömülmez.",
+    "classification_or_origin": "Hava yastıklı amfibik taşıt",
+    "location_or_function": "Deniz, bataklık, kumsal ve buz üzerinde kurtarma ile ulaşım sağlar",
+    "distinctive_feature": "Alt çevresindeki esnek kauçuk etek havayı hapseder, arkasındaki dev pervaneler ise aracı ileri iter.",
+    "fascinating_detail": "Zemine neredeyse hiç basınç uygulamadığı için ince buzların veya yumuşak kumsalların üzerinden iz bile bırakmadan geçebilir."
+  },
+  {
+    "tr": "Biçerdöver",
+    "en": "Combine harvester",
+    "ku": "Patos",
+    "description": "Biçerdöver, tarladaki olgunlaşmış buğday, arpa ve mısır gibi ekinleri tek seferde biçip tanelerini saplarından ayıran dev tarım makinesidir. Eskiden günlerce süren hasat işini saatler içinde tamamlar.",
+    "classification_or_origin": "Çok işlevli tarım hasat makinesi",
+    "location_or_function": "Tahıl tarlalarında hasat ve harman işlemlerini aynı anda yapar",
+    "distinctive_feature": "Önündeki geniş dönen tarak ekinleri keser, iç mekanizması taneleri ayırır ve yan borudan kamyona boşaltır.",
+    "fascinating_detail": "Büyük bir makine tek bir günde yüz binlerce ekmek yapmaya yetecek kadar buğdayı hasat edebilir."
+  },
+  {
+    "tr": "ATV",
+    "en": "All-terrain vehicle",
+    "ku": "Wesayîta ATV",
+    "description": "ATV, dört geniş ve dişli lastiği sayesinde çamurlu, kumlu ve taşlı patikalarda kolayca ilerleyebilen açık arazi aracıdır. Motosiklet gibi gidonla yönetilir ama dört tekerleğiyle daha dengeli durur.",
+    "classification_or_origin": "Dört tekerlekli arazi taşıtı",
+    "location_or_function": "Doğa turları, çiftlik işleri ve engebeli arazi ulaşımında kullanılır",
+    "distinctive_feature": "Düşük basınçlı kalın lastikleri ve gidon kontrolüyle dik yokuşlara ve kum tepelerine rahatça tırmanır.",
+    "fascinating_detail": "İsmi İngilizcede her türlü araziye uygun araç anlamına gelen kelimelerin baş harflerinden türetilmiştir."
+  },
+  {
+    "tr": "Cabrio Araba",
+    "en": "Convertible",
+    "ku": "Otomobîla ser-vekirî",
+    "description": "Cabrio Araba, tavanı bir düğmeye basılarak açılıp bagaj bölümüne gizlenebilen üstü açık bir binek taşıtıdır. Güneşli bahar ve yaz günlerinde açık havada yolculuk yapma imkânı verir.",
+    "classification_or_origin": "Üstü açılabilen binek taşıtı",
+    "location_or_function": "Güzel havalarda keyifli karayolu gezintileri için kullanılır",
+    "distinctive_feature": "Kumaş veya sert metalden yapılan katlanır tavanı sayesinde hem kapalı hem açık olarak kullanılabilir.",
+    "fascinating_detail": "Otomobil tarihinin ilk yıllarında neredeyse tüm modeller üstü açık üretiliyordu; sabit tavanlı modeller sonradan yaygınlaştı."
+  },
+  {
+    "tr": "Station Wagon",
+    "en": "Station wagon",
+    "ku": "Otomobîla bagaj-dirêj",
+    "description": "Station Wagon, tavan çizgisi arka tampona kadar düz uzanan ve bu sayede çok geniş bir yük alanına sahip olan aile aracıdır. Kamp eşyalarını, bisikletleri veya kalabalık bavulları taşımak için idealdir.",
+    "classification_or_origin": "Geniş bagajlı binek otomobil",
+    "location_or_function": "Aile seyahatlerinde çok eşya ve yolcu taşımak için kullanılır",
+    "distinctive_feature": "Arka koltukları yatırıldığında içeride neredeyse küçük bir minibüs kadar uzun ve düz bir yük alanı oluşur.",
+    "fascinating_detail": "İsmi, geçmişte tren istasyonlarından yolcuların büyük sandıklarını otellere taşıyan uzun gövdeli araçlardan kalmıştır."
+  },
+  {
+    "tr": "Panelvan",
+    "en": "Panel van",
+    "ku": "Panelvan",
+    "description": "Panelvan, arka yan taraflarında pencere bulunmayan, tamamen kapalı ve güvenli bir yük bölmesine sahip ticari taşıttır. Kargo paketleri, çiçekler ve tamir takımları onunla yağmurdan korunarak taşınır.",
+    "classification_or_origin": "Kapalı kasa hafif ticari araç",
+    "location_or_function": "Şehir içi dağıtım, kargo ve teknik servis taşımacılığında kullanılır",
+    "distinctive_feature": "Sürücü kabininin arkasındaki kapalı metal duvarlar, taşınan eşyaları hava koşullarından ve dış etkilerden korur.",
+    "fascinating_detail": "Birçok gezgin, içi geniş ve dik duvarlı olduğu için bu ticari taşıtı ahşap mobilyalar ekleyerek karavana dönüştürür."
+  },
+  {
+    "tr": "Kar Küreme Aracı",
+    "en": "Snowplow",
+    "ku": "Wesayîta paqijkirina berfê",
+    "description": "Kar Küreme Aracı, yoğun kış yağışlarından sonra kapanan yolları ve havalimanı pistlerini temizleyerek ulaşımı açık tutan özel görev kamyonudur. Soğuk kış gecelerinde sürücülerin güvenliği için çalışır.",
+    "classification_or_origin": "Kış bakım ve yol açma aracı",
+    "location_or_function": "Otoyol, şehir caddesi ve pistlerde buzlanma ile kardan yol açar",
+    "distinctive_feature": "Önündeki dev eğimli çelik bıçak yığışan örtüyü yana iterken arkadaki mekanizması yola tuz ve kum serper.",
+    "fascinating_detail": "Havalimanlarında çalışan en büyük modeller, tek geçişte bir futbol sahası genişliğindeki pisti birkaç dakikada tertemiz yapabilir."
+  },
+  {
+    "tr": "Yol Süpürme Aracı",
+    "en": "Street sweeper",
+    "ku": "Wesayîta şûştina rêyan",
+    "description": "Yol Süpürme Aracı, sokaklardaki dökülmüş yaprakları, tozları ve küçük çöpleri dönen fırçalarıyla toplayan belediye temizlik aracıdır. Caddeleri pırıl pırıl tutar.",
+    "classification_or_origin": "Belediye cadde temizlik aracı",
+    "location_or_function": "Kaldırım kenarlarını, meydanları ve caddeleri süpürüp yıkar",
+    "distinctive_feature": "Altında hızla dönen yuvarlak fırçalar, su püskürtme memeleri ve güçlü bir vakum emiş borusu bulunur.",
+    "fascinating_detail": "Kaldırım kenarını daha rahat görebilmek için sürücü koltuğu pek çok modelde normal araçların aksine sağ tarafta yer alır."
+  },
+  {
+    "tr": "Okul Otobüsü",
+    "en": "School bus",
+    "ku": "Otobusa dibistanê",
+    "description": "Okul Otobüsü, öğrencileri her sabah evlerinden güvenle alıp derslere yetiştiren ve akşam tekrar evlerine bırakan özel servis aracıdır. Çocukların güvenliği için özel kurallara göre donatılır.",
+    "classification_or_origin": "Öğrenci taşımacılığı aracı",
+    "location_or_function": "Evler ile eğitim kurumları arasında öğrencileri güvenle taşır",
+    "distinctive_feature": "Parlak sarı veya belirgin uyarı levhaları, yanıp sönen dur işaretleri ve yüksek koruyucu koltukları vardır.",
+    "fascinating_detail": "Sarı renk, insan gözünün alacakaranlıkta ve sisli sabahlarda en hızlı fark edebildiği renklerden biri olduğu için özellikle seçilmiştir."
+  },
+  {
+    "tr": "Şehir İçi Otobüs",
+    "en": "City bus",
+    "ku": "Otobusa bajêr",
+    "description": "Şehir İçi Otobüs, bir kentin mahalleleri arasında sık aralıklarla sefer yaparak günlük ulaşımı sağlayan toplu taşıma aracıdır. Herkesin binip inebilmesi için alçak tabanlı ve geniş kapılıdır.",
+    "classification_or_origin": "Kentsel toplu taşıma aracı",
+    "location_or_function": "Kent içi duraklar arasında binlerce yolcuyu taşır",
+    "distinctive_feature": "Ayakta duran yolcular için tutunma direkleri, tekerlekli sandalye rampası ve durak bildiren ekranı bulunur.",
+    "fascinating_detail": "Körüklü adı verilen uzun versiyonlar ortadan bükülebildiği için çok uzun olmalarına rağmen dar köşelerden rahatça dönebilir."
+  },
+  {
+    "tr": "Hızlı Tren",
+    "en": "High-speed rail",
+    "ku": "Trêna bilez",
+    "description": "Hızlı Tren, özel olarak döşenmiş demiryollarında saatte iki yüz elli kilometrenin üzerinde yol alabilen modern ve sessiz ulaşım aracıdır. Şehirler arası mesafeleri çok kısa sürede ve yüksek konforla aşar.",
+    "classification_or_origin": "Yüksek hızlı elektrikli demiryolu taşıtı",
+    "location_or_function": "Büyük şehirler arasında çok hızlı ve çevre dostu yolcu taşır",
+    "distinctive_feature": "Ördek gagasına veya yalıçapkını kuşuna benzeyen uzun ve sivri burnu hava direncini azaltır.",
+    "fascinating_detail": "Japonya'daki ünlü modellerin burun tasarımı, suya sıçratmadan dalan yalıçapkını kuşundan ilham alınarak tünellerdeki gürültüyü azaltmak için geliştirilmiştir."
+  },
+  {
+    "tr": "Yük Treni",
+    "en": "Freight train",
+    "ku": "Trêna barhilgir",
+    "description": "Yük Treni, kömürden otomobile, tahıldan dev konteynerlere kadar çok ağır malları demiryoluyla taşıyan güçlü katar sistemidir. Karayollarındaki yoğun kamyon trafiğini azaltmaya yardım eder.",
+    "classification_or_origin": "Ticari demiryolu yük taşıtı",
+    "location_or_function": "Fabrikalar, madenler ve limanlar arasında toplu mal taşımacılığı yapar",
+    "distinctive_feature": "Yolcu penceresi bulunmayan uzun metal vagonları, sarnıçları veya açık konteyner platformları birbirine bağlıdır.",
+    "fascinating_detail": "Tek bir uzun katar, yüzlerce ağır kamyonun taşıyabileceği kadar malzemeyi çok daha az enerji harcayarak nakledebilir."
+  },
+  {
+    "tr": "Fırkateyn",
+    "en": "Frigate",
+    "ku": "Firkateyn",
+    "description": "Fırkateyn, denizlerde devriye gezmek, ticaret gemilerine eşlik etmek ve kıyı güvenliğini sağlamak için inşa edilen hızlı ve modern bir donanma gemisidir. Gelişmiş radar sistemleriyle çevresini kilometrelerce öteden takip eder.",
+    "classification_or_origin": "Askeri donanma gemisi",
+    "location_or_function": "Açık denizlerde güvenlik, gözetleme ve kurtarma görevleri yürütür",
+    "distinctive_feature": "Düz açılı dış yüzeyleri radar dalgalarını dağıtacak şekilde tasarlanır ve kıç tarafında helikopter pisti yer alır.",
+    "fascinating_detail": "Yüzyıllar önce bu isim, donanmalarda keşif ve haberleşme görevleri yapan en hızlı yelkenli gemilere verilirdi."
+  },
+  {
+    "tr": "Uçak Gemisi",
+    "en": "Aircraft carrier",
+    "ku": "Keştiya balafirhilgir",
+    "description": "Uçak Gemisi, üst güvertesi tam donanımlı bir hava pisti olarak tasarlanmış, binlerce personelin yaşayabildiği yüzen bir şehir büyüklüğündeki dev gemidir. Açık okyanuslarda hava araçlarının kalkış ve iniş yapmasını sağlar.",
+    "classification_or_origin": "Dev askeri hava üssü gemisi",
+    "location_or_function": "Açık denizlerde hava araçları için hareketli pist görevi görür",
+    "distinctive_feature": "Düz ve uçsuz bucaksız üst güvertesinde iniş yapan araçları hızla durduran çelik yakalama halatları vardır.",
+    "fascinating_detail": "İçinde hastane, fırın, kütüphane ve spor salonu bile bulunur; her gün binlerce kişilik yemek pişirilir."
+  },
+  {
+    "tr": "Kruvaziyer",
+    "en": "Cruise ship",
+    "ku": "Keştiya geştiyariyê",
+    "description": "Kruvaziyer, tatilcileri farklı ülke ve limanlara gezmeye götüren, içinde yüzme havuzları, tiyatrolar ve restoranlar bulunan dev bir yolcu gemisidir. Adeta denizde yüzen çok katlı bir otel gibidir.",
+    "classification_or_origin": "Dev turistik yolcu gemisi",
+    "location_or_function": "Deniz ve okyanuslarda çok duraklı tatil turları düzenler",
+    "distinctive_feature": "Onlarca kat yüksekliğinde, yüzlerce balkonlu kamaraya ve geniş eğlence güvertelerine sahip beyaz gövdelidir.",
+    "fascinating_detail": "En büyük modern tatil gemileri neredeyse yedi bin yolcu taşıyabilir ve içlerinde gerçek ağaçlarla dolu açık hava parkları bile vardır."
+  },
+  {
+    "tr": "Jet",
+    "en": "Jet aircraft",
+    "ku": "Balafira cetê",
+    "description": "Jet, pervaneler yerine havayı sıkıştırıp arkadan büyük hızla püskürten tepkili motorlarla uçan çok süratli hava aracıdır. Yüksek irtifalarda sarsıntısız ve hızlı seyahat sağlar.",
+    "classification_or_origin": "Tepkili motorlu hava taşıtı",
+    "location_or_function": "Kısa ve uzun menzilli çok hızlı hava yolculuklarında kullanılır",
+    "distinctive_feature": "Arkadan çıkan sıcak gaz akımının yarattığı itki kuvvetiyle pervanesiz olarak çok yüksek hızlara erişir.",
+    "fascinating_detail": "Soğuk yüksek irtifada uçarken motorlarından çıkan sıcak su buharı gökyüzünde uzun beyaz bulut izleri bırakır."
+  },
+  {
+    "tr": "Elektrikli Araba",
+    "en": "Electric car",
+    "ku": "Otomobîla elektrîkî",
+    "description": "Elektrikli Araba, benzin veya dizel yakmak yerine büyük bataryalarda depolanan enerjiyle çalışan çevre dostu bir kara taşıtıdır. Egzoz borusu olmadığı için havaya duman salmaz ve neredeyse sessiz gider.",
+    "classification_or_origin": "Sıfır emisyonlu modern kara taşıtı",
+    "location_or_function": "Şehir ve uzun yollarda temiz enerjili ulaşım sağlar",
+    "distinctive_feature": "Yakıt istasyonu yerine şarj kablolarıyla doldurulur ve fren yaparken enerjinin bir kısmını bataryasına geri kazanır.",
+    "fascinating_detail": "Çok sessiz çalıştığı için yayaların onu yaklaşırken fark edebilmesi amacıyla düşük hızlarda yapay bir uyarı sesi çıkarır."
+  },
+  {
+    "tr": "Hibrit Araba",
+    "en": "Hybrid vehicle",
+    "ku": "Otomobîla hîbrîd",
+    "description": "Hibrit Araba, hem elektrik motorunu hem de benzinli motoru bir arada kullanan akıllı bir kara taşıtıdır. Düşük hızlarda elektrikle sessizce ilerler, gerektiğinde diğer motorundan destek alır.",
+    "classification_or_origin": "Çift motorlu verimli kara taşıtı",
+    "location_or_function": "Daha az yakıt tüketerek şehir içi ve uzun yol ulaşımı sağlar",
+    "distinctive_feature": "İki farklı güç kaynağı arasında yol şartlarına göre otomatik geçiş yaparak yakıttan tasarruf eder.",
+    "fascinating_detail": "Trafikte dur-kalk yaparken harcanan fren enerjisini elektriğe dönüştürüp pilini kendi kendine doldurabilir."
+  },
+  {
+    "tr": "Otonom Araç",
+    "en": "Self-driving car",
+    "ku": "Wesayîta xweser",
+    "description": "Otonom Araç, kameralar, radarlar ve yapay zeka yazılımları sayesinde insan sürücüye ihtiyaç duymadan çevresini algılayıp kendi kendine yol alabilen geleceğin taşıtıdır. Trafik işaretlerini ve yayaları anında tanır.",
+    "classification_or_origin": "Yapay zeka destekli akıllı taşıt",
+    "location_or_function": "Sensör ve yazılımlarla güvenli, sürücüsüz ulaşım için geliştirilir",
+    "distinctive_feature": "Tavanında ve tamponlarında bulunan lazer tarayıcılar ile çevresinin üç boyutlu haritasını saniyede defalarca çıkarır.",
+    "fascinating_detail": "Sürücülerden farklı olarak yorulmaz, uykusu gelmez ve aynı anda üç yüz altmış derece her yönü birden izleyebilir."
+  },
+  {
+    "tr": "İtfaiye Kamyonu",
+    "en": "Fire truck",
+    "ku": "Kamyona agirkujiyê",
+    "description": "İtfaiye Kamyonu, büyük yangınlarda ve yüksek binalardaki kurtarma operasyonlarında kullanılan ağır tonajlı özel donanımlı büyük müdahale aracıdır. Dev teleskopik merdiveni ve geniş ekipman dolaplarıyla öne çıkar.",
+    "classification_or_origin": "Ağır kurtarma ve yangın söndürme aracı",
+    "location_or_function": "Büyük afet, yüksek bina kurtarma ve geniş çaplı yangınlarda kullanılır",
+    "distinctive_feature": "Gövdesinin iki yanında dev denge ayakları açılır ve tepesindeki döner platform onlarca metre göğe uzanır.",
+    "fascinating_detail": "Bazı dev modellerin hidrolik merdivenleri otuz katlı bir apartmanın yüksekliğine kadar uzanıp insanları güvenle aşağı indirebilir."
+  },
+  {
+    "tr": "Beton Mikseri",
+    "en": "Concrete mixer",
+    "ku": "Mîksera betonê",
+    "description": "Beton Mikseri, inşaatlara taze harç taşıyan ve yol boyunca harcın donmasını önlemek için büyük kazanını sürekli döndüren özel kamyondur. Yapıların sağlam temellerinin dökülmesinde önemli rol oynar.",
+    "classification_or_origin": "İnşaat harç taşıma aracı",
+    "location_or_function": "Tesislerden şantiyelere taze yapı harcı taşır ve döker",
+    "distinctive_feature": "Arkasındaki dev dönen varilin içinde tıpkı bir vida gibi kıvrılan spiral kanatlar yer alır.",
+    "fascinating_detail": "Varil bir yöne döndüğünde karışımı içeride karıştırır, tam tersi yöne döndüğünde ise oluktan dışarı akıtır."
+  },
+  {
+    "tr": "Çekici",
+    "en": "Tow truck",
+    "ku": "Wesayîta kişandinê",
+    "description": "Çekici, arızalanan, lastiği patlayan veya yolda kalan taşıtları güvenle tamirhaneye götürmek için tasarlanmış kurtarma kamyonudur. Yolda zor durumda kalan sürücülerin imdadına yetişir.",
+    "classification_or_origin": "Yol yardım ve taşıma aracı",
+    "location_or_function": "Arızalı araçları yoldan alıp servise güvenli biçimde ulaştırır",
+    "distinctive_feature": "Arkasına eğilip yere inebilen kayar platformu ve halatlı makarasıyla başka bir taşıtı sırtına kolayca yükler.",
+    "fascinating_detail": "İlk motorlu kurtarma modeli 1916 yılında bir tamircinin dereye düşen bir aracı çıkarmak için kamyonuna vinç takmasıyla icat edilmiştir."
+  },
+  {
+    "tr": "Dozer",
+    "en": "Crawler dozer",
+    "ku": "Dozer",
+    "description": "Dozer, en zorlu dağ, maden ve inşaat arazilerinde büyük toprak kütlelerini itip düzleştiren ağır paletli iş makinesidir. Güçlü motoru sayesinde dev kayaları bile kolayca hareket ettirebilir.",
+    "classification_or_origin": "Ağır hafriyat iş makinesi",
+    "location_or_function": "Yol açma, baraj inşaatı ve maden sahalarında kazı düzleme yapar",
+    "distinctive_feature": "Kalın çelik paletleri ve ön tarafındaki devasa itme kalkanı en dik yamaçlarda bile güç kaybı yaşamaz.",
+    "fascinating_detail": "Dünyadaki en büyük maden modelleri yüz elli tondan daha ağırdır ve tek başına küçük bir tepeyi saatler içinde düzleyebilir."
+  },
+  {
+    "tr": "Ekskavatör",
+    "en": "Excavator",
+    "ku": "Ekskavator",
+    "description": "Ekskavatör, üç yüz altmış derece dönebilen kabini ve uzun kazıcı koluyla derin çukurlar ve bina temelleri kazan büyük bir iş makinesidir. Şantiyelerde en sık gördüğümüz güçlü makinelerden biridir.",
+    "classification_or_origin": "Döner gövdeli kazı iş makinesi",
+    "location_or_function": "Derin temel kazıları, kanal açma ve yıkım işlerinde kullanılır",
+    "distinctive_feature": "Altındaki paletler sabit dururken üst gövdesi ve uzun hidrolik kolu her yöne tam tur dönebilir.",
+    "fascinating_detail": "Ucundaki kova çıkarılıp yerine kaya kırıcı çekiç, dev makas veya mıknatıs gibi farklı aparatlar takılabilir."
+  },
+  {
+    "tr": "Üç Tekerlekli Bisiklet",
+    "en": "Tricycle",
+    "ku": "Sêçerxe",
+    "description": "Üç Tekerlekli Bisiklet, önde bir ve arkada iki tekerleği olduğu için devrilmeden kolayca sürülebilen pedallı taşıttır. Küçük çocukların pedal çevirmeyi öğrenmesi için harika bir ilk araçtır.",
+    "classification_or_origin": "Üç tekerlekli pedallı taşıt",
+    "location_or_function": "Küçük çocukların güvenli sürüşü ve bazı ülkelerde hafif yük taşımacılığı için kullanılır",
+    "distinctive_feature": "Geniş arka dingili sayesinde dururken bile ayakları yere koymadan dengede kalır.",
+    "fascinating_detail": "İlk modeli 1680 yılında Almanya'da dişli saat mekanizması yapan bir usta tarafından ellerle çevrilen kollarla icat edilmiştir."
+  },
+  {
+    "tr": "Sıcak Hava Balonu",
+    "en": "Hot air balloon",
+    "ku": "Balona hewaya germ",
+    "description": "Sıcak Hava Balonu, dev kumaş kubbesinin içindeki havanın alevle ısıtılması sayesinde gökyüzüne yükselen büyüleyici bir hava aracıdır. Özellikle gün doğumunda Kapadokya semalarını rengarenk süsler.",
+    "classification_or_origin": "Termal hava taşıtı",
+    "location_or_function": "Turistik gökyüzü turları ve festivallerde manzara gezisi için kullanılır",
+    "distinctive_feature": "Hasır sepetinin hemen üstündeki brülör alev püskürttüğünde kubbenin içi ısınıp hafiflemesiyle gövdeyi gökyüzüne taşır.",
+    "fascinating_detail": "Pilot yön vermek için direksiyon kullanmaz; farklı yüksekliklerde farklı yöne esen rüzgar katmanlarını bularak rotasını seçer."
+  },
+  {
+    "tr": "Uydu",
+    "en": "Artificial satellite",
+    "ku": "Peyk",
+    "description": "Uydu, roketlerle uzaya fırlatılıp Dünya'nın çevresindeki yörüngeye yerleştirilen yüksek teknolojili bir uzay aracıdır. Hava durumunu tahmin etmemize, haritalarda yol bulmamıza ve uzaktan iletişim kurmamıza yardım eder.",
+    "classification_or_origin": "Yörünge uzay aracı",
+    "location_or_function": "Uzayda haberleşme, navigasyon, bilimsel gözlem ve meteoroloji görevi yapar",
+    "distinctive_feature": "İki yanına açılan geniş güneş panelleri sayesinde uzayda yıllarca kendi elektriğini üretebilir.",
+    "fascinating_detail": "İnsan yapımı ilk yörünge aracı Sputnik 1, 1957 yılında fırlatılmış ve sadece bir plaj topu büyüklüğündeydi."
+  },
+  {
+    "tr": "Drone",
+    "en": "Unmanned aerial vehicle",
+    "ku": "Dron",
+    "description": "Drone, içinde pilot olmadan uzaktan kumanda veya akıllı yazılımlarla uçurulan pervanesi çoklu bir hava aracıdır. Havadan harika fotoğraf çekmek, tarlaları incelemek ve arama kurtarma yapmak için kullanılır.",
+    "classification_or_origin": "İnsansız hava aracı",
+    "location_or_function": "Havadan görüntüleme, haritalama, tarım ve acil arama görevlerinde kullanılır",
+    "distinctive_feature": "Genellikle dört veya daha fazla küçük pervanesi ve alt kısmında titremeyi önleyen kamerası bulunur.",
+    "fascinating_detail": "Binlerce küçük ışıklı model aynı anda senkronize uçurularak gökyüzünde havai fişek yerine devasa animasyonlar oluşturabilir."
+  },
+  {
+    "tr": "Feribot",
+    "en": "Car ferry",
+    "ku": "Ferîbot",
+    "description": "Feribot, yalnızca yolcuları değil aynı zamanda otomobilleri, otobüsleri ve kamyonları da deniz üzerinden karşı kıyıya taşıyan geniş bir gemidir. Uzun körfez yollarını dolaşmak yerine denizden kestirme geçiş sunar.",
+    "classification_or_origin": "Araç ve yolcu taşıyan deniz taşıtı",
+    "location_or_function": "Boğaz, körfez ve adalar arasında motorlu taşıt ile yolcu taşır",
+    "distinctive_feature": "İki ucunda da açılıp kapanabilen dev rampaları olduğu için araçlar geri dönmeden bir uçtan girip diğer uçtan çıkabilir.",
+    "fascinating_detail": "Büyük açık deniz modelleri aynı seferde yüzlerce otomobili ve hatta bütün bir tren katarını karnında taşıyabilir."
+  },
+  {
+    "tr": "Tekne",
+    "en": "Boat",
+    "ku": "Keştiya biçûk",
+    "description": "Tekne, büyük gemilerden daha küçük boyutlu, denizde, gölde veya nehirde yüzebilen genel bir su taşıtıdır. Balıkçılık, gezi, dalış ve su sporları için pek çok farklı çeşidi vardır.",
+    "classification_or_origin": "Küçük ve orta boy su taşıtı",
+    "location_or_function": "Kıyılarda, adalarda ve göllerde ulaşım, gezi ile balıkçılık için kullanılır",
+    "distinctive_feature": "Ahşap, fiber veya şişme malzemeden üretilir ve kürek, yelken ya da motorla hareket ettirilir.",
+    "fascinating_detail": "Dünyada arkeologların bulduğu en eski su aracı kalıntısı Hollanda'da ortaya çıkarılmış ve yaklaşık on bin yaşındadır."
+  },
+  {
+    "tr": "Hoverboard",
+    "en": "Self-balancing scooter",
+    "ku": "Hoverbord",
+    "description": "Hoverboard, gidonu olmayan, iki tekerlekli ve elektrikle kendi dengesini koruyabilen modern bir kişisel sürüş aracıdır. Ayak uçlarını hafifçe öne veya arkaya eğerek yönlendirilir.",
+    "classification_or_origin": "Kendi kendini dengeleyen elektrikli araç",
+    "location_or_function": "Düz park yollarında ve güvenli kapalı alanlarda eğlence amaçlı kullanılır",
+    "distinctive_feature": "İçindeki hassas jiroskop sensörleri sürücünün ağırlık merkezini algılayarak aracın öne veya geri gitmesini sağlar.",
+    "fascinating_detail": "İsmini 1989 yılındaki ünlü bir bilimkurgu filminde havada uçan kaykaydan almış olsa da gerçekte iki tekerlek üzerinde gider."
+  },
+  {
+    "tr": "Triportör",
+    "en": "Motorized tricycle",
+    "ku": "Trîportor",
+    "description": "Triportör, önde tek ve arkada iki tekerleği bulunan, arkasında küçük bir yük kasası taşıyan pratik üç tekerlekli motorlu araçtır. Dar sokaklarda ve pazaryerlerinde hafif eşya taşımak için sıkça kullanılır.",
+    "classification_or_origin": "Üç tekerlekli motorlu yük aracı",
+    "location_or_function": "Dar mahalle sokaklarında ve çarşılarda esnaf nakliyesi yapar",
+    "distinctive_feature": "Motosiklet benzeri ön sürüş yapısını arkasındaki kullanışlı yük kasasıyla birleştirir.",
+    "fascinating_detail": "İtalya'da 1940'ların sonunda savaş sonrası dar sokaklarda ekonomik taşımacılık yapabilmek için tasarlanıp tüm dünyaya yayılmıştır."
+  }
+]

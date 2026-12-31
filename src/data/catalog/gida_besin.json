@@ -1,0 +1,762 @@
+[
+  {
+    "tr": "Bal",
+    "en": "Honey",
+    "ku": "Hingiv",
+    "description": "Bal, arıların çiçeklerden topladığı nektarı kovanlarında özenle işleyerek ürettiği altın renkli doğal tatlı besindir. Kahvaltılarda enerji verir ve boğazı yumuşatır.",
+    "classification_or_origin": "Arı kaynaklı doğal tatlı besin",
+    "location_or_function": "Kahvaltılarda, tatlılarda ve sıcak içeceklerde doğal tatlandırıcı olarak tüketilir",
+    "distinctive_feature": "Akışkan, koyu kıvamlı, altın kehribar renginde ve toplandığı çiçeklere göre değişen eşsiz bir aromaya sahiptir.",
+    "fascinating_detail": "Arkeologlar üç bin yıllık antik Mısır mezarlarında ağzı kapalı kaplar içinde hâlâ hiç bozulmamış kavanozlar bulmuştur."
+  },
+  {
+    "tr": "Peynir",
+    "en": "Cheese",
+    "ku": "Penîr",
+    "description": "Peynir, sütün mayalanıp süzülmesiyle elde edilen, kemiklerimizi ve dişlerimizi güçlendiren kalsiyum deposu bir süt ürünüdür. Beyaz, kaşar, tulum ve çeçil gibi yüzlerce çeşidi vardır.",
+    "classification_or_origin": "Fermente süt ürünü",
+    "location_or_function": "Kahvaltılarda, böreklerde, sandviçlerde ve makarnalarda besleyici protein kaynağıdır",
+    "distinctive_feature": "Taze yumuşak kalıplardan sert eskitilmiş tekerleklere kadar çok farklı doku, koku ve tuzlulukta olabilir.",
+    "fascinating_detail": "Bir kilogram olgun sert ürün üretebilmek için ortalama on litre taze inek, koyun veya keçi sütü gerekir."
+  },
+  {
+    "tr": "Süt",
+    "en": "Milk",
+    "ku": "Şîr",
+    "description": "Süt, çocukların kemiklerinin sağlam büyümesi için gereken kalsiyum ve proteinleri içeren bembeyaz, çok besleyici temel içecektir. Ayrıca yoğurt, peynir, tereyağı ve dondurma yapımının ana malzemesidir.",
+    "classification_or_origin": "Hayvansal temel içecek",
+    "location_or_function": "İçilerek, kahvaltılık tahıllarla ve pek çok mutfak ürününde temel besin olarak kullanılır",
+    "distinctive_feature": "Opak beyaz renkli, yumuşak içimli ve neredeyse her türlü tatlı ile tuzlu tarife uyum sağlayan bir sıvıdır.",
+    "fascinating_detail": "İçindeki yağ damlacıkları ve proteinler gelen ışığın tüm renklerini eşit yansıttığı için gözümüze kar gibi bembeyaz görünür."
+  },
+  {
+    "tr": "Yumurta",
+    "en": "Egg",
+    "ku": "Hêk",
+    "description": "Yumurta, tavukların bize sunduğu, ince kabuğunun içinde şeffaf beyaz kısım ve parlak sarı kısım barındıran harika bir protein kaynağıdır. Haşlanmış, omlet veya kek hamurunda sayısız şekilde kullanılır.",
+    "classification_or_origin": "Yüksek proteinli hayvansal besin",
+    "location_or_function": "Kahvaltılarda ve hamur işlerinde bağlayıcı, kabartıcı ve besleyici olarak kullanılır",
+    "distinctive_feature": "Oval sert kireç kabuğunun içinde ısındığında katılaşan berrak ak ve besleyici turuncu-sarı bir merkez bulunur.",
+    "fascinating_detail": "Kabuğu gözle görünmeyen binlerce minik gözenekle kaplıdır ve oval biçimi sayesinde iki ucundan dikey sıkıştırıldığında şaşırtıcı biçimde çok dayanıklıdır."
+  },
+  {
+    "tr": "Ekmek",
+    "en": "Bread",
+    "ku": "Nan",
+    "description": "Ekmek, un, su, maya ve azıcık tuzun yoğrulup fırında mis gibi kızartılarak pişirilmesiyle yapılan en temel sofra yiyeceğidir. Dünyanın her kültüründe farklı şekil ve tatlarda pişirilir.",
+    "classification_or_origin": "Tahıl bazlı temel gıda",
+    "location_or_function": "Her öğünde yemeklerin yanında enerji verici ana karbonhidrat kaynağı olarak yenir",
+    "distinctive_feature": "Dışı çıtır altın renkli kabuklu, içi ise mayanın ürettiği minik hava kabarcıklarıyla yumuşacık gözeneklidir.",
+    "fascinating_detail": "Arkeologlar Ürdün'de on dört bin yıl öncesinden kalma yanmış yassı tahıl kırıntıları bularak insanlığın bunu tarımdan bile önce yaptığını keşfetmiştir."
+  },
+  {
+    "tr": "Yoğurt",
+    "en": "Yogurt",
+    "ku": "Mast",
+    "description": "Yoğurt, sütün faydalı bakterilerle mayalanması sonucu ortaya çıkan, kremamsı ve hafif ekşimsi çok sağlıklı bir besindir. Sindirim sistemimizi korur ve pek çok yemeğin yanında serinlik verir.",
+    "classification_or_origin": "Probiyotik fermente süt ürünü",
+    "location_or_function": "Tek başına, meyvelerle, çorbalarda ve yemeklerin yanında ferahlatıcı olarak tüketilir",
+    "distinctive_feature": "Pürüzsüz beyaz kıvamı kaşıkla kesilebilir yoğunluktadır ve üzerinde bazen kaymak tabakası oluşur.",
+    "fascinating_detail": "İngilizce, Fransızca ve Almanca dahil dünyanın onlarca dilinde kullanılan uluslararası adı doğrudan Türkçeden dünyaya geçmiştir."
+  },
+  {
+    "tr": "Su",
+    "en": "Water",
+    "ku": "Av",
+    "description": "Su, rengi, kokusu ve tadı olmayan ama tüm canlıların hayatta kalması için kesinlikle vazgeçilmez olan en saf yaşam kaynağıdır. Vücudumuzun serinlemesi, büyümesi ve enerjik kalması için her gün düzenli içmeliyiz.",
+    "classification_or_origin": "Temel yaşam kaynağı ve doğal içecek",
+    "location_or_function": "Vücudun sıvı dengesini korur, yemek pişirmede ve temizlikte kullanılır",
+    "distinctive_feature": "Tamamen şeffaf, kokusuz ve renksizdir; doğada sıvı, katı buz ve gaz buhar halinde üç farklı biçimde bulunur.",
+    "fascinating_detail": "İnsan vücudunun yaklaşık yüzde altmışı bu mucizevi sıvıdan oluşur ve dünyamızın yüzeyinin dörtte üçü onunla kaplıdır."
+  },
+  {
+    "tr": "Meyve Suyu",
+    "en": "Fruit juice",
+    "ku": "Ava fêkiyan",
+    "description": "Meyve Suyu, portakal, elma, vişne veya nar gibi taze bahçe ürünlerinin sıkılmasıyla elde edilen renkli, vitaminli ve ferahlatıcı içecektir. Özellikle evde taze sıkıldığında harika bir tat sunar.",
+    "classification_or_origin": "Bitkisel doğal içecek",
+    "location_or_function": "Kahvaltılarda ve ara öğünlerde serinletici ve vitamin destekli içecek olarak içilir",
+    "distinctive_feature": "Sıkıldığı bahçe ürününe göre sarı, turuncu, kırmızı veya mor canlı renklere ve doğal tatlı-ekşi aromaya sahiptir.",
+    "fascinating_detail": "Tek bir büyük bardak taze portakal içeceği hazırlayabilmek için ortalama üç veya dört adet sulu portakalın sıkılması gerekir."
+  },
+  {
+    "tr": "Ayran",
+    "en": "Ayran",
+    "ku": "Dew",
+    "description": "Ayran, yoğurt, soğuk su ve bir tutam tuzun köpürünceye kadar çırpılmasıyla yapılan geleneksel ve buz gibi serinletici bir Türk içeceğidir. Özellikle yaz günlerinde ve kebapların yanında vazgeçilmezdir.",
+    "classification_or_origin": "Geleneksel yoğurtlu soğuk içecek",
+    "location_or_function": "Yemeklerin yanında ferahlamak ve mineral dengesini korumak için içilir",
+    "distinctive_feature": "Bembeyaz sıvı kıvamının üzerinde bol köpük tabakası bulunur ve hafif tuzlu serin bir tadı vardır.",
+    "fascinating_detail": "Orta Asya'dan Anadolu'ya bin yılı aşkın süredir bilinen bu içecek, bakır maşrapalarla havalandırıldığında üstünde kalın ve enfes bir köpük oluşturur."
+  },
+  {
+    "tr": "Şarap",
+    "en": "Wine",
+    "ku": "Şerab",
+    "description": "Şarap, üzüm suyunun tarihte binlerce yıldır bilinen doğal fermantasyon yöntemiyle dönüştürülmesiyle elde edilen ve yalnızca yetişkinlere yönelik bir içecektir. Çocuklar için uygun değildir; ancak üzüm bağcılığı ve tarih araştırmalarında kültürel bir yere sahiptir.",
+    "classification_or_origin": "Yalnızca yetişkinlere yönelik fermente üzüm içeceği",
+    "location_or_function": "Tarih, tarım ve gastronomi kültüründe yalnızca yetişkinlerin tüketimi ve bazı sosların pişirilmesiyle bilinir",
+    "distinctive_feature": "Kullanılan üzümün cinsine göre yakut kırmızısı, pembe veya açık altın sarısı renkte olup fıçılarda dinlendirilir.",
+    "fascinating_detail": "Arkeologlar Gürcistan ve Anadolu çevresinde sekiz bin yıl öncesine ait büyük toprak küplerde bunun en eski izlerine rastlamıştır."
+  },
+  {
+    "tr": "Bira",
+    "en": "Beer",
+    "ku": "Bîra",
+    "description": "Bira, arpa ve buğday gibi tahılların su ve maya ile fermente edilmesiyle üretilen, yalnızca yetişkinlere yönelik tarihi bir içecektir. Çocuklar kesinlikle tüketmez; ancak antik Mezopotamya ve Mısır tarihindeki tahıl işleme tekniklerinin bir parçası olarak bilinir.",
+    "classification_or_origin": "Yalnızca yetişkinlere yönelik fermente tahıl içeceği",
+    "location_or_function": "Antik tarım tarihinde tahılların işlenmesiyle ortaya çıkmış olup günümüzde yalnızca yetişkinlere yöneliktir",
+    "distinctive_feature": "Altın sarısı veya koyu kehribar renginde, üstü beyaz köpüklü ve şerbetçiotundan gelen belirgin aromalı bir sıvıdır.",
+    "fascinating_detail": "Beş bin yıl önceki eski Sümer kil tabletlerinde bu tahıl içeceğinin yapım aşamalarını anlatan tarihin bilinen en eski tariflerinden biri yer alır."
+  },
+  {
+    "tr": "Çorba",
+    "en": "Soup",
+    "ku": "Şorbe",
+    "description": "Çorba, mercimek, domates, sebze veya yoğurt gibi malzemelerin suyla kaynatılıp besleyici sıcak bir yemek haline getirilmesiyle hazırlanır. Kış günlerinde içimizi ısıtan ve sofrayı açan şifalı bir başlangıçtır.",
+    "classification_or_origin": "Sıcak kaşık yemeği",
+    "location_or_function": "Ana yemeklerden önce mideyi ısıtmak ve beslemek için kaseyle servis edilir",
+    "distinctive_feature": "Sıvı veya koyu kremamsı kıvamıyla kaşıkla içilir; üzerine bazen limon, nane veya kızarmış ekmek küpleri eklenir.",
+    "fascinating_detail": "İnsanların ateşi bulduktan sonra kil çömlekleri icat etmesiyle birlikte pişirdiği bilinen en eski sıcak yemeklerden biridir."
+  },
+  {
+    "tr": "Et",
+    "en": "Meat",
+    "ku": "Goşt",
+    "description": "Et, kas gelişimi ve demir ihtiyacı için önemli proteinler barındıran, ızgarada, tencerede veya fırında pişirilerek tüketilen hayvansal besindir. Dengeli bir sofrada sebzeler ve tahıllarla birlikte yer alır.",
+    "classification_or_origin": "Protein zengini hayvansal gıda",
+    "location_or_function": "Ana yemeklerde protein, demir ve B vitamini kaynağı olarak pişirilir",
+    "distinctive_feature": "Lifli kas dokusundan oluşur; haşlama, fırınlama veya ızgara gibi farklı ısı teknikleriyle yumuşayıp lezzet kazanır.",
+    "fascinating_detail": "Pişirme sırasında yüksek ısıda oluşan Maillard tepkimesi adlı kimyasal değişim, dış yüzeyin kahverengileşip mis gibi kızarmış koku yaymasını sağlar."
+  },
+  {
+    "tr": "Tavuk Eti",
+    "en": "Chicken meat",
+    "ku": "Goştê mirîşkê",
+    "description": "Tavuk Eti, hafif, yumuşak ve yüksek proteinli olduğu için çocukların severek yediği beyaz kümes hayvanı etidir. Çorbadan fırın yemeklerine ve sandviçlere kadar çok çeşitli tariflerde kullanılır.",
+    "classification_or_origin": "Kümes hayvanı kaynaklı beyaz protein gıdası",
+    "location_or_function": "Fırın yemekleri, çorbalar, ızgaralar ve sağlıklı öğünlerde kullanılır",
+    "distinctive_feature": "Piştiğinde açık beyaz-krem rengini alır, az yağlıdır ve baharatların tadını kolayca içine çeker.",
+    "fascinating_detail": "Çorba olarak hazırlandığında sıcak buharı ve besleyici içeriği sayesinde dünyanın dört bir yanında soğuk kış günlerinin klasik şifa yemeği sayılır."
+  },
+  {
+    "tr": "Balık Eti",
+    "en": "Fish as food",
+    "ku": "Goştê masiyan",
+    "description": "Balık Eti, denizlerden ve göllerden sofralarımıza gelen, özellikle beyin ve göz gelişimini destekleyen Omega-3 yağlarıyla dolu çok değerli bir besindir. Fırında, buğulamada veya ızgarada nefis olur.",
+    "classification_or_origin": "Deniz ve tatlı su kaynaklı protein besini",
+    "location_or_function": "Haftalık sağlıklı beslenmede beyin ve kalp dostu ana yemek olarak tüketilir",
+    "distinctive_feature": "Çatalla dokunulduğunda kolayca yaprak yaprak ayrılan yumuşak beyaz veya somon pembesi dokusuna sahiptir.",
+    "fascinating_detail": "İçerdiği sağlıklı Omega-3 yağları sayesinde okul çağındaki çocukların odaklanma ve öğrenme gücünü destekleyen süper besinlerden biridir."
+  },
+  {
+    "tr": "Salata",
+    "en": "Salad",
+    "ku": "Selete",
+    "description": "Salata, marul, domates, salatalık, havuç gibi taze çiğ sebzelerin doğranıp zeytinyağı ve limonla harmanlanmasıyla hazırlanan rengarenk ve çıtır bir tabaktır. Vitaminleri hiç ısı kaybetmeden almamızı sağlar.",
+    "classification_or_origin": "Taze çiğ sebze karışımı",
+    "location_or_function": "Yemeklerin yanında vitamin, lif ve ferahlık sağlamak için tüketilir",
+    "distinctive_feature": "Yeşil, kırmızı, turuncu ve mor taze bitkilerin bir araya geldiği, pişirilmeden hazırlanan çıtır bir kase dolusu renktir.",
+    "fascinating_detail": "Adı Latincede 'tuzlu' anlamına gelen eski bir sözcükten gelir; çünkü antik Romalılar taze yeşil yaprakları tuzlu soslara batırıp yemeyi çok severdi."
+  },
+  {
+    "tr": "Tatlı",
+    "en": "Dessert",
+    "ku": "Şîranî",
+    "description": "Tatlı, genellikle yemeklerden sonra veya özel kutlamalarda keyifle yenilen, sütlü, meyveli ya da şerbetli şekerli yiyeceklerin genel adıdır. Ölçülü yendiğinde sofralara neşe ve kutlama hissi katar.",
+    "classification_or_origin": "Şekerli yiyecek grubu",
+    "location_or_function": "Bayramlarda, doğum günlerinde ve öğün sonlarında ikram edilir",
+    "distinctive_feature": "Süt, meyve, kakao, bal veya şerbetle hazırlanır ve dilimizin ucundaki reseptörleri mutlu eden hoş bir lezzet sunar.",
+    "fascinating_detail": "Dilimizde acı, ekşi, tuzlu ve umami dışında özellikle şekerli aromaları algılamak için özelleşmiş binlerce minik tomurcuk bulunur."
+  },
+  {
+    "tr": "Dondurma",
+    "en": "Ice cream",
+    "ku": "Qeşayî",
+    "description": "Dondurma, süt, krema, sahlep ve meyve veya kakao aromalarının soğutularak karıştırılmasıyla yapılan buz gibi ferahlatıcı bir yaz tatlısıdır. Külah içinde top top yenmesi çocukların en büyük neşesidir.",
+    "classification_or_origin": "Dondurulmuş sütlü tatlı",
+    "location_or_function": "Sıcak günlerde serinlemek ve tatlı keyfi yaşamak için tüketilir",
+    "distinctive_feature": "Çok soğuk olmasına rağmen taş gibi buz kesmez; içine karışan minik hava kabarcıkları sayesinde yumuşacık ve kaşıklanabilir olur.",
+    "fascinating_detail": "Türkiye'nin meşhur Kahramanmaraş çeşidi, içindeki doğal orkide kökü sahlep sayesinde o kadar elastiktir ki bıçak ve çatalla bile kesilebilir."
+  },
+  {
+    "tr": "Çikolata",
+    "en": "Chocolate",
+    "ku": "Çîkolata",
+    "description": "Çikolata, tropikal kakao ağaçlarının çekirdeklerinin kavrulup ezilmesiyle yapılan, ağızda eriyen eşsiz kokulu tatlıdır. Bitter, sütlü ve beyaz olmak üzere pek çok çeşidi bulunur.",
+    "classification_or_origin": "Kakao bazlı şekerleme",
+    "location_or_function": "Atıştırmalık, pasta kaplaması ve sıcak içecek yapımında kullanılır",
+    "distinctive_feature": "Kakao yağı tam insan vücut sıcaklığına yakın bir derecede eridiği için ağıza alındığı anda ipeksi biçimde yumuşar.",
+    "fascinating_detail": "Yüzlerce yıl önce Aztekler ve Mayalar kakao çekirdeklerini o kadar değerli bulurdu ki pazarda alışveriş yaparken para yerine kullanırlardı."
+  },
+  {
+    "tr": "Şeker",
+    "en": "Sugar",
+    "ku": "Şekir",
+    "description": "Şeker, pancar veya tropikal kamış bitkilerinin özsuyundan elde edilen, küçük beyaz kristaller halindeki doğal tatlandırıcıdır. Pastalara ve reçellere tat verir; ancak diş sağlığımız için kararında tüketmeliyiz.",
+    "classification_or_origin": "Bitkisel kristal tatlandırıcı",
+    "location_or_function": "Tatlı, reçel, kek ve içeceklere tat vermek için kullanılır",
+    "distinctive_feature": "Parlak minik küp veya toz kristaller halindedir ve suyun içine atıldığında hızla çözünerek görünmez olur.",
+    "fascinating_detail": "Doğada yalnızca pancar ve kamıştan değil, elma, muz ve süt gibi pek çok sağlıklı yiyeceğin kendi içinde de doğal olarak bulunur."
+  },
+  {
+    "tr": "Tuz",
+    "en": "Salt",
+    "ku": "Xwê",
+    "description": "Tuz, deniz sularının buharlaşmasından veya yer altındaki kaya yataklarından elde edilen, yemeklerin tadını belirginleştiren beyaz kristal mineraldir. Vücudumuzun sinir ve kas çalışması için az miktarda gereklidir.",
+    "classification_or_origin": "Yenilebilir doğal mineral",
+    "location_or_function": "Yemeklere lezzet katmak ve turşu gibi besinleri bozulmadan saklamak için kullanılır",
+    "distinctive_feature": "Büyüteçle bakıldığında her bir minik beyaz taneciğin kusursuz birer küçük küp biçiminde olduğu görülür.",
+    "fascinating_detail": "Eski Roma döneminde o kadar değerliydi ki askerlerin maaşlarının bir bölümü bununla ödenir, İngilizcedeki 'salary' maaş kelimesi de buradan gelir."
+  },
+  {
+    "tr": "Karabiber",
+    "en": "Black pepper",
+    "ku": "Îsota reş",
+    "description": "Karabiber, tropikal bir tırmanıcı bitkinin kurutulmuş minik koyu tanelerinden elde edilen, yemeklere hoş bir sıcaklık ve koku katan dünyanın en yaygın baharatıdır. Çorbaların ve yemeklerin vazgeçilmez eşlikçisidir.",
+    "classification_or_origin": "Tropikal kurutulmuş tohum baharatı",
+    "location_or_function": "Tuzla birlikte yemeklere keskin aroma ve hafif acılık vermek için serpilir",
+    "distinctive_feature": "Buruşuk küçük siyah boncuklar halindedir ve değirmende taze çekildiğinde burun gıdıklayan nefis bir koku yayar.",
+    "fascinating_detail": "Orta Çağ'da o kadar nadir ve kıymetliydi ki insanlar ona 'siyah altın' der ve bazen kiralarını bile bu baharatla öderlerdi."
+  },
+  {
+    "tr": "Sıvı Yağ",
+    "en": "Vegetable oil",
+    "ku": "Rûnê şil",
+    "description": "Sıvı Yağ, ayçiçeği, mısır, kanola veya fındık gibi bitkilerin tohumlarından sıkılarak elde edilen, oda sıcaklığında akışkan altın renkli yemeklik yağdır. Yemeklerin, keklerin ve kızartmaların hazırlanmasında kullanılır.",
+    "classification_or_origin": "Bitkisel yemeklik yağ",
+    "location_or_function": "Pişirme, soteleme, kek hamuru ve yemek hazırlığında enerji ve ısı iletici olarak kullanılır",
+    "distinctive_feature": "Açık sarı berrak görünümüyle suya karıştırıldığında asla karışmaz ve hafif olduğu için suyun üstünde yüzer.",
+    "fascinating_detail": "Vücudumuzun A, D, E ve K vitaminlerini emebilmesi için beslenmemizde mutlaka az miktarda sağlıklı bitkisel yağlara ihtiyacı vardır."
+  },
+  {
+    "tr": "Tereyağı",
+    "en": "Butter",
+    "ku": "Rûnê nivîşk",
+    "description": "Tereyağı, süt kaymağının veya yoğurdun yayıkta uzun süre çalkalanmasıyla ayrıştırılan, sarımsı krem renkli nefis kokulu doğal süt yağıdır. Sıcak ekmeğin üstünde eridiğinde kahvaltılara eşsiz bir tat katar.",
+    "classification_or_origin": "Hayvansal süt yağı",
+    "location_or_function": "Kahvaltılarda, pilavlarda, böreklerde ve kurabiyelerde zengin lezzet verir",
+    "distinctive_feature": "Buzdolabında katı kalıp halinde durur, sıcak tavaya değdiği anda köpürerek erir ve mis gibi fındıksı bir koku yayar.",
+    "fascinating_detail": "Taze yeşil otla beslenen ineklerin sütünden yapılanı doğal beta-karoten pigmenti sayesinde daha canlı altın sarısı renkte olur."
+  },
+  {
+    "tr": "Zeytinyağı",
+    "en": "Olive oil",
+    "ku": "Rûnê zeytûnan",
+    "description": "Zeytinyağı, Akdeniz'in uzun ömürlü ağaçlarından toplanan meyvelerin soğuk sıkılmasıyla elde edilen, altın-yeşil renkli çok sağlıklı doğal yağdır. Kalp dostu beslenmenin ve Akdeniz mutfağının baş tacıdır.",
+    "classification_or_origin": "Soğuk sıkım meyve yağı",
+    "location_or_function": "Salatalarda, sebze yemeklerinde ve kahvaltılarda şifalı yağ kaynağı olarak kullanılır",
+    "distinctive_feature": "Taze çimen kokusunu andıran yeşilimsi altın rengiyle tadıldığında boğazda hafif hoş bir yakıcılık bırakır.",
+    "fascinating_detail": "Altı bin yıldan uzun süredir üretilen bu altın sıvı, antik çağda sadece yemeklerde değil geceleri evleri aydınlatan kandillerde de kullanılırdı."
+  },
+  {
+    "tr": "Sirke",
+    "en": "Vinegar",
+    "ku": "Sîrke",
+    "description": "Sirke, üzüm veya elma gibi meyvelerin doğal fermantasyonuyla elde edilen, keskin ekşi kokulu çok yönlü mutfak sıvısıdır. Salatalara lezzet verir, kışlık turşuların taze kalmasını sağlar.",
+    "classification_or_origin": "Fermente asidik mutfak sosu",
+    "location_or_function": "Salata soslarında, çorbalarda, turşu kurmada ve doğal temizlikte kullanılır",
+    "distinctive_feature": "Berrak amber veya yakut renginde olup kapağı açıldığında hemen fark edilen keskin ekşi bir kokusu vardır.",
+    "fascinating_detail": "İçindeki doğal asetik asit, zararlı bakterilerin çoğalmasını engellediği için buzdolabı icat edilmeden önce yiyecekleri korumanın en akıllı yoluydu."
+  },
+  {
+    "tr": "Limon Suyu",
+    "en": "Lemon juice",
+    "ku": "Ava lîmonê",
+    "description": "Limon Suyu, parlak sarı narenciye meyvesinin taze sıkılmasıyla elde edilen, bol C vitaminli ve ferahlatıcı ekşi sıvıdır. Çorbalara, balıklara, salatalara ve soğuk içeceklere canlılık katar.",
+    "classification_or_origin": "Taze sıkılmış narenciye sıvısı",
+    "location_or_function": "Yemekleri lezzetlendirmek, salataları canlandırmak ve sebzelerin kararmasını önlemek için kullanılır",
+    "distinctive_feature": "Bulanık açık sarı renkli, yoğun ekşi ve narenciye kokulu bir mutfak yardımcısıdır.",
+    "fascinating_detail": "Dilimlenmiş elma veya avokadonun üzerine birkaç damla damlatıldığında oksijenle tepkimeyi yavaşlatarak meyvenin kahverengileşmesini engeller."
+  },
+  {
+    "tr": "Soya Sosu",
+    "en": "Soy sauce",
+    "ku": "Sosa soyayê",
+    "description": "Soya Sosu, Uzak Doğu mutfağında fasulye, buğday, tuz ve suyun uzun süre fermente edilmesiyle hazırlanan koyu kahverengi, tuzlu ve derin lezzetli sosdur. Pilavlara, erişteye ve sebzelere umami tadı katar.",
+    "classification_or_origin": "Uzak Doğu fermente sıvı sosu",
+    "location_or_function": "Asya yemeklerinde, sebze sotelerde ve soslarda tuzlu lezzet verici olarak kullanılır",
+    "distinctive_feature": "Neredeyse siyah görünecek kadar koyu kahverengi, akışkan ve birkaç damlası bile yemeğin tadını değiştiren yoğun bir sostur.",
+    "fascinating_detail": "İki bin yıldan fazla süre önce eski Çin'de yiyecekleri tuzlayarak saklama yönteminden doğmuş ve geleneksel çeşitleri ahşap fıçılarda yıllarca olgunlaştırılır."
+  },
+  {
+    "tr": "Ketçap",
+    "en": "Ketchup",
+    "ku": "Keçap",
+    "description": "Ketçap, olgun kırmızı domateslerin sirke, baharat ve az şekerle kaynatılıp pürüzsüzleştirilmesiyle yapılan tatlı-ekşi popüler sosdur. Patates kızartması, makarna ve sandviçlerin yanında sıkça tercih edilir.",
+    "classification_or_origin": "Domates bazlı soğuk sos",
+    "location_or_function": "Atıştırmalıklar, sandviçler ve kızartmalarla birlikte lezzet katıcı olarak kullanılır",
+    "distinctive_feature": "Parlak koyu kırmızı renkte, yoğun kıvamlı ve şişeden akması için hafifçe çalkalanması gereken bir sostur.",
+    "fascinating_detail": "17. yüzyılda ilk kez Asya'dan Avrupa'ya ulaştığında içinde hiç domates yoktu; mantar, ceviz ve baharatlarla yapılırdı, domatesli hali sonradan icat edildi."
+  },
+  {
+    "tr": "Mayonez",
+    "en": "Mayonnaise",
+    "ku": "Mayonez",
+    "description": "Mayonez, yumurta sarısı, bitkisel yağ ve birkaç damla limon suyu veya sirkenin hızla çırpılarak birbirine karıştırılmasıyla yapılan bembeyaz kremamsı soğuk sostur. Sandviçlere ve salatalara yumuşaklık verir.",
+    "classification_or_origin": "Emülsiyon soğuk sos",
+    "location_or_function": "Sandviçlerde, patates salatalarında ve sos karışımlarında kıvam ve tat verir",
+    "distinctive_feature": "Normalde birbiriyle karışmayan yağ ve sıvının yumurta sarısındaki doğal bağlayıcı sayesinde bembeyaz pürüzsüz bir kreme dönüşmüş halidir.",
+    "fascinating_detail": "Mutfakta bilimin en güzel deneylerinden biridir; malzemeler tek tek sıvı olmasına rağmen hızla çırpılınca kaşıkta duran katımsı bir krema olur."
+  },
+  {
+    "tr": "Hardal",
+    "en": "Mustard",
+    "ku": "Xerdel",
+    "description": "Hardal, minik bitki tohumlarının ezilip su, sirke ve zerdeçal gibi baharatlarla karıştırılmasıyla elde edilen canlı sarı renkli hafif keskin sostur. Sandviçlere ve soslara ferah bir aroma katar.",
+    "classification_or_origin": "Tohum bazlı baharatlı sos",
+    "location_or_function": "Sandviç, salata sosu ve sıcak atıştırmalıkların yanında lezzet verici olarak kullanılır",
+    "distinctive_feature": "Parlak altın sarısı rengi, pürüzsüz veya taneli yapısı ve burnu hafifçe açan keskin baharatlı tadıyla tanınır.",
+    "fascinating_detail": "Tohumları kuru haldeyken neredeyse hiç acı değildir; ancak ezilip soğuk suyla buluştuğu anda içindeki doğal enzimler uyanır ve o keskin tadı üretir."
+  },
+  {
+    "tr": "Reçel",
+    "en": "Jam",
+    "ku": "Rîçal",
+    "description": "Reçel, çilek, vişne, kayısı, incir veya gül yaprağı gibi meyvelerin şekerle kaynatılarak yıl boyunca saklanabilen parlak ve mis kokulu kahvaltılık haline getirilmesidir. Yaz meyvelerinin tadını kış sabahlarına taşır.",
+    "classification_or_origin": "Geleneksel meyve tatlısı ve kahvaltılık",
+    "location_or_function": "Sabah kahvaltılarında ekmeğe sürülerek ve kurabiye içlerinde tüketilir",
+    "distinctive_feature": "Şeffaf parlak şurubunun içinde meyve parçaları bütün veya iri dilimler halinde kolayca görülebilir.",
+    "fascinating_detail": "Buzdolabı icat edilmeden yüzyıllar önce insanlar bol çıkan yaz meyvelerini kışın da yiyebilmek için bu doğal koruma yöntemini geliştirmiştir."
+  },
+  {
+    "tr": "Marmelat",
+    "en": "Marmalade",
+    "ku": "Marmelat",
+    "description": "Marmelat, portakal, ayva, kuşburnu veya kayısı gibi meyvelerin iyice pişirilip tamamen ezilerek pürüzsüz ve yoğun sürülebilir kıvama getirilmesiyle yapılan kahvaltılıktır. Ekmeğin üzerine tereyağı gibi kolayca yayılır.",
+    "classification_or_origin": "Püre kıvamlı meyve kahvaltılığı",
+    "location_or_function": "Kahvaltılarda ekmek üstünde ve tart ile kurabiye dolgularında kullanılır",
+    "distinctive_feature": "İri meyve taneleri içermez; meyvenin tamamı ezilip süzülerek kadifemsi ve koyu bir kıvam elde edilir.",
+    "fascinating_detail": "Adı Portekizcede ayva anlamına gelen 'marmelo' kelimesinden gelir; çünkü Avrupa'da ilk kez ayva meyvesi ezilerek hazırlanmıştır."
+  },
+  {
+    "tr": "Pekmez",
+    "en": "Fruit molasses",
+    "ku": "Dims",
+    "description": "Pekmez, üzüm, dut, keçiboynuzu veya elma sularının uzun süre kaynatılıp koyulaştırılmasıyla hiç rafine şeker eklenmeden üretilen geleneksel Anadolu enerji kaynağıdır. Kış aylarında vücudu ısıtır ve kan yapımını destekler.",
+    "classification_or_origin": "Geleneksel doğal meyve şurubu",
+    "location_or_function": "Kahvaltılarda sade veya tahinle karıştırılarak doğal demir ve enerji deposu olarak yenir",
+    "distinctive_feature": "Koyu kahverengi-bordo renkte, yoğun akışkan kıvamlı ve karamelimsi doğal meyve tatlılığına sahiptir.",
+    "fascinating_detail": "Sadece bir yemek kaşığı bile vücuda hızla enerji veren doğal meyve şekerleri ile demir ve kalsiyum gibi değerli mineraller taşır."
+  },
+  {
+    "tr": "Tahin",
+    "en": "Tahini",
+    "ku": "Tehîn",
+    "description": "Tahin, kavrulmuş susam tohumlarının taş değirmenlerde yavaşça ezilmesiyle elde edilen, koyu krema kıvamında çok besleyici ve mis kokulu susam ezmesidir. Pekmezle karıştırıldığında kış sabahlarının en sevilen ikilisini oluşturur.",
+    "classification_or_origin": "Öğütülmüş susam ezmesi",
+    "location_or_function": "Kahvaltılarda, helva yapımında, humusta ve çöreklerde sağlıklı yağ ve kalsiyum kaynağıdır",
+    "distinctive_feature": "Açık kahverengi akışkan kıvamlıdır, kavrulmuş susam kokar ve kavanozda beklediğinde doğal yağı üste çıkar.",
+    "fascinating_detail": "Hiç koruyucu madde eklenmeden bile kendi doğal susam yağı sayesinde serin bir dolapta aylarca bozulmadan taze kalabilir."
+  },
+  {
+    "tr": "Fıstık Ezmesi",
+    "en": "Peanut butter",
+    "ku": "Mêla fistiqan",
+    "description": "Fıstık Ezmesi, kavrulmuş yer fıstıklarının krema kıvamına gelinceye kadar ezilmesiyle hazırlanan, yüksek proteinli ve doyurucu bir kahvaltılık sürmedir. Dilimlenmiş muz ve tam buğday ekmeğiyle harika bir uyum yakalar.",
+    "classification_or_origin": "Kuruyemiş bazlı proteinli ezme",
+    "location_or_function": "Kahvaltı, sandviç, kurabiye ve sporcu atıştırmalıklarında enerji verir",
+    "distinctive_feature": "Yoğun, pürüzsüz ya da çıtır parçacıklı kahverengi bir kremadır ve damakta uzun süre kalan tok bir tat bırakır.",
+    "fascinating_detail": "Bir orta boy kavanozu doldurabilmek için yaklaşık beş yüz kırk adet kavrulmuş yer fıstığının öğütülmesi gerekir."
+  },
+  {
+    "tr": "Makarna",
+    "en": "Pasta",
+    "ku": "Meqerne",
+    "description": "Makarna, sert buğday irmiği ve suyla yoğrulup burgu, kelebek, kalem veya uzun çubuklar gibi yüzlerce eğlenceli şekle sokulup kurutulan çok sevilen bir yemektir. Kaynar suda dakikalar içinde pişip soslarla buluşur.",
+    "classification_or_origin": "İtalyan kökenli buğday hamuru yemeği",
+    "location_or_function": "Domates, peynir, yoğurt veya sebze soslarıyla doyurucu ana öğün olarak yenir",
+    "distinctive_feature": "Kuru haldeyken sert ve kırılgandır ama sıcak suda haşlandığında yumuşayıp neredeyse iki katı hacme ulaşır.",
+    "fascinating_detail": "Dünyada fiyonktan deniz kabuğuna, tekerlekten uzun ince tellere kadar altı yüzden fazla farklı geleneksel şekli vardır ve her şekil farklı bir sosu tutmak için tasarlanmıştır."
+  },
+  {
+    "tr": "Pilav",
+    "en": "Pilaf",
+    "ku": "Birinc",
+    "description": "Pilav, pirinç veya bulgur tanelerinin tereyağı ve sıcak suyla demlenerek tane tane pişirilmesiyle hazırlanan Anadolu ve Asya mutfağının temel yemeğidir. Neredeyse her sulu yemeğin en iyi arkadaşıdır.",
+    "classification_or_origin": "Tahıl bazlı geleneksel ana yemek",
+    "location_or_function": "Pirinç veya bulgurla hazırlanıp et, sebze ve baklagil yemeklerinin yanında servis edilir",
+    "distinctive_feature": "Ustaca pişirildiğinde taneleri birbirine yapışmaz, pamuk gibi yumuşak ama tek tek ayrılan parlak bir görünüme sahip olur.",
+    "fascinating_detail": "Eski saray mutfaklarında aşçıların ustalığını ölçmek için onlardan ilk olarak sade ve kusursuz tane tane bir tencere bu yemekten pişirmeleri istenirdi."
+  },
+  {
+    "tr": "Börek",
+    "en": "Borek",
+    "ku": "Borek",
+    "description": "Börek, incecik açılmış yufkaların arasına peynir, ıspanak, patates veya kıyma konup fırında ya da tavada çıtır çıtır pişirilmesiyle yapılan meşhur hamur işidir. Su, kol ve sigara çeşitleriyle sofraların yıldızıdır.",
+    "classification_or_origin": "Geleneksel katmanlı hamur işi",
+    "location_or_function": "Kahvaltılarda, çay saatlerinde ve misafir sofralarında sıcak olarak ikram edilir",
+    "distinctive_feature": "Kağıt kadar ince hamur katmanları arasında lezzetli harç bulunur ve dışı altın sarısı kızarmış olur.",
+    "fascinating_detail": "İyi açılmış bir el yufkası o kadar incedir ki ustalar hamuru havaya kaldırdığında arkasından bir gazete yazısının gölgesini bile seçebilir."
+  },
+  {
+    "tr": "Mantı",
+    "en": "Manti",
+    "ku": "Mantî",
+    "description": "Mantı, minik kareler halinde kesilen hamurların içine kıymalı harç doldurulup bohça gibi bükülerek suda haşlanan, üzerine sarımsaklı yoğurt ve naneli sos dökülen çok özel bir Türk yemeğidir. Yapımı tüm ailenin birlikte katıldığı keyifli bir imecedir.",
+    "classification_or_origin": "Geleneksel dolgulu hamur yemeği",
+    "location_or_function": "Özel aile sofralarında yoğurt ve baharatlı tereyağı sosuyla ana yemek olarak yenir",
+    "distinctive_feature": "Ufacık kapatılmış hamur bohçalarının beyaz yoğurt ve kırmızı biberli sıcak sosla buluştuğu benzersiz bir görünüme sahiptir.",
+    "fascinating_detail": "Kayseri geleneğinde en makbul hamur bohçaları o kadar minik kapatılır ki tek bir yemek kaşığına tam kırk tanesinin sığması ustalık işareti sayılır."
+  },
+  {
+    "tr": "Lahmacun",
+    "en": "Lahmacun",
+    "ku": "Lehmecûn",
+    "description": "Lahmacun, kâğıt gibi incecik açılmış yuvarlak hamurun üzerine domates, biber, maydanoz, baharat ve kıymadan oluşan ince bir harç sürülüp taş fırında birkaç dakikada çıtır çıtır pişirilen geleneksel lezzettir. Limon sıkılıp yeşilliklerle dürüm yapılarak yenir.",
+    "classification_or_origin": "Geleneksel taş fırın hamur yemeği",
+    "location_or_function": "Öğle ve akşam öğünlerinde taze maydanoz, limon ve ayran eşliğinde sıcak yenir",
+    "distinctive_feature": "Peynir içermez; kenarları çıtır, ortası incecik baharatlı harç kaplı yuvarlak bir pide biçimindedir.",
+    "fascinating_detail": "Çok yüksek sıcaklıktaki odun fırınına sürüldüğünde incecik hamuru sayesinde yalnızca iki ile üç dakika içinde çıtır çıtır pişer."
+  },
+  {
+    "tr": "Pizza",
+    "en": "Pizza",
+    "ku": "Pîzza",
+    "description": "Pizza, yuvarlak mayalı hamurun üzerine domates sosu, eriyen peynir ve mantar, mısır, zeytin gibi rengarenk malzemeler dizilip yüksek ısıda fırınlanan dünyaca ünlü İtalyan yemeğidir. Üçgen dilimlere bölünüp arkadaşlarla paylaşılır.",
+    "classification_or_origin": "İtalyan kökenli fırın hamur yemeği",
+    "location_or_function": "Paylaşımlı öğünlerde ve kutlamalarda sıcak üçgen dilimler halinde yenir",
+    "distinctive_feature": "Kenarları kabarık yuvarlak hamurun üstünde uzayan sıcak peynir ve renkli sebze süslemeleri yer alır.",
+    "fascinating_detail": "Klasik Margherita çeşidi 1889'da İtalya bayrağının renklerini simgelemesi için kırmızı domates, beyaz mozzarella ve yeşil fesleğenle yapılmıştır."
+  },
+  {
+    "tr": "Hamburger",
+    "en": "Hamburger",
+    "ku": "Hambûrger",
+    "description": "Hamburger, yumuşacık susamlı yuvarlak ekmeğin arasına ızgara köfte, çıtır marul, taze domates ve soslar konularak hazırlanan popüler bir sandviç yemeğidir. Evde taze malzemelerle yapıldığında çok dengeli ve lezzetli olur.",
+    "classification_or_origin": "Yuvarlak ekmek arası sıcak yemek",
+    "location_or_function": "Hızlı öğünlerde ve pikniklerde elle tutularak rahatça yenir",
+    "distinctive_feature": "Üstü susamlı iki yumuşak yuvarlak ekmek yarımının arasında kat kat dizilmiş köfte ve renkli sebzeler bulunur.",
+    "fascinating_detail": "İsmini Almanya'nın Hamburg liman şehrinden göç eden insanların Amerika'ya taşıdığı yassı köfte geleneğinden almıştır."
+  },
+  {
+    "tr": "Sandviç",
+    "en": "Sandwich",
+    "ku": "Sandwîç",
+    "description": "Sandviç, iki dilim ekmek arasına peynir, domates, salatalık, yeşillik veya yumurta gibi sevdiğimiz malzemeleri koyarak hazırladığımız pratik ve besleyici öğündür. Okul beslenme çantalarının ve pikniklerin kahramanıdır.",
+    "classification_or_origin": "Pratik soğuk veya sıcak ekmek arası öğün",
+    "location_or_function": "Okulda, yolculuklarda ve pikniklerde çatal bıçak gerektirmeden kolayca yenir",
+    "distinctive_feature": "İki ekmek dilimi içindeki malzemeleri düzenli biçimde sararak elleri kirletmeden yemek yemeyi sağlar.",
+    "fascinating_detail": "Adını 18. yüzyılda İngiltere'de masadan kalkmadan tek eliyle rahatça yemek yiyebilmek için etini iki ekmek arasına koyduran bir lordun unvanından almıştır."
+  },
+  {
+    "tr": "Döner",
+    "en": "Doner kebab",
+    "ku": "Doner",
+    "description": "Döner, ince yapraklar halinde terbiyelenip dikey şişe dizilen etin veya tavuğun ateş karşısında yavaşça çevrilerek pişirilip incecik kesildiği dünyaca ünlü Türk yemeğidir. Pilav üstünde ya da sıcak lavaş arasında servis edilir.",
+    "classification_or_origin": "Dikey şişte pişen geleneksel Türk yemeği",
+    "location_or_function": "Ekmek arası, dürüm veya tabakta ana öğün olarak tüketilir",
+    "distinctive_feature": "Yatay değil dikey duran büyük bir şişin ateşin önünde kendi ekseninde ağır ağır çevrilmesiyle dıştan içe doğru pişer.",
+    "fascinating_detail": "19. yüzyılda Bursa'da İskender Efendi'nin yatay kebap şişini dikey hale getirme fikriyle bugünkü biçimini alıp tüm dünyaya yayılmıştır."
+  },
+  {
+    "tr": "Kebap",
+    "en": "Kebab",
+    "ku": "Kebab",
+    "description": "Kebap, etlerin baharatlarla özenle hazırlanıp şişte, közde veya güveçte ağır ağır pişirilmesiyle ortaya çıkan köklü Türk ve Orta Doğu mutfağı yemeğidir. Adana'dan Urfa'ya, testi çeşidinden cağ çeşidine kadar onlarca yöresel türü vardır.",
+    "classification_or_origin": "Ateş ve közde pişen geleneksel et yemeği",
+    "location_or_function": "Közlenmiş biber, domates, lavaş ve ayranla zengin ana öğün olarak sunulur",
+    "distinctive_feature": "Odun kömürü ateşinin verdiği isli koku, özel baharatlar ve uzun metal şişlerde pişirilmesiyle ayırt edilir.",
+    "fascinating_detail": "Anadolu'nun neredeyse her şehrinin kendine özgü tarifi vardır; örneğin Nevşehir'deki çeşidi kapalı toprak testide pişirilip masada kırılarak servis edilir."
+  },
+  {
+    "tr": "Köfte",
+    "en": "Meatball",
+    "ku": "Kifte",
+    "description": "Köfte, kıymanın soğan, ekmek içi ve mis kokulu baharatlarla yoğrulup küçük yuvarlak veya yassı şekiller verilerek pişirilmesiyle yapılan çocukların en sevdiği ev yemeklerindendir. Izgarada, fırında ya da sulu tencerede nefis olur.",
+    "classification_or_origin": "Yoğrulmuş kıymalı geleneksel yemek",
+    "location_or_function": "Pilav, patates ve salata eşliğinde doyurucu ev ve lokanta yemeğidir",
+    "distinctive_feature": "Elde şekillendirilen lokmalık veya avuç içi büyüklüğündeki parçalar kimyon ve kekik gibi baharatlarla nefis kokar.",
+    "fascinating_detail": "Araştırmacılar Türkiye'nin farklı yörelerinde mercimekliden içli olana kadar yaklaşık üç yüz farklı yerel tarif tespit etmiştir."
+  },
+  {
+    "tr": "Sosis",
+    "en": "Sausage",
+    "ku": "Sosîs",
+    "description": "Sosis, ince çekilmiş etin baharatlarla karıştırılıp silindirik biçimde hazırlanarak pişirilen şarküteri ürünüdür. Kahvaltılarda salçalı olarak veya sandviçlerin içinde sıkça görülür.",
+    "classification_or_origin": "İşlenmiş silindirik şarküteri ürünü",
+    "location_or_function": "Kahvaltılık tariflerde, sandviçlerde ve hamur işlerinde kullanılır",
+    "distinctive_feature": "İnce, uzun, pürüzsüz silindir biçimindedir ve pişirilmeden önce uçlarına küçük kesikler atıldığında çiçek gibi açılır.",
+    "fascinating_detail": "İsmi Latincede 'tuzlanmış' anlamındaki salsus sözcüğünden gelir; çünkü eski zamanlarda etleri saklamak için tuzlayıp kurutmak yaygındı."
+  },
+  {
+    "tr": "Sucuk",
+    "en": "Sujuk",
+    "ku": "Sicûq",
+    "description": "Sucuk, kıymanın sarımsak, kimyon, kırmızı biber ve yenibahar gibi zengin baharatlarla yoğrulup fermente edilerek kurutulduğu geleneksel Türk şarküteri lezzetidir. Pazar kahvaltılarında yumurta veya tostla harika kokar.",
+    "classification_or_origin": "Baharatlı fermente kuru et ürünü",
+    "location_or_function": "Kahvaltılarda tavada, yumurtayla veya sıcak tostların içinde tüketilir",
+    "distinctive_feature": "Koyu kızıl rengi, dilimlendiğinde görülen benekli yapısı ve pişerken tüm evi saran sarımsaklı baharat kokusuyla tanınır.",
+    "fascinating_detail": "Orta Asya'dan günümüze uzanan bu geleneksel lezzet, özellikle Kayseri ve Afyon yörelerindeki serin ve kuru rüzgarlarla doğal olarak olgunlaştırılır."
+  },
+  {
+    "tr": "Salam",
+    "en": "Salami",
+    "ku": "Salam",
+    "description": "Salam, incecik dilimlenerek özellikle soğuk sandviçlerde ve kahvaltı tabaklarında tüketilen, pembe-kırmızı renkli yumuşak şarküteri ürünüdür. Bazen içinde fıstık veya karabiber taneleri de bulunur.",
+    "classification_or_origin": "İnce dilimlenen soğuk şarküteri ürünü",
+    "location_or_function": "Kahvaltılarda, tostlarda ve soğuk sandviçlerde pratik olarak tüketilir",
+    "distinctive_feature": "Büyük yuvarlak rulo biçiminde üretilir ve kağıt gibi ince yuvarlak dilimler halinde kesilerek servis edilir.",
+    "fascinating_detail": "Adı İtalyancada 'tuzlama işlemi' anlamına gelen kelimeden türemiştir ve İtalya'nın farklı bölgelerinde yüzlerce yıllık yerel çeşitleri vardır."
+  },
+  {
+    "tr": "Pastırma",
+    "en": "Pastirma",
+    "ku": "Pastirma",
+    "description": "Pastırma, kaliteli etin tuzlanıp ağır taşlarla bastırıldıktan sonra çemen adı verilen sarımsaklı ve çemen otlu özel sosla kaplanıp rüzgarda kurutulmasıyla yapılan çok özel bir Anadolu lezzetidir. Kayseri şehri bu lezzetle dünyaca ünlüdür.",
+    "classification_or_origin": "Çemenli geleneksel kuru et ürünü",
+    "location_or_function": "Kahvaltılarda, yumurtada, böreklerde ve kuru fasulyede zengin aroma katar",
+    "distinctive_feature": "Dışı kırmızımsı kahverengi baharatlı çemen tabakasıyla kaplıdır ve çok keskin bıçakla neredeyse şeffaf incelikte dilimlenir.",
+    "fascinating_detail": "Tarihi yüzyıllar önce Orta Asya'da uzun yolculuklara çıkan atlıların etlerini eyer altında tuzlayıp bastırarak saklama yöntemine kadar uzanır."
+  },
+  {
+    "tr": "Kraker",
+    "en": "Cracker",
+    "ku": "Kraker",
+    "description": "Kraker, un ve suyla incecik açılıp çıtır çıtır pişirilen, genellikle tuzlu, susamlı veya peynirli kuru atıştırmalıktır. Çorbanın yanında ya da acıkıldığında çantadan çıkarıp yemek için çok pratiktir.",
+    "classification_or_origin": "Tuzlu çıtır unlu atıştırmalık",
+    "location_or_function": "Ara öğünlerde, yolculuklarda ve peynir eşliğinde çıtır atıştırmalık olarak yenir",
+    "distinctive_feature": "Üzerinde fırında pişerken kabarıp hava baloncuğu oluşturmasını önleyen minik düzenli delikler bulunur.",
+    "fascinating_detail": "19. yüzyılda uzun okyanus yolculuklarına çıkan denizcilerin aylarca küflenmeden saklayabildiği sert peksimetlerden geliştirilmiştir."
+  },
+  {
+    "tr": "Bisküvi",
+    "en": "Biscuit",
+    "ku": "Biskuwît",
+    "description": "Bisküvi, un, yağ ve az şekerle yoğrulup fırında kıtır kıtır pişirilen, sütün veya çayın en sevilen eşlikçisi olan küçük tatlı atıştırmalıktır. Kakaolu, yulaflı, kremalı ve sade pek çok çeşidi vardır.",
+    "classification_or_origin": "Kıtır fırınlanmış tatlı atıştırmalık",
+    "location_or_function": "Ara öğünlerde süt veya meyve yanında ve mozaik pasta gibi tatlılarda kullanılır",
+    "distinctive_feature": "Düz, yuvarlak veya dikdörtgen şekillerde ince ve gevrek dokuludur; süte batırıldığında hemen yumuşar.",
+    "fascinating_detail": "İsmi Latincede 'iki kez pişirilmiş' anlamına gelen sözcükten gelir; çünkü eskiden uzun süre bayatlamaması için fırında iki kere kurutulurdu."
+  },
+  {
+    "tr": "Kek",
+    "en": "Cake",
+    "ku": "Kêk",
+    "description": "Kek, yumurta, süt, un, yağ ve kabartma tozunun çırpılıp kalıpta fırınlanmasıyla kabaran pamuk gibi yumuşak bir ev tatlısıdır. Limonlu, havuçlu, kakaolu ve cevizli kokusu tüm evi sarar.",
+    "classification_or_origin": "Süngerimsi fırın hamur tatlısı",
+    "location_or_function": "Çay saatlerinde, okul beslenmesinde ve misafir ikramlarında dilimlenerek yenir",
+    "distinctive_feature": "Fırında ısınan kabartma tozunun ürettiği minik hava kabarcıkları sayesinde sünger gibi yumuşacık ve kabarık olur.",
+    "fascinating_detail": "Fırın kapağı pişmenin ilk yarısında açılırsa içeri giren soğuk hava kabaran hamurun aniden sönmesine yol açar; bu tam bir mutfak fiziği kuralıdır."
+  },
+  {
+    "tr": "Pasta",
+    "en": "Birthday cake",
+    "ku": "Paste",
+    "description": "Pasta, yumuşacık pandispanya katlarının arasına lezzetli krema ve meyveler yerleştirilip üzeri rengarenk süslenen en neşeli kutlama tatlısıdır. Doğum günlerinde üzerine mumlar dikilip dilek tutularak üflenir.",
+    "classification_or_origin": "Kremalı ve süslü kutlama tatlısı",
+    "location_or_function": "Doğum günleri, mezuniyetler ve özel kutlamalarda paylaşılır",
+    "distinctive_feature": "Kat kat yumuşak hamur, pürüzsüz krema kaplaması ve taze meyve veya çikolata süslemeleriyle sanat eseri gibi görünür.",
+    "fascinating_detail": "Kutlama tatlısının üzerine yanan mumlar dikme geleneğinin kökleri antik Yunan'da Ay ışığını simgelemek için yuvarlak ballı çöreklerin üstüne mum koymaya dayanır."
+  },
+  {
+    "tr": "Kurabiye",
+    "en": "Cookie",
+    "ku": "Kurabiye",
+    "description": "Kurabiye, tereyağı ve unla yoğrulup minik şekiller verilerek fırınlanan, ağızda dağılan mis kokulu küçük hamur tatlısıdır. Damla çikolatalı, tarçınlı, elmalı ve un çeşitleriyle herkesi mutlu eder.",
+    "classification_or_origin": "Küçük gevrek fırın tatlısı",
+    "location_or_function": "Atıştırmalık olarak süt yanında ve bayram ikramlarında sunulur",
+    "distinctive_feature": "Tek veya iki lokmalık küçük boyutludur; dışı hafif kıtır, içi ise ağızda kum gibi dağılan ya da yumuşak dokuludur.",
+    "fascinating_detail": "Dünyaca ünlü damla çikolatalı çeşit 1930'larda bir aşçının çikolata parçalarının hamurda tamamen eriyeceğini sanıp eklemesi ama parçaların erimeyip tane tane kalmasıyla tesadüfen bulunmuştur."
+  },
+  {
+    "tr": "Baklava",
+    "en": "Baklava",
+    "ku": "Beqlawa",
+    "description": "Baklava, onlarca kâğıt inceliğinde el açması yufkanın arasına bol Antep fıstığı veya ceviz serpilip tereyağıyla kızartıldıktan sonra tatlı şerbetle buluşturulan dünyaca ünlü Türk tatlısıdır. Bayram sofralarının baş tacıdır.",
+    "classification_or_origin": "Geleneksel şerbetli katmanlı tatlı",
+    "location_or_function": "Bayramlarda, düğünlerde ve özel kutlamalarda ikram edilir",
+    "distinctive_feature": "Kırka yakın incecik çıtır hamur katmanı arasında zümrüt yeşili fıstık veya ceviz dolgusu ve parlak şerbet bulunur.",
+    "fascinating_detail": "Gaziantep ustalarının elinden çıkan geleneksel çeşidi, Avrupa Birliği tarafından coğrafi işaretle tescil edilen ilk Türk ürünü olma gururunu taşır."
+  },
+  {
+    "tr": "Kadayıf",
+    "en": "Kadayif",
+    "ku": "Qedayîf",
+    "description": "Kadayıf, incecik iplik gibi tel hamurların arasına ceviz veya fıstık konup tereyağıyla altın rengine gelene kadar kızartılıp şerbetlendiği nefis bir şerbetli tatlıdır. Çıtır çıtır dokusuyla damakları şenlendirir.",
+    "classification_or_origin": "Tel hamurlu geleneksel şerbetli tatlı",
+    "location_or_function": "Özel yemeklerin ardından ve bayramlarda kaymak veya dondurma eşliğinde yenir",
+    "distinctive_feature": "Yufka yerine saç teli inceliğinde binlerce çıtır hamur ipliğinin bir araya gelmesiyle oluşur.",
+    "fascinating_detail": "O incecik hamur telleri, sıvı hamurun çok delikli özel bir kaptan döner haldeki kızgın bakır sacın üzerine akıtılmasıyla saniyeler içinde pişer."
+  },
+  {
+    "tr": "Sütlaç",
+    "en": "Rice pudding",
+    "ku": "Şîrbirinc",
+    "description": "Sütlaç, pirinç, süt ve şekerin yavaşça kaynatılıp kıvam almasıyla hazırlanan, hafif, serin ve çok sevilen geleneksel bir sütlü tatlıdır. Üzerine tarçın serpilir veya toprak güveçte fırınlanarak kızartılır.",
+    "classification_or_origin": "Geleneksel pirinçli sütlü tatlı",
+    "location_or_function": "Yemeklerden sonra hafif ve besleyici soğuk tatlı olarak kaseyle yenir",
+    "distinctive_feature": "Pürüzsüz beyaz kıvamın içinde yumuşacık pişmiş pirinç taneleri yer alır; fırınlanan çeşidinin üstü karamel renginde kızarır.",
+    "fascinating_detail": "Eski Türkçede 'sütlü aş' anlamına gelen iki kelimenin zamanla birleşmesiyle günümüzdeki kısa ve sevimli adını almıştır."
+  },
+  {
+    "tr": "Lokum",
+    "en": "Turkish delight",
+    "ku": "Loqum",
+    "description": "Lokum, nişasta ve şekerin gül suyu, nar, nane veya fıstıkla uzun süre pişirilip yumuşacık küpler halinde kesilerek pudra şekerine bulanmasıyla yapılan dünyaca meşhur Türk şekerlemesidir. Misafirlere ikramın en zarif simgesidir.",
+    "classification_or_origin": "Geleneksel jel kıvamlı Türk şekerlemesi",
+    "location_or_function": "Bayramlarda, kahve yanında ve hediyelik olarak ikram edilir",
+    "distinctive_feature": "Esnek, yumuşacık ve yarı şeffaf küçük küpler halindedir; dışına yapışmayı önleyen kar beyazı pudra şekeri veya hindistan cevizi serpilir.",
+    "fascinating_detail": "18. yüzyılda İstanbul'da Hacı Bekir tarafından geliştirildikten sonra bir İngiliz gezgin aracılığıyla Avrupa'ya gitmiş ve 'Türk Lezzeti' adıyla dünyaya yayılmıştır."
+  },
+  {
+    "tr": "Sakız",
+    "en": "Chewing gum",
+    "ku": "Benîşt",
+    "description": "Sakız, yutulmadan sadece çiğnenerek çene kaslarını çalıştıran, naneli veya meyveli ferahlatıcı elastik şekerlemedir. Bazı çeşitleri üfleyerek kocaman eğlenceli balonlar yapmaya da uygundur.",
+    "classification_or_origin": "Çiğnenebilir elastik şekerleme",
+    "location_or_function": "Ağız ferahlığı ve eğlenceli çiğneme için kullanılır, kesinlikle yutulmaz",
+    "distinctive_feature": "Ağız sıcaklığıyla yumuşayan ama çiğnendikçe eriyip kaybolmayan esnek kauçuk benzeri bir yapıya sahiptir.",
+    "fascinating_detail": "İnsanlar binlerce yıl önce bile çam ve damla ağaçlarının doğal reçinelerini çiğnerdi; ilk pembe balonlu model ise 1928'de fabrikada yalnızca pembe gıda boyası kaldığı için pembe olmuştur."
+  },
+  {
+    "tr": "Çay",
+    "en": "Tea",
+    "ku": "Çay",
+    "description": "Çay, yeşil yaprakların toplanıp kurutulup sıcak suda demlenmesiyle hazırlanan, tavşan kanı rengi ve hoş kokusuyla misafirperverliğimizin simgesi olan sıcak içecektir. Özellikle Karadeniz yamaçlarında yetişen yapraklardan yapılır.",
+    "classification_or_origin": "Demleme sıcak bitki içeceği",
+    "location_or_function": "Kahvaltılarda ve sohbetlerde ince belli cam bardaklarda sıcak olarak içilir",
+    "distinctive_feature": "Parlak yakut kırmızısı rengi, sıcacık buharı ve iki katlı demlikte ağır ağır demlenen eşsiz kokusuyla tanınır.",
+    "fascinating_detail": "Efsaneye göre beş bin yıl önce eski Çin'de rüzgarın birkaç kuru yaprağı kaynayan su dolu bir kabın içine uçurmasıyla tesadüfen keşfedilmiştir."
+  },
+  {
+    "tr": "Kahve",
+    "en": "Coffee",
+    "ku": "Qehwe",
+    "description": "Kahve, tropikal ağaçların kırmızı kirazımsı meyvelerinin içindeki çekirdeklerin kavrulup incecik öğütülmesiyle hazırlanan yoğun aromalı sıcak içecektir. Kafein içerdiği için genellikle yetişkinler tarafından içilir.",
+    "classification_or_origin": "Kavrulmuş çekirdekten yapılan sıcak içecek",
+    "location_or_function": "Yetişkinlerin sabah uyanmak ve dost sohbetlerine eşlik etmek için içtiği geleneksel içecektir",
+    "distinctive_feature": "Koyu kestane renginde, yoğun kavrulmuş kokulu ve cezvede pişirildiğinde üstünde yumuşak bir köpük tabakası oluşturur.",
+    "fascinating_detail": "Cezvede telvesiyle pişirilip yanında bir bardak su ve lokumla sunulan Türk usulü hazırlama geleneği UNESCO Somut Olmayan Kültürel Miras listesinde yer alır."
+  },
+  {
+    "tr": "Gazoz",
+    "en": "Lemon-lime soda",
+    "ku": "Gazoz",
+    "description": "Gazoz, suyun içine doğal meyve aromaları ve ferahlatıcı karbondioksit baloncukları eklenerek yapılan berrak, köpüklü ve tatlı soğuk içecektir. Eski yazlık sinemaların ve pikniklerin nostaljik içeceğidir.",
+    "classification_or_origin": "Meyve aromalı gazlı soğuk içecek",
+    "location_or_function": "Sıcak günlerde serinlemek için cam şişede soğuk olarak içilir",
+    "distinctive_feature": "Kapağı açıldığında 'fıss' sesi çıkarır ve bardağa döküldüğünde binlerce minik şeffaf kabarcık hızla yukarı yükselir.",
+    "fascinating_detail": "Türkiye'nin pek çok şehrinin kendi yerel nostaljik markası vardır; eskiden sokaklarda buz dolu kovalarda cam şişeyle satılırdı."
+  },
+  {
+    "tr": "Kola",
+    "en": "Cola",
+    "ku": "Kola",
+    "description": "Kola, karamel rengine, vanilya ve narenciye baharat karışımı tadına ve bol köpüklü gaz baloncuklarına sahip koyu renkli soğuk içecektir. Şeker ve kafein içerdiği için çocukların çok nadiren tüketmesi önerilir.",
+    "classification_or_origin": "Karamel aromalı gazlı içecek",
+    "location_or_function": "Soğuk servis edilen ticari meşrubattır",
+    "distinctive_feature": "Koyu kahverengi-siyah rengi, bardağa döküldüğünde hızla yükselen köpüğü ve keskin karamel-baharat aromasıyla bilinir.",
+    "fascinating_detail": "1886 yılında ilk kez Amerika'da bir eczacı tarafından şurup olarak hazırlanmış ve içine maden suyu karıştırılınca soğuk içeceğe dönüşmüştür."
+  },
+  {
+    "tr": "Limonata",
+    "en": "Lemonade",
+    "ku": "Lîmonata",
+    "description": "Limonata, taze sıkılmış limon suyu, rendelenmiş mis kokulu sarı kabuklar, soğuk su ve az şekerin buluşmasıyla hazırlanan en ferahlatıcı ev yapımı yaz içeceğidir. İçine taze nane yaprakları eklendiğinde tadına doyum olmaz.",
+    "classification_or_origin": "Ev yapımı serinletici narenciye içeceği",
+    "location_or_function": "Sıcak yaz günlerinde serinlemek ve C vitamini almak için buzlu içilir",
+    "distinctive_feature": "Parlak güneş sarısı rengi, tatlı ile ekşinin kusursuz dengesi ve taze nane kokusuyla insanı anında canlandırır.",
+    "fascinating_detail": "Bin yıl önce Mısır'da 'katar-mizat' adıyla hazırlanan narenciye ve şeker karışımı, bu ferah içeceğin bilinen en eski tariflerinden biridir."
+  },
+  {
+    "tr": "Şalgam Suyu",
+    "en": "Turnip juice",
+    "ku": "Ava şelxemê",
+    "description": "Şalgam Suyu, mor havuç, bulgur unu ve tuzun doğal fermantasyonuyla yapılan, koyu yakut moru renkli, ekşimsi ve serinletici geleneksel bir Güney Anadolu içeceğidir. Acılı ve acısız çeşitleriyle özellikle Adana mutfağının gururudur.",
+    "classification_or_origin": "Fermente mor sebze içeceği",
+    "location_or_function": "Kebap ve et yemeklerinin yanında sindirimi rahatlatıcı geleneksel içecek olarak içilir",
+    "distinctive_feature": "Koyu vişne-mor rengindedir, belirgin tuzlu-ekşi bir ferahlık sunar ve bazen içinde çıtır mor havuç dilimleriyle servis edilir.",
+    "fascinating_detail": "İsmini küçük beyaz bir kök bitkiden alsa da o göz alıcı koyu mor rengini ve asıl lezzetini aslında fermente edilen kara havuçlardan alır."
+  },
+  {
+    "tr": "Maden Suyu",
+    "en": "Mineral water",
+    "ku": "Ava kanzayî",
+    "description": "Maden Suyu, yerin çok derinlerindeki kayaç katmanlarından süzülerek kalsiyum, magnezyum gibi faydalı doğal mineralleri bünyesine katıp yeryüzüne çıkan şifalı doğal sudur. Vücudumuzun kaybettiği mineralleri geri kazandırır.",
+    "classification_or_origin": "Doğal yer altı mineralli içecek",
+    "location_or_function": "Yemeklerden sonra ferahlamak ve sıcak havalarda mineral ihtiyacını karşılamak için içilir",
+    "distinctive_feature": "Doğal gaz kabarcıklarıyla dilde hafif bir karıncalanma yaratır ve tamamen şekersiz, berrak bir mineral kaynağıdır.",
+    "fascinating_detail": "Sıradan içeceğe sonradan gaz basılarak yapılan sodadan farklıdır; bunun içindeki değerli mineraller doğanın yer altında yüzlerce yılda hazırladığı bir hazinedir."
+  },
+  {
+    "tr": "Boz",
+    "en": "Boza",
+    "ku": "Boza",
+    "description": "Boz, geleneksel kış içeceğimiz bozanın kısa yazılışı olup darı irmiği, su ve şekerin mayalanmasıyla hazırlanan koyu kıvamlı, hafif ekşimsi-tatlı ve çok besleyici bir içecektir. Soğuk kış akşamlarında üzerine tarçın ve sarı leblebi serpilerek kaşıkla bile içilebilir.",
+    "classification_or_origin": "Geleneksel fermente tahıl kış içeceği",
+    "location_or_function": "Kış gecelerinde enerji vermek ve vitamin sağlamak için tarçın ile leblebi eşliğinde tüketilir",
+    "distinctive_feature": "Krem renginde, oldukça yoğun kremamsı kıvamlıdır ve üstüne serpilen tarçın ile çıtır leblebi taneleriyle servis edilir.",
+    "fascinating_detail": "Sekiz bin yıldan eski bir tahıl geleneğine dayanır ve eskiden kış gecelerinde sokaklarda satıcıların yankılanan çağrılarıyla mahallelere neşe katardı."
+  },
+  {
+    "tr": "Sahlep",
+    "en": "Salep",
+    "ku": "Sehleb",
+    "description": "Sahlep, yabani orkide yumrularının kurutulup öğütülmesiyle elde edilen tozun sıcak süt ve şekerle kaynatılarak kıvamlandırıldığı mis kokulu kış içeceğidir. Üzerine bol tarçın serpilip soğuk havalarda ellerimizi ısıtarak içilir.",
+    "classification_or_origin": "Geleneksel sıcak sütlü kış içeceği",
+    "location_or_function": "Kış günlerinde içimizi ısıtmak ve geleneksel dondurmalara kıvam vermek için kullanılır",
+    "distinctive_feature": "Sıcak sütü kadifemsi ve yoğun bir kıvama dönüştürür, tarçınla buluştuğunda eşsiz bir kış kokusu yayar.",
+    "fascinating_detail": "İçindeki doğal orkide unu, kendi ağırlığının onlarca katı kadar sıvıyı tutup kıvamlaştırma özelliğine sahip doğanın en şaşırtıcı kıvam vericilerindendir."
+  },
+  {
+    "tr": "Tarhana",
+    "en": "Tarhana",
+    "ku": "Terxîn",
+    "description": "Tarhana, yazın en olgun domatesleri, kırmızı biberleri, yoğurt, nane ve unun yoğrulup fermente edildikten sonra güneşte kurutulup toz haline getirilmesiyle hazırlanan şifalı geleneksel Anadolu çorbasıdır. Kışın sadece birkaç dakikada sıcacık pişer.",
+    "classification_or_origin": "Geleneksel fermente kuru çorba karışımı",
+    "location_or_function": "Kış aylarında besleyici, sıcak ve bağışıklık dostu çorba yapmak için kullanılır",
+    "distinctive_feature": "Turuncu-kırmızı un gibi kuru bir toz halinde saklanır; sıcak suyla karıştırılıp kaynatıldığında hafif ekşimsi nefis bir çorbaya dönüşür.",
+    "fascinating_detail": "Yüzyıllar önce Orta Asya göçebelerinin yolda kolayca taşıyıp hızla sıcak yemek yapabilmek için icat ettiği dünyanın bilinen en eski hazır çorbasıdır."
+  },
+  {
+    "tr": "Sıcak Çikolata",
+    "en": "Hot chocolate",
+    "ku": "Çîkolataya germ",
+    "description": "Sıcak Çikolata, gerçek kakao veya eritilmiş çikolatanın buharı tüten sütle buluşmasıyla hazırlanan, karlı kış günlerinin en keyifli içeceğidir. Üzerine minik yumuşak şekerlemeler veya krema eklendiğinde çocukları çok mutlu eder.",
+    "classification_or_origin": "Kakao ve süt bazlı sıcak içecek",
+    "location_or_function": "Soğuk kış günlerinde kupa bardaklarda keyifle içilir",
+    "distinctive_feature": "Kadifemsi koyu kahverengi kıvamı, tatlı kakao buharı ve fincanı tutan elleri ısıtan sıcacık yapısıyla öne çıkar.",
+    "fascinating_detail": "Eski Orta Amerika uygarlıklarında bu içecek tatlı değil, içine kırmızı acı biber ve mısır unu katılarak köpüklü ve baharatlı biçimde içilirdi."
+  },
+  {
+    "tr": "Puding",
+    "en": "Pudding",
+    "ku": "Pûdîng",
+    "description": "Puding, süt, nişasta, şeker ve kakao, vanilya, muz ya da çilek gibi aromaların kaynatılıp soğutulmasıyla hazırlanan yumuşacık kaşık tatlısıdır. Hafif kıvamıyla çocukların en sevdiği tatlılardandır.",
+    "classification_or_origin": "Sütlü ve nişastalı kaşık tatlısı",
+    "location_or_function": "Kaselerde soğuk olarak veya pasta ve bisküvi katları arasında tüketilir",
+    "distinctive_feature": "Pürüzsüz, parlak ve hafifçe titreyen ipeksi dokusuyla çiğnemeye bile gerek kalmadan ağızda erir.",
+    "fascinating_detail": "Sıcakken akışkan sıvı halindedir ancak soğudukça içindeki nişasta molekülleri birbirine ağ gibi tutunarak yumuşak jel kıvamını oluşturur."
+  },
+  {
+    "tr": "Krep",
+    "en": "Crepe",
+    "ku": "Krep",
+    "description": "Krep, süt, yumurta ve unla hazırlanan akışkan hamurun sıcak tavada incecik pişirilmesiyle yapılan yumuşacık kahvaltı hamurudur. İçine peynir koyup tuzlu ya da meyve ve bal ekleyip tatlı olarak rulo yapıp yiyebilirsin.",
+    "classification_or_origin": "İnce tavada pişen kahvaltılık hamur",
+    "location_or_function": "Sabah kahvaltılarında tatlı veya tuzlu dolgularla sarılıp yenir",
+    "distinctive_feature": "Pankekten çok daha ince, esnek ve katlanabilir yuvarlak yapısıyla dantel gibi hafif benekli kızarır.",
+    "fascinating_detail": "Fransa'da her yıl şubat ayında bu ince hamuru bir elinde madeni para tutarken tavada havaya atıp başarıyla çevirenin o yıl şanslı olacağına dair eğlenceli bir gelenek vardır."
+  },
+  {
+    "tr": "Omlet",
+    "en": "Omelette",
+    "ku": "Omlet",
+    "description": "Omlet, çırpılmış yumurtaların tereyağlı tavada pişirilip içine peynir, domates, biber, mantar veya maydanoz eklenerek katlanmasıyla yapılan doyurucu ve nefis bir kahvaltı yemeğidir. Dakikalar içinde güne güçlü başlamamızı sağlar.",
+    "classification_or_origin": "Yumurta bazlı sıcak kahvaltı yemeği",
+    "location_or_function": "Kahvaltılarda yüksek proteinli ve sebzeli sıcak öğün olarak servis edilir",
+    "distinctive_feature": "Parlak sarı renkte, puf gibi yumuşak dokulu ve ortadan yarım ay şeklinde katlanmış dolu bir tabak yemeğidir.",
+    "fascinating_detail": "Ünlü aşçıların beyaz şapkalarındaki yüzlerce pilinin, bir ustanın yumurtayı yüz farklı yöntemle pişirebildiğini simgelediği anlatılır."
+  },
+  {
+    "tr": "Tost",
+    "en": "Toastie",
+    "ku": "Tost",
+    "description": "Tost, iki dilim ekmek arasına kaşar peyniri, domates veya sevilen kahvaltılıklar konulup sıcak pres makinesinde dışı çıtır, içi sıcacık eriyinceye kadar kızartılan çok pratik bir yiyecektir. Okul kantinlerinin ve hızlı kahvaltıların favorisidir.",
+    "classification_or_origin": "Kızartılmış sıcak ekmek arası yiyecek",
+    "location_or_function": "Kahvaltılarda ve ara öğünlerde sıcak ve doyurucu olarak tüketilir",
+    "distinctive_feature": "Üzerinde sıcak ızgara plakalarının bıraktığı kahverengi çizgi izleri vardır ve bölündüğünde içindeki peynir uzar.",
+    "fascinating_detail": "Ekmeği ateşte kızartma fikri antik Romalıların bayatlamış ekmekleri yeniden çıtır ve lezzetli hale getirmek için sıcak taşlara koymasıyla ortaya çıkmıştır."
+  }
+]

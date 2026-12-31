@@ -10,6 +10,7 @@ import {
   View,
 } from 'react-native';
 import { COLORS, SHADOWS } from '../constants/theme';
+import { getBundledCardImage } from '../data/catalog/localImages';
 import { buildFallbackImageUrl } from '../services/imageService';
 import { DiscoveryCard, NewDiscoveryCard } from '../types';
 import { hapticLight } from '../utils/haptics';
@@ -57,10 +58,12 @@ export const ReversibleCard: React.FC<ReversibleCardProps> = ({
     ]).start();
   }, [isFlipped, fadeAnim, scaleAnim]);
 
+  const bundledSource = getBundledCardImage(card.category, card.name);
   const resolvedUri =
-    !imgError && card.imageUrl
+    !imgError && card.imageUrl && !card.imageUrl.startsWith('bundled://')
       ? card.imageUrl
       : buildFallbackImageUrl(card.name);
+  const imageSource = bundledSource ?? { uri: resolvedUri };
 
   if (!isFlipped) {
     return (
@@ -83,7 +86,7 @@ export const ReversibleCard: React.FC<ReversibleCardProps> = ({
           ]}
         >
           <Image
-            source={{ uri: resolvedUri }}
+            source={imageSource}
             style={styles.frontImage}
             resizeMode="cover"
             onError={() => setImgError(true)}
@@ -135,7 +138,7 @@ export const ReversibleCard: React.FC<ReversibleCardProps> = ({
 
       <View style={styles.backImageBox}>
         <Image
-          source={{ uri: resolvedUri }}
+          source={imageSource}
           style={styles.backImage}
           resizeMode="cover"
           onError={() => setImgError(true)}

@@ -1,0 +1,942 @@
+[
+  {
+    "tr": "Kalp",
+    "en": "Heart",
+    "ku": "Dil",
+    "description": "Göğüs kafesimizin içinde hiç durmadan çalışan, yaşam boyunca vücudumuzun her köşesine kan pompalayan güçlü bir kas organıdır. Kendi yumruğumuz büyüklüğünde harika bir motordur.",
+    "classification_or_origin": "Dolaşım Sistemi Organı",
+    "location_or_function": "Göğüs boşluğunda yer alır; oksijen ve besin dolu sıvıyı tüm vücuda ulaştırır.",
+    "distinctive_feature": "Dört odacıklı yapısı sayesinde dakikada ortalama 70 ila 100 kez ritmik olarak kasılıp gevşer.",
+    "fascinating_detail": "Bir insanın yaşamı boyunca durmadan çalışarak neredeyse 3 milyar kez attığı hesaplanmıştır."
+  },
+  {
+    "tr": "Beyin",
+    "en": "Brain",
+    "ku": "Mejî",
+    "description": "Kafatasımızın içinde korunan, düşünmemizi, öğrenmemizi, hayal kurmamızı ve tüm organlarımızı yönetmemizi sağlayan komuta merkezidir. Vücudumuzun en karmaşık süper bilgisayarıdır.",
+    "classification_or_origin": "Merkezi Sinir Sistemi Organı",
+    "location_or_function": "Kafatasının içinde bulunur; hafıza, duyular, hareketler ve duyguları koordine eder.",
+    "distinctive_feature": "Kıvrımlı yüzeyi ve yaklaşık 86 milyar sinir hücresiyle saniyede milyonlarca mesajı işler.",
+    "fascinating_detail": "Uyanıkken ürettiği küçük elektrik sinyalleri, ufak bir LED ampulü yakmaya yetecek kadar enerji taşır."
+  },
+  {
+    "tr": "Akciğer",
+    "en": "Lung",
+    "ku": "Pişik",
+    "description": "Göğsümüzün iki yanında yer alan, dışarıdan aldığımız havadaki oksijeni kana geçiren süngerimsi solunum organlarımızdır. Her nefes alışımızda balon gibi dolup boşalırlar.",
+    "classification_or_origin": "Solunum Sistemi Organı",
+    "location_or_function": "Göğüs kafesinin sağında ve solunda bulunur; oksijeni alır ve karbondioksiti dışarı verir.",
+    "distinctive_feature": "İçi milyonlarca minik hava keseciğiyle dolu olduğu için son derece hafif ve elastiktir.",
+    "fascinating_detail": "İçindeki tüm minik hava kesecikleri düzleştirilip açılsa, neredeyse bir tenis kortu kadar geniş alan kaplar."
+  },
+  {
+    "tr": "Mide",
+    "en": "Stomach",
+    "ku": "Aşîk",
+    "description": "Yediğimiz besinleri güçlü kasları ve özel sindirim sıvılarıyla küçük parçalara ayıran, J harfine benzeyen esnek bir organdır. Yemekleri vücudun kullanabileceği enerjiye dönüştürmenin ilk büyük istasyonudur.",
+    "classification_or_origin": "Sindirim Sistemi Organı",
+    "location_or_function": "Karnın üst sol tarafında yer alır; yiyecekleri çalkalar, parçalar ve bağırsaklara hazırlar.",
+    "distinctive_feature": "İç duvarındaki koruyucu mukus tabakası sayesinde kendi güçlü asidinden hiç zarar görmez.",
+    "fascinating_detail": "Boşken oldukça küçük görünür ama yemek yediğimizde körük gibi genişleyerek hacmini birkaç kat artırabilir."
+  },
+  {
+    "tr": "Göz",
+    "en": "Eye",
+    "ku": "Çav",
+    "description": "Işığı toplayıp beynimize ileterek çevremizdeki renkleri, şekilleri ve sevdiklerimizin yüzlerini görmemizi sağlayan mucizevi duyu organımızdır. Doğanın en gelişmiş kamerasıdır.",
+    "classification_or_origin": "Görme Duyu Organı",
+    "location_or_function": "Yüzün üst kısmındaki kemik yuvalarda yer alır; ışığı sinir sinyallerine çevirir.",
+    "distinctive_feature": "İris adı verilen renkli halkası her insanda parmak izi gibi tamamen benzersiz desenler taşır.",
+    "fascinating_detail": "Sağlıklı bir insan bu organıyla yaklaşık 10 milyon farklı renk tonunu birbirinden ayırt edebilir."
+  },
+  {
+    "tr": "Kulak",
+    "en": "Ear",
+    "ku": "Guh",
+    "description": "Çevremizdeki ses dalgalarını yakalayarak müzikleri, kuş cıvıltılarını ve konuşmaları duymamızı sağlayan duyu organımızdır. Aynı zamanda yürürken ve koşarken dengemizi korumamıza da yardım eder.",
+    "classification_or_origin": "İşitme ve Denge Organı",
+    "location_or_function": "Başın iki yanında yer alır; ses titreşimlerini beyne iletir ve vücut dengesini ayarlar.",
+    "distinctive_feature": "İç bölümünde salyangoz kabuğuna benzeyen sarmal bir yapı ve çok hassas bir zar bulunur.",
+    "fascinating_detail": "Vücudumuzdaki en küçük üç kemik — çekiç, örs ve üzengi — tam da bu organın içinde saklıdır."
+  },
+  {
+    "tr": "Kemik",
+    "en": "Bone",
+    "ku": "Hestî",
+    "description": "Vücudumuza şeklini veren, dik durmamızı sağlayan ve iç organlarımızı zırh gibi koruyan sert canlı dokudur. Dışarıdan taş gibi görünse de içi canlı hücrelerle doludur.",
+    "classification_or_origin": "İskelet Sistemi Yapısı",
+    "location_or_function": "Tüm vücut çatısını oluşturur, kaslara tutunma noktası sağlar ve mineralleri depolar.",
+    "distinctive_feature": "Kalsiyum mineralleri sayesinde hem çok sert hem de kırıldığında kendini yeniden kaynatabilen canlı bir yapıdır.",
+    "fascinating_detail": "Ağırlık bazında karşılaştırıldığında insan vücudundaki bu sert yapılar çelikten bile daha dayanıklıdır."
+  },
+  {
+    "tr": "Kas",
+    "en": "Muscle",
+    "ku": "Masûlke",
+    "description": "Kasılma ve gevşeme hareketleriyle koşmamızı, zıplamamızı, gülümsememizi ve hatta yemek yememizi sağlayan esnek lif demetleridir. Vücudumuzun hareket motorlarıdır.",
+    "classification_or_origin": "Hareket Sistemi Dokusu",
+    "location_or_function": "İskelete bağlı ya da iç organların duvarında bulunur; tüm bilinçli ve istemsiz hareketleri üretir.",
+    "distinctive_feature": "Çiftler halinde çalışır; biri kısalıp çekerken diğeri uzayıp gevşeyerek pürüzsüz hareket sağlar.",
+    "fascinating_detail": "İnsan vücudunda 600'den fazla bu esnek lif grubundan vardır ve sadece tek bir adım atmak için yaklaşık 200 tanesi birlikte çalışır."
+  },
+  {
+    "tr": "Diş",
+    "en": "Tooth",
+    "ku": "Diran",
+    "description": "Yiyecekleri ısırmamıza, koparmamıza ve iyice çiğnememize yarayan beyaz, parlak yapılardır. Ayrıca kelimeleri düzgün telaffuz etmemizde ve gülüşümüzde büyük rol oynarlar.",
+    "classification_or_origin": "Sindirim Başlangıç Yapısı",
+    "location_or_function": "Alt ve üst çene yayında sıralanır; besinleri mekanik olarak küçük parçalara ayırır.",
+    "distinctive_feature": "Dışını kaplayan mine tabakası insan vücudundaki en sert madde olarak bilinir.",
+    "fascinating_detail": "Çocuklarda önce 20 adet süt dönemi yapısı çıkar, büyüdükçe bunların yerini 32 adet kalıcı olanı alır."
+  },
+  {
+    "tr": "Kan",
+    "en": "Blood",
+    "ku": "Xwîn",
+    "description": "Damarlarımızın içinde durmadan akarak her hücreye oksijen ve besin taşıyan, mikroplarla savaşan hayati sıvıdır. Vücudumuzun kırmızı renkli kargo ağıdır.",
+    "classification_or_origin": "Dolaşım Sıvısı",
+    "location_or_function": "Damarlar boyunca dolaşır; oksijen taşır, vücut sıcaklığını dengeler ve yaraları onarmaya yardım eder.",
+    "distinctive_feature": "İçindeki alyuvarlar oksijen taşırken, akyuvarlar mikroplara karşı vücudu koruyan küçük askerler gibi çalışır.",
+    "fascinating_detail": "Bir damlasının içinde milyonlarca kırmızı hücre bulunur ve tüm vücut turunu yaklaşık bir dakikada tamamlar."
+  },
+  {
+    "tr": "Deri",
+    "en": "Skin",
+    "ku": "Çerm",
+    "description": "Bütün vücudumuzu baştan ayağa saran, bizi güneşten, soğuktan ve mikroplardan koruyan su geçirmez örtümüzdür. Aynı zamanda sıcağı, soğuğu ve yumuşak dokunuşları hissetmemizi sağlar.",
+    "classification_or_origin": "Dokunma Duyu Organı",
+    "location_or_function": "Vücudun en dış yüzeyini kaplar; koruma, ısı dengesi ve dokunma algısı görevlerini üstlenir.",
+    "distinctive_feature": "İnsan vücudunun hem en geniş hem de en ağır organıdır ve kendini sürekli yeniler.",
+    "fascinating_detail": "Yaklaşık her ay en üst katmanı tamamen yenilenir; böylece küçük çizikler iz bırakmadan hızla iyileşebilir."
+  },
+  {
+    "tr": "Saç",
+    "en": "Hair",
+    "ku": "Por",
+    "description": "Başımızı güneş ışınlarından ve soğuk havadan koruyan, keratin adlı proteinden oluşan ince ve esnek tellerdir. Her insanın rengi, dalgası ve kıvırcıklığı kendine özgüdür.",
+    "classification_or_origin": "Keratin Yapılı Koruyucu Örtü",
+    "location_or_function": "Kafa derisinde yer alır; başın ısı dengesini korumaya ve dış etkenlere karşı kalkan olmaya yarar.",
+    "distinctive_feature": "Düz, dalgalı ya da kıvırcık olması köklerin deri içindeki kesit şekline göre belirlenir.",
+    "fascinating_detail": "İnsan başında ortalama 100 bin tel bulunur ve tek bir sağlıklı tel şaşırtıcı biçimde yaklaşık 100 gram ağırlık taşıyabilir."
+  },
+  {
+    "tr": "Baş",
+    "en": "Head",
+    "ku": "Ser",
+    "description": "Beynimizi ve görme, işitme, koklama, tatma gibi temel duyu organlarımızı barındıran üst vücut bölgemizdir. Tüm çevremizi algıladığımız ana kumanda kulesidir.",
+    "classification_or_origin": "Ana Vücut Bölgesi",
+    "location_or_function": "Boynun üzerinde yer alır; merkezi sinir sistemini ve duyu organlarını güvenle taşır.",
+    "distinctive_feature": "Sert kubbe biçimli bir kemik kaskla korunur ve boyun sayesinde farklı yönlere rahatça dönebilir.",
+    "fascinating_detail": "Bir yenidoğan bebeğin bu bölgesi kendi vücut uzunluğunun neredeyse dörtte birini oluşturur."
+  },
+  {
+    "tr": "Yüz",
+    "en": "Face",
+    "ku": "Rû",
+    "description": "Duygularımızı kelimeler olmadan bile anlatmamızı sağlayan, kimliğimizi yansıtan ön baş bölgemizdir. Gülümseme, şaşkınlık ya da merak anında anında şekil değiştirir.",
+    "classification_or_origin": "İfade ve Duyu Bölgesi",
+    "location_or_function": "Başın ön kısmında bulunur; iletişim, mimikler ve duyu organlarına ev sahipliği yapar.",
+    "distinctive_feature": "Kırktan fazla ince kasın uyumlu çalışmasıyla binlerce farklı duygu ifadesi oluşturabilir.",
+    "fascinating_detail": "İnsan beyni başka insanların bu bölgesini tanımaya o kadar ustadır ki bunun için özel bir tanıma merkezi bile vardır."
+  },
+  {
+    "tr": "Burun",
+    "en": "Nose",
+    "ku": "Poz",
+    "description": "Çiçeklerin güzel kokusunu ve taze pişmiş ekmeğin aromasını almamızı sağlayan, aynı zamanda soluduğumuz havayı temizleyip ısıtan organımızdır.",
+    "classification_or_origin": "Koklama ve Solunum Organı",
+    "location_or_function": "Yüzün ortasında yer alır; havayı filtreler, nemlendirir ve koku moleküllerini algılar.",
+    "distinctive_feature": "Uç kısmı esnek kıkırdaktan oluşur ve içindeki minik tüyler tozları yakalayarak akciğerleri korur.",
+    "fascinating_detail": "Bilim insanları bu organın bir trilyondan fazla farklı kokuyu birbirinden ayırt edebildiğini tahmin ediyor."
+  },
+  {
+    "tr": "Ağız",
+    "en": "Mouth",
+    "ku": "Dev",
+    "description": "Besinleri aldığımız, konuşarak düşüncelerimizi paylaştığımız ve şarkılar söylediğimiz çok yönlü yüz açıklığımızdır. Hem sindirimin hem de konuşmanın başlangıç noktasıdır.",
+    "classification_or_origin": "Sindirim ve İletişim Açıklığı",
+    "location_or_function": "Yüzün alt bölümünde bulunur; çiğneme, tat alma, konuşma ve solunuma yardım eder.",
+    "distinctive_feature": "İçinde tükürük bezleri, tat tomurcukları ve yiyecekleri parçalayan sert yapılar bir arada çalışır.",
+    "fascinating_detail": "Sadece birkaç cümle konuşurken bile bu bölgedeki onlarca kas saniyeler içinde kusursuz bir uyumla hareket eder."
+  },
+  {
+    "tr": "Dudak",
+    "en": "Lip",
+    "ku": "Lêv",
+    "description": "Konuşurken harfleri şekillendirmemize, ıslık çalmamıza, yiyeceklerin sıcaklığını hissetmemize ve gülümsememize yarayan çok hassas, yumuşak dokulardır.",
+    "classification_or_origin": "Yüz ve İletişim Yapısı",
+    "location_or_function": "Ağzın çevresini sarar; seslerin çıkarılmasını, beslenmeyi ve duygusal ifadeleri destekler.",
+    "distinctive_feature": "Üzerindeki deri çok ince ve kan damarlarından zengin olduğu için pembe veya kırmızı görünür.",
+    "fascinating_detail": "Üzerindeki çizgi desenleri tıpkı parmak izi gibi her insanda tamamen farklı ve eşsizdir."
+  },
+  {
+    "tr": "Dil (Organ)",
+    "en": "Tongue",
+    "ku": "Ziman",
+    "description": "Tatlı, ekşi, tuzlu ve acı lezzetleri ayırt etmemizi, yiyecekleri yutmamızı ve kelimeleri net biçimde söylememizi sağlayan esnek kas organımızdır.",
+    "classification_or_origin": "Tat Alma ve Konuşma Organı",
+    "location_or_function": "Ağız boşluğunun tabanında yer alır; tat algılar, çiğnemeye yardım eder ve konuşmayı şekillendirir.",
+    "distinctive_feature": "Üzeri binlerce minik tat tomurcuğuyla kaplıdır ve neredeyse her yöne bükülebilen sekiz kastan oluşur.",
+    "fascinating_detail": "İnsan vücudunda sadece bir ucundan bağlı olup diğer ucu serbestçe hareket edebilen tek kas yapısıdır."
+  },
+  {
+    "tr": "Boyun",
+    "en": "Neck",
+    "ku": "Stû",
+    "description": "Başımızı gövdemize bağlayan, sağa sola ve yukarı aşağı rahatça bakmamızı sağlayan esnek köprüdür. İçinden hava, yemek ve kan yolları güvenle geçer.",
+    "classification_or_origin": "Vücut Bağlantı Bölgesi",
+    "location_or_function": "Baş ile gövde arasında yer alır; başı taşır ve hayati damar ile borulara geçit olur.",
+    "distinctive_feature": "Yedi adet hareketli omur sayesinde hem ağır başımızı taşır hem de geniş açıyla dönebilir.",
+    "fascinating_detail": "İnanılmaz ama gerçek: bir insanın da upuzun bir zürafanın da bu bölgesinde tam olarak 7 omur kemiği bulunur."
+  },
+  {
+    "tr": "Omuz",
+    "en": "Shoulder",
+    "ku": "Mil",
+    "description": "Kollarımızı gövdemize bağlayan, onları daireler çizerek her yöne hareket ettirmemizi sağlayan çok esnek eklem bölgesidir. Çanta taşırken ve yüzme yaparken büyük iş görür.",
+    "classification_or_origin": "Üst Gövde Eklem Bölgesi",
+    "location_or_function": "Gövdenin üst yan köşelerinde yer alır; kolun geniş açılarda hareket etmesini sağlar.",
+    "distinctive_feature": "Top ve yuva biçimindeki eklem yapısı sayesinde vücuttaki en geniş hareket alanına sahiptir.",
+    "fascinating_detail": "Üç ayrı kemiğin — kol kemiği, kürek ve köprücük — buluşmasıyla çalışan harika bir mühendislik noktasıdır."
+  },
+  {
+    "tr": "Kol",
+    "en": "Arm",
+    "ku": "Bask",
+    "description": "Omuzdan bileğe kadar uzanan, eşyaları kaldırmamızı, top atmamızı ve sevdiklerimize sarılmamızı sağlayan üst uzuvlarımızdır.",
+    "classification_or_origin": "Üst Ekstremite (Uzuv)",
+    "location_or_function": "Gövdenin iki yanında bulunur; ellere erişim, taşıma ve denge gücü kazandırır.",
+    "distinctive_feature": "Ortadaki bükülme eklemi sayesinde hem uzanıp kavrama hem de kendine çekme hareketi yapabilir.",
+    "fascinating_detail": "İki yana açtığınızda parmak uçlarınız arasındaki toplam mesafe, genellikle kendi boy uzunluğunuza neredeyse eşittir."
+  },
+  {
+    "tr": "El",
+    "en": "Hand",
+    "ku": "Dest",
+    "description": "Yazı yazmamızı, resim çizmemizi, müzik aleti çalmamızı ve ince işleri ustalıkla yapmamızı sağlayan en becerikli organlarımızdır. İnsan medeniyetinin en büyük yardımcılarıdır.",
+    "classification_or_origin": "Üst Uzuv Uç Yapısı",
+    "location_or_function": "Kolların ucunda yer alır; kavrama, dokunma, alet kullanma ve işaret diliyle iletişim kurma görevi görür.",
+    "distinctive_feature": "Karşıya dönebilen başparmak yapısı sayesinde iğne gibi minicik nesneleri bile hassasça tutabilir.",
+    "fascinating_detail": "Tek bir tanesinde tam 27 küçük kemik bulunur; bu da vücudumuzdaki tüm kemiklerin dörtte birinden fazlasının iki tarafta toplandığı anlamına gelir."
+  },
+  {
+    "tr": "Parmak",
+    "en": "Finger",
+    "ku": "Tilî",
+    "description": "Piyano tuşlarına basmamızı, kalem tutmamızı ve dokunduğumuz yüzeylerin pürüzlerini hissetmemizi sağlayan hareketli el uzantılarıdır.",
+    "classification_or_origin": "El Uç Uzantısı",
+    "location_or_function": "Avucun ucunda sıralanır; ince motor becerileri ve hassas dokunma algısını sağlar.",
+    "distinctive_feature": "Uçlarındaki benzersiz kabartı desenleri, nesneleri kaymadan kavramamıza yardım eder.",
+    "fascinating_detail": "İçlerinde neredeyse hiç kas yoktur; hareketlerini ön koldaki kaslara bağlı ince ipliksi tendonlar kukla ipleri gibi yönetir."
+  },
+  {
+    "tr": "Tırnak",
+    "en": "Nail",
+    "ku": "Neynûk",
+    "description": "Parmak uçlarımızı darbelere karşı koruyan ve küçük nesneleri yerden almamızı kolaylaştıran sert, yarı saydam keratin plakalarıdır.",
+    "classification_or_origin": "Keratin Koruyucu Yapı",
+    "location_or_function": "El ve ayak parmaklarının üst ucunda yer alır; hassas sinir uçlarını korur ve kavrama desteği verir.",
+    "distinctive_feature": "Saçla aynı proteinden yapıldığı halde çok daha sıkı tabakalar halinde sertleşmiştir.",
+    "fascinating_detail": "El tarafındakiler ayak tarafındakilerden yaklaşık üç kat daha hızlı uzar ve yaz aylarında büyüme hızı biraz daha artar."
+  },
+  {
+    "tr": "Sırt",
+    "en": "Back",
+    "ku": "Pişt",
+    "description": "Boynumuzdan belimize kadar uzanan, omurgamızı koruyan ve gövdemizi dik tutan güçlü arka vücut bölgemizdir. Çanta taşırken ve yüzerken büyük destek verir.",
+    "classification_or_origin": "Arka Gövde Bölgesi",
+    "location_or_function": "Gövdenin arka yüzünde bulunur; dik duruşu, eğilmeyi ve omurga korumasını sağlar.",
+    "distinctive_feature": "Geniş ve güçlü kas katmanları sayesinde gövdeyi hem esnek hem de sağlam tutar.",
+    "fascinating_detail": "Diğer bölgelere göre dokunma reseptörleri daha seyrek dizildiği için buradaki iki ayrı noktayı ayırt etmek parmak ucuna göre çok daha zordur."
+  },
+  {
+    "tr": "Karın",
+    "en": "Abdomen",
+    "ku": "Zik",
+    "description": "Göğüs kafesinin altında yer alan, mide ve bağırsaklar gibi önemli sindirim organlarını koruyan yumuşak ve esnek gövde bölgemizdir.",
+    "classification_or_origin": "Orta Gövde Bölgesi",
+    "location_or_function": "Göğüs ile leğen kemiği arasında bulunur; sindirim organlarını barındırır ve gövde dengesini destekler.",
+    "distinctive_feature": "Ön tarafında kemik kalkanı yerine çok katmanlı güçlü kas duvarı bulunduğu için nefes alırken rahatça şişip inebilir.",
+    "fascinating_detail": "İçindeki sindirim kanalında milyonlarca sinir hücresi yaşar; bu yüzden bilim insanları buraya sıkça 'ikinci beyin' der."
+  },
+  {
+    "tr": "Bacak",
+    "en": "Leg",
+    "ku": "Ling",
+    "description": "Yürümemizi, koşmamızı, zıplamamızı ve bisiklet sürmemizi sağlayan, vücudumuzun tüm ağırlığını taşıyan güçlü alt uzuvlarımızdır.",
+    "classification_or_origin": "Alt Ekstremite (Uzuv)",
+    "location_or_function": "Kalçadan ayak bileğine kadar uzanır; hareket, hız ve denge gücü sağlar.",
+    "distinctive_feature": "İnsan vücudundaki en uzun kemik ve en iri kas grupları bu uzvun içinde bulunur.",
+    "fascinating_detail": "Koşarken her adımda yerden gelen darbenin vücut ağırlığımızın birkaç katına ulaşan gücünü emebilir."
+  },
+  {
+    "tr": "Ayak",
+    "en": "Foot",
+    "ku": "Pê",
+    "description": "Yere sağlam basmamızı, dengede durmamızı ve her adımda ileriye doğru yaylanmamızı sağlayan harika destek organlarımızdır.",
+    "classification_or_origin": "Alt Uzuv Temel Yapısı",
+    "location_or_function": "Bacakların ucunda yer alır; vücut ağırlığını dağıtır ve yürüyüş sırasında şok emici görevi görür.",
+    "distinctive_feature": "Altındaki kavisli kemer yapısı, tıpkı taş köprüler gibi ağırlığı esnek biçimde taşımaya yarar.",
+    "fascinating_detail": "Tek bir tanesinde 26 kemik, 33 eklem ve 100'den fazla kas, bağ ve tendon kusursuz uyumla çalışır."
+  },
+  {
+    "tr": "Diz",
+    "en": "Knee",
+    "ku": "Çok",
+    "description": "Bacaklarımızın ortasında yer alan, oturmamızı, çömelmemizi ve merdiven çıkmamızı sağlayan büyük menteşe eklemidir.",
+    "classification_or_origin": "Büyük Menteşe Eklemi",
+    "location_or_function": "Uyluk ile alt bacak arasında bulunur; bacağın bükülmesini ve kilitlenerek dik durmasını sağlar.",
+    "distinctive_feature": "Ön kısmında kalkan görevi yapan üçgenimsi küçük bir kapak kemiği bulunur.",
+    "fascinating_detail": "Bebekler doğduğunda buradaki ön koruyucu kapak henüz kemik değil yumuşak kıkırdaktır ve yaklaşık 3-5 yaşlarında kemikleşmeye başlar."
+  },
+  {
+    "tr": "Dirsek",
+    "en": "Elbow",
+    "ku": "Enîşk",
+    "description": "Üst kol ile ön kolu birleştiren, yemek yerken elimizi ağzımıza götürmemizi ve kolumuzu büküp açmamızı sağlayan eklem noktasıdır.",
+    "classification_or_origin": "Menteşe Tipi Eklem",
+    "location_or_function": "Kolun orta kısmında yer alır; ön kolun katlanmasını ve dönmesini mümkün kılar.",
+    "distinctive_feature": "Dışındaki sert çıkıntı darbelere dayanıklı olsa da hemen yanından geçen sinir çarpıldığında karıncalanma hissi verir.",
+    "fascinating_detail": "Çoğu insan ne kadar uğraşırsa uğraşsın kendi dilini bu eklem noktasına değdiremez."
+  },
+  {
+    "tr": "Bilek",
+    "en": "Wrist",
+    "ku": "Mêçek",
+    "description": "Ellerimizi ve ayaklarımızı kol ile bacaklara bağlayan, dairesel ve kıvrak hareketler yapmamızı sağlayan esnek eklem bölgesidir.",
+    "classification_or_origin": "Çok Kemikli Eklem Bölgesi",
+    "location_or_function": "Ön kol ile el (veya alt bacak ile ayak) arasında bulunur; esnek dönüş ve eğilme sağlar.",
+    "distinctive_feature": "İki sıra halinde dizilmiş sekiz küçük kemik sayesinde el her yöne rahatça kıvrılabilir.",
+    "fascinating_detail": "İç yüzeyindeki derinin hemen altından geçen ana atardamar sayesinde doktorlar burada kalp ritmini kolayca sayabilir."
+  },
+  {
+    "tr": "Topuk",
+    "en": "Heel",
+    "ku": "Pehnî",
+    "description": "Yürürken yere ilk temas eden, vücut ağırlığımızın büyük kısmını karşılayan sağlam ve yastıklı arka ayak bölgesidir.",
+    "classification_or_origin": "Ayak Arka Destek Yapısı",
+    "location_or_function": "Ayağın en arka alt kısmında bulunur; adım atarken darbeyi emer ve güçlü itiş sağlar.",
+    "distinctive_feature": "İçindeki kemik ayağın en büyük kemiğidir ve kalın bir yağ yastıkçığıyla korunur.",
+    "fascinating_detail": "Vücudumuzdaki en kalın ve en güçlü tendon olan Aşil tendonu, baldır kaslarını tam olarak bu arka kemiğe bağlar."
+  },
+  {
+    "tr": "Ayak Parmağı",
+    "en": "Toe",
+    "ku": "Tiliya pê",
+    "description": "Yürürken, koşarken ve tek bacak üzerinde dururken dengemizi ince ayarlarla korumamıza yarayan beşer adet uç uzantıdır.",
+    "classification_or_origin": "Ayak Uç Uzantısı",
+    "location_or_function": "Ayağın ön ucunda sıralanır; adım sonunda yerden itiş gücü üretir ve dengeyi sabitler.",
+    "distinctive_feature": "En büyük olanı, her adımda vücut ağırlığımızın neredeyse yarısını taşımaya yardımcı olur.",
+    "fascinating_detail": "Eskiden atalarımız ağaç dallarına tutunmak için bunları daha uzun kullanırdı; bugün ise yürüyüş ve koşu için kısalıp güçlenmişlerdir."
+  },
+  {
+    "tr": "Çene",
+    "en": "Jaw",
+    "ku": "Çene",
+    "description": "Yiyecekleri çiğnememizi ve konuşurken sesleri biçimlendirmemizi sağlayan, yüzümüzün alt kısmındaki güçlü kemik yapısıdır.",
+    "classification_or_origin": "Yüz İskeleti Yapısı",
+    "location_or_function": "Ağzın alt ve üst sınırını oluşturur; dişleri taşır ve güçlü ısırma hareketini gerçekleştirir.",
+    "distinctive_feature": "Alt parçası kafatasındaki tüm kemikler içinde özgürce hareket edebilen tek kemiktir.",
+    "fascinating_detail": "Bu bölgeyi kapatan çiğneme kası, kendi boyutuna kıyasla insan vücudundaki en büyük sıkma kuvvetini üretebilir."
+  },
+  {
+    "tr": "Yanak",
+    "en": "Cheek",
+    "ku": "Hinarok",
+    "description": "Yüzümüzün iki yanında yer alan, balon şişirirken gerilen, gülümsediğimizde ise neşeyle kabaran yumuşak ve esnek dokulardır.",
+    "classification_or_origin": "Yüz Yan Dokusu",
+    "location_or_function": "Ağız boşluğunun yan duvarlarını oluşturur; yemek yerken besinlerin dişlerin arasında kalmasına yardım eder.",
+    "distinctive_feature": "Utandığımızda, koştuğumuzda veya soğukta ince damarların genişlemesiyle çabucak pembeleşir.",
+    "fascinating_detail": "Bebeklerin bu bölgesi süt emerken güçlü vakum oluşturabilmeleri için özel küçük yağ yastıkçıkları sayesinde tombuldur."
+  },
+  {
+    "tr": "Alın",
+    "en": "Forehead",
+    "ku": "Enî",
+    "description": "Kaşlarımızla saç çizgimiz arasında kalan, şaşırdığımızda kırışan ve düşündüğümüzde derinleşen geniş üst yüz bölgemizdir.",
+    "classification_or_origin": "Üst Yüz Bölgesi",
+    "location_or_function": "Yüzün en üst bölümünde yer alır; beynin karar ve planlama merkezinin önünü korur.",
+    "distinctive_feature": "Altındaki güçlü frontal kemik kalkanı, beynin ön lobunu çarpmalara karşı güvenle korur.",
+    "fascinating_detail": "Ateşimiz çıktığında annelerimiz ilk olarak elini buraya koyar çünkü ince derisi vücut ısısını hızla hissettirir."
+  },
+  {
+    "tr": "Kaş",
+    "en": "Eyebrow",
+    "ku": "Birû",
+    "description": "Alnımızdan akan terin ve yağmur damlalarının gözümüze kaçmasını engelleyen kavisli tüy şeritleridir. Ayrıca duygularımızı en hızlı anlatan yüz parçalarındandır.",
+    "classification_or_origin": "Koruyucu Yüz Kılı Yapısı",
+    "location_or_function": "Göz yuvalarının hemen üstünde yer alır; teri yanlara yönlendirir ve mimikleri belirginleştirir.",
+    "distinctive_feature": "Yukarı kalktığında şaşkınlığı, ortada birleştiğinde ise merak ya da kızgınlığı anında belli eder.",
+    "fascinating_detail": "İnsanların tanıdıkları kişileri uzaktan fark etmesinde bu iki kavisli çizgi, gözlerin kendisi kadar önemli bir ipucudur."
+  },
+  {
+    "tr": "Kirpik",
+    "en": "Eyelash",
+    "ku": "Mijang",
+    "description": "Toz taneciklerini, rüzgarı ve minik böcekleri yakalayarak gözümüzü koruyan narin, kıvrık tüy sıralarıdır. Gözlerimizin doğal perdeleridir.",
+    "classification_or_origin": "Koruyucu Duyu Tüyü",
+    "location_or_function": "Göz kapaklarının kenarlarında dizilir; yabancı maddelere karşı hassas bir erken uyarı kalkanı oluşturur.",
+    "distinctive_feature": "En ufak bir toz değdiğinde bile refleksle kapanma sinyali göndererek koruma sağlar.",
+    "fascinating_detail": "Bir telin ortalama ömrü 3 ila 5 aydır; döküldüğünde kökten sessizce yenisi uzamaya başlar."
+  },
+  {
+    "tr": "Göz Kapağı",
+    "en": "Eyelid",
+    "ku": "Palik",
+    "description": "Araba camındaki silecekler gibi düzenli aralıklarla açılıp kapanarak görme organımızı nemli ve temiz tutan ince, hızlı deri kıvrımlarıdır.",
+    "classification_or_origin": "Koruyucu Yüz Yapısı",
+    "location_or_function": "Görme organının önünü örter; uyurken ışığı keser ve her kırpışta nem tabakasını yüzeye yayar.",
+    "distinctive_feature": "İnsan vücudundaki en ince deriye sahiptir ve saniyenin onda biri kadar kısa sürede kapanabilir.",
+    "fascinating_detail": "Bir insan farkında bile olmadan günde yaklaşık 15 bin ila 20 bin kez bu koruyucu kıvrımları açıp kapatır."
+  },
+  {
+    "tr": "Göz Bebeği",
+    "en": "Pupil",
+    "ku": "Bîbika çavî",
+    "description": "Renkli iris halkasının tam ortasındaki siyah dairedir; aslında bir pencere gibi çalışarak içeriye ne kadar ışık gireceğini otomatik ayarlar.",
+    "classification_or_origin": "Optik Işık Açıklığı",
+    "location_or_function": "İrisin merkezinde bulunur; karanlıkta büyüyüp aydınlıkta küçülerek net görüntü oluşmasını sağlar.",
+    "distinctive_feature": "Siyah görünmesinin nedeni rengi değil, içeri giren ışığın neredeyse tamamının içeride tutulmasıdır.",
+    "fascinating_detail": "Sadece ışık değişiminde değil, çok sevdiğimiz bir şeye baktığımızda veya heyecanlandığımızda da hafifçe genişler."
+  },
+  {
+    "tr": "Şakak",
+    "en": "Temple",
+    "ku": "Cênîk",
+    "description": "Gözlerin yanından kulaklara doğru uzanan, başımızın iki yanındaki düz ve hassas bölgedir. Çok düşündüğümüzde veya başımız ağrıdığında sıkça elimizi buraya götürürüz.",
+    "classification_or_origin": "Yan Kafa Bölgesi",
+    "location_or_function": "Alın ile kulak arasında yer alır; çiğneme kaslarının üst bağlantısına ve ince damarlara ev sahipliği yapar.",
+    "distinctive_feature": "Kafatasının dört ayrı kemiğinin birleştiği ince ve korunmaya ihtiyaç duyan özel bir kavşak noktasıdır.",
+    "fascinating_detail": "Dişlerinizi hafifçe sıktığınızda parmaklarınızı başınızın bu yan kısmına koyarsanız hareket eden güçlü çiğneme kasını hemen hissedebilirsiniz."
+  },
+  {
+    "tr": "Ense",
+    "en": "Nape",
+    "ku": "Patik",
+    "description": "Başımızın arkasında, saç çizgisinden omuzlara doğru inen bölgedir. Sıcak yaz günlerinde serin bir rüzgarın en çok ferahlattığı yerlerden biridir.",
+    "classification_or_origin": "Arka Boyun Bölgesi",
+    "location_or_function": "Boynun arka yüzünde bulunur; başı dik tutan kasları ve sinir yollarını korur.",
+    "distinctive_feature": "Ürperdiğimizde veya çok heyecanlandığımızda tüylerin ilk dikleştiği hassas alanlardan biridir.",
+    "fascinating_detail": "Kedi ve aslan gibi pek çok memeli anne, yavrularını incitmeden tam da bu arka bölgedeki gevşek deriden tutup taşır."
+  },
+  {
+    "tr": "Boğaz",
+    "en": "Throat",
+    "ku": "Qirik",
+    "description": "Ağız ve burun boşluğunun arkasında yer alan, hem soluduğumuz havanın hem de yuttuğumuz yiyeceklerin geçtiği ortak geçiş koridorudur.",
+    "classification_or_origin": "Solunum ve Sindirim Kavşağı",
+    "location_or_function": "Boynun iç ön kısmında bulunur; havayı akciğerlere, yiyecekleri ise mide yoluna yönlendirir.",
+    "distinctive_feature": "İçindeki küçük kapakçık yutkunma anında soluk yolunu kapatarak yiyeceklerin doğru boruya gitmesini sağlar.",
+    "fascinating_detail": "Bir insan farkında olmadan tükürüğünü ve yiyeceklerini geçirmek için günde yaklaşık 600 kez yutkunur."
+  },
+  {
+    "tr": "Bademcik",
+    "en": "Tonsil",
+    "ku": "Bademok",
+    "description": "Boğazımızın iki yanında bekleyen, ağız ve burun yoluyla gelen mikropları yakalayan küçük savunma bekçileridir. Bağışıklık sistemimizin ilk kontrol noktalarındandır.",
+    "classification_or_origin": "Bağışıklık (Lenf) Dokusu",
+    "location_or_function": "Boğaz girişinin sağında ve solunda yer alır; zararlı mikropları tanıyıp savunma hücrelerini uyarır.",
+    "distinctive_feature": "Badem şeklini andıran bu iki küçük yumuşak doku, enfeksiyonla savaşırken geçici olarak şişebilir.",
+    "fascinating_detail": "Çocukluk döneminde vücudumuz yeni mikropları tanırken bu koruyucu bekçiler yetişkinlere göre çok daha aktif çalışır."
+  },
+  {
+    "tr": "Ses Teli",
+    "en": "Vocal Cord",
+    "ku": "Têlê dengî",
+    "description": "Gırtlağımızın içinde yer alan ve akciğerlerden gelen havanın etkisiyle titreşerek konuşmamızı, şarkı söylememizi sağlayan iki ince, esnek kıvrımdır.",
+    "classification_or_origin": "Konuşma ve Ses Üretim Yapısı",
+    "location_or_function": "Gırtlağın içinde karşılıklı durur; havanın geçişiyle titreşerek konuşma ve şarkı titreşimlerini oluşturur.",
+    "distinctive_feature": "Gerildiğinde ince ve tiz, gevşediğinde ise kalın ve tok tınılar üretir; tıpkı bir gitarın mekanizması gibidir.",
+    "fascinating_detail": "Konuşurken bu iki minik kas kıvrımı saniyede 100 ila 300 kez — şarkı söylerken bazen 1000 kez — titreşebilir."
+  },
+  {
+    "tr": "Yemek Borusu",
+    "en": "Esophagus",
+    "ku": "Boriya xwarinê",
+    "description": "Çiğnediğimiz lokmaları boğazımızdan alıp mideye güvenle ulaştıran, yaklaşık 25 santimetre uzunluğunda kaslı bir taşıma tüpüdür.",
+    "classification_or_origin": "Sindirim Sistemi Kanalı",
+    "location_or_function": "Boğaz ile mide arasında uzanır; lokmaları dalga benzeri hareketlerle aşağı doğru iter.",
+    "distinctive_feature": "Sadece yerçekimine bağlı değildir; kas dalgaları sayesinde lokmayı birkaç saniyede mideye ulaştırır.",
+    "fascinating_detail": "Kasların itme gücü o kadar etkilidir ki astronotlar uzayda yerçekimi yokken bile su içip yiyecek yutabilirler."
+  },
+  {
+    "tr": "Nefes Borusu",
+    "en": "Trachea",
+    "ku": "Boriya nefesê",
+    "description": "Aldığımız temiz havayı gırtlaktan akciğerlerimize taşıyan, C biçimli kıkırdak halkalarla desteklenmiş sağlam hava tüpüdür.",
+    "classification_or_origin": "Solunum Sistemi Kanalı",
+    "location_or_function": "Boynun ön kısmından göğsün ortasına iner ve iki kola ayrılarak akciğerlere ulaşır.",
+    "distinctive_feature": "Sert kıkırdak halkaları sayesinde tıpkı elektrik süpürgesi hortumu gibi bükülse de kapanmadan açık kalır.",
+    "fascinating_detail": "İç yüzeyini kaplayan mikroskobik tüycükler, havadaki tozları sürekli yukarı doğru süpüren canlı bir yürüyen merdiven gibi çalışır."
+  },
+  {
+    "tr": "Karaciğer",
+    "en": "Liver",
+    "ku": "Kezeb",
+    "description": "Vücudumuzun en büyük iç organı ve en becerikli kimya laboratuvarıdır. Besinleri işler, vitaminleri depolar ve kanımızdaki zararlı maddeleri temizler.",
+    "classification_or_origin": "Sindirim ve Metabolizma Organı",
+    "location_or_function": "Karnın sağ üst kısmında, kaburgaların altında bulunur; 500'den fazla hayati kimyasal görevi yürütür.",
+    "distinctive_feature": "Koyu kırmızı-kahverengi rengiyle vücudun en ağır iç organıdır ve kendi dokusunu yenileme gücüne sahiptir.",
+    "fascinating_detail": "İnsan vücudunda bir bölümü eksilse bile yeniden büyüyüp eski boyutuna ulaşabilen tek iç organdır."
+  },
+  {
+    "tr": "Safra Kesesi",
+    "en": "Gallbladder",
+    "ku": "Kîsika zeravê",
+    "description": "Karaciğerin ürettiği ve yağlı yiyecekleri sindirmeye yarayan yeşilimsi sıvıyı depolayan armut biçimli küçük bir kesedir.",
+    "classification_or_origin": "Sindirim Yardımcı Organı",
+    "location_or_function": "Karaciğerin hemen altında saklanır; yemek sonrası yağları parçalamak için depoladığı sıvıyı ince bağırsağa gönderir.",
+    "distinctive_feature": "Küçük boyutuna rağmen yağ damlacıklarını suya karışabilir minik parçalara ayırmada sabun gibi yardımcı olur.",
+    "fascinating_detail": "Sindirim sırasında yaklaşık birkaç yemek kaşığı kadar yoğun sıvıyı tam zamanında salarak yağların emilmesini kolaylaştırır."
+  },
+  {
+    "tr": "Pankreas",
+    "en": "Pancreas",
+    "ku": "Pankreas",
+    "description": "Midenin arkasında gizlenen, hem besinleri sindiren enzimleri hem de kan şekerini dengede tutan insülin hormonunu üreten yaprak şeklindeki akıllı organdır.",
+    "classification_or_origin": "Sindirim ve Hormon Organı",
+    "location_or_function": "Karnın derinliğinde, midenin arkasında bulunur; sindirim sıvıları ve şeker dengeleyici hormonlar salgılar.",
+    "distinctive_feature": "Çift görevli çalışır: bir yandan sindirime yardım eder, diğer yandan hücrelere enerji girişini düzenler.",
+    "fascinating_detail": "Günde yaklaşık 1 ila 1,5 litre kadar güçlü sindirim sıvısı üreterek karbonhidrat, protein ve yağların parçalanmasını sağlar."
+  },
+  {
+    "tr": "Dalak",
+    "en": "Spleen",
+    "ku": "Sipil",
+    "description": "Karnımızın sol üst yanında yer alan, yaşlanmış kan hücrelerini ayıklayan ve mikroplarla savaşan bağışıklık hücrelerini üreten morumsu bir filtredir.",
+    "classification_or_origin": "Bağışıklık ve Kan Filtre Organı",
+    "location_or_function": "Midenin sol yanında, kaburgaların korumasında bulunur; kanı süzer ve yedek kan hücreleri depolar.",
+    "distinctive_feature": "Süngerimsi yapısı sayesinde acil bir durumda dolaşıma ekstra kırmızı kan hücresi bırakabilir.",
+    "fascinating_detail": "Hızlı koştuğumuzda bazen sol yanımızda hissettiğimiz hafif batma hissi, bu organın kasılarak kana taze hücre göndermesiyle ilişkili olabilir."
+  },
+  {
+    "tr": "Böbrek",
+    "en": "Kidney",
+    "ku": "Gurçik",
+    "description": "Belimizin iki yanında yer alan, fasulye biçimindeki iki muhteşem arıtma tesisidir. Kanımızı gün boyu süzerek atık maddeleri uzaklaştırır ve vücudun su dengesini korur.",
+    "classification_or_origin": "Boşaltım Sistemi Organı",
+    "location_or_function": "Bel bölgesinde, omurganın iki yanında yer alır; kanı temizler ve idrar oluşturur.",
+    "distinctive_feature": "Her birinin içinde nefron adı verilen yaklaşık bir milyon mikroskobik süzgeç bulunur.",
+    "fascinating_detail": "Bu ikili her gün yaklaşık 180 litre sıvıyı süzer; yani neredeyse büyük bir küvet dolusu sıvıyı tek tek temizleyip faydalı kısmını geri kazandırır."
+  },
+  {
+    "tr": "Bağırsak",
+    "en": "Intestine",
+    "ku": "Rûvî",
+    "description": "Mideden çıkan besinlerin içindeki vitaminleri, mineralleri ve suyu emerek kana geçiren uzun, kıvrımlı sindirim tünelidir. İnce ve kalın olmak üzere iki ana bölümden oluşur.",
+    "classification_or_origin": "Sindirim Sistemi Organı",
+    "location_or_function": "Karın boşluğunun büyük kısmını doldurur; besin emilimini tamamlar ve atıkları uzaklaştırır.",
+    "distinctive_feature": "İç yüzeyi kadife gibi milyonlarca minik çıkıntıyla kaplı olduğu için besinleri hızla emebilir.",
+    "fascinating_detail": "Yetişkin bir insanda bu kıvrımlı kanal uç uca açıldığında ortalama 7 ila 8 metre uzunluğa ulaşır ve içinde trilyonlarca dost bakteri yaşar."
+  },
+  {
+    "tr": "Kör Bağırsak",
+    "en": "Cecum",
+    "ku": "Rûviya kor",
+    "description": "İnce ve kalın sindirim kanallarının birleştiği başlangıç kesesidir; ucunda apandis adı verilen küçük parmaksı çıkıntı bulunur.",
+    "classification_or_origin": "Sindirim Sistemi Kavşağı",
+    "location_or_function": "Karnın sağ alt bölgesinde yer alır; gelen yarı sıvı içeriği kalın bölüme aktarır ve faydalı bakterileri barındırır.",
+    "distinctive_feature": "Tek ucu kapalı bir kese biçimindedir ve tek yönlü bir kapakçıkla ince kanaldan gelen içeriği kabul eder.",
+    "fascinating_detail": "Bilim insanları, ucundaki küçük uzantının hastalık sonrası sindirim sistemini yeniden dolduracak dost bakteriler için güvenli bir sığınak olabileceğini keşfetmiştir."
+  },
+  {
+    "tr": "Damar",
+    "en": "Blood Vessel",
+    "ku": "Reh",
+    "description": "Kanımızın kalpten çıkıp tüm hücrelere ulaşmasını ve yeniden kalbe dönmesini sağlayan esnek otoyol ağıdır. Vücudumuzun en ince köşelerine kadar uzanır.",
+    "classification_or_origin": "Dolaşım Sistemi Kanalı",
+    "location_or_function": "Vücudun her yerinde bulunur; oksijen, besin, hormon ve atıkların taşınma yolunu oluşturur.",
+    "distinctive_feature": "Geniş ana yollardan gözle görülmeyen dar sokaklara kadar farklı kalınlıklarda dallanarak ilerler.",
+    "fascinating_detail": "Bir insanın vücudundaki tüm bu taşıma boruları uç uca eklense, Dünya'nın çevresini iki buçuk kez dolaşacak uzunluğa erişir."
+  },
+  {
+    "tr": "Atardamar",
+    "en": "Artery",
+    "ku": "Şahreh",
+    "description": "Kalbin pompaladığı yüksek basınçlı ve genellikle oksijen bakımından zengin kanı vücudun tüm organlarına götüren kalın duvarlı ana kanallardır.",
+    "classification_or_origin": "Yüksek Basınçlı Dolaşım Kanalı",
+    "location_or_function": "Kalpten tüm dokulara doğru uzanır; taze oksijenli kanı hızlı ve güçlü biçimde dağıtır.",
+    "distinctive_feature": "Kalın, kaslı ve elastik duvarları sayesinde kalbin her güçlü vuruşunda esneyip tekrar toparlanır.",
+    "fascinating_detail": "Vücudumuzdaki en büyük ana kol olan aort, neredeyse bir bahçe hortumu kalınlığındadır."
+  },
+  {
+    "tr": "Kılcal Damar",
+    "en": "Capillary",
+    "ku": "Mûreh",
+    "description": "Vücudumuzun en ince ve en yaygın geçiş yollarıdır; oksijen ve besinlerin doğrudan hücrelere geçmesini sağlayan mikroskobik ağlardır.",
+    "classification_or_origin": "Mikroskobik Dolaşım Ağı",
+    "location_or_function": "Tüm dokuların ve hücrelerin arasında örümcek ağı gibi dağılır; madde alışverişini gerçekleştirir.",
+    "distinctive_feature": "Duvarı yalnızca tek bir hücre kalınlığında olduğu için oksijen ve besinler içinden kolayca süzülür.",
+    "fascinating_detail": "O kadar incedir ki kırmızı kan hücreleri içinden yan yana değil, tek sıra halinde arka arkaya dizilerek geçmek zorundadır."
+  },
+  {
+    "tr": "Sinir",
+    "en": "Nerve",
+    "ku": "Demar",
+    "description": "Beynimizle organlarımız ve kaslarımız arasında yıldırım hızıyla elektrik mesajları taşıyan ince iletişim kablolarıdır. Sıcak bir şeye dokunduğumuzda elimizi anında çekmemizi sağlar.",
+    "classification_or_origin": "Sinir Sistemi İletim Demeti",
+    "location_or_function": "Beyinden parmak uçlarına kadar tüm vücuda yayılır; duyu ve hareket sinyallerini taşır.",
+    "distinctive_feature": "Özel yalıtım kılıfları sayesinde mesajları saniyede 100 metreden daha hızlı iletebilir.",
+    "fascinating_detail": "Vücudumuzdaki en uzun iletişim kablosu belden başlayıp ayak parmaklarına kadar uzanan ve yaklaşık bir metreyi bulan siyatik hattıdır."
+  },
+  {
+    "tr": "Omurilik",
+    "en": "Spinal Cord",
+    "ku": "Mêjiyê piştê",
+    "description": "Beynimizden başlayıp sırtımızın ortasından aşağı inen ana bilgi otoyoludur. Beyin ile gövde arasındaki tüm mesajlar bu korunan sinir demetinden geçer.",
+    "classification_or_origin": "Merkezi Sinir Sistemi Kanalı",
+    "location_or_function": "Sırt kemiklerinin içindeki koruyucu tünelde yer alır; komutları iletir ve hızlı refleksleri yönetir.",
+    "distinctive_feature": "Acil bir tehlikede mesajı beyne kadar bekletmeden anında refleks tepkisi verebilir.",
+    "fascinating_detail": "Yaklaşık bir kurşun kalem kalınlığında olmasına rağmen milyonlarca iletişim lifini güvenle içinde barındırır."
+  },
+  {
+    "tr": "Omur",
+    "en": "Vertebra",
+    "ku": "Hestiyê piştê",
+    "description": "Sırtımızın ortasında üst üste dizilerek esnek bir kule oluşturan halka biçimli kemiklerdir. Eğilmemizi, dönmemizi ve dik yürümemizi sağlarlar.",
+    "classification_or_origin": "İskelet Sistemi Parçası",
+    "location_or_function": "Boyundan kuyruk sokumuna kadar sıralanır; gövdeyi taşır ve içindeki hassas sinir hattını zırh gibi korur.",
+    "distinctive_feature": "Aralarındaki yumuşak kıkırdak diskler sayesinde zıplarken oluşan sarsıntıları emerek kemikleri korur.",
+    "fascinating_detail": "Gece uyurken aradaki yastıkçıklar su çekip şiştiği için insanlar sabahları uyandıklarında akşama göre yaklaşık 1 santimetre daha uzun olur."
+  },
+  {
+    "tr": "Kaburga",
+    "en": "Rib",
+    "ku": "Parsû",
+    "description": "Göğsümüzü çevreleyerek kalbimizi ve akciğerlerimizi dış darbelerden koruyan yay biçimli kemiklerdir. Nefes alırken hafifçe yükselip genişleyerek akciğerlere yer açarlar.",
+    "classification_or_origin": "Göğüs İskeleti Kemiği",
+    "location_or_function": "Sırttan öne doğru kavis çizerek göğüs kafesini oluşturur ve hayati organları korur.",
+    "distinctive_feature": "Çiftler halinde dizilir ve esnek kıkırdak bağlantıları sayesinde solunum sırasında kolayca hareket eder.",
+    "fascinating_detail": "Hem kadınlarda hem erkeklerde sağda 12, solda 12 olmak üzere toplam 24 adet kavisli koruyucu yay bulunur."
+  },
+  {
+    "tr": "Köprücük Kemiği",
+    "en": "Collarbone",
+    "ku": "Hestiyê qirikê",
+    "description": "Boynumuzun hemen altında, omuzlarımızı göğüs kafesimize bağlayan hafif S şeklindeki yatay kemiktir. Kollarımızın gövdeden rahatça ayrık durmasını sağlar.",
+    "classification_or_origin": "Omuz Kuşağı Kemiği",
+    "location_or_function": "Göğsün en üst ön kısmında, derinin hemen altında hissedilir; kol ağırlığını gövdeye aktarır.",
+    "distinctive_feature": "Vücudumuzda yatay konumda duran tek uzun destek çubuğudur ve omuza geniş hareket serbestliği kazandırır.",
+    "fascinating_detail": "Anne karnında kemikleşmeye başlayan en ilk yapıdır, ama tamamen olgunlaşması 20'li yaşlara kadar sürer."
+  },
+  {
+    "tr": "Kürek Kemiği",
+    "en": "Shoulder Blade",
+    "ku": "Hestiyê pilê",
+    "description": "Sırtımızın üst iki yanında yer alan, üçgen şeklindeki düz ve hareketli kemiklerdir. Kollarımızı yukarı kaldırırken sırtımızda kanat gibi kayarak hareket ederler.",
+    "classification_or_origin": "Yassı Omuz Kemiği",
+    "location_or_function": "Üst sırtın sağında ve solunda bulunur; omuz ve kol hareketlerini sağlayan 17 farklı kasa tutunma yüzeyi sunar.",
+    "distinctive_feature": "Üçgen yassı şekli sayesinde sırt duvarı üzerinde kayarak kolun başın üstüne uzanmasına izin verir.",
+    "fascinating_detail": "Kuşlarda uçuş kaslarının tutunmasında önemli rol oynayan bu üçgen yapı, insanlarda tırmanma ve fırlatma yeteneğinin sırrıdır."
+  },
+  {
+    "tr": "Leğen Kemiği",
+    "en": "Pelvis",
+    "ku": "Hestiyê kêlekê",
+    "description": "Belimizin altında yer alan, kelebek ya da çanak şeklindeki sağlam kemik halkasıdır. Üst gövdemizin ağırlığını bacaklarımıza dengeli biçimde aktarır.",
+    "classification_or_origin": "Alt Gövde Kemik Kuşağı",
+    "location_or_function": "Omurganın alt ucunu bacaklara bağlar ve alt karın organlarını güvenle korur.",
+    "distinctive_feature": "Üç ayrı kemiğin çocukluk sonrasında tek bir sağlam halka halinde kaynaşmasıyla oluşur.",
+    "fascinating_detail": "İnsanların iki ayak üzerinde dik yürüyebilmesinde bu çanak biçimli desteğin şekli kilit rol oynar."
+  },
+  {
+    "tr": "Uyluk Kemiği",
+    "en": "Femur",
+    "ku": "Hestiyê ranî",
+    "description": "Kalçamızdan dizimize kadar uzanan, insan vücudundaki en uzun, en kalın ve en güçlü kemiktir. Koşarken ve zıplarken tüm yükü taşır.",
+    "classification_or_origin": "Uzun Alt Uzuv Kemiği",
+    "location_or_function": "Üst bacağın içinde bulunur; yürüme, sıçrama ve dik durma için ana sütun görevi görür.",
+    "distinctive_feature": "Üst ucu top biçiminde yuvarlaktır ve kalça yuvasına oturarak bacağa geniş hareket alanı verir.",
+    "fascinating_detail": "Genellikle bir insanın toplam boyunun yaklaşık dörtte biri uzunluğundadır ve betondan bile daha fazla basınca dayanabilir."
+  },
+  {
+    "tr": "Kaval Kemiği",
+    "en": "Shinbone",
+    "ku": "Hestiyê çîpê",
+    "description": "Dizimiz ile ayak bileğimiz arasında ön tarafta uzanan, elimizle kolayca hissedebileceğimiz sağlam ve uzun alt bacak kemiğidir.",
+    "classification_or_origin": "Alt Bacak Ana Kemiği",
+    "location_or_function": "Alt bacağın iç ve ön tarafında yer alır; vücut ağırlığını dizden ayağa taşır.",
+    "distinctive_feature": "Ön yüzeyi doğrudan ince bir derinin altında bulunduğu için darbelere karşı hassastır; futbolcular burayı tekmelikle korur.",
+    "fascinating_detail": "Vücudumuzdaki en uzun ikinci kemiktir ve alt bacağa binen ağırlığın yaklaşık yüzde 85'ini tek başına taşır."
+  },
+  {
+    "tr": "Baldır",
+    "en": "Calf",
+    "ku": "Pî",
+    "description": "Alt bacağımızın arka kısmında yer alan, parmak ucunda yükselmemizi, zıplamamızı ve hızla koşmamızı sağlayan güçlü kas bölgesidir.",
+    "classification_or_origin": "Alt Bacak Kas Bölgesi",
+    "location_or_function": "Diz arkası ile topuk arasında bulunur; ayağı aşağı iterek yürüme ve sıçrama gücü üretir.",
+    "distinctive_feature": "Her adımda kasılıp gevşeyerek bacaklardaki kanın yerçekimine karşı kalbe geri dönmesine yardım eder.",
+    "fascinating_detail": "Kanı yukarı doğru pompalamadaki katkısı nedeniyle doktorlar bu arka kas grubuna bazen 'ikinci kalp' adını verir."
+  },
+  {
+    "tr": "Kıkırdak",
+    "en": "Cartilage",
+    "ku": "Kirtik",
+    "description": "Kemikler kadar sert olmayan ama deriden çok daha dayanıklı, pürüzsüz ve esnek dokudur. Kulak kepçemiz ve burun ucumuz şeklini ona borçludur.",
+    "classification_or_origin": "Esnek Bağ Dokusu",
+    "location_or_function": "Eklem uçlarını kaplar, kulak ve buruna şekil verir; kemiklerin birbirine sürtünmesini önler.",
+    "distinctive_feature": "İçinde kan damarı bulunmaz, buna rağmen buz kadar kaygan yüzeyiyle eklemlerin sessizce kaymasını sağlar.",
+    "fascinating_detail": "Köpekbalıklarının vücudunda hiç gerçek kemik yoktur; tüm iskeletleri tamamen bu esnek dokudan oluşur."
+  },
+  {
+    "tr": "Eklem",
+    "en": "Joint",
+    "ku": "Movik",
+    "description": "İki veya daha fazla kemiğin buluştuğu, vücudumuza esneklik ve hareket kabiliyeti kazandıran bağlantı noktalarıdır. Onlar olmasaydı robot gibi dümdüz kalırdık.",
+    "classification_or_origin": "İskelet Bağlantı Noktası",
+    "location_or_function": "Omuz, diz, dirsek, parmaklar ve omurga gibi tüm bükülme bölgelerinde yer alır.",
+    "distinctive_feature": "Menteşe, top-yuva veya kayar tip gibi farklı tasarımlarıyla her bölgeye özel hareket imkanı sunar.",
+    "fascinating_detail": "İnsan vücudunda 300'den fazla bağlantı noktası vardır ve hareketli olanların içi sürtünmeyi azaltan doğal bir kaygan sıvıyla doludur."
+  },
+  {
+    "tr": "Bağ",
+    "en": "Ligament",
+    "ku": "Benderok",
+    "description": "Kemikleri birbirine sıkıca tutturarak eklemlerimizin yerinden çıkmasını önleyen, halat gibi güçlü ve hafif esnek doku şeritleridir.",
+    "classification_or_origin": "Sert Destekleyici Bağ Dokusu",
+    "location_or_function": "Diz, ayak bileği ve omuz gibi tüm eklemlerin çevresinde yer alır; kemikleri hizada tutar.",
+    "distinctive_feature": "İki kemiği birbirine sıkıca tutturur ve aşırı ters hareketlerde eklemi durduran doğal bir emniyet kemeri gibi çalışır.",
+    "fascinating_detail": "Spor yapmadan önce ısınma hareketleri yapmak bu sağlam liflerin esnekliğini artırıp burkulmaları önlemeye yardım eder."
+  },
+  {
+    "tr": "Tendon",
+    "en": "Tendon",
+    "ku": "Jê",
+    "description": "Kaslarımızı kemiklerimize bağlayan, kasların ürettiği çekme gücünü kemiklere ileterek hareketi başlatan çok sağlam beyaz ipliksi dokulardır.",
+    "classification_or_origin": "Kas-Kemik Bağlantı Dokusu",
+    "location_or_function": "Kas uçları ile kemikler arasında yer alır; kasılma enerjisini harekete dönüştürür.",
+    "distinctive_feature": "Kolajen liflerinden oluştuğu için neredeyse çelik kablo kadar yüksek çekme dayanımına sahiptir.",
+    "fascinating_detail": "El sırtına bakıp parmaklarınızı oynattığınızda derinin altında ince ipler gibi kayan bu sağlam şeritleri kendi gözünüzle görebilirsiniz."
+  },
+  {
+    "tr": "İlik",
+    "en": "Bone Marrow",
+    "ku": "Mejiyê hestî",
+    "description": "Büyük kemiklerimizin iç boşluklarında saklanan, her gün milyarlarca yeni kan hücresi üreten yumuşak ve süngerimsi fabrikadır.",
+    "classification_or_origin": "Kan Üretim Dokusu",
+    "location_or_function": "Uzun ve yassı kemiklerin merkezinde yer alır; kırmızı kan hücreleri, beyaz kan hücreleri ve pıhtı hücreleri üretir.",
+    "distinctive_feature": "Kırmızı türü sürekli yeni hücre üretirken sarı türü enerji deposu olarak yağ saklar.",
+    "fascinating_detail": "Bu gizli fabrika vücudumuzda her tek saniyede yaklaşık 2 milyon yeni kırmızı kan hücresi imal eder."
+  },
+  {
+    "tr": "Hücre",
+    "en": "Cell",
+    "ku": "Xane",
+    "description": "Tüm canlıları oluşturan en küçük yaşam yapı taşıdır. Tıpkı milyonlarca minik yapı bloğunun dev bir şehir kurması gibi, vücudumuz da onlardan oluşur.",
+    "classification_or_origin": "Temel Canlı Yapı Birimi",
+    "location_or_function": "Vücudun her noktasında bulunur; enerji üretir, büyür, bölünür ve özel görevler üstlenir.",
+    "distinctive_feature": "Gözle görülemeyecek kadar küçük olsa da içinde yönetim merkezi, enerji santrali ve taşıma yolları olan eksiksiz bir mini şehirdir.",
+    "fascinating_detail": "İnsan vücudunda yaklaşık 37 trilyon adet bu minik yaşam biriminden vardır ve 200'den fazla farklı uzmanlık çeşidine ayrılırlar."
+  },
+  {
+    "tr": "Doku",
+    "en": "Tissue",
+    "ku": "Şane",
+    "description": "Aynı görevi yapmak için bir araya gelip takım halinde çalışan benzer hücre topluluklarıdır. Kas, sinir, kan ve koruyucu örtü bu takımlara örnektir.",
+    "classification_or_origin": "Biyolojik Organizasyon Katmanı",
+    "location_or_function": "Hücreler ile organlar arasında köprü kurar; belirli bir işlevi topluca yerine getirir.",
+    "distinctive_feature": "İnsan vücudunda epitel, bağ, kas ve sinir olmak üzere dört ana çalışma grubuna ayrılır.",
+    "fascinating_detail": "Tek tek zayıf görünen milyonlarca mikroskobik birim bu şekilde birleştiğinde bizi koşturan ve koruyan sağlam yapılar ortaya çıkar."
+  },
+  {
+    "tr": "Organ",
+    "en": "Organ",
+    "ku": "Endam",
+    "description": "Farklı dokuların bir araya gelerek kalp, akciğer, beyin veya mide gibi özel ve hayati bir görevi yürütmek için oluşturduğu vücut parçasıdır.",
+    "classification_or_origin": "Biyolojik İşlev Birimi",
+    "location_or_function": "Vücut boşluklarında veya yüzeyinde bulunur; sindirim, solunum, görme gibi belirli bir görevi üstlenir.",
+    "distinctive_feature": "Her biri bir orkestradaki farklı müzik aleti gibi kendi eşsiz görevini eksiksiz yerine getirir.",
+    "fascinating_detail": "İnsan vücudunda yaklaşık 78 farklı görev birimi tanımlanmıştır ve bunların beşi — beyin, kalp, akciğer, karaciğer ve böbrek — yaşam için vazgeçilmezdir."
+  },
+  {
+    "tr": "Sistem",
+    "en": "Body System",
+    "ku": "Sîstem",
+    "description": "Aynı büyük amacı gerçekleştirmek için el ele verip iş birliği yapan organlar takımıdır. Solunum, sindirim, dolaşım ve sinir ağı bunların başlıcalarıdır.",
+    "classification_or_origin": "Üst Düzey Biyolojik Takım",
+    "location_or_function": "Tüm vücuda yayılır; birden fazla organın uyum içinde büyük yaşam süreçlerini yönetmesini sağlar.",
+    "distinctive_feature": "Hiçbiri tek başına çalışmaz; örneğin solunumun aldığı oksijeni dolaşım taşıyarak tüm vücuda dağıtır.",
+    "fascinating_detail": "İnsan vücudunda 11 ana organ takımı 7 gün 24 saat hiç tatil yapmadan harika bir uyumla iş birliği yapar."
+  },
+  {
+    "tr": "İskelet",
+    "en": "Skeleton",
+    "ku": "Îskelet",
+    "description": "Vücudumuzdaki tüm kemiklerin ve kıkırdakların birleşerek oluşturduğu sağlam iç çatıdır. Onsuz ayakta duramaz, koşamaz ve iç organlarımızı koruyamazdık.",
+    "classification_or_origin": "Kemik ve Kıkırdak Çatısı",
+    "location_or_function": "Tüm vücudun iç yapısını destekler; şekil verir, organları korur ve hareket için kaldıraç görevi görür.",
+    "distinctive_feature": "Canlı bir yapıdır; biz büyüdükçe uzar, güçlenir ve tüm yaşam boyunca kendini yenilemeye devam eder.",
+    "fascinating_detail": "Bebekler yaklaşık 270 ila 300 kemikle doğar; büyüdükçe bazı küçük kemikler kaynaşır ve yetişkinlikte bu sayı 206'ya iner."
+  },
+  {
+    "tr": "Nabız",
+    "en": "Pulse",
+    "ku": "Lêdana dilî",
+    "description": "Kalp her attığında atardamarlarda oluşan ritmik basınç dalgasıdır. Bileğimize veya boynumuza parmak uçlarımızı hafifçe koyduğumuzda hissettiğimiz tık-tık ritmidir.",
+    "classification_or_origin": "Dolaşım Yaşam Belirtisi",
+    "location_or_function": "Bilek, boyun ve şakak gibi yüzeye yakın damarlarda hissedilir; kalbin çalışma hızını gösterir.",
+    "distinctive_feature": "Koşarken veya heyecanlandığımızda hızlanır, uyurken ve dinlenirken sakinleşip yavaşlar.",
+    "fascinating_detail": "Çocukların kalp ritmi yetişkinlerden daha hızlıdır; yeni doğan bir bebeğin kalbi dakikada 120 ila 160 kez atabilir."
+  },
+  {
+    "tr": "Tansiyon",
+    "en": "Blood Pressure",
+    "ku": "Tansiyon",
+    "description": "Kanın damar duvarlarına uyguladığı itme kuvvetidir. Kanın başımızın tepesine kadar rahatça ulaşabilmesi için dengeli bir basınca ihtiyacı vardır.",
+    "classification_or_origin": "Dolaşım Fizyolojik Ölçümü",
+    "location_or_function": "Atardamar duvarlarında ölçülür; kanın tüm organlara yeterli güçle dağılmasını sağlar.",
+    "distinctive_feature": "Büyük ve küçük olmak üzere iki sayı ile ifade edilir: kalbin kasıldığı an ve dinlendiği an.",
+    "fascinating_detail": "Zürafaların kanı metrelerce yükseklikteki beyinlerine ulaştırabilmek için insanınkinin iki katından fazla basınca ihtiyacı vardır."
+  },
+  {
+    "tr": "Ateş",
+    "en": "Fever",
+    "ku": "Ta",
+    "description": "Vücudumuz mikroplarla savaşırken bağışıklık sisteminin sıcaklığı bilerek yükseltmesiyle oluşan koruyucu tepkidir. Vücudun iyileşmek için çalıştığının önemli bir işaretidir.",
+    "classification_or_origin": "Bağışıklık Savunma Tepkisi",
+    "location_or_function": "Beyindeki ısı kontrol merkezi tarafından ayarlanır; mikropların çoğalmasını zorlaştırır ve savunmayı hızlandırır.",
+    "distinctive_feature": "Normal vücut ısısı yaklaşık 36,5–37 °C iken, bu savunma tepkisinde termometre 38 °C ve üzerine çıkar.",
+    "fascinating_detail": "Üşüyüp titreme hissi, vücudun kaslarını hızla çalıştırarak kendi sıcaklığını yeni hedefine yükseltme yöntemidir."
+  },
+  {
+    "tr": "Ter",
+    "en": "Sweat",
+    "ku": "Xwêdan",
+    "description": "Sıcak havalarda veya oyun oynarken vücudumuz aşırı ısınmasın diye derimizdeki minik gözeneklerden çıkan doğal serinletici sıvıdır. Vücudumuzun kişisel klimasıdır.",
+    "classification_or_origin": "Isı Düzenleme Salgısı",
+    "location_or_function": "Deri yüzeyindeki milyonlarca bezden salgılanır; buharlaşırken vücut ısısını hızla düşürür.",
+    "distinctive_feature": "Yüzde 99'u sudan ve çok az miktarda tuzdan oluştuğu için tadı hafif tuzludur.",
+    "fascinating_detail": "İnsan derisinde 2 ila 4 milyon arası bu minik serinletme bezi vardır ve en yoğun oldukları yerler avuç içleri ile ayak tabanlarıdır."
+  },
+  {
+    "tr": "Gözyaşı",
+    "en": "Tear",
+    "ku": "Hêsir",
+    "description": "Gözlerimizi nemli tutan, tozları yıkayıp çıkaran ve çok duygulandığımızda yanaklarımızdan süzülen berrak sıvıdır. Gözlerimizin doğal koruyucu temizleyicisidir.",
+    "classification_or_origin": "Koruyucu ve Duygusal Salgı",
+    "location_or_function": "Üst dış kapak altındaki bezlerde üretilir; gözü besler, mikroplardan korur ve duyguları dışa vurur.",
+    "distinctive_feature": "İçinde bakterileri parçalayan lizozim adlı doğal bir koruyucu enzim bulunur.",
+    "fascinating_detail": "Bilim insanları soğan doğrarken akan damlalar ile duygusal anlarda akan damlaların kimyasal içeriğinin birbirinden farklı olduğunu bulmuştur."
+  },
+  {
+    "tr": "Tükürük",
+    "en": "Saliva",
+    "ku": "Tif",
+    "description": "Ağzımızı sürekli nemli tutan, yiyecekleri yumuşatıp yutmamızı kolaylaştıran ve sindirimi daha ilk lokmada başlatan şeffaf sıvıdır.",
+    "classification_or_origin": "Sindirim Başlangıç Salgısı",
+    "location_or_function": "Ağız çevresindeki üç çift bez tarafından üretilir; dişleri korur, tat almayı sağlar ve nişastayı parçalamaya başlar.",
+    "distinctive_feature": "Yiyeceklerin içindeki tat moleküllerini çözdüğü için ağzımız tamamen kuru olsaydı hiçbir lezzeti algılayamazdık.",
+    "fascinating_detail": "İnsan ağzı günde yaklaşık 1 litre kadar bu faydalı sıvıdan üretir; bu da bir yıl içinde birkaç büyük küvet dolduracak miktara ulaşır."
+  },
+  {
+    "tr": "Nefes",
+    "en": "Breath",
+    "ku": "Bêhn",
+    "description": "Yaşam boyunca her birkaç saniyede bir akciğerlerimize çekip geri verdiğimiz hava akışıdır. Vücudumuza canlılık veren oksijeni taşır.",
+    "classification_or_origin": "Temel Solunum İşlevi",
+    "location_or_function": "Burun, boğaz ve akciğerler aracılığıyla gerçekleşir; hücrelere oksijen sağlar ve zihni sakinleştirir.",
+    "distinctive_feature": "Hem uyurken otomatik olarak devam eder hem de istediğimizde derinleştirip yavaşlatabildiğimiz özel bir ritimdir.",
+    "fascinating_detail": "Ortalama bir insan günde yaklaşık 20 bin kez bu hava alışverişini yapar; soğuk havada buhar görünmesinin sebebi içindeki sıcak nemdir."
+  },
+  {
+    "tr": "Ses",
+    "en": "Voice",
+    "ku": "Deng",
+    "description": "Akciğerlerden gelen havanın gırtlakta titreşip ağız ve dil yardımıyla şekillenmesiyle oluşan kişisel iletişim aracımızdır. Her insanın tınısı parmak izi gibi benzersizdir.",
+    "classification_or_origin": "Akustik İletişim Yetisi",
+    "location_or_function": "Gırtlak, ağız ve burun boşluklarının iş birliğiyle üretilir; konuşma, şarkı ve duyguların aktarılmasını sağlar.",
+    "distinctive_feature": "Kendi tınısını kulak kemiklerimizin titreşimiyle duyduğumuz için kayıtta dinlediğimizde bize biraz farklı gelir.",
+    "fascinating_detail": "İnsanlar sadece birkaç heceyle bile karşısındaki kişinin mutlu, şaşkın ya da yorgun olduğunu tınısından anında anlayabilir."
+  },
+  {
+    "tr": "Gülümseme",
+    "en": "Smile",
+    "ku": "Ken",
+    "description": "Dudakların yukarı doğru kıvrılması ve göz kenarlarının ışıldamasıyla oluşan, dünyanın her yerinde aynı anlama gelen evrensel dostluk işaretidir.",
+    "classification_or_origin": "Olumlu Yüz İfadesi",
+    "location_or_function": "Yüz kaslarının uyumuyla oluşur; mutluluk, sıcaklık ve güven mesajı yayar.",
+    "distinctive_feature": "İçten olanında sadece ağız değil, göz çevresindeki kaslar da nazikçe kırışır.",
+    "fascinating_detail": "Bebekler daha dünyaya geldikten birkaç hafta sonra hiç kimse öğretmeden bu sıcak ifadeyi yapmaya başlarlar."
+  },
+  {
+    "tr": "Kahkaha",
+    "en": "Laughter",
+    "ku": "Qehqehe",
+    "description": "Çok komik ya da neşeli bir olay karşısında sesli ve ritmik biçimde dışa vurulan harika mutluluk tepkisidir. Hem bedene hem ruha şifa gibidir.",
+    "classification_or_origin": "Sosyal ve Fizyolojik Neşe Tepkisi",
+    "location_or_function": "Diyafram, yüz ve karın kaslarını çalıştırır; stresi azaltır ve arkadaşlık bağlarını güçlendirir.",
+    "distinctive_feature": "Kısa ve ritmik nefes verişlerle birlikte tüm yüzü ve gövdeyi canlandıran bulaşıcı bir neşe patlamasıdır.",
+    "fascinating_detail": "Çocuklar günde ortalama 300 kez bu neşeli tepkiyi verirken yetişkinlerde bu sayı çok daha düşüktür; bu yüzden oyun oynamak her yaşta çok kıymetlidir."
+  },
+  {
+    "tr": "Ağlama",
+    "en": "Crying",
+    "ku": "Girî",
+    "description": "Çok üzüldüğümüzde, canımız yandığında ya da bazen aşırı sevindiğimizde gözlerden damlalar dökülmesiyle gerçekleşen doğal duygusal boşalma tepkisidir.",
+    "classification_or_origin": "Duygusal İfade Tepkisi",
+    "location_or_function": "İçte biriken yoğun duyguları rahatlatır ve çevremizdeki insanlara desteğe ihtiyacımız olduğunu gösterir.",
+    "distinctive_feature": "Bebeklerin konuşmayı öğrenmeden önce açlık veya rahatsızlıklarını anlatmak için kullandığı ilk iletişim yoludur.",
+    "fascinating_detail": "Bilinen tüm canlılar içinde duygusal sebeplerle yaş dökebilen tek türün insan olduğu düşünülmektedir."
+  },
+  {
+    "tr": "Hıçkırık",
+    "en": "Hiccup",
+    "ku": "Işkik",
+    "description": "Göğüs ile karın arasındaki diyafram kasının aniden ve istemsizce kasılmasıyla ortaya çıkan, komik 'hık!' sesli kısa refleks hareketidir.",
+    "classification_or_origin": "İstemsiz Solunum Refleksi",
+    "location_or_function": "Diyafram ve gırtlak kapakçığının ani tepkisiyle oluşur; hızlı yemek yemek veya çok gülmek bunu tetikleyebilir.",
+    "distinctive_feature": "Hava hızla içeri çekilirken ses tellerinin aniden kapanması o tanıdık kesik sesi çıkarır.",
+    "fascinating_detail": "Bebekler daha anne karnındayken bile bu komik refleksi yaşarlar; bilim insanları bunun solunum kaslarını alıştırmaya yaradığını düşünür."
+  },
+  {
+    "tr": "Esneme",
+    "en": "Yawning",
+    "ku": "Bawişk",
+    "description": "Ağzı kocaman açıp derin bir nefes çekerek yapılan, genellikle uykumuz geldiğinde, yorulduğumuzda ya da sıkıldığımızda ortaya çıkan doğal bir reflekstir.",
+    "classification_or_origin": "İstemsiz Solunum ve Uyanıklık Refleksi",
+    "location_or_function": "Çene ve yüz kaslarını gerer, derin hava akışıyla beynin serinlemesine ve uyanık kalmasına yardım eder.",
+    "distinctive_feature": "İnanılmaz derecede bulaşıcıdır; karşınızdaki birini görmek, hatta sadece bu kelimesini okumak bile tetikleyebilir.",
+    "fascinating_detail": "Sadece insanlar değil; köpekler, kediler, aslanlar ve hatta balıklar bile benzer şekilde ağızlarını kocaman açarak gerinirler."
+  },
+  {
+    "tr": "Hapşırma",
+    "en": "Sneezing",
+    "ku": "Pişkîn",
+    "description": "Burun içini gıdıklayan toz, polen veya mikropları çok güçlü bir hava püskürtmesiyle anında dışarı atan koruyucu temizlik refleksidir.",
+    "classification_or_origin": "Koruyucu Solunum Refleksi",
+    "location_or_function": "Burun ve solunum yollarını yabancı parçacıklardan anında arındırmak için çalışır.",
+    "distinctive_feature": "Refleks sırasında gözlerimiz neredeyse her zaman otomatik olarak kapanır ve göğüsten güçlü bir hava patlaması çıkar.",
+    "fascinating_detail": "Bazı insanlar parlak güneş ışığına baktıklarında anında bu refleksi yaşar; buna 'fotik refleks' adı verilir."
+  },
+  {
+    "tr": "Öksürük",
+    "en": "Cough",
+    "ku": "Kuxik",
+    "description": "Nefes borusuna kaçan toz, kırıntı veya biriken salgıları yüksek hızlı hava dalgasıyla dışarı temizleyen koruyucu refleks hareketidir.",
+    "classification_or_origin": "Koruyucu Hava Yolu Refleksi",
+    "location_or_function": "Boğaz ve akciğer yollarını açık ve temiz tutmak için doğal bir güvenlik sistemi olarak görev yapar.",
+    "distinctive_feature": "Önce derin hava alınır, ardından karın kaslarının ani itişiyle hava şiddetle dışarı verilir.",
+    "fascinating_detail": "Güçlü bir temizleme dalgası sırasında ağızdan çıkan havanın hızı saatte 80 kilometreye kadar ulaşabilir; bu yüzden dirsek içine yapmak mikropların yayılmasını önler."
+  },
+  {
+    "tr": "Avuç İçi",
+    "en": "Palm",
+    "ku": "Kefa destî",
+    "description": "Elimizin iç yüzündeki yumuşak ve esnek alandır; alkış tutarken, top yakalarken, selamlaşırken ve dokunduğumuz şeylerin sıcaklığını hissederken onu kullanırız.",
+    "classification_or_origin": "El İç Yüzey Bölgesi",
+    "location_or_function": "El bileği ile parmak kökleri arasında yer alır; sağlam kavrama ve hassas dokunma algısı sunar.",
+    "distinctive_feature": "Üzerinde hiç kıl bulunmaz, buna karşılık derin kıvrım çizgileri derinin katlanırken toplanmasını kolaylaştırır.",
+    "fascinating_detail": "Buradaki deri neredeyse hiç bronzlaşmaz çünkü güneşten koruyan koyu pigment üreten hücreler bu bölgede çok daha azdır."
+  },
+  {
+    "tr": "Göz Pınarı",
+    "en": "Tear Duct",
+    "ku": "Kaniya çavî",
+    "description": "Gözün buruna bakan iç köşesinde yer alan, fazla sıvıyı toplayıp küçük kanallarla burun boşluğuna aktaran minik drenaj noktasıdır.",
+    "classification_or_origin": "Göz Sıvı Boşaltım Yapısı",
+    "location_or_function": "Göz kapaklarının burun tarafındaki iç köşesinde bulunur; yüzeydeki nemin düzenli akışını sağlar.",
+    "distinctive_feature": "Aynaya çok yakından baktığınızda alt kapağın iç ucunda toplu iğne ucu kadar küçük bir açıklık olarak görülebilir.",
+    "fascinating_detail": "Çok duygulandığımızda burnumuzun da akmasının sebebi, bu minik kanalın fazla damlaları doğrudan burun içine boşaltmasıdır."
+  }
+]

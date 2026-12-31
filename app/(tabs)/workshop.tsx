@@ -26,8 +26,9 @@ import { DetailedCardInfo } from '../../src/components/DetailedCardInfo';
 import { ReversibleCard } from '../../src/components/ReversibleCard';
 import { COLORS, LAYOUT, SHADOWS } from '../../src/constants/theme';
 import { useApp } from '../../src/context/AppContext';
+import { getBundledCardImage } from '../../src/data/catalog/localImages';
 import { generateRiddleText } from '../../src/services/geminiService';
-import { MagicMode, QuizQuestion, QuizType, RiddleData } from '../../src/types';
+import { CategoryId, MagicMode, QuizQuestion, QuizType, RiddleData } from '../../src/types';
 import { hapticError, hapticSelection, hapticSuccess } from '../../src/utils/haptics';
 import { maskNameInText } from '../../src/utils/text';
 
@@ -380,6 +381,17 @@ export default function WorkshopScreen() {
                       const isCorrectOpt = opt === activeQuestion.answer;
                       const showStatus = selectedAnswer !== null;
 
+                      const bundledOpt = opt.startsWith('bundled://')
+                        ? (() => {
+                            const stripped = opt.replace('bundled://', '');
+                            const slashIdx = stripped.indexOf('/');
+                            if (slashIdx === -1) return null;
+                            const catId = stripped.slice(0, slashIdx) as CategoryId;
+                            const trName = decodeURIComponent(stripped.slice(slashIdx + 1));
+                            return getBundledCardImage(catId, trName);
+                          })()
+                        : null;
+
                       return (
                         <Pressable
                           key={idx}
@@ -398,7 +410,7 @@ export default function WorkshopScreen() {
                           ]}
                         >
                           <Image
-                            source={{ uri: opt }}
+                            source={bundledOpt ?? { uri: opt }}
                             style={styles.imgOptionPhoto}
                             resizeMode="cover"
                           />

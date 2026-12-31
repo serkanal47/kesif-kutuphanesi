@@ -1,0 +1,722 @@
+[
+  {
+    "tr": "Şato",
+    "en": "Chateau",
+    "ku": "Şato",
+    "description": "Şato, genellikle Avrupa'da masallardaki gibi sivri kuleleri, geniş bahçeleri ve taş duvarlarıyla dikkat çeken görkemli tarihi konuttur. Geçmişte soylu aileler buralarda yaşar ve konuklarını ağırlardı.",
+    "classification_or_origin": "Tarihi soylu konutu",
+    "location_or_function": "Genellikle Avrupa'da tepe ve nehir kenarlarında yaşam ile koruma için inşa edilmiştir",
+    "distinctive_feature": "Koni biçimli sivri çatılı kuleleri, kalın taş duvarları ve bazen etrafını çeviren su hendekleri bulunur.",
+    "fascinating_detail": "Almanya'daki ünlü Neuschwanstein yapısı o kadar masalsı görünür ki pek çok çizgi filmdeki saraylara doğrudan ilham vermiştir."
+  },
+  {
+    "tr": "Kale",
+    "en": "Castle",
+    "ku": "Keleh",
+    "description": "Kale, eski çağlarda şehirleri ve ticaret yollarını korumak için yüksek tepelere veya kıyılara inşa edilen çok sağlam taş savunma yapısıdır. Yüksek burçları sayesinde etrafı kilometrelerce öteden gözetlemek mümkündü.",
+    "classification_or_origin": "Tarihi savunma yapısı",
+    "location_or_function": "Yüksek tepelerde ve stratejik kıyılarda şehirleri korumak amacıyla yapılmıştır",
+    "distinctive_feature": "Kalın mazgallı surları, yüksek gözetleme burçları ve ağır demir takviyeli dev giriş kapıları vardır.",
+    "fascinating_detail": "İçindeki sarmal taş merdivenler eskiden bilinçli olarak saat yönünde kıvrılarak yapılırdı ki savunmacılar yukarıda daha rahat hareket edebilsin."
+  },
+  {
+    "tr": "Köprü",
+    "en": "Bridge",
+    "ku": "Pira",
+    "description": "Köprü, nehirlerin, deniz boğazlarının veya derin vadilerin iki yakasını birbirine bağlayarak insanların ve taşıtların güvenle karşıya geçmesini sağlayan mühendislik yapısıdır. Kıtaları bile birbirine kavuşturabilir.",
+    "classification_or_origin": "Ulaşım mühendisliği yapısı",
+    "location_or_function": "Su yolları ve vadiler üzerinden yolların kesintisiz devam etmesini sağlar",
+    "distinctive_feature": "Kemeri, çelik halatları veya dev ayakları sayesinde taşıdığı muazzam ağırlığı iki kıyıdaki sağlam temellere aktarır.",
+    "fascinating_detail": "İstanbul Boğazı üzerindeki dev asma geçişler, insanların birkaç dakika içinde Asya kıtasından Avrupa kıtasına geçmesine olanak tanır."
+  },
+  {
+    "tr": "Kule",
+    "en": "Tower",
+    "ku": "Birc",
+    "description": "Kule, taban genişliğine göre gökyüzüne doğru oldukça uzun yükselen, gözetleme, haberleşme veya simge amaçlı inşa edilen dikey yapıdır. Tepesinden tüm şehri kuş bakışı izlemek harikadır.",
+    "classification_or_origin": "Yüksek dikey mimari yapı",
+    "location_or_function": "Gözetleme, yayın sinyali iletme ve şehir manzarası izleme amacıyla kullanılır",
+    "distinctive_feature": "Eninden kat kat daha uzun olan ince ve yüksek siluetiyle uzaktan hemen seçilir.",
+    "fascinating_detail": "Paris'teki ünlü demir yapı, yazın güneşin ısısıyla metalin genleşmesi yüzünden kış aylarına göre yaklaşık on beş santimetre daha uzun olur."
+  },
+  {
+    "tr": "Ev",
+    "en": "House",
+    "ku": "Mal",
+    "description": "Ev, ailelerin içinde güvenle, sıcak ve huzurlu biçimde yaşadığı, dışarıdaki soğuktan ve yağmurdan koruyan en temel barınma yapısıdır. Ahşap, taş, kerpiç veya tuğladan pek çok farklı biçimde yapılabilir.",
+    "classification_or_origin": "Temel barınma yapısı",
+    "location_or_function": "Köylerde ve şehirlerde insanların günlük yaşamını sürdürdüğü yuvasıdır",
+    "distinctive_feature": "Koruyucu çatısı, gün ışığı alan pencereleri ve odalara ayrılmış sıcak bir iç yaşam alanı bulunur.",
+    "fascinating_detail": "İnsanlar iklim koşullarına göre kutuplarda buz bloklarından, sıcak çöllerde topraktan, ormanlarda ise ağaç kütüklerinden yuvalar yapmıştır."
+  },
+  {
+    "tr": "Gökdelen",
+    "en": "Skyscraper",
+    "ku": "Ezmanbîn",
+    "description": "Gökdelen, bulutlara değecekmiş gibi yükselen, onlarca katlı ve çelik iskeletli dev modern binadır. Büyük şehirlerde sınırlı arazi üzerinde binlerce insana çalışma ve yaşam alanı sunar.",
+    "classification_or_origin": "Çok katlı modern yüksek yapı",
+    "location_or_function": "Büyük şehir merkezlerinde ofis, otel ve konut olarak kullanılır",
+    "distinctive_feature": "Güçlü çelik ve betonarme çekirdeği, dış cephesini saran cam panelleri ve çok hızlı asansörleri vardır.",
+    "fascinating_detail": "Çok yüksek olanların tepesinde şiddetli rüzgarlarda sallanmayı dengelemek için yüzlerce tonluk gizli dev sarkaç toplar bulunur."
+  },
+  {
+    "tr": "Saray",
+    "en": "Palace",
+    "ku": "Qesr",
+    "description": "Saray, tarihte padişahların, kralların veya devlet yöneticilerinin yaşadığı ve ülkeyi yönettiği çok büyük, süslü ve görkemli yapı topluluğudur. Günümüzde birçoğu müze olarak ziyarete açıktır.",
+    "classification_or_origin": "Tarihi yönetim ve ikamet yapısı",
+    "location_or_function": "Geçmişte devlet yönetimi ve hükümdar ikameti, günümüzde tarih müzesi olarak kullanılır",
+    "distinctive_feature": "Geniş avluları, süslü kabul salonları, dev mutfakları ve özenli bahçeleriyle küçük bir şehri andırır.",
+    "fascinating_detail": "İstanbul'daki Topkapı yerleşkesinin tarihi mutfaklarında bir zamanlar her gün binlerce kişiye yemek pişirilen dev kazanlar kaynardı."
+  },
+  {
+    "tr": "Cami",
+    "en": "Mosque",
+    "ku": "Mizgeft",
+    "description": "Cami, Müslümanların bir araya gelerek ibadet ettiği, genellikle geniş kubbeli ve zarif süslemeli kutsal yapıdır. İslam mimarisinin en seçkin çini, hat ve taş işçiliği örneklerini barındırır.",
+    "classification_or_origin": "İslam ibadet yapısı",
+    "location_or_function": "Toplumun ibadet etmesi ve özel günlerde bir araya gelmesi için kullanılır",
+    "distinctive_feature": "İçinde kıble yönünü gösteren mihrap, konuşma yapılan yüksek minber ve avluda temizlik için şadırvan yer alır.",
+    "fascinating_detail": "Mimar Sinan, Süleymaniye'nin kubbesine içi boş seramik küpler yerleştirerek mikrofon olmadan bile sesin her köşeden net duyulmasını sağlamıştır."
+  },
+  {
+    "tr": "Kilise",
+    "en": "Church",
+    "ku": "Dêr",
+    "description": "Kilise, Hristiyanların dua etmek ve ayinlere katılmak için toplandığı geleneksel ibadet yapısıdır. Yüksek tavanları, renkli cam pencereleri ve sakin atmosferiyle bilinir.",
+    "classification_or_origin": "Hristiyan ibadet yapısı",
+    "location_or_function": "İbadet, kutlama ve topluluk buluşmaları için kullanılır",
+    "distinctive_feature": "Güneş ışığını rengarenk yansıtan vitray pencereleri ve çatısında yükselen çan bölümü dikkat çeker.",
+    "fascinating_detail": "Anadolu'daki Antakya'da kayaların içine oyulmuş Aziz Petrus yapısı, dünyanın bilinen en eski taş ibadet mekanlarından biridir."
+  },
+  {
+    "tr": "Tapınak",
+    "en": "Temple",
+    "ku": "Perestgeh",
+    "description": "Tapınak, antik çağlardan günümüze farklı kültür ve inançlarda insanların kutsal törenler düzenlediği görkemli ibadet yapısıdır. Antik Yunan'dan Uzak Doğu'ya kadar eşsiz mimari örnekleri vardır.",
+    "classification_or_origin": "Tarihi ve dini kutsal yapı",
+    "location_or_function": "Farklı inançlarda dua, tören ve kültürel ritüeller için kullanılır",
+    "distinctive_feature": "Genellikle basamaklı yüksek bir platform üzerinde yükselen görkemli sütunlar ve simetrik taş oymalar taşır.",
+    "fascinating_detail": "İzmir yakınlarındaki antik Artemis yapısı o kadar büyüleyiciydi ki Antik Dünyanın Yedi Harikasından biri seçilmiştir."
+  },
+  {
+    "tr": "Hastane",
+    "en": "Hospital",
+    "ku": "Nexweşxane",
+    "description": "Hastane, doktorların, hemşirelerin ve sağlık çalışanlarının gece gündüz çalışarak hastaları iyileştirdiği büyük sağlık merkezidir. Acil durumlarda her an yardıma hazır bekler.",
+    "classification_or_origin": "Sağlık hizmet binası",
+    "location_or_function": "Teşhis, tedavi, ameliyat ve acil sağlık bakımı sağlar",
+    "distinctive_feature": "Ambulansların hızla yanaşabildiği acil giriş kapısı, steril muayene odaları ve gelişmiş tıbbi cihazları bulunur.",
+    "fascinating_detail": "Anadolu'da Selçuklular döneminde kurulan şifahanelerde hastalar yalnızca ilaçla değil, su sesi ve yumuşak müzikle de iyileştirilirdi."
+  },
+  {
+    "tr": "Okul",
+    "en": "School",
+    "ku": "Dibistan",
+    "description": "Okul, çocukların ve gençlerin öğretmenler eşliğinde okuma yazma, bilim, sanat ve arkadaşlık öğrendiği eğitim yuvasıdır. Zil çaldığında bahçesi çocukların neşeli sesleriyle dolar.",
+    "classification_or_origin": "Temel eğitim binası",
+    "location_or_function": "Öğrencilerin bilgi, beceri ve sosyal değerler kazandığı yerdir",
+    "distinctive_feature": "Sıra sıra sınıfları, yazı tahtaları, oyun bahçesi ve ders saatlerini haber veren zil sistemi bulunur.",
+    "fascinating_detail": "İsmi eski Yunancada 'boş zaman' anlamına gelen skhole sözcüğünden gelir; çünkü eskiden insanlar günlük işten arta kalan zamanda öğrenmeye vakit ayırırdı."
+  },
+  {
+    "tr": "Üniversite",
+    "en": "University",
+    "ku": "Zanîngeh",
+    "description": "Üniversite, gençlerin doktorluk, mühendislik, öğretmenlik veya bilim insanlığı gibi uzmanlık alanlarında yükseköğrenim gördüğü büyük eğitim ve araştırma kurumudur. Geniş kampüslerinde laboratuvarlar ve amfiler bulunur.",
+    "classification_or_origin": "Yükseköğretim ve araştırma yerleşkesi",
+    "location_or_function": "Meslek eğitimi verir ve yeni bilimsel keşifler üretir",
+    "distinctive_feature": "Farklı bilim dallarına ayrılmış fakülteleri, basamaklı büyük derslikleri ve araştırma laboratuvarları yer alır.",
+    "fascinating_detail": "Fas'ta 859 yılında Fatıma el-Fihri tarafından kurulan Karaviyyin kurumu, kesintisiz eğitim veren dünyanın en eski yükseköğretim kurumu sayılır."
+  },
+  {
+    "tr": "Kütüphane",
+    "en": "Library",
+    "ku": "Pirtûkxane",
+    "description": "Kütüphane, binlerce kitabın, derginin ve bilginin düzenli biçimde korunduğu, herkesin sessizce okuyup araştırma yapabildiği bilgi hazinesidir. İçeri girdiğinde yüzlerce yeni dünyanın kapısı açılır.",
+    "classification_or_origin": "Kültür ve bilgi merkezi",
+    "location_or_function": "Kitapları korur, ödünç verir ve sessiz çalışma ortamı sunar",
+    "distinctive_feature": "Konularına göre kodlanıp dizilmiş yüksek raflar ve uzun sessiz okuma masalarıyla doludur.",
+    "fascinating_detail": "Antik Efes'teki ünlü Celsus yapısı, değerli papirüs rulolarını nemden korumak için çift katmanlı hava boşluklu duvarlarla inşa edilmişti."
+  },
+  {
+    "tr": "Müze",
+    "en": "Museum",
+    "ku": "Muzexane",
+    "description": "Müze, geçmiş uygarlıklardan kalan tarihi eserlerin, sanat tablolarının veya dinozor fosillerinin özenle korunup sergilendiği kültür binasıdır. Adeta geçmişe yolculuk yapmamızı sağlayan bir zaman makinesi gibidir.",
+    "classification_or_origin": "Tarih, bilim ve sanat sergi yapısı",
+    "location_or_function": "Kültürel mirası korur, araştırır ve ziyaretçilere tanıtır",
+    "distinctive_feature": "Özel aydınlatmalı cam vitrinler, koruyucu iklimlendirme sistemleri ve açıklayıcı bilgi panoları bulunur.",
+    "fascinating_detail": "Paris'teki Louvre o kadar devasa bir koleksiyona sahiptir ki her bir eserin önünde sadece otuz saniye dursan tümünü görmek yüz günden fazla sürer."
+  },
+  {
+    "tr": "Tiyatro Binası",
+    "en": "Theater",
+    "ku": "Avahiya şanoyê",
+    "description": "Tiyatro Binası, oyuncuların sahnede canlı olarak hikayeler canlandırdığı ve izleyicilerin alkışlarıyla sanatla buluştuğu gösteri yapısıdır. Perde açıldığında sahnede bambaşka dünyalar canlanır.",
+    "classification_or_origin": "Sahne sanatları yapısı",
+    "location_or_function": "Canlı oyunların, müzikallerin ve çocuk gösterilerinin sahnelenmesini sağlar",
+    "distinctive_feature": "Arkadaki izleyicilerin de sahneyi rahat görebilmesi için koltuklar arkaya doğru yükselen eğimli bir düzende sıralanır.",
+    "fascinating_detail": "Eski Yunan ve Roma'daki taş açık hava sahneleri o kadar kusursuz akustikle yapılmıştır ki sahnede yere düşen bir madeni paranın sesi en üst sıradan duyulabilir."
+  },
+  {
+    "tr": "Stadyum",
+    "en": "Stadium",
+    "ku": "Stadyûm",
+    "description": "Stadyum, futbol, atletizm gibi büyük spor karşılaşmalarını on binlerce seyircinin coşkuyla izleyebilmesi için tasarlanmış dev spor arenasıdır. Gece maçlarında güçlü projektörleriyle gündüz gibi aydınlanır.",
+    "classification_or_origin": "Büyük spor karşılaşması yapısı",
+    "location_or_function": "Spor müsabakaları, olimpiyat törenleri ve büyük konserlere ev sahipliği yapar",
+    "distinctive_feature": "Ortadaki yeşil çim saha veya koşu pistini çepeçevre saran kat kat yüksek tribünleri vardır.",
+    "fascinating_detail": "Adı Antik Yunan'da yaklaşık yüz seksen beş metrelik standart koşu pisti uzunluğunu ifade eden 'stadion' ölçüsünden gelmektedir."
+  },
+  {
+    "tr": "Fabrika",
+    "en": "Factory",
+    "ku": "Kargeh",
+    "description": "Fabrika, ham maddelerin makineler, robotlar ve işçiler tarafından işlenerek giysi, oyuncak, otomobil veya gıda gibi ürünlere dönüştürüldüğü büyük üretim tesisidir. Günlük hayatta kullandığımız pek çok eşya burada üretilir.",
+    "classification_or_origin": "Endüstriyel üretim binası",
+    "location_or_function": "Seri üretim bantlarıyla çok sayıda ürünü hızlı ve düzenli üretir",
+    "distinctive_feature": "Geniş yüksek tavanlı üretim holleri, yürüyen montaj bantları ve malzeme yükleme kapıları bulunur.",
+    "fascinating_detail": "Modern otomobil üretim tesislerinde yüzlerce mekanik robot kol, kaynak ve boya işlerini milimetre hassasiyetle uyum içinde yapar."
+  },
+  {
+    "tr": "Liman",
+    "en": "Port",
+    "ku": "Bender",
+    "description": "Liman, gemilerin fırtınalı dalgalardan korunarak güvenle yanaşabildiği, yolcu indirip yük boşaltabildiği deniz kıyısı tesisidir. Deniz ticaretiyle dünyayı birbirine bağlayan büyük bir kapıdır.",
+    "classification_or_origin": "Deniz ulaşım ve ticaret tesisi",
+    "location_or_function": "Gemilerin barınması, yakıt alması ve konteyner yükleme boşaltma işleri için kullanılır",
+    "distinctive_feature": "Dalgaları kesen koruyucu duvarları, uzun rıhtımları ve gemilerden konteyner indiren dev raylı vinçleri vardır.",
+    "fascinating_detail": "Dünyanın en işlek deniz ticaret merkezlerinde her yıl elli milyona yakın dev metal konteyner gemilerden indirilir veya yüklenir."
+  },
+  {
+    "tr": "Havalimanı",
+    "en": "Airport",
+    "ku": "Balafirgeh",
+    "description": "Havalimanı, uçakların güvenle iniş kalkış yaptığı uzun pistleri ve yolcuların uçuşlara hazırlandığı modern terminalleri içeren dev ulaşım merkezidir. Kısa sürede uzak kıtalara açılan bir penceredir.",
+    "classification_or_origin": "Hava ulaşım kompleksi",
+    "location_or_function": "Uçak iniş kalkışlarını, yolcu binişlerini ve hava kargo taşımacılığını yönetir",
+    "distinctive_feature": "Kilometrelerce uzunlukta ışıklı asfalt pistleri, bagaj bantları ve tüm uçuşları yöneten camlı kontrol kulesi vardır.",
+    "fascinating_detail": "İniş pistlerinin başındaki iki basamaklı sayılar rastgele değil, uçağın pusula açısının sıfır atılmış yön derecesini gösterir."
+  },
+  {
+    "tr": "İstasyon",
+    "en": "Train station",
+    "ku": "Îstasyon",
+    "description": "İstasyon, trenlerin veya toplu taşıma araçlarının yolcu alıp indirmek için düzenli olarak durduğu gar ve bekleme yapısıdır. Büyük şehirlerin tarihi garları etkileyici saatleri ve kemerleriyle ünlüdür.",
+    "classification_or_origin": "Raylı ulaşım durağı",
+    "location_or_function": "Yolcuların bilet alıp peronlardan trenlere güvenle binmesini sağlar",
+    "distinctive_feature": "Rayların hemen yanında yer alan uzun yükseltilmiş peronları, sefer panoları ve geniş bekleme salonları bulunur.",
+    "fascinating_detail": "İstanbul'daki tarihi Haydarpaşa Garı, denize çakılan binlerce suya dayanıklı ahşap kazığın üzerine inşa edilmiştir."
+  },
+  {
+    "tr": "Metro İstasyonu",
+    "en": "Subway station",
+    "ku": "Îstasyona metroyê",
+    "description": "Metro İstasyonu, yerin altındaki raylı sistem hatlarına yolcuların yürüyen merdivenler ve asansörlerle inip bindiği modern yer altı durağıdır. Bazıları sanat galerisi gibi mozaikler ve resimlerle süslüdür.",
+    "classification_or_origin": "Yer altı ulaşım durağı",
+    "location_or_function": "Şehir altı raylı ulaşım ağında yolcu geçişi ve aktarma sağlar",
+    "distinctive_feature": "Yerin metrelerce altında yer alır; turnikeler, yönlendirme tabelaları ve tren gelince açılan güvenlik kapıları bulunur.",
+    "fascinating_detail": "Ukrayna'nın Kiev şehrindeki Arsenalna durağı, yerin tam yüz beş metre altında olduğu için yürüyen merdivenle inmek yaklaşık beş dakika sürer."
+  },
+  {
+    "tr": "Deniz Feneri",
+    "en": "Lighthouse",
+    "ku": "Fenera deryayê",
+    "description": "Deniz Feneri, kayalık kıyılara ve tehlikeli sığlıklara inşa edilen, tepesindeki güçlü ışığıyla geceleri ve sisli havalarda gemilere yol gösteren kule yapısıdır. Denizcilerin en sadık rehberidir.",
+    "classification_or_origin": "Denizcilik rehberlik kulesi",
+    "location_or_function": "Kıyılarda ve adalarda gemilere yön gösterir, kayalıklara çarpmalarını önler",
+    "distinctive_feature": "Tepesindeki özel mercekli lamba dönerek belirli aralıklarla kilometrelerce uzaktan görülebilen parlak ışık sinyalleri yayar.",
+    "fascinating_detail": "Her birinin kendine özgü yanıp sönme ritmi vardır; böylece kaptanlar zifiri karanlıkta bile hangi kıyının yakınında olduklarını hemen anlar."
+  },
+  {
+    "tr": "Sera",
+    "en": "Greenhouse",
+    "ku": "Sera",
+    "description": "Sera, güneş ışığını içeri alıp sıcaklığı içeride tutan şeffaf cam veya plastik duvarlı bitki yetiştirme yapısıdır. Bu sayede dışarıda kar yağarken bile içinde domates, çilek ve tropikal çiçekler büyüyebilir.",
+    "classification_or_origin": "Tarımsal bitki yetiştirme yapısı",
+    "location_or_function": "Mevsim dışında sebze, meyve ve süs bitkileri yetiştirmek için kullanılır",
+    "distinctive_feature": "Güneş ışınlarının tamamını geçiren şeffaf tavan ve duvarlarıyla içeride kontrollü ılık ve nemli bir iklim oluşturur.",
+    "fascinating_detail": "İlk örnekleri neredeyse iki bin yıl önce Roma döneminde kışın bile taze salatalık yemek isteyen imparator için şeffaf mika taşlarıyla yapılmıştır."
+  },
+  {
+    "tr": "Gözlemevi",
+    "en": "Observatory",
+    "ku": "Çavdêrgeh",
+    "description": "Gözlemevi, gökbilimcilerin dev teleskoplarla yıldızları, gezegenleri ve uzak galaksileri incelediği bilimsel araştırma binasıdır. Genellikle şehir ışıklarından uzak yüksek dağ zirvelerine kurulur.",
+    "classification_or_origin": "Astronomi araştırma yapısı",
+    "location_or_function": "Yüksek ve karanlık zirvelerde uzay cisimlerini gözlemlemek için kullanılır",
+    "distinctive_feature": "Kendi ekseninde dönebilen ve ortadan ikiye açılan yuvarlak metal kubbesinin içinden dev teleskop gökyüzüne bakar.",
+    "fascinating_detail": "Türkiye'nin en büyük ulusal gökyüzü araştırma merkezlerinden biri Antalya'da iki bin beş yüz metre yükseklikteki Bakırlıtepe'de kuruludur."
+  },
+  {
+    "tr": "Baraj",
+    "en": "Dam",
+    "ku": "Bendav",
+    "description": "Baraj, akarsuların önüne inşa edilen ve büyük miktarda suyu arkada biriktiren dev beton veya kaya duvardır. Biriken su hem tarlaları sulamak hem içme suyu sağlamak hem de elektrik üretmek için kullanılır.",
+    "classification_or_origin": "Su yönetimi ve enerji mühendisliği yapısı",
+    "location_or_function": "Nehir vadilerinde su depolar, taşkınları önler ve temiz hidroelektrik üretir",
+    "distinctive_feature": "Alt kısmı suyun muazzam basıncına dayanabilmesi için üst kısmından çok daha kalın yapılan dev bir settir.",
+    "fascinating_detail": "Doğadaki ilk su setlerini insanlar değil, ağaç dalları ve çamurla nehirlerin önünü kesip kendi göletlerini yapan kunduzlar inşa etmiştir."
+  },
+  {
+    "tr": "Su Kemeri",
+    "en": "Aqueduct",
+    "ku": "Kemerên avê",
+    "description": "Su Kemeri, antik dönemlerde uzaktaki dağ kaynaklarından alınan temiz suyu vadilerin üzerinden aşırarak şehirlere taşıyan kemerli taş kanaldır. Mühendisliğin yüzlerce yıl ayakta kalan harika örneklerindendir.",
+    "classification_or_origin": "Tarihi su taşıma yapısı",
+    "location_or_function": "Vadiler üzerinden eğim kullanarak şehirlere temiz içme suyu ulaştırmıştır",
+    "distinctive_feature": "Üst üste sıralanmış zarif taş kavisli ayakları ve en tepesinde hafif eğimli kapalı bir iletim oluğu bulunur.",
+    "fascinating_detail": "İstanbul'daki Bozdoğan yapısı ve Mimar Sinan'ın inşa ettiği Mağlova yapısı, elektrikli pompa olmadan sadece yerçekimiyle kilometrelerce temiz sıvı taşımıştır."
+  },
+  {
+    "tr": "Anıt",
+    "en": "Monument",
+    "ku": "Bîrdarî",
+    "description": "Anıt, önemli bir tarihi olayı, kahramanı veya toplumsal değeri gelecek nesillere unutturmamak için meydanlara ya da özel alanlara yapılan anlamlı mimari yapıdır. Geçmişle bugün arasında güçlü bir köprü kurar.",
+    "classification_or_origin": "Hatıra ve simge yapısı",
+    "location_or_function": "Tarihi olayları ve önemli kişileri anmak için kamusal alanlara dikilir",
+    "distinctive_feature": "Taş, mermer veya bronzdan uzun yüzyıllar dayanacak biçimde tasarlanır ve üzerinde anlamlı yazıtlar yer alır.",
+    "fascinating_detail": "Ankara'da Mustafa Kemal Atatürk için yapılan görkemli yapı, hem modern çizgileri hem de Anadolu'nun kadim taş mimarisini birleştiren dev bir hatıra alanıdır."
+  },
+  {
+    "tr": "Heykel",
+    "en": "Statue",
+    "ku": "Peyker",
+    "description": "Heykel, taş, mermer, bronz veya ahşap gibi malzemelerin sanatçı ellerinde yontulup şekillendirilmesiyle oluşturulan üç boyutlu sanat eseridir. Parkları, meydanları ve müzeleri güzelleştirir.",
+    "classification_or_origin": "Üç boyutlu plastik sanat yapısı",
+    "location_or_function": "Meydanlarda, müzelerde ve binalarda estetik ve simgesel anlatım sunar",
+    "distinctive_feature": "Resimlerden farklı olarak sadece önden değil, etrafında dönerek her açıdan incelenebilen derinlikli bir biçime sahiptir.",
+    "fascinating_detail": "New York'taki ünlü Özgürlük eseri ilk yapıldığında parlak bakır rengindeydi; yıllar içinde hava ile tepkimeye girerek bugünkü yeşil rengini aldı."
+  },
+  {
+    "tr": "Kemer",
+    "en": "Arch",
+    "ku": "Kemer",
+    "description": "Kemer, iki ayak arasındaki geniş boşluğu kavisli bir eğriyle aşan ve üzerindeki ağırlığı yanlara güvenle dağıtan çok sağlam mimari öğedir. Kapılarda, köprülerde ve tarihi çarşılarda sıkça görülür.",
+    "classification_or_origin": "Kavisli taşıyıcı mimari öğe",
+    "location_or_function": "Bina girişlerinde, köprülerde ve koridorlarda ağır tavan yüklerini taşır",
+    "distinctive_feature": "Tam tepe noktasında yer alan kama biçimli kilit taşı sayesinde harç bile olmadan tüm taşlar birbirini sıkıca tutar.",
+    "fascinating_detail": "Bu kavisli form o kadar sağlamdır ki antik Romalıların iki bin yıl önce yaptığı taş geçişlerin birçoğu bugün hâlâ ayaktadır."
+  },
+  {
+    "tr": "Sütun",
+    "en": "Column",
+    "ku": "Stûn",
+    "description": "Sütun, binaların tavanını, kemerlerini veya çatı ağırlığını zemine ileten uzun, genellikle silindirik ve sağlam dikey direktir. Antik tapınakların en zarif ve dikkat çekici parçalarındandır.",
+    "classification_or_origin": "Dikey taşıyıcı mimari öğe",
+    "location_or_function": "Tapınak, saray ve modern binalarda çatı ile üst kat ağırlığını taşır",
+    "distinctive_feature": "Altında kaide, ortasında uzun gövde ve en üstünde çiçek veya kıvrım motifleriyle süslü başlık bölümü bulunur.",
+    "fascinating_detail": "İstanbul'daki Yerebatan Sarnıcı'nda dev taş tavanı tam üç yüz otuz altı adet mermer destek ayakta tutar ve ikisinin altında ters Medusa başları vardır."
+  },
+  {
+    "tr": "Kubbe",
+    "en": "Dome",
+    "ku": "Qube",
+    "description": "Kubbe, yarım küre biçiminde içbükey yükselen ve altında direksiz çok geniş bir mekan oluşturmayı sağlayan görkemli çatı yapısıdır. Camilerde, saraylarda ve tarihi hamamlarda gökyüzünü andırır.",
+    "classification_or_origin": "Yarım küre biçimli çatı öğesi",
+    "location_or_function": "Geniş salonların üzerini orta direk kullanmadan örtmek için yapılır",
+    "distinctive_feature": "Her yönden eşit eğimli yuvarlak tavanı sayesinde ağırlığı çevresindeki duvarlara dengeli biçimde dağıtır.",
+    "fascinating_detail": "Roma'daki Pantheon'un iki bin yıllık betondan yapılmış dev tavanının tam tepesinde hiç cam takılmamış dokuz metrelik açık bir gökyüzü gözü vardır."
+  },
+  {
+    "tr": "Minare",
+    "en": "Minaret",
+    "ku": "Minare",
+    "description": "Minare, camilerin yanında yükselen, ince, uzun ve zarif balkonlu taş kuledir. Eskiden hoparlör yokken müezzinler yukarı çıkıp seslerini tüm mahalleye duyurabilmek için bu yüksek yapıdan ezan okurdu.",
+    "classification_or_origin": "İslam mimarisine özgü kule",
+    "location_or_function": "Camilerde yüksekten ezan okumak ve mimari siluet oluşturmak için inşa edilir",
+    "distinctive_feature": "Üzerinde şerefe adı verilen bir veya birkaç yuvarlak balkonu ve en tepesinde kurşun kaplı sivri külahı bulunur.",
+    "fascinating_detail": "Edirne'deki Selimiye Camii'nin zarif kulelerinden birinin içinde birbirini hiç görmeden üç kişinin aynı anda çıkabileceği üç ayrı gizli merdiven vardır."
+  },
+  {
+    "tr": "Çan Kulesi",
+    "en": "Bell tower",
+    "ku": "Birca zengilê",
+    "description": "Çan Kulesi, tepesinde büyük bronz çanların asılı olduğu, saati, kutlamaları veya önemli haberleri sesle şehre duyuran yüksek kuledir. Avrupa şehirlerinin meydanlarında ve kilise yanlarında sıkça görülür.",
+    "classification_or_origin": "Sesli bildirim ve mimari kule",
+    "location_or_function": "Kilise ve belediye meydanlarında zamanı ve etkinlikleri duyurur",
+    "distinctive_feature": "Üst bölümü sesin kilometrelerce uzağa yayılabilmesi için kemerli açık pencerelerle tasarlanır.",
+    "fascinating_detail": "İtalya'daki dünyaca ünlü Pisa'nın eğik yapısı aslında yakındaki katedral için yapılmış devasa mermer bir ses yapısıdır."
+  },
+  {
+    "tr": "Katedral",
+    "en": "Cathedral",
+    "ku": "Katedral",
+    "description": "Katedral, bir bölgedeki en büyük ve en görkemli ana kilise yapısıdır. Yüzyıllar süren ince taş işçiliği, göğe uzanan sivri kuleleri ve devasa renkli cam pencereleriyle dikkat çeker.",
+    "classification_or_origin": "Büyük merkezi Hristiyan ibadet yapısı",
+    "location_or_function": "Büyük şehir merkezlerinde ana dini törenler ve kültürel miras alanı olarak kullanılır",
+    "distinctive_feature": "Devasa gül biçimli yuvarlak vitray penceresi, çok yüksek tonozlu tavanı ve dış cephedeki taş destek kemerleri vardır.",
+    "fascinating_detail": "Barselona'daki ünlü Sagrada Familia yapısının inşaatı 1882 yılında başlamış ve yüz kırk yılı aşkın süredir hâlâ tamamlanmaya çalışılmaktadır."
+  },
+  {
+    "tr": "Sinagog",
+    "en": "Synagogue",
+    "ku": "Sînagog",
+    "description": "Sinagog, Musevilerin bir araya gelerek ibadet ettiği, kutsal metinleri okuyup öğrendiği tarihi ve sakin ibadet yapısıdır. Havra adıyla da bilinir ve toplumun kültürel buluşma noktasıdır.",
+    "classification_or_origin": "Musevi ibadet ve eğitim yapısı",
+    "location_or_function": "Dua etmek, kutsal yazıları okumak ve bayramları kutlamak için kullanılır",
+    "distinctive_feature": "İçinde kutsal Tevrat rulolarının saklandığı özel bir dolap ve ortada metinlerin okunduğu yükseltilmiş bir kürsü bulunur.",
+    "fascinating_detail": "Manisa'daki antik Sardes kentinde bulunan kalıntılar, Anadolu topraklarının binlerce yıldır farklı kültürlere ev sahipliği yaptığını gösteren en eski örneklerdendir."
+  },
+  {
+    "tr": "Manastır",
+    "en": "Monastery",
+    "ku": "Dêra mezin",
+    "description": "Manastır, keşişlerin veya rahibelerin şehir gürültüsünden uzakta bir arada yaşadığı, dua ettiği, kitap kopyaladığı ve bahçe işleriyle uğraştığı sakin yapı topluluğudur. Çoğu zaman sarp dağ yamaçlarına kurulmuştur.",
+    "classification_or_origin": "Tarihi dini yaşam kompleksi",
+    "location_or_function": "İbadet, sessiz tefekkür, el yazması üretimi ve eğitim amacıyla kullanılmıştır",
+    "distinctive_feature": "İçinde ibadet odaları, yemekhane, kitaplık ve sessiz yürüyüş avlularını barındıran korunaklı duvarlarla çevrilidir.",
+    "fascinating_detail": "Trabzon'daki Sümela yapısı, Karadağ'ın neredeyse dik uçurumundaki doğal bir mağaranın içine yerden yüzlerce metre yüksekliğe oyularak yapılmıştır."
+  },
+  {
+    "tr": "Han",
+    "en": "Historic inn",
+    "ku": "Xan",
+    "description": "Han, eski zamanlarda şehir içlerinde tüccarların hem konakladığı hem de kumaş, baharat ve zanaat ürünlerini sattığı iki katlı avlulu tarihi ticaret binasıdır. Alt katlar dükkan, üst katlar oda olarak kullanılırdı.",
+    "classification_or_origin": "Tarihi şehir içi ticaret ve konaklama yapısı",
+    "location_or_function": "Tarihi çarşılarda alışveriş, depolama ve yolcu konaklaması için yapılmıştır",
+    "distinctive_feature": "Ortadaki açık geniş avluyu çepeçevre saran kemerli taş revaklar ve iki katlı düzenli oda sıraları vardır.",
+    "fascinating_detail": "Bursa'daki tarihi Koza yapısı yüzlerce yıl boyunca ipek böceği kozalarının alınıp satıldığı en canlı ipek ticareti merkezi olmuştur."
+  },
+  {
+    "tr": "Hamam",
+    "en": "Turkish bath",
+    "ku": "Hemam",
+    "description": "Hamam, bol sıcak su ve buharla yıkanılıp dinlenilen, kubbeli ve mermer döşeli geleneksel temizlik yapısıdır. Eski şehirlerde insanların temizlenip sohbet ettiği önemli bir sosyal mekandı.",
+    "classification_or_origin": "Geleneksel kubbeli banyo yapısı",
+    "location_or_function": "Sıcak su ve buhar eşliğinde temizlik ile dinlenme sağlar",
+    "distinctive_feature": "Kubbesinde içeri yıldızlı gökyüzü gibi ışık süzülmesini sağlayan küçük yuvarlak cam gözleri ve ortada sıcak mermer göbek taşı vardır.",
+    "fascinating_detail": "Zemin altından geçen sıcak hava kanalları sayesinde kışın en soğuk günlerinde bile mermer tabanlar sürekli sıcacık kalırdı."
+  },
+  {
+    "tr": "Kervansaray",
+    "en": "Caravanserai",
+    "ku": "Karwanseray",
+    "description": "Kervansaray, tarihi İpek Yolu gibi uzun ticaret yolları üzerine bir günlük yürüyüş aralıklarıyla inşa edilen kale gibi sağlam yolcu konağıdır. Tüccarlar ve develeri burada güvenle geceyi geçirirdi.",
+    "classification_or_origin": "Tarihi yol üstü konaklama ve güvenlik yapısı",
+    "location_or_function": "Uzun ticaret yollarında kervanlara güvenli barınak, yemek ve bakım sunmuştur",
+    "distinctive_feature": "Dıştan kalın taş duvarları ve tek büyük süslü taç kapısı bulunur; içinde ise ahırlar, odalar ve mescit yer alır.",
+    "fascinating_detail": "Selçuklu döneminde bu görkemli yol konaklarında misafirler dinleri veya ülkeleri ne olursa olsun üç gün boyunca tamamen ücretsiz ağırlanırdı."
+  },
+  {
+    "tr": "Çarşı",
+    "en": "Bazaar",
+    "ku": "Bazar",
+    "description": "Çarşı, yüzlerce küçük dükkanın yan yana sıralandığı, baharatlardan halılara, takılardan oyuncaklara kadar pek çok ürünün satıldığı hareketli ve renkli alışveriş alanıdır. Geleneksel sokak kültürünü yaşatır.",
+    "classification_or_origin": "Geleneksel ticaret ve dükkan bölgesi",
+    "location_or_function": "Esnafın ürün sattığı ve insanların günlük ihtiyaçlarını karşıladığı yerdir",
+    "distinctive_feature": "Üstü bazen tonozlarla kapalı dar sokaklarda aynı meslekten ustaların dükkanları yan yana dizilir.",
+    "fascinating_detail": "İstanbul'daki Kapalıçarşı, altmıştan fazla sokağı ve yaklaşık dört bin dükkanıyla dünyanın en eski ve en büyük kapalı ticaret merkezlerinden biridir."
+  },
+  {
+    "tr": "Plaza",
+    "en": "Office plaza",
+    "ku": "Plaza",
+    "description": "Plaza, modern şehirlerin iş merkezlerinde yükselen, cam cepheli, çok katlı ve teknolojik donanımlı büyük iş binasıdır. İçinde pek çok farklı şirketin ofisleri ve toplantı salonları yer alır.",
+    "classification_or_origin": "Modern ticari ofis yapısı",
+    "location_or_function": "Şehirlerin iş bölgelerinde kurumsal ofis ve toplantı alanı sağlar",
+    "distinctive_feature": "Parlak cam ve çelik dış cephesi, geniş yüksek giriş lobisi ve kartlı geçiş turnikeleriyle tanınır.",
+    "fascinating_detail": "Aslen İspanyolcada 'geniş şehir meydanı' anlamına gelen bu kelime, modern mimaride yüksek iş kuleleri için kullanılır hale gelmiştir."
+  },
+  {
+    "tr": "Alışveriş Merkezi",
+    "en": "Shopping mall",
+    "ku": "Navenda kirîn û firotinê",
+    "description": "Alışveriş Merkezi, giyim mağazalarından kitapçılara, sinemalardan yemek alanlarına kadar onlarca farklı işletmeyi tek bir büyük çatı altında toplayan modern yapıdır. Yağmurlu veya soğuk günlerde rahatça gezilebilir.",
+    "classification_or_origin": "Modern çok amaçlı ticaret kompleksi",
+    "location_or_function": "Tek çatı altında alışveriş, yeme içme ve eğlence imkanı sunar",
+    "distinctive_feature": "Katları birbirine bağlayan yürüyen merdivenleri, geniş ışık alan cam tavanlı koridorları ve ortak yemek katı bulunur.",
+    "fascinating_detail": "Dünyanın en büyük örneklerinden bazılarının içinde gerçek buz pateni pisti, dev akvaryum ve hatta kapalı kayak pisti bile yer alır."
+  },
+  {
+    "tr": "Otel",
+    "en": "Hotel",
+    "ku": "Otel",
+    "description": "Otel, başka bir şehre veya ülkeye seyahat eden konukların geceleri rahatça uyuyup dinlenmesi için hazırlanmış odalardan oluşan konaklama binasıdır. Resepsiyon görevlileri misafirleri güler yüzle karşılar.",
+    "classification_or_origin": "Turizm ve konaklama binası",
+    "location_or_function": "Gezginlere ve tatilcilere geçici konaklama, yemek ve dinlenme hizmeti verir",
+    "distinctive_feature": "Girişinde anahtarların verildiği resepsiyon masası ve koridor boyunca numaralandırılmış çok sayıda misafir odası vardır.",
+    "fascinating_detail": "Japonya'da 705 yılından beri aynı ailenin elliden fazla kuşağı tarafından işletilen kaplıca konağı, dünyanın hâlâ açık en eski konaklama işletmesidir."
+  },
+  {
+    "tr": "Restoran",
+    "en": "Restaurant",
+    "ku": "Xwaringeh",
+    "description": "Restoran, usta aşçıların mutfakta özenle hazırladığı yemeklerin garsonlar tarafından masalara servis edildiği yemek yeme mekanıdır. Aileler ve arkadaşlar burada bir araya gelip farklı lezzetler denerler.",
+    "classification_or_origin": "Yeme içme hizmet yapısı",
+    "location_or_function": "Hazırlanmış sıcak ve soğuk yemeklerin oturarak yenmesini sağlar",
+    "distinctive_feature": "İçinde yemeklerin pişirildiği profesyonel bir mutfak, menü listeleri ve düzenli sofralar bulunur.",
+    "fascinating_detail": "İsmi Fransızcada 'güç yenileyen, canlandıran' anlamındaki kelimeden gelir; çünkü ilk mekanlar yorgun yolculara güç veren sıcak et suyu çorbaları sunuyordu."
+  },
+  {
+    "tr": "Kafeterya",
+    "en": "Cafeteria",
+    "ku": "Kafeterya",
+    "description": "Kafeterya, insanların tezgâhtan kendi içecek ve atıştırmalıklarını seçip tepsiyle masalarına götürerek sohbet edip dinlendikleri rahat mekandır. Okullarda, müzelerde ve parklarda sıkça bulunur.",
+    "classification_or_origin": "Self-servis yeme içme mekanı",
+    "location_or_function": "Hızlı atıştırmalık, sıcak içecek ve dinlenme alanı sunar",
+    "distinctive_feature": "Garson beklemeden yiyeceklerin cam vitrinden seçilip tepsiyle alındığı pratik bir tezgâh düzenine sahiptir.",
+    "fascinating_detail": "İlk modern örnekleri 1890'lı yıllarda Amerika'da çalışanların öğle molasında hızla ve uygun fiyatla yemek yiyebilmesi için açılmıştır."
+  },
+  {
+    "tr": "Fırın (Bina)",
+    "en": "Bakery",
+    "ku": "Firne",
+    "description": "Fırın (Bina), sabahtan önce hamurların yoğrulup taş tabanlı sıcak ocaklarda mis kokulu ekmek, simit ve poğaçaların pişirildiği mahalle işletmesidir. Önünden geçerken yayılan taze ekmek kokusu herkesi mutlu eder.",
+    "classification_or_origin": "Gıda üretim ve satış dükkanı",
+    "location_or_function": "Mahallelerde günlük taze ekmek, simit ve unlu mamuller pişirip satar",
+    "distinctive_feature": "Arka bölümde yüksek ısıya ulaşan büyük taş pişirme ocağı ve uzun tahta kürekler bulunur.",
+    "fascinating_detail": "Antik Pompei kentinde iki bin yıl önce küller altında kalan dükkanlardan birinde, yuvarlak dilimli taşlaşmış antik ekmek somunları bulunmuştur."
+  },
+  {
+    "tr": "Banka",
+    "en": "Bank",
+    "ku": "Banke",
+    "description": "Banka, insanların biriktirdikleri paraları güvenle sakladığı, fatura ödediği ve büyük yatırımlar için destek aldığı finans binasıdır. Eskiden sadece gişelerde yapılan işlerin çoğu artık dijital olarak da yürütülür.",
+    "classification_or_origin": "Finans ve ekonomi binası",
+    "location_or_function": "Para biriktirme, ödeme ve ekonomik işlemleri güvenle yürütür",
+    "distinctive_feature": "Yüksek güvenlikli çelik kasa odası, müşteri gişeleri ve dış duvarında para çekmeye yarayan otomatik makineler bulunur.",
+    "fascinating_detail": "İsmi, Orta Çağ İtalya'sında tüccarların meydanlarda para bozup hesap yaptığı tahta masalar anlamına gelen 'banca' sözcüğünden türemiştir."
+  },
+  {
+    "tr": "Postane",
+    "en": "Post office",
+    "ku": "Postexane",
+    "description": "Postane, mektupların, tebrik kartlarının ve hediye kolilerinin uzak şehirlerdeki veya ülkelerdeki sevdiklerimize ulaştırılmak üzere teslim edildiği iletişim binasıdır. Pullar ve sarı posta kutuları onun simgesidir.",
+    "classification_or_origin": "Haberleşme ve kargo kamu binası",
+    "location_or_function": "Mektup, kartpostal ve paketlerin toplanıp adreslere dağıtılmasını sağlar",
+    "distinctive_feature": "Mektupların atıldığı özel kutular, damgalama gişeleri ve tartı tezgahlarıyla düzenli bir dağıtım merkezidir.",
+    "fascinating_detail": "1840 yılında İngiltere'de ilk yapışkanlı posta pulu icat edilmeden önce mektubun gönderim ücretini gönderen değil, mektubu alan kişi ödüyordu."
+  },
+  {
+    "tr": "Karakol",
+    "en": "Police station",
+    "ku": "Qereqol",
+    "description": "Karakol, polis memurlarının mahalle ve şehir güvenliğini koordine ettiği, kayıp eşya veya yardım başvurularını kabul ettiği resmi güvenlik binasıdır. Yirmi dört saat boyunca vatandaşlara hizmet verir.",
+    "classification_or_origin": "Kamu güvenliği görev binası",
+    "location_or_function": "Huzuru sağlamak, yardım çağrılarını karşılamak ve güvenliği yönetmek için kullanılır",
+    "distinctive_feature": "Önünde resmi devriye araçlarının park alanı ve içinde kesintisiz çalışan haberleşme merkezi bulunur.",
+    "fascinating_detail": "Eski dönemlerde nöbet tutan görevlilerin gece boyunca sokağı gözetlediği bu binaların girişinde genellikle ayırt edici mavi fenerler yanardı."
+  },
+  {
+    "tr": "İtfaiye",
+    "en": "Fire station",
+    "ku": "Agirkujî",
+    "description": "İtfaiye, yangın söndürme ve kurtarma ekiplerinin kırmızı araçlarıyla birlikte acil bir çağrıya saniyeler içinde çıkabilmek için hazır beklediği istasyon binasıdır. İtfaiyeciler burada eğitim yapar ve ekipmanlarını bakımda tutar.",
+    "classification_or_origin": "Acil kurtarma ve yangın istasyonu",
+    "location_or_function": "Yangın ve kurtarma araçlarını barındırır, acil durumlara hızla ekip sevk eder",
+    "distinctive_feature": "Büyük kırmızı araçların anında çıkabilmesi için çok geniş otomatik garaj kapılarına ve üst kattan hızlı iniş direğine sahiptir.",
+    "fascinating_detail": "İki katlı istasyonlarda üst kattaki yatakhaneden garaja kaymak için kullanılan parlak metal direk, merdiven inmekten çok daha hızlı olduğu için 1878'de icat edilmiştir."
+  },
+  {
+    "tr": "Adliye",
+    "en": "Courthouse",
+    "ku": "Dadgeh",
+    "description": "Adliye, hakimlerin, savcıların ve avukatların yasaları uygulayarak anlaşmazlıkları adil biçimde çözdüğü resmi hukuk binasıdır. Toplumda hak ve adaletin korunmasını sağlayan en önemli kurumlardandır.",
+    "classification_or_origin": "Kamu yargı binası",
+    "location_or_function": "Davaların görüldüğü ve adaletin sağlandığı resmi duruşma mekanıdır",
+    "distinctive_feature": "Yüksek sütunlu resmi girişi, kürsülü duruşma salonları ve dengeyi simgeleyen terazi amblemi bulunur.",
+    "fascinating_detail": "Simgesi olan gözleri bağlı terazi figürü, karar verilirken kişilerin kimliğine değil yalnızca gerçeğe ve hakkaniyete bakılması gerektiğini anlatır."
+  },
+  {
+    "tr": "Cezaevi",
+    "en": "Prison",
+    "ku": "Girtîgeh",
+    "description": "Cezaevi, yasalara aykırı ciddi suçlar işlediği mahkeme kararıyla belirlenen kişilerin belirli bir süre kaldığı yüksek güvenlikli devlet kurumudur. İçinde eğitim ve meslek kazandırma atölyeleri de bulunabilir.",
+    "classification_or_origin": "Yüksek güvenlikli kamu kurumu",
+    "location_or_function": "Mahkeme kararlarının uygulanması ve toplumsal düzenin korunması için kullanılır",
+    "distinctive_feature": "Yüksek çevre duvarları, gözetleme kuleleri ve sıkı kontrollü giriş çıkış kapılarıyla çevrilidir.",
+    "fascinating_detail": "Tarihi örneklerden biri olan Sinop'taki eski taş yapı, bugün artık kapatılmış olup ziyaretçilerin gezebildiği bir kültür müzesine dönüştürülmüştür."
+  },
+  {
+    "tr": "Mezarlık",
+    "en": "Cemetery",
+    "ku": "Goristan",
+    "description": "Mezarlık, hayatını kaybetmiş insanların saygıyla defnedildiği ve sevdiklerinin onları çiçeklerle anmak için ziyaret ettiği sessiz, ağaçlık ve huzurlu alandır. Eski taşları tarihe ışık tutan önemli belgeler taşır.",
+    "classification_or_origin": "Anma ve defin alanı",
+    "location_or_function": "Vefat eden kişilerin anısını yaşatmak ve saygıyla ziyaret etmek için ayrılır",
+    "distinctive_feature": "Genellikle uzun selvi ağaçlarının gölgesinde sıralanmış yazılı taşlar ve sakin yürüyüş yollarıyla kaplıdır.",
+    "fascinating_detail": "Bitlis'in Ahlat ilçesindeki bin yıllık Selçuklu taşları, dört metreyi bulan boyları ve ince desenleriyle açık hava sanat müzesi olarak UNESCO listesindedir."
+  },
+  {
+    "tr": "Park",
+    "en": "Park",
+    "ku": "Park",
+    "description": "Park, şehirlerin ortasında ağaçlar, çiçekler, yürüyüş yolları ve çocuk oyun alanlarıyla herkese açık nefes alma alanıdır. Salıncaklarda sallanmak, piknik yapmak ve doğayla buluşmak için harika bir yerdir.",
+    "classification_or_origin": "Kamusal yeşil dinlenme alanı",
+    "location_or_function": "Şehir içinde oyun, yürüyüş, spor ve doğada dinlenme olanağı verir",
+    "distinctive_feature": "Çim alanları, gölgeli bankları, kaydıraklı oyun grupları ve süs havuzlarıyla beton binaların arasında yeşil bir vahadır.",
+    "fascinating_detail": "New York'un göbeğindeki Central yeşil alanı o kadar büyüktür ki dünya üzerindeki en küçük ülke olan Vatikan'dan neredeyse sekiz kat daha geniş bir alana yayılır."
+  },
+  {
+    "tr": "Meydan",
+    "en": "Town square",
+    "ku": "Qad",
+    "description": "Meydan, şehir merkezlerinde pek çok caddenin birleştiği, insanların buluştuğu, bayram kutlamalarının ve konserlerin yapıldığı geniş açık kamusal alandır. Çoğu zaman ortasında anıt, havuz veya saat kulesi bulunur.",
+    "classification_or_origin": "Açık kamusal buluşma alanı",
+    "location_or_function": "Şehirlerde tören, buluşma, sergi ve sosyal yaşamın kalbi olarak işlev görür",
+    "distinctive_feature": "Binalarla çevrili ama ortası tamamen açık, geniş taş döşemeli ve yayaların rahatça dolaşabildiği büyük bir alandır.",
+    "fascinating_detail": "Antik Yunan şehirlerinde 'agora' adı verilen bu açık buluşma yerleri, demokrasinin ve felsefi sohbetlerin doğduğu ilk sahneler olmuştur."
+  },
+  {
+    "tr": "Borsa Binası",
+    "en": "Stock exchange building",
+    "ku": "Avahiya borsayê",
+    "description": "Borsa Binası, büyük şirketlerin paylarının, altının ve tarım ürünlerinin değerlerinin belirlendiği ve alınıp satıldığı önemli ekonomi merkezidir. Ülke ve dünya ekonomisinin nabzı burada atar.",
+    "classification_or_origin": "Ekonomi ve finans ticaret yapısı",
+    "location_or_function": "Şirket payları ve emtia ticaretinin düzenli biçimde yürütülmesini sağlar",
+    "distinctive_feature": "İçinde anlık fiyatları gösteren dev dijital ekranlar ve seans başlangıcını haber veren geleneksel bir zil bulunur.",
+    "fascinating_detail": "Dünyanın ilk modern menkul kıymetler pazarı 1602 yılında Hollanda'nın Amsterdam şehrinde okyanus ticaret gemilerine ortak bulmak için kurulmuştur."
+  },
+  {
+    "tr": "Büyükelçilik",
+    "en": "Embassy",
+    "ku": "Balyozxane",
+    "description": "Büyükelçilik, bir ülkenin başka bir ülkenin başkentinde kurduğu, iki devlet arasındaki dostluk, kültür ve diplomasi ilişkilerini yürüten en üst düzey temsilcilik binasıdır. Önünde temsil ettiği ülkenin bayrağı dalgalanır.",
+    "classification_or_origin": "Resmi diplomatik temsilcilik binası",
+    "location_or_function": "Başkentlerde iki ülke arasındaki resmi iş birliğini ve diplomasiyi yönetir",
+    "distinctive_feature": "Girişinde temsil ettiği ülkenin arması ve bayrağı yer alır, uluslararası kurallarla özel koruma altındadır.",
+    "fascinating_detail": "Uluslararası diplomasi kurallarına göre ev sahibi ülkenin görevlileri bile izin almadan bu temsilcilik binasının kapısından içeri giremez."
+  },
+  {
+    "tr": "Konsolosluk",
+    "en": "Consulate",
+    "ku": "Konsolosxane",
+    "description": "Konsolosluk, yabancı bir ülkede yaşayan veya seyahat eden vatandaşların pasaport, vize ve acil yardım işlerine destek olan resmi temsilcilik binasıdır. Başkent dışındaki büyük şehirlerde de bulunur.",
+    "classification_or_origin": "Vatandaş hizmetleri diplomatik binası",
+    "location_or_function": "Yurt dışındaki vatandaşlara belge, vize ve yardım hizmetleri sunar",
+    "distinctive_feature": "Başvuru gişeleri, bekleme salonu ve resmi evrak onay odalarıyla vatandaşların doğrudan işlerini çözdüğü bir ofistir.",
+    "fascinating_detail": "Bir gezgin yurt dışında pasaportunu kaybettiğinde kendi ülkesine güvenle dönebilmesi için geçici seyahat belgesini işte buradan alır."
+  },
+  {
+    "tr": "Opera Binası",
+    "en": "Opera house",
+    "ku": "Avahiya operayê",
+    "description": "Opera Binası, şarkıcıların orkestra eşliğinde hem müzikle hem oyunculukla hikayeler anlattığı, kusursuz ses yankısına sahip görkemli sanat yapısıdır. Şehirlerin en ikonik mimari eserleri arasındadır.",
+    "classification_or_origin": "Müzikli sahne sanatları yapısı",
+    "location_or_function": "Klasik müzik, koro, bale ve sahne eserlerinin canlı icrası için kullanılır",
+    "distinctive_feature": "Sahnenin hemen önünde orkestranın oturduğu çukur bölüm ve çok katlı balkon locaları bulunur.",
+    "fascinating_detail": "Avustralya'daki Sydney yapısı, yelkenli gemilerin şişmiş beyaz yelkenlerine benzeyen ve bir milyondan fazla seramik karoyla kaplı çatısıyla ünlüdür."
+  },
+  {
+    "tr": "Sinema Salonu",
+    "en": "Movie theater",
+    "ku": "Salona sînemayê",
+    "description": "Sinema Salonu, karanlık ve konforlu bir odada dev beyaz perde ve güçlü ses sistemiyle filmleri hep birlikte izlediğimiz eğlence mekanıdır. Patlamış mısır kokusu ve ışıkların kapanması heyecanı artırır.",
+    "classification_or_origin": "Görsel eğlence ve gösterim mekanı",
+    "location_or_function": "Filmlerin, animasyonların ve belgesellerin büyük ekranda izlenmesini sağlar",
+    "distinctive_feature": "Sesin yankılanmaması için yumuşak kaplı duvarları, kademeli koltukları ve arkasında projektör odası vardır.",
+    "fascinating_detail": "1895 yılında Paris'te yapılan ilk halka açık gösterimde ekranda istasyona yaklaşan bir tren görününce bazı izleyiciler gerçek sanıp koltuklarından irkilmiştir."
+  },
+  {
+    "tr": "Sirk Çadırı",
+    "en": "Circus tent",
+    "ku": "Konê sîrkê",
+    "description": "Sirk Çadırı, akrobatların, hokkabazların ve palyaçoların neşeli gösteriler sunduğu, kırmızı-beyaz çizgili dev taşınabilir kubbeli yapıdır. Gösteri bittiğinde toplanıp başka bir şehre kolayca taşınabilir.",
+    "classification_or_origin": "Taşınabilir gösteri ve eğlence yapısı",
+    "location_or_function": "Gezici akrobasi, müzik ve aile eğlence gösterilerine sahne olur",
+    "distinctive_feature": "Yüksek direkler ve gergin halatlarla ayakta duran dev renkli kumaş tavanının altında yuvarlak bir gösteri pisti yer alır.",
+    "fascinating_detail": "İçindeki yuvarlak pistin çapı yüzyıllardır neredeyse tüm dünyada standart olarak tam on üç metre ölçüsünde kurulur."
+  },
+  {
+    "tr": "Rüzgar Gülü",
+    "en": "Windmill",
+    "ku": "Aşê bayê",
+    "description": "Rüzgar Gülü, esen havanın gücünü geniş dönen kanatlarıyla yakalayarak tahıl öğüten, su pompalayan veya temiz elektrik üreten çevre dostu yapıdır. Tepelerde ve rüzgarlı kıyılarda zarifçe döner.",
+    "classification_or_origin": "Yenilenebilir enerji ve değirmen yapısı",
+    "location_or_function": "Rüzgar enerjisini mekanik güce veya temiz elektriğe dönüştürür",
+    "distinctive_feature": "Yüksek bir kule veya taş gövdenin tepesinde esen havanın yönüne göre dönen uzun pervane kanatları vardır.",
+    "fascinating_detail": "Modern dev elektrik üreten kanatların her biri bir yolcu uçağının kanadından daha uzundur ve tek bir dönüşü bir evin günlük elektriğini karşılayabilir."
+  },
+  {
+    "tr": "Su Değirmeni",
+    "en": "Watermill",
+    "ku": "Aşê avê",
+    "description": "Su Değirmeni, hızlı akan derelerin veya nehirlerin kenarına kurulan, dönen büyük ahşap çarkı sayesinde buğday ve mısırı una dönüştüren geleneksel yapıdır. Doğanın akış gücünü hiç yakıt kullanmadan işe çevirir.",
+    "classification_or_origin": "Geleneksel hidro-mekanik yapı",
+    "location_or_function": "Akarsu kıyılarında tahıl öğütmek ve eski zamanlarda kereste kesmek için kullanılmıştır",
+    "distinctive_feature": "Dış duvarındaki büyük kepçeli çarkı akan dere çevirir, içerideki ağır taş diskler de bu güçle dönerek taneleri ezer.",
+    "fascinating_detail": "İki bin yıldan uzun süredir kullanılan bu zeki mekanizma, insanlığın kas gücü yerine doğanın enerjisini kullandığı ilk makinelerdendir."
+  },
+  {
+    "tr": "Ahır",
+    "en": "Barn",
+    "ku": "Axur",
+    "description": "Ahır, çiftliklerde ineklerin, atların, koyunların ve kuzuların kış soğuğundan, yağmurdan ve güneşten korunarak rahatça barındığı tarım yapısıdır. Hayvanların yemleri ve samanları da burada düzenli saklanır.",
+    "classification_or_origin": "Kırsal çiftlik ve hayvancılık yapısı",
+    "location_or_function": "Çiftlik hayvanlarını barındırmak, beslemek ve süt sağmak için kullanılır",
+    "distinctive_feature": "Geniş çift kanatlı kapıları, havalandırma pencereleri, hayvan bölmeleri ve üst katta samanlık bölümü bulunur.",
+    "fascinating_detail": "Kuzey Amerika'daki eski ahşap çiftlik yapılarının geleneksel olarak kırmızıya boyanmasının sebebi, eskiden ahşabı küften korumak için demir oksitli doğal boya kullanılmasıdır."
+  },
+  {
+    "tr": "Silo",
+    "en": "Silo",
+    "ku": "Sîlo",
+    "description": "Silo, hasat edilen binlerce ton buğday, arpa, mısır gibi tahılları nemden, böceklerden ve yağmurdan koruyarak yıl boyunca saklayan yüksek silindirik depodur. Kırsal bölgelerde yan yana dizili dev kuleler gibi görünür.",
+    "classification_or_origin": "Büyük tarımsal tahıl deposu",
+    "location_or_function": "Hasat edilen tahılları taze ve kuru biçimde uzun süre depolar",
+    "distinctive_feature": "Penceresiz, pürüzsüz silindir biçiminde yükselen beton veya metal gövdesinin tepesinde konik bir kapağı vardır.",
+    "fascinating_detail": "Silindir şekli tesadüf değildir; köşesiz yuvarlak duvarlar içerideki tonlarca tahılın dışarı doğru yaptığı basıncı eşit dağıtarak yapının patlamasını önler."
+  },
+  {
+    "tr": "Türbe",
+    "en": "Mausoleum",
+    "ku": "Tirbe",
+    "description": "Türbe, tarihe iz bırakmış bilim insanları, şairler, sanatçılar veya devlet büyükleri için yapılan kubbeli ve sanatlı anıt mezardır. Sakin atmosferi ve zarif taş işlemeleriyle kültürel mirasımızın önemli bir parçasıdır.",
+    "classification_or_origin": "Tarihi kubbeli anıt mezar yapısı",
+    "location_or_function": "Önemli tarihi şahsiyetlerin hatırasını yaşatmak ve ziyaret edilmek üzere yapılır",
+    "distinctive_feature": "Genellikle sekizgen veya kare taş gövdeli, üstü kubbeli veya sivri külahlı ve çinilerle bezeli zarif bir yapıdır.",
+    "fascinating_detail": "Konya'daki Mevlana'nın yeşil çinilerle kaplı kubbesi, yüzlerce yıldır dünyanın dört bir yanından milyonlarca sevgi ve barış ziyaretçisini ağırlar."
+  },
+  {
+    "tr": "Şapel",
+    "en": "Chapel",
+    "ku": "Şapel",
+    "description": "Şapel, büyük kiliselerden çok daha küçük boyutlu, bazen bir şatonun, okulun veya hastanenin içinde yer alan sakin ve sade ibadet odası veya küçük yapıdır. Az sayıda insanın sessizce dua etmesi için tasarlanır.",
+    "classification_or_origin": "Küçük Hristiyan ibadet yapısı",
+    "location_or_function": "Özel kurumlarda veya kırsal noktalarda küçük grupların ibadeti için kullanılır",
+    "distinctive_feature": "Küçük boyutlu tek bir salondan oluşur ve büyük katedrallere göre çok daha sade, samimi bir iç atmosfere sahiptir.",
+    "fascinating_detail": "Vatikan'daki ünlü Sistina yapısı küçük ölçülerine rağmen tavanı Michelangelo'nun dört yılda boyadığı eşsiz fresklerle tüm dünyada tanınır."
+  },
+  {
+    "tr": "Şelale Binası",
+    "en": "Fallingwater",
+    "ku": "Avahiya şelaleyê",
+    "description": "Şelale Binası, ünlü mimar Frank Lloyd Wright tarafından doğayla tam uyum içinde, doğrudan akan bir çağlayanın tam üzerine inşa edilen dünyaca meşhur modern mimari eseridir. Su sesini evin yaşamının bir parçası haline getirir.",
+    "classification_or_origin": "Ünlü modern organik mimari eseri",
+    "location_or_function": "Doğayla iç içe konut olarak tasarlanmış, günümüzde mimarlık müzesi olarak gezilmektedir",
+    "distinctive_feature": "Kat kat ileri uzanan geniş beton terasları, altından akan doğal su çağlayanının tam üstünde havada asılı duruyormuş gibi görünür.",
+    "fascinating_detail": "Mimar bu evi 1935'te tasarlarken evin oturma odasına akan doğal kayayı kırmak yerine doğrudan şömine zemininin bir parçası olarak bırakmıştır."
+  },
+  {
+    "tr": "Viyadük",
+    "en": "Viaduct",
+    "ku": "Viyadûk",
+    "description": "Viyadük, derin vadilerin, otoyolların veya uzun çukur arazilerin üzerinden otoyol ve demiryollarını dümdüz geçirebilmek için çok sayıda yüksek ayak üzerine kurulan uzun köprü yoludur. Dik iniş çıkışları ortadan kaldırarak yolculuğu güvenli kılar.",
+    "classification_or_origin": "Çok ayaklı uzun ulaşım köprüsü",
+    "location_or_function": "Derin vadiler ve engebeli araziler boyunca araç ve tren yollarını düzleştirir",
+    "distinctive_feature": "Tek bir nehri aşan kısa geçitlerin aksine, gökyüzüne uzanan çok sayıda yüksek beton veya taş ayakla uzun bir mesafeyi havadan taşır.",
+    "fascinating_detail": "Fransa'daki Millau geçişi üç yüz kırk üç metre yüksekliğindeki ayaklarıyla Paris'teki Eyfel Kulesi'nden bile daha yüksekte bulutların üzerinde uzanır."
+  },
+  {
+    "tr": "Mendirek",
+    "en": "Breakwater",
+    "ku": "Pêlşikên",
+    "description": "Mendirek, limanların ve kıyıların önünü korumak için denizin içine doğru dev kaya blokları ve beton kütlelerle uzatılan dalga kırıcı duvar yapısıdır. Fırtınalı günlerde bile iç taraftaki teknelerin sakin suda kalmasını sağlar.",
+    "classification_or_origin": "Kıyı koruma ve denizcilik yapısı",
+    "location_or_function": "Liman girişlerinde büyük dalgaların gücünü kırarak tekneleri korur",
+    "distinctive_feature": "Kıyıdan denize doğru uzanan kol biçimli sağlam taş ve beton settir; ucunda çoğunlukla küçük bir uyarı ışığı bulunur.",
+    "fascinating_detail": "Bazılarında kullanılan 'tetrapod' adlı dört bacaklı özel beton bloklar birbirine kenetlenerek dev fırtına dalgalarının enerjisini parçalayıp yok eder."
+  },
+  {
+    "tr": "Tünel",
+    "en": "Tunnel",
+    "ku": "Tunêl",
+    "description": "Tünel, dağların, şehirlerin ve hatta denizlerin altından oyularak açılan, taşıtların, trenlerin veya suyun engelleri doğrudan aşmasını sağlayan yer altı geçididir. Virajlı dağ yollarını dakikalar içinde düz geçişe çevirir.",
+    "classification_or_origin": "Yer altı ve deniz altı ulaşım yapısı",
+    "location_or_function": "Dağ, nehir ve deniz altından hızlı ve güvenli ulaşım sağlar",
+    "distinctive_feature": "İçi güçlü aydınlatma, havalandırma fanları ve acil çıkış cepleriyle donatılmış kapalı kemerli bir yer altı yoludur.",
+    "fascinating_detail": "İsviçre Alpleri'nin altından geçen Gotthard demiryolu geçidi elli yedi kilometre uzunluğuyla dünyanın en uzun derin dağ geçididir."
+  }
+]

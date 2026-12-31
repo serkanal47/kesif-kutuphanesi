@@ -1,0 +1,1162 @@
+[
+  {
+    "tr": "Öğretmen",
+    "en": "Teacher",
+    "ku": "Mamoste",
+    "description": "Okullarda öğrencilere yeni bilgiler, beceriler ve değerler kazandıran rehberdir. Meraklı zihinlerin dünyayı keşfetmesine ve hayallerini büyütmesine yardımcı olur.",
+    "classification_or_origin": "Eğitim ve Öğretim Mesleği",
+    "location_or_function": "Okullarda ve sınıflarda ders anlatır, öğrencilerin gelişimini destekler.",
+    "distinctive_feature": "Sabırla dinleyerek zor konuları herkesin anlayabileceği basit örneklere dönüştürebilir.",
+    "fascinating_detail": "Dünyanın bilinen en eski okulları yaklaşık beş bin yıl önce Mezopotamya'da kil tabletlerle eğitim veriyordu."
+  },
+  {
+    "tr": "Doktor",
+    "en": "Physician",
+    "ku": "Bijîşk",
+    "description": "İnsanların sağlıklı kalmasına yardımcı olan, hastalıkları teşhis edip tedavi eden sağlık uzmanıdır. Stetoskop gibi aletlerle vücudun verdiği sinyalleri dikkatle inceler.",
+    "classification_or_origin": "Sağlık ve Tıp Mesleği",
+    "location_or_function": "Hastanelerde ve kliniklerde hastaları muayene eder ve iyileşmelerini sağlar.",
+    "distinctive_feature": "Boynunda taşıdığı dinleme aletiyle kalp atışlarını ve akciğer seslerini duyarak vücut hakkında ipuçları toplar.",
+    "fascinating_detail": "Antik Yunan'da yaşayan Hipokrat, hastaları korumaya söz veren ünlü meslek yeminiyle modern tıbbın öncüsü sayılır."
+  },
+  {
+    "tr": "Mühendis",
+    "en": "Engineer",
+    "ku": "Endezyar",
+    "description": "Bilim ve matematiği kullanarak köprüler, makineler, yazılımlar ve akıllı çözümler tasarlayan problem çözücüdür. Günlük hayatı kolaylaştıran güvenli yapılar ve teknolojiler geliştirir.",
+    "classification_or_origin": "Bilim ve Teknoloji Mesleği",
+    "location_or_function": "Ofislerde, fabrikalarda ve şantiyelerde projeler planlayıp hayata geçirir.",
+    "distinctive_feature": "Karmaşık sorunları hesaplamalar ve modellerle adım adım çözerek çalışır sistemler kurar.",
+    "fascinating_detail": "Bu mesleğin adı, zekâ ve yaratıcı tasarım anlamlarına gelen eski Latince bir kelimeden türemiştir."
+  },
+  {
+    "tr": "Polis",
+    "en": "Police officer",
+    "ku": "Polîs",
+    "description": "Şehirde düzeni, güvenliği ve huzuru korumakla görevli kamu çalışanıdır. Kurallara uyulmasını sağlar, kaybolanlara yardım eder ve acil durumlarda hızla olay yerine ulaşır.",
+    "classification_or_origin": "Kamu Güvenliği Mesleği",
+    "location_or_function": "Sokaklarda, karakollarda ve trafikte vatandaşların can ve mal güvenliğini korur.",
+    "distinctive_feature": "Üniforması, rozeti ve telsiziyle zor durumda kalan insanlara gece gündüz destek olur.",
+    "fascinating_detail": "İlk modern devriye ekipleri 1829 yılında Londra'da düdük ve fener taşıyarak sokakları korumaya başlamıştır."
+  },
+  {
+    "tr": "İtfaiyeci",
+    "en": "Firefighter",
+    "ku": "Agirkuj",
+    "description": "Yangınları söndüren ve doğal afetlerde ya da kazalarda insanlarla hayvanları kurtaran cesur görevlidir. Yüksek sıcaklığa dayanıklı özel kıyafetler ve tazyikli su hortumları kullanır.",
+    "classification_or_origin": "Acil Müdahale ve Kurtarma Mesleği",
+    "location_or_function": "Yangın ve kurtarma istasyonlarında nöbet tutar, acil çağrılara hızla müdahale eder.",
+    "distinctive_feature": "Ateşe dayanıklı kaskı, oksijen tüpü ve uzun merdivenli aracıyla en tehlikeli noktalara ulaşır.",
+    "fascinating_detail": "Acil bir çağrı geldiğinde üst kattan hızla inmek için bazı istasyonlarda hâlâ kaygan pirinç direkler kullanılır."
+  },
+  {
+    "tr": "Pilot",
+    "en": "Aircraft pilot",
+    "ku": "Pîlot",
+    "description": "Uçak, helikopter veya diğer hava araçlarını güvenle uçuran havacılık uzmanıdır. Yolcuları ve kargoları bulutların üzerinden kıtalar arası uzaklıklara ulaştırır.",
+    "classification_or_origin": "Havacılık ve Ulaşım Mesleği",
+    "location_or_function": "Hava araçlarının kokpitinde rota izler, kalkış ve inişleri yönetir.",
+    "distinctive_feature": "Yüzlerce göstergeyle dolu kokpitte hava durumunu ve kule talimatlarını aynı anda takip eder.",
+    "fascinating_detail": "Uzun uçuşlarda güvenliği en üst düzeyde tutmak için kokpitteki iki kaptan genellikle birbirinden farklı yemekler yer."
+  },
+  {
+    "tr": "Hemşire",
+    "en": "Nurse",
+    "ku": "Hemşîre",
+    "description": "Hastaların bakımını üstlenen, ilaçlarını zamanında veren ve iyileşme sürecini yakından izleyen sağlık çalışanıdır. Şefkati ve dikkatiyle hastaların kendini güvende hissetmesini sağlar.",
+    "classification_or_origin": "Sağlık ve Hasta Bakımı Mesleği",
+    "location_or_function": "Hastanelerde, sağlık ocaklarında ve acil servislerde tıbbi bakım uygular.",
+    "distinctive_feature": "Hastanın ateşini, nabzını ve genel durumunu düzenli olarak kontrol edip bakım planını uygular.",
+    "fascinating_detail": "Modern hasta bakımının öncüsü Florence Nightingale, geceleri elinde lambayla koğuşları gezdiği için 'Lambalı Kadın' olarak anılırdı."
+  },
+  {
+    "tr": "Ressam",
+    "en": "Painter",
+    "ku": "Wênesaz",
+    "description": "Boya, fırça ve renkleri kullanarak tuval veya kâğıt üzerinde görsel dünyalar yaratan sanatçıdır. Duygularını, doğayı ve hayal gücünü çizgilerle izleyicilere aktarır.",
+    "classification_or_origin": "Görsel Sanatlar Mesleği",
+    "location_or_function": "Atölyelerde ve açık havada tablolar, duvar eserleri ve çizimler üretir.",
+    "distinctive_feature": "Paletindeki birkaç ana rengi karıştırarak binlerce farklı ton elde edebilir.",
+    "fascinating_detail": "Tarih öncesi insanlar kırk bin yıl önce mağara duvarlarına kömür ve toprak boyalarla ilk hayvan çizimlerini yapmıştır."
+  },
+  {
+    "tr": "Çiftçi",
+    "en": "Farmer",
+    "ku": "Cotkar",
+    "description": "Toprağı ekip biçerek sebze, meyve ve tahıl yetiştiren, ayrıca hayvanlara bakan üreticidir. Soframıza gelen doğal besinlerin neredeyse tamamı onun emeğiyle büyür.",
+    "classification_or_origin": "Tarım ve Hayvancılık Mesleği",
+    "location_or_function": "Tarlalarda, seralarda ve bahçelerde ürün eker, sular ve hasat eder.",
+    "distinctive_feature": "Mevsimlerin döngüsünü, yağmuru ve toprağın kokusunu takip ederek ne zaman ekim yapacağını bilir.",
+    "fascinating_detail": "İnsanlık yaklaşık on iki bin yıl önce tarıma başladığında göçebe hayatı bırakıp ilk köyleri kurdu."
+  },
+  {
+    "tr": "Aşçı",
+    "en": "Chef",
+    "ku": "Aşpêj",
+    "description": "Çeşitli malzemeleri ve baharatları ustalıkla birleştirerek lezzetli yemekler hazırlayan mutfak uzmanıdır. Hem göze hem damağa hitap eden sağlıklı tarifler geliştirir.",
+    "classification_or_origin": "Gastronomi ve Mutfak Mesleği",
+    "location_or_function": "Restoran, otel ve okul mutfaklarında yemek pişirir ve sunum hazırlar.",
+    "distinctive_feature": "Tadına bakmadan bile kokusundan ve renginden yemeğin kıvamını anlayabilecek keskin duyulara sahiptir.",
+    "fascinating_detail": "Geleneksel uzun beyaz şapkalardaki yüz kıvrımın, yumurtayı pişirmenin yüz farklı yolunu simgelediği söylenir."
+  },
+  {
+    "tr": "Avukat",
+    "en": "Lawyer",
+    "ku": "Parêzer",
+    "description": "Yasaları iyi bilen ve mahkemelerde insanların haklarını savunan hukuk uzmanıdır. Anlaşmazlıkların adil ve kurallara uygun şekilde çözülmesine yardımcı olur.",
+    "classification_or_origin": "Hukuk ve Adalet Mesleği",
+    "location_or_function": "Mahkemelerde ve hukuk bürolarında danışmanlık yapar ve savunma hazırlar.",
+    "distinctive_feature": "Kanıtları ve yasa maddelerini bir araya getirerek ikna edici savunmalar kurar.",
+    "fascinating_detail": "Mahkemede giyilen geleneksel cübbenin cebi ve düğmesi yoktur; bu durum bağımsızlığı ve kimseden çıkar beklememeyi simgeler."
+  },
+  {
+    "tr": "Mimar",
+    "en": "Architect",
+    "ku": "Mîmar",
+    "description": "Evlerin, okulların, müzelerin ve şehir meydanlarının hem sağlam hem de estetik olmasını sağlayan tasarımcıdır. İnsanların içinde mutlu yaşayacağı aydınlık ve kullanışlı mekânlar çizer.",
+    "classification_or_origin": "Tasarım ve Yapı Mesleği",
+    "location_or_function": "Tasarım ofislerinde bina planları çizer ve inşaat sürecini denetler.",
+    "distinctive_feature": "Sanatsal bakış açısını matematiksel ölçülerle birleştirerek çizimleri gerçek binalara dönüştürür.",
+    "fascinating_detail": "Ünlü usta Koca Sinan, ömrü boyunca üç yüzden fazla cami, köprü, hamam ve su kemeri tasarlamıştır."
+  },
+  {
+    "tr": "Yazar",
+    "en": "Writer",
+    "ku": "Nivîskar",
+    "description": "Kelimelerle hikâyeler, romanlar, masallar veya bilgilendirici kitaplar kaleme alan yaratıcı kişidir. Okurları bambaşka dünyalara ve zamanlara yolculuğa çıkarır.",
+    "classification_or_origin": "Edebiyat ve Yayıncılık Mesleği",
+    "location_or_function": "Çalışma masasında, kütüphanelerde veya ilham aldığı her yerde metinler üretir.",
+    "distinctive_feature": "Sıradan bir olayı güçlü betimlemeler ve canlı karakterlerle unutulmaz bir anlatıya çevirebilir.",
+    "fascinating_detail": "Birçok ünlü hikâye anlatıcısı fikirlerini unutmamak için yanında her zaman küçük bir not defteri taşır."
+  },
+  {
+    "tr": "Şarkıcı",
+    "en": "Singer",
+    "ku": "Stranbêj",
+    "description": "Sesini bir müzik aleti gibi kullanarak melodileri ve sözleri dinleyicilere ulaştıran sanatçıdır. Konserlerde ve kayıtlarda duyguları notalar aracılığıyla paylaşır.",
+    "classification_or_origin": "Müzik ve Sahne Sanatları Mesleği",
+    "location_or_function": "Sahne, stüdyo ve konser salonlarında canlı ya da kayıtlı performans sergiler.",
+    "distinctive_feature": "Doğru nefes kontrolü sayesinde sesini hem fısıltı kadar yumuşak hem de salonu dolduracak kadar güçlü kullanır.",
+    "fascinating_detail": "İnsan sesi, tellerini görmeden titreştirerek nota üretebilen dünyanın en eski müzik enstrümanıdır."
+  },
+  {
+    "tr": "Oyuncu",
+    "en": "Actor",
+    "ku": "Lîstikvan",
+    "description": "Tiyatro sahnesinde, sinemada veya televizyonda farklı karakterlere hayat veren sanatçıdır. Mimikleri, sesi ve duruşuyla bambaşka kişilerin hikâyelerini canlandırır.",
+    "classification_or_origin": "Sahne ve Ekran Sanatları Mesleği",
+    "location_or_function": "Tiyatrolarda ve film setlerinde rol yaparak izleyicilere hikâyeler sunar.",
+    "distinctive_feature": "Bir gün tarihî bir kahramanı, ertesi gün neşeli bir kâşifi canlandıracak kadar güçlü bir empatiye sahiptir.",
+    "fascinating_detail": "Antik Yunan tiyatrosunda sahnedekiler seslerini en arka sıraya duyurabilmek için ağız kısmı huni gibi şekillendirilmiş maskeler takardı."
+  },
+  {
+    "tr": "Berber",
+    "en": "Barber",
+    "ku": "Berber",
+    "description": "Özellikle erkeklerin saçlarını kesen, sakallarını düzenleyen ve kişisel bakım yapan ustadır. Makas, tarak ve tıraş makinelerini büyük bir el çabukluğuyla kullanır.",
+    "classification_or_origin": "Kişisel Bakım ve Zanaat Mesleği",
+    "location_or_function": "Bakım dükkânlarında saç kesimi ve sakal tıraşı hizmeti verir.",
+    "distinctive_feature": "Yüz şekline en uygun modeli belirleyerek ince dokunuşlarla temiz bir görünüm ortaya çıkarır.",
+    "fascinating_detail": "Eski dönemlerde bu dükkânların önünde dönen kırmızı-beyaz çizgili direkler, o yıllarda küçük tıbbi pansumanlar da yapıldığını gösteren bir işaretti."
+  },
+  {
+    "tr": "Terzi",
+    "en": "Tailor",
+    "ku": "Terzî",
+    "description": "Kumaşları ölçüp biçerek kişiye özel giysiler diken veya yırtılan kıyafetleri onaran zanaatkârdır. İğne, iplik ve dikiş makinesiyle düz bir kumaşı şık bir elbiseye dönüştürür.",
+    "classification_or_origin": "Tekstil ve El Sanatları Mesleği",
+    "location_or_function": "Dikiş atölyelerinde kıyafet diker, tadilat ve daraltma işlemleri yapar.",
+    "distinctive_feature": "Boynunda taşıdığı esnek mezura ile milimetrik ölçüler alıp bedene tam oturan kalıplar çıkarır.",
+    "fascinating_detail": "Bilinen ilk dikiş iğneleri yaklaşık kırk bin yıl önce hayvan kemiklerinden ve fildişinden oyularak yapılmıştır."
+  },
+  {
+    "tr": "Kasap",
+    "en": "Butcher",
+    "ku": "Qesab",
+    "description": "Et ürünlerini hijyenik koşullarda hazırlayan, parçalayan ve yemek türüne göre doğru kesimleri sunan ustadır. Hangi etin hangi yemekte daha lezzetli olacağını çok iyi bilir.",
+    "classification_or_origin": "Gıda Hazırlama ve Ticaret Mesleği",
+    "location_or_function": "Et dükkânlarında ve market reyonlarında etleri temizler, doğrar ve satışa hazırlar.",
+    "distinctive_feature": "Keskin satır ve bıçakları güvenli biçimde kullanarak etleri kemiklerinden ustalıkla ayırır.",
+    "fascinating_detail": "Orta Çağ'da bu mesleğin ustaları şehirlerin en güçlü loncalarından birini kurmuş ve gıda hijyeni için ilk kuralları belirlemiştir."
+  },
+  {
+    "tr": "Fırıncı",
+    "en": "Baker",
+    "ku": "Nanpêj",
+    "description": "Un, su ve mayayı yoğurarak sıcacık ekmekler, simitler ve mis kokulu çörekler pişiren ustadır. Herkes uykudayken sabahın erken saatlerinde çalışmaya başlar.",
+    "classification_or_origin": "Gıda Üretimi ve Zanaat Mesleği",
+    "location_or_function": "Ekmek ve unlu mamul atölyelerinde hamur yoğurur, şekillendirir ve pişirir.",
+    "distinctive_feature": "Hamurun kabarma süresini ve yüksek ateşin ısısını hassas biçimde ayarlayarak çıtır kabuklar elde eder.",
+    "fascinating_detail": "Antik Mısır'da işçilere maaşlarının bir kısmı altın yerine taze pişmiş somun ekmek olarak ödenirdi."
+  },
+  {
+    "tr": "Bakkal",
+    "en": "Grocer",
+    "ku": "Beqal",
+    "description": "Mahalle sakinlerinin günlük gıda ve temizlik ihtiyaçlarını karşılayan samimi esnaftır. Raflarını düzenli tutar ve komşularının neye ihtiyacı olduğunu çoğu zaman önceden bilir.",
+    "classification_or_origin": "Perakende Ticaret ve Esnaflık",
+    "location_or_function": "Mahalle dükkânlarında temel yiyecek, içecek ve ev malzemeleri satar.",
+    "distinctive_feature": "Büyük mağazalardan farklı olarak mahalledeki herkesi tanıyan sıcak ve güvenilir bir komşu görevi görür.",
+    "fascinating_detail": "Eski dönemlerde tartıların yanında kullanılan kâğıt külahlar, bakliyatları ölçüp paketlemek için ustalıkla elle kıvrılırdı."
+  },
+  {
+    "tr": "Dişçi",
+    "en": "Dentist",
+    "ku": "Diransaz",
+    "description": "Ağız ve diş sağlığını koruyan, çürükleri temizleyip gülüşlerin sağlıklı kalmasını sağlayan tıp uzmanıdır. Çocuklara doğru fırçalama alışkanlığı kazandırır.",
+    "classification_or_origin": "Ağız ve Diş Sağlığı Mesleği",
+    "location_or_function": "Kliniklerde ve hastanelerde dolgu, temizlik ve ağız bakımı tedavileri uygular.",
+    "distinctive_feature": "Küçük ağız aynası ve parlak ışığıyla çıplak gözle zor görülen en ufak çürükleri bile tespit eder.",
+    "fascinating_detail": "İnsan vücudundaki en sert madde kemik değil, ağızdaki mine tabakasıdır."
+  },
+  {
+    "tr": "Veteriner",
+    "en": "Veterinarian",
+    "ku": "Beytar",
+    "description": "Kedi, köpek, kuş ve çiftlik hayvanları başta olmak üzere tüm hayvanların sağlığıyla ilgilenen doktordur. Konuşamayan dostlarımızın derdini davranışlarından ve muayene bulgularından anlar.",
+    "classification_or_origin": "Hayvan Sağlığı ve Tıp Mesleği",
+    "location_or_function": "Hayvan kliniklerinde, çiftliklerde ve doğa parklarında aşılama ve tedavi yapar.",
+    "distinctive_feature": "Tek bir tür yerine tüylü, pullu ya da kanatlı pek çok farklı canlının anatomisini bilmesi gerekir.",
+    "fascinating_detail": "Dünyanın ilk hayvan sağlığı okulu 1761 yılında Fransa'nın Lyon kentinde kurulmuştur."
+  },
+  {
+    "tr": "Eczacı",
+    "en": "Pharmacist",
+    "ku": "Dermanfiroş",
+    "description": "İlaçların nasıl hazırlandığını, nasıl saklanacağını ve doğru dozda nasıl kullanılacağını bilen sağlık uzmanıdır. Reçeteleri dikkatle kontrol ederek hastalara güvenli kullanım bilgisi verir.",
+    "classification_or_origin": "Sağlık ve İlaç Bilimi Mesleği",
+    "location_or_function": "İlaç satış noktalarında ve hastanelerde ilaçları hazırlar ve danışmanlık sunar.",
+    "distinctive_feature": "Hangi ilaçların birlikte alınamayacağını ve yan etkilerini en ince ayrıntısına kadar bilir.",
+    "fascinating_detail": "Bu mesleğin simgesinde kâseye dolanmış yılan, antik çağlarda şifanın ve yenilenmenin işareti kabul edilirdi."
+  },
+  {
+    "tr": "Asker",
+    "en": "Soldier",
+    "ku": "Leşker",
+    "description": "Ülkesinin sınırlarını ve barışını korumakla görevli, disiplinli eğitim almış görevlidir. Aynı zamanda büyük doğal afetlerde arama, kurtarma ve yardım çalışmalarına katılır.",
+    "classification_or_origin": "Savunma ve Güvenlik Mesleği",
+    "location_or_function": "Kışlalarda, sınır karakollarında ve barış koruma görevlerinde hizmet verir.",
+    "distinctive_feature": "Yüksek disiplin, ekip uyumu ve zorlu doğa koşullarına dayanıklılık gerektirir.",
+    "fascinating_detail": "Barış zamanında kurulan sahra mutfakları ve köprüler, deprem gibi afetlerde binlerce insana hızla yardım ulaştırır."
+  },
+  {
+    "tr": "Kaptan",
+    "en": "Sea captain",
+    "ku": "Kaptan",
+    "description": "Gemiyi, mürettebatı ve yolcuları fırtınalı denizlerden bile güvenle limana ulaştıran en yetkili denizcidir. Haritaları, pusulayı ve deniz akıntılarını ustalıkla okur.",
+    "classification_or_origin": "Denizcilik ve Ulaşım Mesleği",
+    "location_or_function": "Geminin köprü üstünde rotayı belirler ve tüm seyir güvenliğini yönetir.",
+    "distinctive_feature": "Okyanus ortasında dalga, rüzgâr ve radar verilerini okuyarak en güvenli rotaya karar verir.",
+    "fascinating_detail": "Geleneksel denizcilik kuralına göre tehlike anında gemiden herkesin güvenle ayrıldığından emin olmadan kendisi gemiyi terk etmez."
+  },
+  {
+    "tr": "Astronot",
+    "en": "Astronaut",
+    "ku": "Astronot",
+    "description": "Roketlerle uzaya gidip yerçekimsiz ortamda bilimsel deneyler yapan ve evreni inceleyen kâşiftir. Yıllar süren zorlu fiziksel ve teknik eğitimlerden geçer.",
+    "classification_or_origin": "Uzay Bilimleri ve Keşif Mesleği",
+    "location_or_function": "Uzay istasyonlarında ve uzay araçlarında araştırma ve bakım görevleri yürütür.",
+    "distinctive_feature": "Havasız ve dondurucu boşlukta hayatta kalmak için kendi oksijenini taşıyan basınçlı bir kıyafet giyer.",
+    "fascinating_detail": "Yerçekimi olmadığı için yörüngede omurga esner ve görev süresince boy birkaç santimetre uzayabilir."
+  },
+  {
+    "tr": "Bilim İnsanı",
+    "en": "Scientist",
+    "ku": "Zanyar",
+    "description": "Doğanın ve evrenin nasıl çalıştığını anlamak için gözlem, deney ve ölçümler yapan meraklı araştırmacıdır. Yeni buluşlarla insanlığın bilgi hazinesini büyütür.",
+    "classification_or_origin": "Temel ve Uygulamalı Bilimler",
+    "location_or_function": "Laboratuvarlarda, gözlemevlerinde ve doğada deneyler yürütür, bulgularını paylaşır.",
+    "distinctive_feature": "Her fikri kanıtlarla sınar ve yanıldığı noktaları bile yeni bir keşif fırsatı olarak görür.",
+    "fascinating_detail": "Penisilin ve mikrodalga fırın gibi hayatımızı değiştiren birçok büyük buluş, dikkatle gözlemlenen tesadüfler sayesinde keşfedilmiştir."
+  },
+  {
+    "tr": "Akademisyen",
+    "en": "Academic",
+    "ku": "Akademîsyen",
+    "description": "Üniversitelerde hem ileri düzey dersler veren hem de kendi uzmanlık alanında yeni çalışmalar yayımlayan bilim emekçisidir. Genç uzmanların yetişmesine rehberlik eder.",
+    "classification_or_origin": "Yükseköğretim ve Araştırma Mesleği",
+    "location_or_function": "Üniversite fakültelerinde ders verir, makale yazar ve seminerler düzenler.",
+    "distinctive_feature": "Bir yandan öğrencilere ileri bilgiler öğretirken diğer yandan bilimsel dergiler için yeni keşifler kaleme alır.",
+    "fascinating_detail": "Bu unvanın kökeni, antik filozof Platon'un öğrencileriyle zeytin ağaçları altında sohbet ettiği 'Akademia' bahçesine dayanır."
+  },
+  {
+    "tr": "Profesör",
+    "en": "Professor",
+    "ku": "Profesor",
+    "description": "Üniversitede uzun yıllar boyunca yaptığı önemli araştırmalar ve yayınlarla en yüksek akademik unvana ulaşmış uzman hocadır. Kendi alanında dünyaca tanınan çalışmalar yürütür.",
+    "classification_or_origin": "Yükseköğretim En Üst Akademik Unvanı",
+    "location_or_function": "Üniversitelerde kürsü yönetir, bilimsel projelere ve doktora öğrencilerine önderlik eder.",
+    "distinctive_feature": "Onlarca yıllık araştırma birikimiyle yeni nesil bilim insanlarına ve büyük araştırma ekiplerine liderlik eder.",
+    "fascinating_detail": "Dünyanın hâlâ kesintisiz eğitim veren en eski üniversitesi 859 yılında Fas'ın Fes kentinde bir kadın hayırsever tarafından kurulmuştur."
+  },
+  {
+    "tr": "Araştırmacı",
+    "en": "Researcher",
+    "ku": "Lêkolîner",
+    "description": "Bilinmeyen soruların yanıtını bulmak için veri toplayan, kaynakları karşılaştıran ve titiz analizler yapan kişidir. Tarihten teknolojiye her alanda gerçeklere ulaşmayı hedefler.",
+    "classification_or_origin": "Bilim, Analiz ve İnceleme Mesleği",
+    "location_or_function": "Araştırma merkezlerinde, arşivlerde ve sahada bilgi toplar ve raporlar hazırlar.",
+    "distinctive_feature": "Tek bir kaynakla yetinmez, farklı kanıtları birleştirerek doğru sonuca ulaşana kadar iz sürer.",
+    "fascinating_detail": "Bazı doğa incelemelerinde ekipler bir kuşun göç yolunu çözmek için on yıldan uzun süre aynı verileri kaydeder."
+  },
+  {
+    "tr": "Dedektif",
+    "en": "Detective",
+    "ku": "Dedektîf",
+    "description": "Gizemli olayları ve çözülmemiş vakaları küçük ipuçlarını birleştirerek aydınlatan araştırmacıdır. Dikkatli gözlemleriyle kimsenin fark etmediği ayrıntıları yakalar.",
+    "classification_or_origin": "Soruşturma ve Güvenlik Mesleği",
+    "location_or_function": "Olay yerlerinde ve dosyalarda iz sürer, tanıklarla görüşür ve delilleri değerlendirir.",
+    "distinctive_feature": "Parmak izi, ayak izi ve zaman çizelgesi gibi dağınık parçaları bir yapboz gibi tamamlar.",
+    "fascinating_detail": "İnsanların parmak izlerinin birbirinden tamamen farklı olduğu 19. yüzyılın sonlarında kanıtlanınca vaka çözme yöntemleri kökten değişti."
+  },
+  {
+    "tr": "Yargıç",
+    "en": "Judge",
+    "ku": "Dadger",
+    "description": "Mahkemede iki tarafı da tarafsızca dinleyip yasalara ve vicdanına göre adil karar veren hukuk insanıdır. Adaletin herkes için eşit işlemesini gözetir.",
+    "classification_or_origin": "Yargı ve Hukuk Mesleği",
+    "location_or_function": "Mahkeme salonlarında duruşmaları yönetir ve hukuki kararları açıklar.",
+    "distinctive_feature": "Hiçbir taraftan yana olmadan yalnızca kanıtlara ve hukuk kurallarına dayanarak hüküm verir.",
+    "fascinating_detail": "Adaleti temsil eden heykelin gözlerinin bağlı olması, karar verirken kişinin kimliğine değil yalnızca gerçeğe bakıldığını anlatır."
+  },
+  {
+    "tr": "Savcı",
+    "en": "Prosecutor",
+    "ku": "Dozger",
+    "description": "Suç iddialarını devlet ve toplum adına araştıran, kanıtları toplayıp mahkemeye sunan hukuk görevlisidir. Gerçeğin ortaya çıkması için soruşturmaları yönetir.",
+    "classification_or_origin": "Yargı ve Soruşturma Mesleği",
+    "location_or_function": "Adliyelerde soruşturma dosyalarını hazırlar ve duruşmalarda kamu adına görüş bildirir.",
+    "distinctive_feature": "Hem aleyhte hem lehte bütün delilleri toplayarak mahkemenin doğru karara varmasına zemin hazırlar.",
+    "fascinating_detail": "Bir olayın soruşturulması sırasında polisle yakın iş birliği yaparak hangi kanıtların inceleneceğini hukuken yönlendirir."
+  },
+  {
+    "tr": "Vali",
+    "en": "Governor",
+    "ku": "Walî",
+    "description": "Bir ilde devletin en yüksek temsilcisi olarak kamu hizmetlerinin düzenli yürümesini sağlayan yöneticidir. Eğitim, sağlık ve güvenlik kurumları arasında eşgüdüm kurar.",
+    "classification_or_origin": "Kamu Yönetimi Mesleği",
+    "location_or_function": "İl yönetim merkezlerinde çalışır, şehirdeki resmi kurumları ve acil durumları koordine eder.",
+    "distinctive_feature": "Yoğun kar yağışı veya afet gibi durumlarda il genelindeki okulları tatil etme ve kriz masası kurma yetkisine sahiptir.",
+    "fascinating_detail": "Antik Pers İmparatorluğu'nda eyaletleri yöneten kişilere 'satrap' adı verilir ve ulaklarla merkeze sürekli rapor gönderirlerdi."
+  },
+  {
+    "tr": "Belediye Başkanı",
+    "en": "Mayor",
+    "ku": "Şaredar",
+    "description": "Şehirdeki vatandaşların oylarıyla seçilen ve parklar, yollar, su ve temizlik gibi yerel hizmetleri yöneten liderdir. Yaşanan kenti daha temiz, yeşil ve konforlu kılmaya çalışır.",
+    "classification_or_origin": "Yerel Yönetim Mesleği",
+    "location_or_function": "Kent yönetim binalarında ve mahalle ziyaretlerinde şehrin ihtiyaçlarını planlar.",
+    "distinctive_feature": "Halk tarafından doğrudan seçilerek toplu taşıma, park ve kültür merkezleri gibi günlük kent hizmetlerini yürütür.",
+    "fascinating_detail": "Bazı ülkelerde kent meclisi toplantılarında söz sırasını düzenlemek için yüzyıllardır ahşap tokmak kullanma geleneği sürer."
+  },
+  {
+    "tr": "Muhtar",
+    "en": "Village head",
+    "ku": "Muxtar",
+    "description": "Bir köyün veya mahallenin sakinleri tarafından seçilen, komşuların resmi işlerine ve ortak ihtiyaçlarına yardımcı olan yerel temsilcidir. Mahalle ile kamu kurumları arasında köprü kurar.",
+    "classification_or_origin": "Mahalle ve Köy Yönetimi Mesleği",
+    "location_or_function": "Mahalle veya köy odasında ikametgâh gibi belgeleri düzenler ve sorunları yetkililere iletir.",
+    "distinctive_feature": "Büyük şehirlerde bile bir mahalledeki sokak lambasından ihtiyaç sahibi komşulara kadar en yakın takibi yapar.",
+    "fascinating_detail": "Türkiye'de ilk kadın yerel yönetici Gül Esin, 1933 yılında Aydın'da seçilerek tarihe geçmiştir."
+  },
+  {
+    "tr": "Manav",
+    "en": "Greengrocer",
+    "ku": "Fêkîfiroş",
+    "description": "Mevsimin en taze meyve ve sebzelerini rengârenk tezgâhlarda sergileyip satan esnaftır. Hangi karpuzun tatlı, hangi domatesin sulu olduğunu bir bakışta anlayabilir.",
+    "classification_or_origin": "Gıda Ticareti ve Esnaflık",
+    "location_or_function": "Mahalle dükkânlarında ve pazar tezgâhlarında taze tarım ürünleri satar.",
+    "distinctive_feature": "Tezgâhındaki ürünleri gökkuşağı gibi özenle dizer ve mevsimine göre en lezzetli çeşidi önerir.",
+    "fascinating_detail": "Mevsiminde yetişen meyveler hem güneşten daha fazla tat alır hem de uzak mesafelerden taşınmadığı için doğayı daha az yorar."
+  },
+  {
+    "tr": "Balıkçı",
+    "en": "Fisherman",
+    "ku": "Masîgir",
+    "description": "Denizlere, göllere veya nehirlere açılarak ağ ve olta yardımıyla su ürünleri avlayan deniz emekçisidir. Rüzgârı, dalgaları ve su altı sürülerinin mevsimsel yolculuklarını iyi tanır.",
+    "classification_or_origin": "Denizcilik ve Gıda Üretimi Mesleği",
+    "location_or_function": "Teknelerde ve kıyılarda ağ atar, avladığı taze ürünleri limanlara getirir.",
+    "distinctive_feature": "Güneş doğmadan sulara açılarak martıların uçuşundan bile sürülerin nerede olduğunu tahmin edebilir.",
+    "fascinating_detail": "İnsanlar yaklaşık kırk iki bin yıl önce deniz kabuklarından oydukları ilk kancalarla derin sularda avlanmaya başlamıştır."
+  },
+  {
+    "tr": "Bahçıvan",
+    "en": "Gardener",
+    "ku": "Baxçevan",
+    "description": "Çiçekleri, ağaçları ve çimleri özenle yetiştirip parkları ve bahçeleri yemyeşil tutan doğa dostudur. Bitkilerin güneşe, suya ve budamaya ne zaman ihtiyaç duyduğunu bilir.",
+    "classification_or_origin": "Peyzaj ve Bitki Bakımı Mesleği",
+    "location_or_function": "Parklarda, seralarda ve bahçelerde fide diker, toprağı havalandırır ve bitkileri korur.",
+    "distinctive_feature": "Solgun bir yaprağa bakarak bitkinin susuz mu kaldığını yoksa fazla güneş mi aldığını anlayabilir.",
+    "fascinating_detail": "Babil'in ünlü Asma Bahçeleri, antik dünyanın yedi harikasından biri olarak sulama mühendisliğiyle ün kazanmıştır."
+  },
+  {
+    "tr": "Ormancı",
+    "en": "Forester",
+    "ku": "Daristanvan",
+    "description": "Ağaçlık alanları koruyan, yangınlara karşı gözetleme yapan ve yeni fidanlar dikilmesini sağlayan doğa koruyucusudur. Yaban hayatının güvenli yuvasını gelecek nesillere aktarır.",
+    "classification_or_origin": "Doğa Koruma ve Çevre Mesleği",
+    "location_or_function": "Ağaçlık bölgelerde ve gözetleme kulelerinde doğal dengenin sürekliliğini izler.",
+    "distinctive_feature": "Hangi ağaçların yaşlandığını, hangilerinin hastalığa yakalandığını ve nereye yeni fidan dikileceğini planlar.",
+    "fascinating_detail": "Tek bir büyük ağaç, köklerindeki mantar ağları aracılığıyla çevresindeki komşu ağaçlarla besin ve uyarı sinyalleri paylaşabilir."
+  },
+  {
+    "tr": "Madenci",
+    "en": "Miner",
+    "ku": "Kanzavan",
+    "description": "Yerin derinliklerinden kömür, demir, bakır ve tuz gibi değerli doğal kaynakları çıkaran emekçidir. Başında ışıklı baretle karanlık tünellerde büyük bir dikkatle çalışır.",
+    "classification_or_origin": "Yeraltı Kaynakları ve Sanayi Mesleği",
+    "location_or_function": "Yeraltı galerilerinde ve açık ocaklarda cevher çıkarır ve taşır.",
+    "distinctive_feature": "Alnındaki kask lambası ve özel güvenlik ekipmanlarıyla güneş ışığının ulaşmadığı derinliklerde görev yapar.",
+    "fascinating_detail": "Geçmişte yeraltında zararlı gazları erken fark etmek için tünellere hassas kanarya kuşları götürülürdü; bugün ise elektronik sensörler kullanılır."
+  },
+  {
+    "tr": "İnşaat İşçisi",
+    "en": "Construction worker",
+    "ku": "Karkerê avahîsaziyê",
+    "description": "Evlerin, okulların, köprülerin ve yolların temelinden çatısına kadar yükselmesini sağlayan yapı emekçisidir. Tuğla, harç, demir ve betonla çizilmiş planları gerçeğe dönüştürür.",
+    "classification_or_origin": "Yapı ve Altyapı Mesleği",
+    "location_or_function": "Şantiyelerde binaları örer, iskele kurar ve yapı elemanlarını birleştirir.",
+    "distinctive_feature": "Baret, eldiven ve koruyucu botlarla yükseklerde ve açık havada büyük bir ekip uyumu içinde çalışır.",
+    "fascinating_detail": "Mısır'daki Büyük Piramit'in yapımı için yaklaşık iki milyon üç yüz bin devasa taş blok insan gücü ve kızaklarla taşınmıştır."
+  },
+  {
+    "tr": "Marangoz",
+    "en": "Carpenter",
+    "ku": "Dartiraş",
+    "description": "Ahşabı kesip yontarak masa, kapı, dolap ve merdiven gibi kullanışlı eşyalar üreten ustadır. Testere, rende ve zımpara ile pürüzlü keresteleri pürüzsüz ürünlere çevirir.",
+    "classification_or_origin": "Ahşap İşçiliği ve Zanaat Mesleği",
+    "location_or_function": "Atölyelerde ve yapılarda ahşap mobilya, çatı ve doğrama işleri yapar.",
+    "distinctive_feature": "Ağacın damar yönünü okuyarak tek bir çivi bile kullanmadan birbirine geçen sağlam ahşap eklemler yapabilir.",
+    "fascinating_detail": "Japonya'da yüzyıllardır uygulanan geleneksel geçme tekniğiyle yapılan bazı ahşap tapınaklarda hiç metal çivi bulunmaz."
+  },
+  {
+    "tr": "Tesisatçı",
+    "en": "Plumber",
+    "ku": "Lûlesaz",
+    "description": "Evlerde ve binalarda temiz suyun musluklara ulaşmasını, atık suların ise güvenle tahliye edilmesini sağlayan ustadır. Boru sızıntılarını ve kalorifer arızalarını onarır.",
+    "classification_or_origin": "Yapı Sistemleri ve Teknik Zanaat",
+    "location_or_function": "Binalarda su, doğalgaz ve ısıtma borularını döşer ve tamir eder.",
+    "distinctive_feature": "Duvarların ve yerlerin altında gizlenen karmaşık boru hatlarındaki en küçük damlamayı bile bulup giderir.",
+    "fascinating_detail": "Antik Roma'da su boruları kurşundan yapıldığı için bu mesleğin İngilizce adı Latince kurşun anlamına gelen 'plumbum' sözcüğünden gelir."
+  },
+  {
+    "tr": "Elektrikçi",
+    "en": "Electrician",
+    "ku": "Karebasaz",
+    "description": "Evlerin, okulların ve sokakların güvenle aydınlanmasını sağlayan enerji devrelerini kuran ve onaran teknisyendir. Kabloları, prizleri ve sigortaları kurallara uygun biçimde bağlar.",
+    "classification_or_origin": "Enerji ve Teknik Bakım Mesleği",
+    "location_or_function": "Binalarda ve şebekelerde kablolama, aydınlatma ve devre onarımı yapar.",
+    "distinctive_feature": "Yalıtkan saplı el aletleri ve kontrol kalemi kullanarak görünmeyen akımı güvenli hâle getirir.",
+    "fascinating_detail": "Bir evin duvarlarının içinde yüzlerce metre uzunluğunda bakır kablo düzenli bir ağ gibi dolaşır."
+  },
+  {
+    "tr": "Tamirci",
+    "en": "Mechanic",
+    "ku": "Tamîrkar",
+    "description": "Bozulan arabaları, bisikletleri veya makineleri inceleyip yeniden çalışır hâle getiren yetenekli ustadır. Parçaların birbiriyle nasıl uyum içinde döndüğünü çok iyi bilir.",
+    "classification_or_origin": "Bakım ve Onarım Mesleği",
+    "location_or_function": "Atölyelerde ve servislerde arızalı araç ve cihazları onarır, parça değiştirir.",
+    "distinctive_feature": "Çalışan bir motorun çıkardığı tıkırtıyı dinleyerek bile sorunun hangi parçada olduğunu tahmin edebilir.",
+    "fascinating_detail": "Eşyaları atmak yerine onarmak hem bütçeyi korur hem de dünyadaki atık miktarını büyük ölçüde azaltır."
+  },
+  {
+    "tr": "Makinist",
+    "en": "Train driver",
+    "ku": "Ajokarê trênê",
+    "description": "Trenleri ve metro araçlarını raylar üzerinde güvenle yöneten ulaşım görevlisidir. İstasyon saatlerine uyarak yüzlerce yolcuyu aynı anda hedeflerine ulaştırır.",
+    "classification_or_origin": "Demiryolu Ulaşımı Mesleği",
+    "location_or_function": "Lokomotifin ön kabininde hız, sinyalizasyon ve fren sistemlerini kontrol eder.",
+    "distinctive_feature": "Direksiyon çevirmek yerine ray sinyallerini izleyerek hız kollarını ve güçlü frenleri hassas biçimde ayarlar.",
+    "fascinating_detail": "Ağır bir yük treni yüksek hızda giderken tamamen durabilmek için bir kilometreden fazla fren mesafesine ihtiyaç duyabilir."
+  },
+  {
+    "tr": "Şoför",
+    "en": "Driver",
+    "ku": "Ajokar",
+    "description": "Otobüs, taksi, kamyon veya servis araçlarını trafik kurallarına uyarak kullanan ulaşım görevlisidir. Yolcuları okula, işe veya uzak şehirlere güvenle götürür.",
+    "classification_or_origin": "Karayolu Ulaşımı Mesleği",
+    "location_or_function": "Şehir içi ve şehirler arası yollarda araç kullanarak yolcu veya yük taşır.",
+    "distinctive_feature": "Trafik levhalarını, aynaları ve yayaları aynı anda takip ederek sakin ve dikkatli kararlar alır.",
+    "fascinating_detail": "Dünyanın ilk trafik ışığı 1868 yılında Londra'da henüz otomobiller yaygınlaşmadan atlı arabalar için kurulmuştur."
+  },
+  {
+    "tr": "Kasiyer",
+    "en": "Cashier",
+    "ku": "Kasyer",
+    "description": "Mağaza ve marketlerde seçilen ürünlerin fiyatlarını okutup ödeme işlemlerini gerçekleştiren görevlidir. Müşterileri güler yüzle karşılar ve alışverişin hızlı tamamlanmasını sağlar.",
+    "classification_or_origin": "Perakende ve Müşteri Hizmetleri Mesleği",
+    "location_or_function": "Market, mağaza ve bilet gişelerinde barkod okutur, para üstü ve fiş verir.",
+    "distinctive_feature": "Barkod okuyucu ve sayısal hesaplama becerisiyle dakikalar içinde onlarca ürünü hatasız kaydeder.",
+    "fascinating_detail": "Dünyada barkodu ilk kez okutulan ürün, 1974 yılında ABD'deki bir markette satılan onlu bir paket sakız olmuştur."
+  },
+  {
+    "tr": "Garson",
+    "en": "Waiter",
+    "ku": "Garson",
+    "description": "Kafe ve lokantalarda misafirlere menüyü sunan, siparişleri alıp yemekleri özenle masaya getiren görevlidir. Konukların keyifli ve rahat bir yemek deneyimi yaşamasını sağlar.",
+    "classification_or_origin": "Yiyecek İçecek ve Konaklama Mesleği",
+    "location_or_function": "Restoran, kafe ve otel salonlarında servis yapar ve masaları düzenler.",
+    "distinctive_feature": "Dolu bir tepsiyi tek eliyle dengede tutarak kalabalık masalar arasında dökmeden ilerleyebilir.",
+    "fascinating_detail": "Fransa'nın Paris kentinde her yıl tepsi üzerinde dolu bardaklarla dökmeden hızlı yürüme yarışı düzenlenir."
+  },
+  {
+    "tr": "Barmen",
+    "en": "Bartender",
+    "ku": "Barmen",
+    "description": "Kafe ve otel tezgâhlarında farklı meyve suları, şuruplar ve buzlarla özenli içecek karışımları hazırlayan servis uzmanıdır. İçeceklerin tadını olduğu kadar görsel sunumunu da dengeler.",
+    "classification_or_origin": "İçecek Hazırlama ve Servis Mesleği",
+    "location_or_function": "Otel, restoran ve kafe içecek tezgâhlarında soğuk ve sıcak karışımlar hazırlar.",
+    "distinctive_feature": "Ölçü kapları ve çalkalama kabıyla ekşi, tatlı ve ferah aromaları tam oranında birleştirir.",
+    "fascinating_detail": "Alkolsüz meyveli ve taze naneli karışımlara dünya genelinde 'mocktail' adı verilir."
+  },
+  {
+    "tr": "Kuaför",
+    "en": "Hairdresser",
+    "ku": "Kuafor",
+    "description": "Saçları yıkayan, kesen, şekillendiren ve özenli bakım uygulamaları yapan stil uzmanıdır. Özel günlerde örgü, topuz ve yaratıcı tasarımlarla insanların kendini harika hissetmesine yardım eder.",
+    "classification_or_origin": "Kişisel Bakım ve Stil Mesleği",
+    "location_or_function": "Güzellik ve saç bakım salonlarında kesim, fön ve şekillendirme yapar.",
+    "distinctive_feature": "Saçın yapısına göre doğru tarak, makas ve bakım tekniğini seçerek estetik modeller oluşturur.",
+    "fascinating_detail": "İnsan saçı o kadar dayanıklıdır ki tek bir saç teli yaklaşık yüz gram ağırlığı kopmadan taşıyabilir."
+  },
+  {
+    "tr": "Makyöz",
+    "en": "Makeup artist",
+    "ku": "Makyoz",
+    "description": "Tiyatro, sinema ve özel etkinliklerde yüz boyama ve kozmetik teknikleriyle farklı görünümler oluşturan sanatçıdır. Bir oyuncuyu dakikalar içinde yaşlandırabilir veya masalsı bir kahramana dönüştürebilir.",
+    "classification_or_origin": "Sahne, Moda ve Kozmetik Mesleği",
+    "location_or_function": "Film setlerinde, tiyatro kulislerinde ve stüdyolarda yüz tasarımı uygular.",
+    "distinctive_feature": "Işık, gölge ve renk bilgisini fırçalarla yüz hatlarına uygulayarak bambaşka karakterler yaratır.",
+    "fascinating_detail": "Sinema filmlerinde fantastik yaratıkların yüzlerini hazırlamak bazen dört saatten uzun süren özel silikon kalıplar gerektirir."
+  },
+  {
+    "tr": "Ayakkabıcı",
+    "en": "Shoemaker",
+    "ku": "Pêlavsaz",
+    "description": "Ayaklarımızı soğuktan ve sert zeminlerden koruyan giyecekleri üreten veya yıpranan tabanları onaran zanaatkârdır. Deri, kumaş ve dayanıklı dikişlerle rahat kalıplar hazırlar.",
+    "classification_or_origin": "Giyim ve Geleneksel Zanaat Mesleği",
+    "location_or_function": "Atölyelerde ve tamir dükkânlarında dikim, taban yenileme ve bakım yapar.",
+    "distinctive_feature": "Sağ ve sol kalıpları ayağın anatomisine göre şekillendirerek uzun yürüyüşlerde rahatlık sağlar.",
+    "fascinating_detail": "Ermenistan'daki bir mağarada bulunan ve yaklaşık beş bin beş yüz yıllık olduğu belirlenen deri çarık, dünyanın bilinen en eski örneğidir."
+  },
+  {
+    "tr": "Saatçi",
+    "en": "Watchmaker",
+    "ku": "Saetsaz",
+    "description": "Zamanı ölçen mekanik ve pilli aletlerin içindeki minicik çarkları onaran ve ayarlayan hassas ustadır. Gözüne taktığı büyüteçle toplu iğne başından küçük vidalarla çalışır.",
+    "classification_or_origin": "Hassas Mekanik ve Zanaat Mesleği",
+    "location_or_function": "Tamir atölyelerinde ve dükkânlarda pil değiştirir, dişli ve yay mekanizmalarını onarır.",
+    "distinctive_feature": "Titremeyen elleri ve özel cımbızlarıyla bir pirinç tanesi kadar küçük dişlileri yerine oturtur.",
+    "fascinating_detail": "Karmaşık bir mekanik zaman ölçerin içinde üç yüzden fazla minicik hareketli parça uyum içinde çalışabilir."
+  },
+  {
+    "tr": "Kuyumcu",
+    "en": "Jeweler",
+    "ku": "Zêringer",
+    "description": "Altın, gümüş ve değerli taşları ince işçilikle işleyerek yüzük, kolye ve bilezik gibi takılar yapan veya satan ustadır. Madenlerin ayarını ve taşların parlaklığını büyük bir özenle inceler.",
+    "classification_or_origin": "Takı Tasarımı ve Maden Zanaatı",
+    "location_or_function": "Atölyelerde ve çarşı dükkânlarında takı üretir, onarır ve değerini ölçer.",
+    "distinctive_feature": "Hassas teraziler ve büyüteçler kullanarak çok değerli metalleri miligram düzeyinde ölçüp şekillendirir.",
+    "fascinating_detail": "Altın o kadar yumuşak ve dövülebilir bir metaldir ki yalnızca bir gramı incecik bir tel hâlinde iki kilometreden fazla uzatılabilir."
+  },
+  {
+    "tr": "Fotoğrafçı",
+    "en": "Photographer",
+    "ku": "Wênekêş",
+    "description": "Işığı, açıyı ve doğru anı yakalayarak unutulmaz kareler kaydeden görsel sanatçıdır. Doğadaki nadir bir kuşu ya da bir ailenin en mutlu gülümsemesini ölümsüzleştirebilir.",
+    "classification_or_origin": "Görsel Sanatlar ve Medya Mesleği",
+    "location_or_function": "Stüdyolarda, doğada ve etkinliklerde objektif kullanarak görüntüler çeker.",
+    "distinctive_feature": "Saniyenin binde biri kadar kısa bir anı doğru ışık ve kadrajla kalıcı bir hatıraya dönüştürür.",
+    "fascinating_detail": "1826 yılında çekilen dünyanın ilk kalıcı görüntüsünün oluşması için objektif yaklaşık sekiz saat boyunca açık kalmıştı."
+  },
+  {
+    "tr": "Kameraman",
+    "en": "Camera operator",
+    "ku": "Kameraman",
+    "description": "Filmler, belgeseller ve televizyon yayınları için hareketli görüntüleri kaydeden teknik sanatçıdır. Ağır çekim ekipmanlarını omuzda veya raylar üzerinde sarsmadan yönlendirir.",
+    "classification_or_origin": "Sinema ve Televizyon Mesleği",
+    "location_or_function": "Film setlerinde, stüdyolarda ve canlı yayınlarda hareketli sahneleri çeker.",
+    "distinctive_feature": "Hızlı hareket eden sahnelerde bile odağı kaybetmeden akıcı ve dengeli görüntüler elde eder.",
+    "fascinating_detail": "Bazı vahşi yaşam belgesellerinde tek bir on saniyelik doğa görüntüsü yakalayabilmek için haftalarca gizli çadırlarda beklenir."
+  },
+  {
+    "tr": "Yönetmen",
+    "en": "Film director",
+    "ku": "Derhêner",
+    "description": "Bir filmin, dizinin veya tiyatro oyununun başından sonuna kadar nasıl görüneceğini ve anlatılacağını planlayan yaratıcı liderdir. Oyuncular, ışıkçılar ve müzisyenler arasında uyum kurar.",
+    "classification_or_origin": "Sinema ve Sahne Sanatları Mesleği",
+    "location_or_function": "Film setlerinde ve tiyatro provalarında sahneleri kurgular ve ekibe yön verir.",
+    "distinctive_feature": "Kâğıt üzerindeki yazılı sahneleri hayalinde canlandırıp kamera açıları ve oyunculukla beyaz perdeye taşır.",
+    "fascinating_detail": "Çekim başlamadan önce şaklatılan siyah-beyaz klaket, görüntü ile ses kaydını kurgu masasında milisaniyesi milisaniyesine eşleştirmeye yarar."
+  },
+  {
+    "tr": "Senarist",
+    "en": "Screenwriter",
+    "ku": "Senarîst",
+    "description": "Filmlerin, çizgi filmlerin ve dizilerin olay örgüsünü, sahne akışını ve karakter konuşmalarını yazan hikâye mimarıdır. Ekranda izlediğimiz her serüven önce onun kaleminden çıkar.",
+    "classification_or_origin": "Sinema ve Yazarlık Mesleği",
+    "location_or_function": "Yapım ofislerinde ve çalışma masasında sahne taslakları ve diyaloglar yazar.",
+    "distinctive_feature": "Anlatıyı yalnızca sözcüklerle değil, karakterin ne yapıp kameranın ne göreceğini düşünerek yazar.",
+    "fascinating_detail": "Standart biçimde yazılmış bir film metninde her bir sayfa, ekranda yaklaşık bir dakikalık görüntüye karşılık gelir."
+  },
+  {
+    "tr": "Editör",
+    "en": "Editor",
+    "ku": "Edîtor",
+    "description": "Kitapları, dergileri, haberleri veya videoları yayımlanmadan önce gözden geçirip dil, doğruluk ve akıcılık açısından mükemmelleştiren uzmandır. Eserin okura en anlaşılır hâliyle ulaşmasını sağlar.",
+    "classification_or_origin": "Yayıncılık ve Medya Mesleği",
+    "location_or_function": "Yayınevlerinde, gazetelerde ve dijital medya ofislerinde içerikleri düzenler.",
+    "distinctive_feature": "Metindeki yazım hatalarını, bilgi eksiklerini ve anlatım kopukluklarını keskin bir dikkatle yakalar.",
+    "fascinating_detail": "Bir çocuk kitabı basılmadan önce metni ve çizimleri genellikle en az üç dört kez baştan sona kontrol edilir."
+  },
+  {
+    "tr": "Gazeteci",
+    "en": "Journalist",
+    "ku": "Rojnameger",
+    "description": "Dünyada ve çevremizde yaşanan önemli gelişmeleri araştırıp doğrularak topluma aktaran iletişimcidir. İnsanların olup bitenlerden doğru ve tarafsız biçimde haberdar olmasını sağlar.",
+    "classification_or_origin": "Basın ve İletişim Mesleği",
+    "location_or_function": "Haber merkezlerinde ve sahada bilgi toplar, röportaj yapar ve haber yazar.",
+    "distinctive_feature": "Bir olayı aktarırken 'ne, nerede, ne zaman, nasıl, neden ve kim' sorularının yanıtlarını eksiksiz arar.",
+    "fascinating_detail": "Dünyanın ilk düzenli basılı haber kâğıtları 1605 yılında Avrupa'da haftalık olarak dağıtılmaya başlamıştır."
+  },
+  {
+    "tr": "Muhabir",
+    "en": "Reporter",
+    "ku": "Nûçegihan",
+    "description": "Haberin yaşandığı yere bizzat giderek olayları yerinde gözlemleyen ve tanıklarla konuşan saha gazetecisidir. Kimi zaman bir spor salonundan, kimi zaman uzak bir dağ köyünden canlı yayın yapar.",
+    "classification_or_origin": "Basın ve Saha Haberciliği Mesleği",
+    "location_or_function": "Olay yerlerinde mikrofonu ve not defteriyle doğrudan bilgi aktarır.",
+    "distinctive_feature": "Gelişmelerin tam merkezinde bulunarak sıcak bilgileri hızlı ve anlaşılır şekilde stüdyoya ulaştırır.",
+    "fascinating_detail": "Telefon ve internet icat edilmeden önce uzak cephelerden gelen haberler telgraf hatlarıyla veya posta güvercinleriyle merkeze ulaştırılırdı."
+  },
+  {
+    "tr": "Sunucu",
+    "en": "Television presenter",
+    "ku": "Pêşkêşvan",
+    "description": "Televizyon programlarını, yarışmaları veya sahne etkinliklerini yöneten ve konuklarla sohbet eden iletişimcidir. Enerjisi ve akıcı konuşmasıyla izleyicileri ekran başında tutar.",
+    "classification_or_origin": "Yayıncılık ve Sahne İletişimi Mesleği",
+    "location_or_function": "Televizyon stüdyolarında ve etkinlik sahnelerinde program akışını yönlendirir.",
+    "distinctive_feature": "Canlı yayında beklenmedik bir durum yaşansa bile soğukkanlılığını koruyup sohbeti akıcı sürdürür.",
+    "fascinating_detail": "Stüdyoda kulağa takılan minicik gizli kulaklık sayesinde reji odasından sürenin kaç saniye kaldığı anlık olarak bildirilir."
+  },
+  {
+    "tr": "Spiker",
+    "en": "News presenter",
+    "ku": "Bêjer",
+    "description": "Haber bültenlerini veya spor karşılaşmalarını doğru telaffuz, net vurgu ve etkileyici bir ses tonuyla aktaran yayıncıdır. Dilin kurallarını kusursuz kullanmak için özel diksiyon eğitimi alır.",
+    "classification_or_origin": "Radyo ve Televizyon Yayıncılığı",
+    "location_or_function": "Radyo ve televizyon stüdyolarında haber bültenlerini ve maç anlatımlarını seslendirir.",
+    "distinctive_feature": "Hızlı akan cümleleri tek bir heceyi bile yutmadan temiz ve anlaşılır bir tonlamayla okuyabilir.",
+    "fascinating_detail": "Kamera merceğinin önündeki yarı saydam ekrana yansıtılan akan metin, doğrudan izleyicinin gözüne bakarak konuşmayı mümkün kılar."
+  },
+  {
+    "tr": "Çevirmen",
+    "en": "Translator",
+    "ku": "Wergêr",
+    "description": "Kitapları, konuşmaları veya filmleri bir dilden başka bir dile anlamını ve duygusunu koruyarak aktaran dil uzmanıdır. Farklı kültürlerden insanların birbirini anlamasına köprü olur.",
+    "classification_or_origin": "Dil Bilimi ve İletişim Mesleği",
+    "location_or_function": "Yayınevlerinde, konferans salonlarında ve uluslararası toplantılarda diller arası aktarım yapar.",
+    "distinctive_feature": "Yalnızca kelimeleri değil, deyimleri ve kültürel ince anlamları da başka bir dilde yeniden canlandırır.",
+    "fascinating_detail": "Eş zamanlı çalışan konferans uzmanları, konuşmacıyı dinlerken yalnızca iki üç saniye gecikmeyle başka bir dilde aynı anda konuşabilir."
+  },
+  {
+    "tr": "Rehber",
+    "en": "Tour guide",
+    "ku": "Rêber",
+    "description": "Müzeleri, antik kentleri ve doğal güzellikleri gezen ziyaretçilere yerlerin tarihini ve hikâyelerini anlatan kültür elçisidir. Bir taş kalıntıyı bile canlı bir tarih dersine dönüştürebilir.",
+    "classification_or_origin": "Turizm ve Kültür Mesleği",
+    "location_or_function": "Ören yerlerinde, müzelerde ve şehir turlarında gruplara yol gösterir ve bilgi verir.",
+    "distinctive_feature": "Birden fazla yabancı dil konuşarak geniş kalabalıkları kaybetmeden keyifli hikâyelerle yönlendirir.",
+    "fascinating_detail": "Kalabalık meydanlarda grubun kendisini kolayca takip edebilmesi için sık sık renkli bir şemsiye ya da küçük bir bayrak taşır."
+  },
+  {
+    "tr": "Resepsiyonist",
+    "en": "Receptionist",
+    "ku": "Pêşwazîkar",
+    "description": "Otel, hastane veya iş yerlerinin girişinde konukları güler yüzle karşılayan ilk iletişim görevlisidir. Oda kayıtlarını yapar, soruları yanıtlar ve misafirleri doğru yerlere yönlendirir.",
+    "classification_or_origin": "Konaklama ve Misafir İlişkileri Mesleği",
+    "location_or_function": "Otellerin ve kurumların danışma masasında kayıt, telefon ve yönlendirme işlerini yürütür.",
+    "distinctive_feature": "Bir binaya adım atan herkesin ilk karşılaştığı güler yüzlü ve düzenli bilgi merkezi olarak görev yapar.",
+    "fascinating_detail": "Büyük uluslararası otellerde giriş masası yılın üç yüz altmış beş günü, gece yarısı bile hiç kapanmadan hizmet verir."
+  },
+  {
+    "tr": "Muhasebeci",
+    "en": "Accountant",
+    "ku": "Jimêryar",
+    "description": "Şirketlerin ve kurumların gelirlerini, giderlerini ve bütçelerini düzenli biçimde kaydedip denetleyen finans uzmanıdır. Rakamların hatasız tutulmasını sağlayarak işlerin sağlıklı yürümesine yardım eder.",
+    "classification_or_origin": "Finans ve İşletme Mesleği",
+    "location_or_function": "Ofislerde ve şirketlerde faturaları, vergileri ve mali tabloları düzenler.",
+    "distinctive_feature": "Kuruşu kuruşuna dengelenen kayıtlarla bir kurumun ne kadar kazandığını ve harcadığını şeffaf biçimde gösterir.",
+    "fascinating_detail": "Mezopotamya'da bulunan en eski yazılı kil tabletlerin büyük çoğunluğu şiir değil, tahıl ve hayvan sayımlarını tutan hesap kayıtlarıydı."
+  },
+  {
+    "tr": "Ekonomist",
+    "en": "Economist",
+    "ku": "Aborînas",
+    "description": "Ülkelerin ve insanların sınırlı kaynakları nasıl ürettiğini, paylaştığını ve tükettiğini inceleyen bilim insanıdır. Fiyatlar, üretim ve büyüme eğilimlerini analiz ederek geleceğe yönelik öngörüler sunar.",
+    "classification_or_origin": "Sosyal Bilimler ve Ekonomi Mesleği",
+    "location_or_function": "Üniversitelerde, bankalarda ve araştırma kurumlarında ekonomik verileri inceler.",
+    "distinctive_feature": "Grafikler ve istatistikler yardımıyla bir kararın toplumun geçimini nasıl etkileyeceğini önceden tahmin etmeye çalışır.",
+    "fascinating_detail": "Bu alanın adı, Antik Yunanca'da 'ev yönetimi' anlamına gelen 'oikonomia' sözcüğünden türemiştir."
+  },
+  {
+    "tr": "Bankacı",
+    "en": "Banker",
+    "ku": "Bankavan",
+    "description": "İnsanların birikimlerini güvenle saklamasına, para transferi yapmasına ve projeleri için finansman bulmasına yardımcı olan görevlidir. Tasarruf ve ödeme işlemlerini düzenli biçimde yürütür.",
+    "classification_or_origin": "Finans ve Bankacılık Mesleği",
+    "location_or_function": "Finans şubelerinde ve merkez ofislerde hesap, kredi ve ödeme işlemlerini yönetir.",
+    "distinctive_feature": "Güvenilirlik ve yüksek dikkatle milyonlarca sayısal işlemin hatasız gerçekleşmesini sağlar.",
+    "fascinating_detail": "Orta Çağ İtalya'sında para değiştiren tüccarlar işlemlerini meydandaki ahşap sıralar yani 'banca' üzerinde yaptığı için bu kurumun adı oradan gelir."
+  },
+  {
+    "tr": "Sigortacı",
+    "en": "Insurance agent",
+    "ku": "Sîgortavan",
+    "description": "Ev, araba veya sağlık gibi değerli varlıkları beklenmedik kazalara ve doğal afetlere karşı güvence altına alan danışmandır. Zor günlerde maddi kayıpların karşılanması için poliçeler hazırlar.",
+    "classification_or_origin": "Finans ve Risk Yönetimi Mesleği",
+    "location_or_function": "Acentelerde ve şirket ofislerinde risk değerlendirmesi yapar ve güvence planları sunar.",
+    "distinctive_feature": "Olası aksilikleri önceden hesaplayarak insanların geleceğe daha huzurlu bakmasına destek olur.",
+    "fascinating_detail": "Bilinen en eski güvence sözleşmeleri, fırtınalı denizlere açılan ticaret gemilerinin yükünü korumak için yaklaşık dört bin yıl önce Babil'de yapılmıştır."
+  },
+  {
+    "tr": "Emlakçı",
+    "en": "Real estate agent",
+    "ku": "Emlakfiroş",
+    "description": "Yeni bir ev, arsa veya iş yeri arayanlarla mülkünü satmak ya da kiralamak isteyenleri buluşturan danışmandır. Mahalleleri, binaların özelliklerini ve piyasa değerlerini yakından tanır.",
+    "classification_or_origin": "Gayrimenkul ve Danışmanlık Mesleği",
+    "location_or_function": "Danışmanlık ofislerinde ve sahada evleri gezdirir, alım satım süreçlerine aracılık eder.",
+    "distinctive_feature": "Bir ailenin ihtiyacına göre güneş alan, okula yakın ve bütçeye uygun yuvayı bulmakta ustadır.",
+    "fascinating_detail": "Bir yapının değerini belirleyen en önemli üç kuralın her zaman konum, konum ve yine konum olduğu söylenir."
+  },
+  {
+    "tr": "Pazarlamacı",
+    "en": "Marketer",
+    "ku": "Bazarvan",
+    "description": "Yeni bir ürünün veya fikrin insanlara en doğru ve ilgi çekici biçimde tanıtılmasını planlayan iletişim uzmanıdır. İnsanların neye ihtiyaç duyduğunu araştırarak yaratıcı kampanyalar tasarlar.",
+    "classification_or_origin": "Ticaret ve İletişim Mesleği",
+    "location_or_function": "Şirketlerde ve ajanslarda araştırma, reklam ve marka stratejileri geliştirir.",
+    "distinctive_feature": "Bir ürünün ambalaj renginden sloganına kadar insanların dikkatini çekecek ayrıntıları özenle seçer.",
+    "fascinating_detail": "Tarihin bilinen en eski reklamı, antik Pompei kentinin duvarlarına boyayla yazılmış bir gladyatör gösterisi duyurusudur."
+  },
+  {
+    "tr": "Müdür",
+    "en": "Manager",
+    "ku": "Rêveber",
+    "description": "Bir okulun, fabrikanın veya şirketin hedeflerine ulaşması için çalışanları koordine eden ve kararlar alan yöneticidir. Ekibin uyum içinde ve verimli çalışması için planlar yapar.",
+    "classification_or_origin": "Yönetim ve Organizasyon Mesleği",
+    "location_or_function": "Kurumlarda, okullarda ve işletmelerde iş akışını planlar ve ekibe liderlik eder.",
+    "distinctive_feature": "Farklı görevlerdeki insanların yeteneklerini birleştirerek büyük işlerin zamanında bitmesini sağlar.",
+    "fascinating_detail": "İyi bir lider, bir orkestra şefi gibi kendisi bütün çalgıları çalmak yerine herkesin aynı uyumda çalmasına rehberlik eder."
+  },
+  {
+    "tr": "Asistan",
+    "en": "Assistant",
+    "ku": "Alîkar",
+    "description": "Bir uzmanın, yöneticinin veya öğretim üyesinin günlük işlerini kolaylaştıran ve projelerde ona destek olan yardımcıdır. Hazırlık, araştırma ve planlama süreçlerinde önemli sorumluluklar üstlenir.",
+    "classification_or_origin": "Destek ve Organizasyon Mesleği",
+    "location_or_function": "Ofislerde, kliniklerde ve üniversitelerde işleri takip eder ve hazırlık yapar.",
+    "distinctive_feature": "Pek çok ayrıntıyı aynı anda akılda tutarak ekibin aksamadan ilerlemesine katkı sağlar.",
+    "fascinating_detail": "Büyük keşifler ve filmler genellikle tek bir kişinin değil, arka planda titizlikle destek veren yardımcılarla dolu ekiplerin başarısıdır."
+  },
+  {
+    "tr": "Sekreter",
+    "en": "Secretary",
+    "ku": "Sekreter",
+    "description": "Bir kurumda yazışmaları, randevu takvimlerini, telefonları ve belgeleri düzenli biçimde yöneten ofis görevlisidir. Bilgi akışının karışmadan doğru kişilere ulaşmasını sağlar.",
+    "classification_or_origin": "Büro Yönetimi ve İletişim Mesleği",
+    "location_or_function": "Ofislerde toplantı ayarlar, evrakları dosyalar ve iletişimi koordine eder.",
+    "distinctive_feature": "Karmaşık programları düzenli bir takvime dönüştürerek hiçbir önemli buluşmanın unutulmamasını sağlar.",
+    "fascinating_detail": "Bu kelimenin kökeni Latince 'sır' anlamına gelen 'secretum' sözcüğünden gelir; çünkü eskiden en gizli devlet mektuplarını güvenilir kâtipler yazardı."
+  },
+  {
+    "tr": "Güvenlik Görevlisi",
+    "en": "Security guard",
+    "ku": "Pasevanê ewlehiyê",
+    "description": "Okul, hastane, müze veya alışveriş merkezi gibi alanlarda düzeni ve emniyeti koruyan dikkatli çalışandır. Giriş çıkışları izler ve tehlikeli bir durum oluşmadan önlem alır.",
+    "classification_or_origin": "Koruma ve Emniyet Mesleği",
+    "location_or_function": "Bina girişlerinde, kameralı izleme odalarında ve tesis çevrelerinde nöbet tutar.",
+    "distinctive_feature": "Keskin gözlem yeteneğiyle olağan dışı hareketleri erkenden fark edip ziyaretçileri emniyetle yönlendirir.",
+    "fascinating_detail": "Dünyanın en ünlü müzelerindeki paha biçilmez tablolar, hem özel eğitimli koruma ekipleri hem de görünmez lazer sensörleriyle korunur."
+  },
+  {
+    "tr": "Temizlikçi",
+    "en": "Cleaner",
+    "ku": "Paqijker",
+    "description": "Okulları, hastaneleri, ofisleri ve ortak yaşam alanlarını hijyenik, parlak ve sağlıklı tutan değerli emekçidir. Mikropların yayılmasını önleyerek herkesin rahat nefes almasını sağlar.",
+    "classification_or_origin": "Hijyen ve Tesis Bakımı Mesleği",
+    "location_or_function": "Binalarda zeminleri, camları ve ortak alanları özenle dezenfekte eder ve düzenler.",
+    "distinctive_feature": "Doğru malzemeleri doğru yüzeylerde kullanarak yaşam alanlarını tertemiz ve güvenli hâle getirir.",
+    "fascinating_detail": "Hastanelerde yüzey hijyeni, enfeksiyonların yayılmasını engellemede tıbbi cihazlar kadar hayati bir rol oynar."
+  },
+  {
+    "tr": "Çöpçü",
+    "en": "Sanitation worker",
+    "ku": "Paqijkera kolanan",
+    "description": "Sokakları süpürüp evlerden çıkan atıkları düzenli olarak toplayarak şehirlerin temiz ve sağlıklı kalmasını sağlayan kahramandır. Geri dönüşümün ilk adımında da büyük rol oynar.",
+    "classification_or_origin": "Çevre ve Kent Hijyeni Mesleği",
+    "location_or_function": "Mahalle sokaklarında ve caddelerde atıkları toplar, çevreyi pırıl pırıl tutar.",
+    "distinctive_feature": "Yağmur, kar ya da sıcak demeden sabahın ilk ışıklarıyla kentleri tertemiz bir güne hazırlar.",
+    "fascinating_detail": "Bir büyük şehirde atık toplama hizmeti yalnızca birkaç gün aksasa sokaklar hızla yaşanmaz hâle gelir; bu yüzden kent sağlığının görünmez koruyucularıdır."
+  },
+  {
+    "tr": "Postacı",
+    "en": "Mail carrier",
+    "ku": "Postevan",
+    "description": "Mektupları, kartpostalları ve resmi gönderileri uzak şehirlerden getirip sahiplerinin kapısına ulaştıran görevlidir. İnsanlar arasındaki yazılı bağların canlı kalmasını sağlar.",
+    "classification_or_origin": "Haberleşme ve Dağıtım Mesleği",
+    "location_or_function": "Mahalle sokaklarında ve dağıtım merkezlerinde adreslere göre gönderi teslim eder.",
+    "distinctive_feature": "Bölgesindeki her sokağın ve kapı numarasının yerini haritaya bakmadan ezbere bilebilir.",
+    "fascinating_detail": "1840 yılında İngiltere'de ilk yapışkanlı mektup pulu 'Penny Black' basıldığında uzaklara zarf göndermek herkes için çok daha kolay ve ucuz hâle geldi."
+  },
+  {
+    "tr": "Kurye",
+    "en": "Courier",
+    "ku": "Kurye",
+    "description": "Paketleri, siparişleri veya acil belgeleri bisiklet, motosiklet ya da araçla kısa sürede adrese teslim eden hızlı dağıtıcıdır. Şehir içi sokakları verimli biçimde kullanarak zamandan tasarruf sağlar.",
+    "classification_or_origin": "Lojistik ve Hızlı Teslimat Mesleği",
+    "location_or_function": "Şehir sokaklarında mağazalardan ve depolardan aldığı paketleri kapıya ulaştırır.",
+    "distinctive_feature": "Kaskı, taşıma çantası ve akıllı rota bilgisiyle paketleri hasarsız ve dakik biçimde ulaştırır.",
+    "fascinating_detail": "Antik İnka İmparatorluğu'nda 'Chasqui' adı verilen koşucu ulaklar, dağ yollarında bayrak yarışı gibi mesaj taşıyarak günde iki yüz kırk kilometre yol alabiliyordu."
+  },
+  {
+    "tr": "Hostes",
+    "en": "Flight attendant",
+    "ku": "Hostes",
+    "description": "Uçak, tren veya gemi yolculuklarında yolcuların güvenliğini ve konforunu sağlayan kabin görevlisidir. Acil durum kurallarını anlatır, ikram yapar ve uçuş boyunca herkese destek olur.",
+    "classification_or_origin": "Havacılık ve Yolcu Hizmetleri Mesleği",
+    "location_or_function": "Uçak kabinlerinde yolcuları karşılar, güvenlik kontrolleri yapar ve servis sunar.",
+    "distinctive_feature": "Güler yüzlü servisinin arkasında ilk yardım, yangın söndürme ve acil tahliye konusunda sıkı bir eğitim vardır.",
+    "fascinating_detail": "Dünyanın ilk kabin görevlileri 1930 yılında uçuş korkusu olan yolcuları rahatlatmak için özellikle hemşireler arasından seçilmişti."
+  },
+  {
+    "tr": "Dalgıç",
+    "en": "Diver",
+    "ku": "Nokvan",
+    "description": "Özel tüp, palet ve maskeyle suyun derinliklerine inerek bilimsel araştırma, su altı onarımı veya kurtarma yapan uzmandır. Mercan resiflerini, batıkları ve gizemli deniz canlılarını yakından gözlemler.",
+    "classification_or_origin": "Su Altı Araştırma ve Teknik Meslek",
+    "location_or_function": "Denizlerde, göllerde ve limanlarda su altında inceleme, bakım ve keşif yapar.",
+    "distinctive_feature": "Su altında konuşamadığı için ekip arkadaşlarıyla uluslararası el işaretleriyle anlaşır.",
+    "fascinating_detail": "Derin sulardan yüzeye çok hızlı çıkılmaması gerekir; vücudun basınç değişimine alışması için belirli derinliklerde mola verilir."
+  },
+  {
+    "tr": "Cankurtaran",
+    "en": "Lifeguard",
+    "ku": "Xilaskarê avê",
+    "description": "Plajlarda ve yüzme havuzlarında yüzen insanları dikkatle izleyip suda tehlike yaşayanlara anında yardıma koşan kurtarıcıdır. Güçlü yüzme ve ilk yardım becerilerine sahiptir.",
+    "classification_or_origin": "Su Güvenliği ve Kurtarma Mesleği",
+    "location_or_function": "Kumsallarda, gözetleme kulelerinde ve havuz kenarlarında nöbet tutar.",
+    "distinctive_feature": "Yüksek gözetleme sandalyesinden dalgaları ve akıntıları izleyerek en küçük yardım sinyalini anında fark eder.",
+    "fascinating_detail": "Kıyıdaki tehlikeli çeken akıntıları önceden görebilmek için su yüzeyindeki renk ve köpük farklılıklarını okumayı öğrenirler."
+  },
+  {
+    "tr": "Antrenör",
+    "en": "Coach",
+    "ku": "Rahêner",
+    "description": "Sporcuların yeteneklerini geliştirmesi, güçlenmesi ve takım ruhu kazanması için çalışma programları hazırlayan eğitmendir. Maç sırasında taktik belirleyerek oyunculara moral verir.",
+    "classification_or_origin": "Spor Eğitimi ve Liderlik Mesleği",
+    "location_or_function": "Sahalarda, spor salonlarında ve pistlerde idman yönetir ve strateji kurar.",
+    "distinctive_feature": "Her oyuncunun güçlü ve zayıf yönlerini analiz ederek doğru idmanla en iyi performansını ortaya çıkarır.",
+    "fascinating_detail": "Saha kenarından verdiği taktikler kadar, sporcular kaybettiğinde onları yeniden motive edebilmesi de büyük başarıların anahtarıdır."
+  },
+  {
+    "tr": "Hakem",
+    "en": "Referee",
+    "ku": "Hakem",
+    "description": "Spor karşılaşmalarında oyunun kurallara uygun, adil ve güvenli biçimde oynanmasını sağlayan tarafsız görevlidir. Düdüğü ve kartlarıyla kararlarını saniyeler içinde verir.",
+    "classification_or_origin": "Spor Yönetimi ve Adalet Mesleği",
+    "location_or_function": "Stadyumlarda, kortlarda ve salonlarda maçları yönetir ve kuralları uygular.",
+    "distinctive_feature": "Tüm heyecanlı tezahüratlara rağmen tarafsız kalır ve hızlı hareketleri anlık olarak değerlendirir.",
+    "fascinating_detail": "Futbolda sarı ve kırmızı kart fikri 1966'da bir trafik ışığından ilham alınarak ortaya çıkmış ve tüm dillerde anlaşılan bir sembol olmuştur."
+  },
+  {
+    "tr": "Sporcu",
+    "en": "Athlete",
+    "ku": "Werzişvan",
+    "description": "Düzenli egzersiz ve disiplinli çalışmayla bedensel yeteneklerini geliştirip yarışmalara katılan kişidir. Sağlıklı beslenme, azim ve centilmenlik onun en önemli ilkeleridir.",
+    "classification_or_origin": "Beden Eğitimi ve Yarışma Mesleği",
+    "location_or_function": "Spor tesislerinde, sahalarda ve olimpiyatlarda yarışır ve antrenman yapar.",
+    "distinctive_feature": "Her gün tekrarladığı sabırlı çalışmalar sayesinde vücudunun hızını, dengesini ve dayanıklılığını sınırlarına taşır.",
+    "fascinating_detail": "Düzenli hareket etmek yalnızca kasları değil, beyinde mutluluk ve odaklanmayı artıran doğal maddelerin salgılanmasını da destekler."
+  },
+  {
+    "tr": "Futbolcu",
+    "en": "Football player",
+    "ku": "Futbolîst",
+    "description": "Yeşil sahada takım arkadaşlarıyla paslaşarak topu rakip kaleye göndermeye çalışan profesyonel sporcudur. Hızlı koşu, keskin ayak tekniği ve yüksek takım uyumu gerektirir.",
+    "classification_or_origin": "Takım Sporu Mesleği",
+    "location_or_function": "Çim sahalarda ve stadyumlarda lig ve turnuva maçlarına çıkar.",
+    "distinctive_feature": "Kaleci dışındakiler ellerini kullanmadan yalnızca ayak, göğüs ve başlarıyla topu ustalıkla kontrol eder.",
+    "fascinating_detail": "Doksan dakikalık bir karşılaşma boyunca orta saha oyuncuları ortalama on ila on iki kilometre mesafe koşar."
+  },
+  {
+    "tr": "Basketbolcu",
+    "en": "Basketball player",
+    "ku": "Basketbolîst",
+    "description": "Topu yere sektirerek ilerleyip yüksekteki çemberden geçirerek sayı kazanmaya çalışan çevik takım sporcusudur. Sıçrama gücü, keskin isabet ve saniyeler içinde karar verme becerisiyle öne çıkar.",
+    "classification_or_origin": "Salon Takım Sporu Mesleği",
+    "location_or_function": "Parke zeminli kapalı salonlarda ve açık sahalarda maç oynar.",
+    "distinctive_feature": "Yüksek bir potaya uzak mesafeden bile kusursuz bir yay çizerek isabetli atışlar yapabilir.",
+    "fascinating_detail": "Bu oyun 1891'de ilk kez icat edildiğinde çember yerine tahtaya çivilenmiş gerçek şeftali sepetleri kullanılıyordu ve her sayıdan sonra topu merdivenle almak gerekiyordu."
+  },
+  {
+    "tr": "Yüzücü",
+    "en": "Swimmer",
+    "ku": "Avjenîkar",
+    "description": "Suyun içinde kulaç ve ayak vuruşlarıyla büyük bir hız ve zarafetle ilerleyen sporcudur. Nefesini ritmik kullanarak su direncini en aza indirmeyi başarır.",
+    "classification_or_origin": "Su Sporları Mesleği",
+    "location_or_function": "Olimpik havuzlarda ve açık deniz yarışlarında hız ve dayanıklılık mücadelesi verir.",
+    "distinctive_feature": "Vücudunu suyun üstünde ok gibi düz tutarak neredeyse tüm kas gruplarını aynı anda çalıştırır.",
+    "fascinating_detail": "Olimpik yarış havuzları tam elli metre uzunluğundadır ve suyun çalkantısını azaltmak için kulvar iplerinde özel dalga kırıcı diskler bulunur."
+  },
+  {
+    "tr": "Atlet",
+    "en": "Track and field athlete",
+    "ku": "Atlet",
+    "description": "Koşma, yüksek veya uzun atlama ve fırlatma gibi temel insan hareketlerinde en iyi dereceyi elde etmeye çalışan sporcudur. Saniyenin yüzde biri kadar küçük farklar için aylarca hazırlanır.",
+    "classification_or_origin": "Olimpik Bireysel Spor Mesleği",
+    "location_or_function": "Stadyum pistlerinde ve açık parkurlarda hız, güç ve çeviklik yarışlarına katılır.",
+    "distinctive_feature": "Çivili özel pist ayakkabılarıyla yerden en güçlü itişi alarak kendi rekorlarını aşmaya çalışır.",
+    "fascinating_detail": "Antik Olimpiyat Oyunları'ndaki ilk ve tek yarış, yaklaşık yüz doksan iki metrelik 'stadion' adı verilen bir ayak koşusuydu."
+  },
+  {
+    "tr": "Güreşçi",
+    "en": "Wrestler",
+    "ku": "Guleşgir",
+    "description": "Minderde veya çayırlarda rakiplerinin sırtını yere getirmek için güç, denge ve akıllı teknikler kullanan geleneksel sporcudur. Vurmak yerine kavrama ve denge bozma becerisine dayanır.",
+    "classification_or_origin": "Geleneksel ve Olimpik Mücadele Sporu",
+    "location_or_function": "Minder salonlarında ve er meydanlarında teknik müsabakalara çıkar.",
+    "distinctive_feature": "Rakibinin ağırlığını ve hamlesini kendi lehine çevirebilen olağanüstü bir denge ve esnekliğe sahiptir.",
+    "fascinating_detail": "Edirne'de her yıl düzenlenen Kırkpınar organizasyonu, altı yüz elli yılı aşkın geçmişiyle dünyanın kesintisiz süren en eski spor etkinliklerinden biridir."
+  },
+  {
+    "tr": "Boksör",
+    "en": "Boxer",
+    "ku": "Boksor",
+    "description": "Yumuşak dolgulu özel eldivenler giyerek ringde hız, savunma ve stratejiyle yarışan mücadele sporcusudur. Keskin refleksleri ve ritmik ayak oyunlarıyla rakibinin hamlelerinden sıyrılır.",
+    "classification_or_origin": "Olimpik Mücadele Sporu Mesleği",
+    "location_or_function": "Spor salonlarında ve iplerle çevrili ringlerde kurallı karşılaşmalara katılır.",
+    "distinctive_feature": "Güçlü kondisyonunu korumak için ip atlama ve gölge çalışması gibi çok hızlı egzersizler yapar.",
+    "fascinating_detail": "Ringdeki karşılaşmalar yalnızca birkaç dakika sürse de bu süre boyunca harcanan enerji neredeyse hızlı bir koşuyla aynıdır."
+  },
+  {
+    "tr": "Halterci",
+    "en": "Weightlifter",
+    "ku": "Haltervan",
+    "description": "Demir çubuğa takılı çok ağır diskleri tek bir patlayıcı hareketle başının üzerine kaldırabilen güçlü sporcudur. Başarı için kaba kuvvetten çok kusursuz denge ve doğru zamanlama gerekir.",
+    "classification_or_origin": "Olimpik Güç Sporu Mesleği",
+    "location_or_function": "Antrenman salonlarında ve şampiyona podyumlarında koparma ve silkme kaldırışları yapar.",
+    "distinctive_feature": "Ellerinin kaymaması için beyaz magnezyum tozu kullanır ve kendi vücut ağırlığının üç katını aşan yükleri kaldırabilir.",
+    "fascinating_detail": "Efsanevi sporcu Naim Süleymanoğlu, 'Cep Herkülü' lakabıyla kendi ağırlığının üç katından fazlasını kaldırarak dünya tarihine geçmiştir."
+  },
+  {
+    "tr": "Jimnastikçi",
+    "en": "Gymnast",
+    "ku": "Jîmnastîkvan",
+    "description": "Minderde, denge aletinde veya halkalarda şaşırtıcı taklalar, dönüşler ve zarif duruşlar sergileyen esnek sporcudur. Güç, estetik ve mükemmel vücut kontrolünü bir arada gösterir.",
+    "classification_or_origin": "Artistik ve Ritmik Spor Mesleği",
+    "location_or_function": "Kapalı spor salonlarında aletli ve yer serileri sergiler.",
+    "distinctive_feature": "Sadece on santimetre genişliğindeki ince bir tahta üzerinde havada takla atıp tek ayakla dengede durabilir.",
+    "fascinating_detail": "Olimpiyat tarihinde kusursuz 10.0 tam puanı ilk kez 1976'da on dört yaşındaki Nadia Comaneci aldığında skor tabelası iki haneli gösteremediği için ekranda 1.00 yazmıştı."
+  },
+  {
+    "tr": "Dansçı",
+    "en": "Dancer",
+    "ku": "Reqas",
+    "description": "Müziğin ritmine göre bedenini uyumlu ve etkileyici biçimde hareket ettirerek duyguları sözsüz anlatan sanatçıdır. Halk oyunlarından modern sahne gösterilerine pek çok farklı tarzda performans sunar.",
+    "classification_or_origin": "Sahne ve Hareket Sanatları Mesleği",
+    "location_or_function": "Sahne, tiyatro ve stüdyolarda provalar yapar ve koreografiler sergiler.",
+    "distinctive_feature": "Tek bir kelime söylemeden kol, adım ve duruşlarla neşeyi, heyecanı ya da hüznü izleyiciye aktarır.",
+    "fascinating_detail": "Aynalı provalar sırasında hareketlerin ritmini öğrenmek beynin hafıza ve koordinasyon merkezlerini aynı anda güçlendirir."
+  },
+  {
+    "tr": "Balerin",
+    "en": "Ballerina",
+    "ku": "Balerîn",
+    "description": "Klasik müzik eşliğinde zarif sıçrayışlar, dönüşler ve tüy kadar hafif adımlarla sahnede masalsı hikâyeler anlatan sanatçıdır. Olağanüstü bir denge ve disiplinli kas gücüyle hareket eder.",
+    "classification_or_origin": "Klasik Sahne Sanatları Mesleği",
+    "location_or_function": "Opera ve kültür salonlarında klasik eserleri sahneler.",
+    "distinctive_feature": "Uç kısmı özel olarak sertleştirilmiş saten ayakkabılarla parmak uçlarının üzerinde süzülür gibi dönebilir.",
+    "fascinating_detail": "Profesyonel bir sanatçı, yoğun sahne ve prova temposu yüzünden tek bir gösteride bile bir çift özel ayakkabıyı eskitebilir."
+  },
+  {
+    "tr": "Müzisyen",
+    "en": "Musician",
+    "ku": "Muzîkjen",
+    "description": "Bir veya birden fazla enstrümanı ustalıkla çalarak ritim ve melodiler oluşturan sanatçıdır. Tek başına ya da büyük bir orkestranın parçası olarak dinleyicilere keyifli anlar yaşatır.",
+    "classification_or_origin": "Müzik ve Sahne Sanatları Mesleği",
+    "location_or_function": "Konser salonlarında, stüdyolarda ve sahnelerde canlı eserler icra eder.",
+    "distinctive_feature": "Notaları bir kitap okur gibi hızla okuyup parmaklarıyla anında seslere dönüştürebilir.",
+    "fascinating_detail": "Bir enstrüman çalmak beynin sağ ve sol yarım kürelerini aynı anda çalıştırdığı için adeta beyin için tam bir spor gibidir."
+  },
+  {
+    "tr": "Besteci",
+    "en": "Composer",
+    "ku": "Awazdaner",
+    "description": "Daha önce hiç duyulmamış yepyeni melodiler, şarkılar ve senfoniler hayal edip notalara döken müzik yaratıcısıdır. Filmlerin heyecanını artıran unutulmaz müzikler de onun eseridir.",
+    "classification_or_origin": "Müzik Yaratımı ve Sanat Mesleği",
+    "location_or_function": "Çalışma odalarında ve stüdyolarda piyano veya bilgisayar başında yeni eserler yazar.",
+    "distinctive_feature": "Zihninde çalan çok sesli ezgileri hangi enstrümanın ne zaman çalacağını belirleyerek kâğıda aktarır.",
+    "fascinating_detail": "Ünlü sanatçı Ludwig van Beethoven, işitme duyusunu neredeyse tamamen kaybettikten sonra bile en görkemli senfonisi olan 9. Senfoni'yi yazmıştır."
+  },
+  {
+    "tr": "Heykeltıraş",
+    "en": "Sculptor",
+    "ku": "Peykersaz",
+    "description": "Taş, mermer, kil, ahşap veya bronzu yontup şekillendirerek üç boyutlu sanat eserleri yaratan ustadır. Cansız bir mermer bloğun içinden canlı gibi duran figürler ortaya çıkarır.",
+    "classification_or_origin": "Üç Boyutlu Görsel Sanatlar Mesleği",
+    "location_or_function": "Atölyelerde keski, tokmak ve modelleme aletleriyle anıtlar ve figürler üretir.",
+    "distinctive_feature": "Eserini her açıdan görebilmek için sürekli çevresinde dolaşarak derinlik ve oran dengesini kurar.",
+    "fascinating_detail": "Ünlü Rönesans ustası Michelangelo, mermeri yontarken yeni bir şekil yapmadığını, taşın içinde zaten saklı olan figürü özgür bıraktığını söylerdi."
+  },
+  {
+    "tr": "Şair",
+    "en": "Poet",
+    "ku": "Helbestvan",
+    "description": "Kelimelerin ses uyumunu, ritmini ve derin anlamlarını kullanarak dizeler yazan edebiyat sanatçısıdır. Kısacık birkaç satırla koskoca bir duyguyu ya da manzarayı kalplere işleyebilir.",
+    "classification_or_origin": "Edebiyat ve Söz Sanatı Mesleği",
+    "location_or_function": "Doğayı ve hayatı gözlemler, kitaplar ve dergiler için dizeler kaleme alır.",
+    "distinctive_feature": "Sözcükleri hem anlamları hem de kulakta bıraktıkları müzikal tınıya göre titizlikle seçer.",
+    "fascinating_detail": "Tarihte adıyla bilinen ilk edebiyatçı, yaklaşık dört bin üç yüz yıl önce Mezopotamya'da kil tabletlere ilahiler yazan Enheduanna adlı bir kadındı."
+  },
+  {
+    "tr": "Kütüphaneci",
+    "en": "Librarian",
+    "ku": "Pirtûkxanevan",
+    "description": "Binlerce kitap, ansiklopedi ve dijital kaynağı düzenli bir sistemle koruyan ve arayanların doğru bilgiye ulaşmasına rehberlik eden uzmandır. Meraklı okurlara tam aradıkları kitabı önerir.",
+    "classification_or_origin": "Bilgi Yönetimi ve Kültür Mesleği",
+    "location_or_function": "Okuma salonlarında ve bilgi merkezlerinde kaynakları sınıflandırır ve ödünç verir.",
+    "distinctive_feature": "On binlerce eser arasında belirli bir konudaki kitabı özel kodlama sistemiyle saniyeler içinde bulabilir.",
+    "fascinating_detail": "Antik Mısır'daki ünlü İskenderiye kurumunda papirüs rulolarını düzenli bulabilmek için dünyanın ilk konu kataloğu hazırlanmıştı."
+  },
+  {
+    "tr": "Arşivci",
+    "en": "Archivist",
+    "ku": "Arşîvvan",
+    "description": "Eski el yazmalarını, tarihi belgeleri, haritaları ve fotoğrafları bozulmadan gelecek kuşaklara aktaran koruyucu uzmandır. Geçmişin hafızasını nemden, ışıktan ve zamandan korur.",
+    "classification_or_origin": "Tarihî Belge Koruma ve Bilgi Yönetimi",
+    "location_or_function": "Devlet kurumlarında, müzelerde ve özel depolarda belgeleri tasnif eder ve korur.",
+    "distinctive_feature": "Yüzlerce yıllık kırılgan kâğıtlara zarar vermemek için pamuk eldivenler ve özel sıcaklık kontrollü odalar kullanır.",
+    "fascinating_detail": "Kuzey Kutbu'na yakın Svalbard'da, insanlığın en önemli kitapları ve belgeleri felaketlere karşı buzulların altındaki özel bir kasada saklanır."
+  },
+  {
+    "tr": "Arkeolog",
+    "en": "Archaeologist",
+    "ku": "Arkeolog",
+    "description": "Toprağın altında kalmış antik kentleri, çanak çömlekleri ve eşyaları büyük bir sabırla kazıp çıkaran geçmiş kâşifidir. Bulduğu küçük parçalardan binlerce yıl önceki yaşamı yeniden kurar.",
+    "classification_or_origin": "Tarih ve Kazı Bilimi Mesleği",
+    "location_or_function": "Kazı alanlarında ve laboratuvarlarda antik kalıntıları ortaya çıkarır ve inceler.",
+    "distinctive_feature": "Büyük iş makineleri yerine ince fırçalar ve malalarla toprağı katman katman temizleyerek çalışır.",
+    "fascinating_detail": "Şanlıurfa'daki Göbeklitepe'de yapılan kazılar, insanların sanılandan binlerce yıl daha önce dev taş anıtlar inşa ettiğini kanıtlamıştır."
+  },
+  {
+    "tr": "Tarihçi",
+    "en": "Historian",
+    "ku": "Dîroknas",
+    "description": "Geçmişte yaşanmış olayları eski mektuplardan, günlüklerden ve yazılı kaynaklardan inceleyip bugüne anlatan bilim insanıdır. Dünü anlayarak yarın için daha akıllı kararlar almamıza yardımcı olur.",
+    "classification_or_origin": "Sosyal ve Beşerî Bilimler Mesleği",
+    "location_or_function": "Üniversitelerde, kütüphanelerde ve arşivlerde kaynakları karşılaştırıp kitaplar yazar.",
+    "distinctive_feature": "Bir olayı tek bir hikâyeden değil, farklı dönemlere ait belgeleri çapraz kontrol ederek doğrular.",
+    "fascinating_detail": "Antik Yunanlı Herodot, gezip gördüğü ülkelerin hikâyelerini kaleme aldığı için 'geçmişin babası' unvanıyla anılır."
+  },
+  {
+    "tr": "Sosyolog",
+    "en": "Sociologist",
+    "ku": "Civaknas",
+    "description": "İnsanların aile, okul ve şehir gibi topluluklar içinde nasıl birlikte yaşadığını, geleneklerin nasıl değiştiğini inceleyen bilim insanıdır. Toplumsal sorunlara akılcı çözümler üretmeye çalışır.",
+    "classification_or_origin": "Toplum Bilimleri Mesleği",
+    "location_or_function": "Araştırma merkezlerinde, üniversitelerde ve kamu projelerinde anket ve gözlem yapar.",
+    "distinctive_feature": "Tek bir bireyin davranışından çok, büyük insan gruplarının ortak alışkanlıklarını ve kurallarını analiz eder.",
+    "fascinating_detail": "14. yüzyılda yaşayan ünlü düşünür İbn Haldun, toplumların nasıl yükselip değiştiğini anlatan 'Mukaddime' adlı eseriyle bu alanın öncülerindendir."
+  },
+  {
+    "tr": "Psikolog",
+    "en": "Psychologist",
+    "ku": "Derûnnas",
+    "description": "İnsanların duygularını, düşüncelerini ve davranışlarını anlamaya çalışan, zorlandıklarında onlara konuşarak rehberlik eden uzmandır. Kaygı, stres ve iletişim sorunlarıyla başa çıkmayı öğretir.",
+    "classification_or_origin": "Ruh Sağlığı ve Davranış Bilimi",
+    "location_or_function": "Danışmanlık merkezlerinde, okullarda ve hastanelerde görüşmeler ve testler yapar.",
+    "distinctive_feature": "Yargılamadan dikkatle dinleyerek kişinin kendi iç dünyasını tanımasına ve çözüm bulmasına yardımcı olur.",
+    "fascinating_detail": "Zihin bilimi araştırmaları, her gün birkaç dakika minnet duyulan şeyleri düşünmenin ruh hâlini belirgin biçimde iyileştirdiğini göstermiştir."
+  },
+  {
+    "tr": "Filozof",
+    "en": "Philosopher",
+    "ku": "Fîlozof",
+    "description": "Hayat, bilgi, doğruluk ve iyilik gibi derin konular hakkında meraklı sorular sorup akıl yürüten düşünürdür. Hazır cevaplarla yetinmez, düşünceleri mantık süzgecinden geçirir.",
+    "classification_or_origin": "Düşünce ve Bilgelik Alanı",
+    "location_or_function": "Üniversitelerde, kitaplarda ve tartışmalarda temel kavramları sorgular ve açıklar.",
+    "distinctive_feature": "Herkesin sıradan sandığı şeylere 'neden?' diye sorarak yepyeni bakış açıları açar.",
+    "fascinating_detail": "Bu unvanın kökeni Yunanca'da 'bilgeliği seven kişi' anlamına gelir; antik dönemde bilimlerin pek çoğu bu düşünce geleneğinden doğmuştur."
+  },
+  {
+    "tr": "Cerrah",
+    "en": "Surgeon",
+    "ku": "Cerrah",
+    "description": "Vücuttaki yaralanmaları, kırıkları veya organ rahatsızlıklarını özel tıbbi aletlerle ameliyat ederek iyileştiren uzman doktordur. Yüksek odaklanma, sakinlik ve olağanüstü el becerisi gerektirir.",
+    "classification_or_origin": "Cerrahi Tıp Uzmanlığı",
+    "location_or_function": "Hastanelerin steril ameliyathanelerinde operasyonlar gerçekleştirir.",
+    "distinctive_feature": "Mikroskoplar ve incecik dikiş ipleriyle bir saç teli inceliğindeki damarları bile onarabilir.",
+    "fascinating_detail": "Ameliyathane kıyafetlerinin beyaz yerine yeşil veya mavi olmasının nedeni, uzun süre parlak ışık altında gözlerin yorulmasını önlemektir."
+  },
+  {
+    "tr": "Gözlemci",
+    "en": "Observer",
+    "ku": "Çavdêr",
+    "description": "Gökyüzünü, hava olaylarını, vahşi doğayı veya kuralların uygulanışını tarafsız ve dikkatli biçimde izleyip kayıt altına alan görevlidir. Küçük değişimleri bile kaçırmadan raporlar.",
+    "classification_or_origin": "İzleme, Bilim ve Denetim Mesleği",
+    "location_or_function": "Gözlemevlerinde, doğa alanlarında veya resmî süreçlerde verileri düzenli not eder.",
+    "distinctive_feature": "Olaylara müdahale etmeden yüksek sabırla izleyip objektif ve güvenilir kayıtlar tutar.",
+    "fascinating_detail": "Meteoroloji istasyonlarındaki uzmanlar, uydulara rağmen bulut türlerini ve görüş mesafesini doğrulamak için bugün hâlâ gökyüzünü doğrudan inceler."
+  },
+  {
+    "tr": "Diyetisyen",
+    "en": "Dietitian",
+    "ku": "Pisporê xwarinê",
+    "description": "Vücudun sağlıklı büyümesi ve enerjik kalması için hangi besinlerin ne kadar yenmesi gerektiğini planlayan beslenme uzmanıdır. Çocukların, sporcuların ve hastaların dengeli öğünler yemesine rehberlik eder.",
+    "classification_or_origin": "Beslenme ve Sağlık Bilimi Mesleği",
+    "location_or_function": "Hastanelerde, okullarda ve kliniklerde kişiye özel beslenme listeleri hazırlar.",
+    "distinctive_feature": "Yasaklar koymak yerine vitamin, protein ve suyu dengeli birleştirerek sağlıklı yaşam alışkanlıkları kazandırır.",
+    "fascinating_detail": "Tabağımızda farklı renklerden sebze ve meyveler bulundurmak, vücudumuzun farklı vitamin ve koruyucu maddeleri doğal yoldan almasını sağlar."
+  },
+  {
+    "tr": "Pedagog",
+    "en": "Pedagogue",
+    "ku": "Pedagog",
+    "description": "Çocukların zihinsel, duygusal ve sosyal gelişimini inceleyen ve onların en sağlıklı biçimde öğrenmesine destek olan eğitim uzmanıdır. Oyunların ve doğru iletişimin çocuk üzerindeki etkilerini iyi bilir.",
+    "classification_or_origin": "Çocuk Gelişimi ve Eğitim Bilimi",
+    "location_or_function": "Okullarda, rehberlik merkezlerinde ve aile danışmanlığında çocuk gelişimini destekler.",
+    "distinctive_feature": "Çocukların çizdiği resimlerden ve oynadığı oyunlardan onların duygularını ve öğrenme ihtiyaçlarını anlayabilir.",
+    "fascinating_detail": "Bu terim Antik Yunan'da çocukları okula güvenle eşlik edip onlara rehberlik eden güvenilir yol arkadaşı anlamındaki sözcükten doğmuştur."
+  },
+  {
+    "tr": "Kapıcı",
+    "en": "Building caretaker",
+    "ku": "Dergevan",
+    "description": "Apartmanların düzenli, temiz, güvenli ve sıcak kalması için çalışan bina görevlisidir. Bahçe bakımından ortak alanların kontrolüne kadar bina sakinlerinin günlük hayatını kolaylaştırır.",
+    "classification_or_origin": "Bina Yönetimi ve Bakım Hizmetleri",
+    "location_or_function": "Apartman ve sitelerde temizlik, ısıtma kontrolü ve ortak alan bakımı yapar.",
+    "distinctive_feature": "Binadaki elektrik panosundan çatıya kadar her köşeyi iyi tanır ve komşuların acil ihtiyaçlarına yetişir.",
+    "fascinating_detail": "Büyük binalarda ortak alanların düzenli bakımı, su ve enerji tasarrufu sağlayarak bütün apartmanın ömrünü uzatır."
+  },
+  {
+    "tr": "Çilingir",
+    "en": "Locksmith",
+    "ku": "Kilîtsaz",
+    "description": "Anahtarları kopyalayan, kilitleri onaran ve kapıda kalan insanların evlerine güvenle girmesine yardım eden ustadır. Kilit mekanizmalarının içindeki gizli pimleri ustalıkla anlar.",
+    "classification_or_origin": "Metal İşçiliği ve Güvenlik Zanaatı",
+    "location_or_function": "Atölyelerde anahtar çoğaltır, acil durumlarda kilitli kapı ve kasaları hasarsız açar.",
+    "distinctive_feature": "İnce metal aletlerle kilide zarar vermeden içindeki yaylı mekanizmayı doğru hizaya getirebilir.",
+    "fascinating_detail": "Dünyanın bilinen en eski kilit sistemi yaklaşık dört bin yıl önce Antik Mısır'da tamamen ahşap pimlerle yapılmıştı."
+  },
+  {
+    "tr": "Çoban",
+    "en": "Shepherd",
+    "ku": "Şivan",
+    "description": "Koyun, keçi veya sığır sürülerini yeşil meralara götürüp besleyen ve vahşi tehlikelerden koruyan doğa emekçisidir. Hayvanların davranışlarını, bitkileri ve hava değişimlerini çok iyi tanır.",
+    "classification_or_origin": "Geleneksel Hayvancılık Mesleği",
+    "location_or_function": "Yaylalarda, meralarda ve kırsal alanlarda sürüleri otlatır ve su kaynaklarına götürür.",
+    "distinctive_feature": "Sadık köpekleri ve ıslık ya da kaval sesiyle yüzlerce hayvanı geniş tepelerde bir arada yönlendirebilir.",
+    "fascinating_detail": "Koyunlar şaşırtıcı biçimde elliden fazla farklı insan ve hayvan yüzünü yıllarca hafızalarında tutabilir."
+  }
+]
