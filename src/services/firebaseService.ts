@@ -1,17 +1,3 @@
-import { FirebaseApp, getApps, initializeApp } from 'firebase/app';
-import { Auth, getAuth, onAuthStateChanged, signInAnonymously } from 'firebase/auth';
-import {
-  addDoc,
-  collection,
-  deleteDoc,
-  doc,
-  Firestore,
-  getDocs,
-  getFirestore,
-  onSnapshot,
-  query,
-  Unsubscribe,
-} from 'firebase/firestore';
 import {
   AddedDiscoveryItem,
   AppUser,
@@ -21,45 +7,69 @@ import {
 } from '../types';
 import { APP_COLLECTION_ID, getFirebaseEnvConfig } from './configService';
 
-let app: FirebaseApp | null = null;
-let auth: Auth | null = null;
-let db: Firestore | null = null;
-let firebaseReady = false;
+type Unsubscribe = () => void;
 
-const initFirebaseIfConfigured = () => {
-  if (firebaseReady) return;
+interface FirebaseModules {
+  appModule: typeof import('firebase/app');
+  authModule: typeof import('firebase/auth');
+  firestoreModule: typeof import('firebase/firestore');
+  auth: import('firebase/auth').Auth;
+  db: import('firebase/firestore').Firestore;
+}
+
+let cachedModules: FirebaseModules | null = null;
+let initAttempted = false;
+
+const loadFirebaseSync = (): FirebaseModules | null => {
+  if (cachedModules) return cachedModules;
+  if (initAttempted) return null;
+  initAttempted = true;
+
   const config = getFirebaseEnvConfig();
-  if (!config) return;
+  if (!config) return null;
 
   try {
-    app = getApps().length > 0 ? getApps()[0] : initializeApp(config);
-    auth = getAuth(app);
-    db = getFirestore(app);
-    firebaseReady = true;
+    // Lazy-require Firebase only when env variables are configured,
+    // avoiding unnecessary module overhead or Hermes auth registration warnings in local mode.
+    // eslint-disable-next-line @typescript-eslint/no-require-imports
+    const appModule = require('firebase/app') as typeof import('firebase/app');
+    // eslint-disable-next-line @typescript-eslint/no-require-imports
+    const authModule = require('firebase/auth') as typeof import('firebase/auth');
+    // eslint-disable-next-line @typescript-eslint/no-require-imports
+    const firestoreModule = require('firebase/firestore') as typeof import('firebase/firestore');
+
+    const app =
+      appModule.getApps().length > 0
+        ? appModule.getApps()[0]
+        : appModule.initializeApp(config);
+    const auth = authModule.getAuth(app);
+    const db = firestoreModule.getFirestore(app);
+
+    cachedModules = { appModule, authModule, firestoreModule, auth, db };
+    return cachedModules;
   } catch (err) {
     console.warn('Firebase başlatılamadı, Yerel Kalıcı Mod aktif:', err);
-    firebaseReady = false;
+    return null;
   }
 };
 
-initFirebaseIfConfigured();
-
-export const isFirebaseEnabled = (): boolean => firebaseReady && Boolean(auth && db);
+export const isFirebaseEnabled = (): boolean => Boolean(loadFirebaseSync());
 
 export const initFirebaseAuth = (
   onUserChange: (user: AppUser) => void,
-): (() => void) => {
-  if (!isFirebaseEnabled() || !auth) {
+): Unsubscribe => {
+  const fb = loadFirebaseSync();
+  if (!fb) {
     onUserChange({ uid: 'local_user', isAnonymous: true });
     return () => {};
   }
 
-  signInAnonymously(auth).catch((err) => {
+  fb.authModule.signInAnonymously(fb.auth).catch((err) => {
     console.warn('Anonim oturum hatası, yerel moda geçiliyor:', err);
     onUserChange({ uid: 'local_user', isAnonymous: true });
   });
 
-  return onAuthStateChanged(auth, (usr) => {
+  return fb.authModule.onAuthStateChanged(fb.auth, (usr) => {
     if (usr) {
       onUserChange({ uid: usr.uid, isAnonymous: usr.isAnonymous });
     } else {
@@ -68,19 +78,19 @@ export const initFirebaseAuth = (
   });
 };
 
-const userSubCollection = (uid: string, sub: 'known_cards' | 'deleted_words' | 'added_discovery') => {
-  if (!db) throw new Error('Firestore başlatılmadı.');
-  return collection(db, 'artifacts', APP_COLLECTION_ID, 'users', uid, sub);
-};
+const userSubCollection = (
+  fb: FirebaseModules,
+  uid: string,
+  sub: 'known_cards' | 'deleted_words' | 'added_discovery',
+) => fb.firestoreModule.collection(fb.db, 'artifacts', APP_COLLECTION_ID, 'users', uid, sub);
 
 const userSubDoc = (
+  fb: FirebaseModules,
   uid: string,
   sub: 'known_cards' | 'deleted_words' | 'added_discovery',
   docId: string,
-) => {
-  if (!db) throw new Error('Firestore başlatılmadı.');
-  return doc(db, 'artifacts', APP_COLLECTION_ID, 'users', uid, sub, docId);
-};
+) =>
+  fb.firestoreModule.doc(fb.db, 'artifacts', APP_COLLECTION_ID, 'users', uid, sub, docId);
 
 export const subscribeToUserCloudData = (
   uid: string,
@@ -90,12 +100,15 @@ export const subscribeToUserCloudData = (
     onAddedDiscovery: (items: AddedDiscoveryItem[]) => void;
   },
 ): Unsubscribe => {
-  if (!isFirebaseEnabled() || uid === 'local_user') {
+  const fb = loadFirebaseSync();
+  if (!fb || uid === 'local_user') {
     return () => {};
   }
 
+  const { onSnapshot, query } = fb.firestoreModule;
+
   const unsubKnown = onSnapshot(
-    query(userSubCollection(uid, 'known_cards')),
+    query(userSubCollection(fb, uid, 'known_cards')),
     (snap) => {
       handlers.onKnownCards(
         snap.docs.map((d) => ({ ...(d.data() as NewDiscoveryCard), id: d.id })),
@@ -105,7 +118,7 @@ export const subscribeToUserCloudData = (
   );
 
   const unsubDeleted = onSnapshot(
-    query(userSubCollection(uid, 'deleted_words')),
+    query(userSubCollection(fb, uid, 'deleted_words')),
     (snap) => {
       handlers.onDeletedWords(
         snap.docs.map((d) => ({ ...(d.data() as DeletedWord), id: d.id })),
@@ -115,7 +128,7 @@ export const subscribeToUserCloudData = (
   );
 
   const unsubAdded = onSnapshot(
-    query(userSubCollection(uid, 'added_discovery')),
+    query(userSubCollection(fb, uid, 'added_discovery')),
     (snap) => {
       handlers.onAddedDiscovery(
         snap.docs.map((d) => ({ ...(d.data() as Omit<AddedDiscoveryItem, 'id'>), id: d.id })),
@@ -131,29 +144,54 @@ export const subscribeToUserCloudData = (
   };
 };
 
-export const cloudAddKnownCard = (uid: string, card: NewDiscoveryCard) =>
-  addDoc(userSubCollection(uid, 'known_cards'), card);
+export const cloudAddKnownCard = (uid: string, card: NewDiscoveryCard) => {
+  const fb = loadFirebaseSync();
+  if (!fb) throw new Error('Firebase etkin değil.');
+  return fb.firestoreModule.addDoc(userSubCollection(fb, uid, 'known_cards'), card);
+};
 
-export const cloudDeleteKnownCard = (uid: string, docId: string) =>
-  deleteDoc(userSubDoc(uid, 'known_cards', docId));
+export const cloudDeleteKnownCard = (uid: string, docId: string) => {
+  const fb = loadFirebaseSync();
+  if (!fb) throw new Error('Firebase etkin değil.');
+  return fb.firestoreModule.deleteDoc(userSubDoc(fb, uid, 'known_cards', docId));
+};
 
-export const cloudAddDeletedWord = (uid: string, item: Omit<DeletedWord, 'id'>) =>
-  addDoc(userSubCollection(uid, 'deleted_words'), item);
+export const cloudAddDeletedWord = (uid: string, item: Omit<DeletedWord, 'id'>) => {
+  const fb = loadFirebaseSync();
+  if (!fb) throw new Error('Firebase etkin değil.');
+  return fb.firestoreModule.addDoc(userSubCollection(fb, uid, 'deleted_words'), item);
+};
 
-export const cloudDeleteDeletedWord = (uid: string, docId: string) =>
-  deleteDoc(userSubDoc(uid, 'deleted_words', docId));
+export const cloudDeleteDeletedWord = (uid: string, docId: string) => {
+  const fb = loadFirebaseSync();
+  if (!fb) throw new Error('Firebase etkin değil.');
+  return fb.firestoreModule.deleteDoc(userSubDoc(fb, uid, 'deleted_words', docId));
+};
 
 export const cloudAddDiscoveryItem = (
   uid: string,
   item: Omit<AddedDiscoveryItem, 'id'>,
-) => addDoc(userSubCollection(uid, 'added_discovery'), item);
+) => {
+  const fb = loadFirebaseSync();
+  if (!fb) throw new Error('Firebase etkin değil.');
+  return fb.firestoreModule.addDoc(userSubCollection(fb, uid, 'added_discovery'), item);
+};
 
-export const cloudDeleteDiscoveryItem = (uid: string, docId: string) =>
-  deleteDoc(userSubDoc(uid, 'added_discovery', docId));
+export const cloudDeleteDiscoveryItem = (uid: string, docId: string) => {
+  const fb = loadFirebaseSync();
+  if (!fb) throw new Error('Firebase etkin değil.');
+  return fb.firestoreModule.deleteDoc(userSubDoc(fb, uid, 'added_discovery', docId));
+};
 
 export const cloudResetKnownCards = async (uid: string) => {
-  const snap = await getDocs(query(userSubCollection(uid, 'known_cards')));
+  const fb = loadFirebaseSync();
+  if (!fb) return;
+  const snap = await fb.firestoreModule.getDocs(
+    fb.firestoreModule.query(userSubCollection(fb, uid, 'known_cards')),
+  );
   await Promise.all(
-    snap.docs.map((d) => deleteDoc(userSubDoc(uid, 'known_cards', d.id))),
+    snap.docs.map((d) =>
+      fb.firestoreModule.deleteDoc(userSubDoc(fb, uid, 'known_cards', d.id)),
+    ),
   );
 };
