@@ -5074,5 +5074,3893 @@
     "source": "cached",
     "ok": true,
     "bytes": 28118
+  },
+  "archaeology:göbeklitepe": {
+    "category": "archaeology",
+    "tr": "Göbeklitepe",
+    "slug": "gobeklitepe",
+    "rel_path": "assets/cards/archaeology/gobeklitepe.jpg",
+    "source": "wikipedia:en:Göbekli Tepe",
+    "ok": true,
+    "bytes": 39938
+  },
+  "archaeology:rosetta taşı": {
+    "category": "archaeology",
+    "tr": "Rosetta Taşı",
+    "slug": "rosetta_tasi",
+    "rel_path": "assets/cards/archaeology/rosetta_tasi.jpg",
+    "source": "wikipedia:en:Rosetta Stone",
+    "ok": true,
+    "bytes": 33433
+  },
+  "archaeology:antik truva": {
+    "category": "archaeology",
+    "tr": "Antik Truva",
+    "slug": "antik_truva",
+    "rel_path": "assets/cards/archaeology/antik_truva.jpg",
+    "source": "wikipedia:en:Troy",
+    "ok": true,
+    "bytes": 43388
+  },
+  "archaeology:pompei": {
+    "category": "archaeology",
+    "tr": "Pompei",
+    "slug": "pompei",
+    "rel_path": "assets/cards/archaeology/pompei.jpg",
+    "source": "wikipedia:en:Pompeii",
+    "ok": true,
+    "bytes": 41480
+  },
+  "archaeology:piramit": {
+    "category": "archaeology",
+    "tr": "Piramit",
+    "slug": "piramit",
+    "rel_path": "assets/cards/archaeology/piramit.jpg",
+    "source": "wikipedia:en:Pyramid",
+    "ok": true,
+    "bytes": 27549
+  },
+  "archaeology:stonehenge": {
+    "category": "archaeology",
+    "tr": "Stonehenge",
+    "slug": "stonehenge",
+    "rel_path": "assets/cards/archaeology/stonehenge.jpg",
+    "source": "wikipedia:en:Stonehenge",
+    "ok": true,
+    "bytes": 23679
+  },
+  "archaeology:kolezyum": {
+    "category": "archaeology",
+    "tr": "Kolezyum",
+    "slug": "kolezyum",
+    "rel_path": "assets/cards/archaeology/kolezyum.jpg",
+    "source": "wikipedia:en:Colosseum",
+    "ok": true,
+    "bytes": 31529
+  },
+  "archaeology:machu picchu": {
+    "category": "archaeology",
+    "tr": "Machu Picchu",
+    "slug": "machu_picchu",
+    "rel_path": "assets/cards/archaeology/machu_picchu.jpg",
+    "source": "wikipedia:en:Machu Picchu",
+    "ok": true,
+    "bytes": 37296
+  },
+  "archaeology:petra": {
+    "category": "archaeology",
+    "tr": "Petra",
+    "slug": "petra",
+    "rel_path": "assets/cards/archaeology/petra.jpg",
+    "source": "wikipedia:en:Petra",
+    "ok": true,
+    "bytes": 35219
+  },
+  "archaeology:çin seddi": {
+    "category": "archaeology",
+    "tr": "Çin Seddi",
+    "slug": "cin_seddi",
+    "rel_path": "assets/cards/archaeology/cin_seddi.jpg",
+    "source": "wikipedia:en:Great Wall of China",
+    "ok": true,
+    "bytes": 33301
+  },
+  "archaeology:fosil": {
+    "category": "archaeology",
+    "tr": "Fosil",
+    "slug": "fosil",
+    "rel_path": "assets/cards/archaeology/fosil.jpg",
+    "source": "wikipedia:en:Fossil",
+    "ok": true,
+    "bytes": 35268
+  },
+  "archaeology:hiyeroglif": {
+    "category": "archaeology",
+    "tr": "Hiyeroglif",
+    "slug": "hiyeroglif",
+    "rel_path": "assets/cards/archaeology/hiyeroglif.jpg",
+    "source": "wikipedia:en:Egyptian hieroglyphs",
+    "ok": true,
+    "bytes": 48162
+  },
+  "archaeology:çatalhöyük": {
+    "category": "archaeology",
+    "tr": "Çatalhöyük",
+    "slug": "catalhoyuk",
+    "rel_path": "assets/cards/archaeology/catalhoyuk.jpg",
+    "source": "wikipedia:en:Çatalhöyük",
+    "ok": true,
+    "bytes": 36612
+  },
+  "archaeology:hattuşaş": {
+    "category": "archaeology",
+    "tr": "Hattuşaş",
+    "slug": "hattusas",
+    "rel_path": "assets/cards/archaeology/hattusas.jpg",
+    "source": "wikipedia:en:Hattusa",
+    "ok": true,
+    "bytes": 30280
+  },
+  "archaeology:nemrut dağı": {
+    "category": "archaeology",
+    "tr": "Nemrut Dağı",
+    "slug": "nemrut_dagi",
+    "rel_path": "assets/cards/archaeology/nemrut_dagi.jpg",
+    "source": "wikipedia:en:Mount Nemrut",
+    "ok": true,
+    "bytes": 37728
+  },
+  "archaeology:efes antik kenti": {
+    "category": "archaeology",
+    "tr": "Efes Antik Kenti",
+    "slug": "efes_antik_kenti",
+    "rel_path": "assets/cards/archaeology/efes_antik_kenti.jpg",
+    "source": "wikipedia:en:Ephesus",
+    "ok": true,
+    "bytes": 38146
+  },
+  "archaeology:zeugma": {
+    "category": "archaeology",
+    "tr": "Zeugma",
+    "slug": "zeugma",
+    "rel_path": "assets/cards/archaeology/zeugma.jpg",
+    "source": "wikipedia:en:Zeugma (Commagene)",
+    "ok": true,
+    "bytes": 29883
+  },
+  "archaeology:chichen ıtza": {
+    "category": "archaeology",
+    "tr": "Chichen Itza",
+    "slug": "chichen_itza",
+    "rel_path": "assets/cards/archaeology/chichen_itza.jpg",
+    "source": "wikipedia:en:Chichen Itza",
+    "ok": true,
+    "bytes": 29196
+  },
+  "archaeology:parthenon": {
+    "category": "archaeology",
+    "tr": "Parthenon",
+    "slug": "parthenon",
+    "rel_path": "assets/cards/archaeology/parthenon.jpg",
+    "source": "wikipedia:en:Parthenon",
+    "ok": true,
+    "bytes": 39164
+  },
+  "archaeology:akropolis": {
+    "category": "archaeology",
+    "tr": "Akropolis",
+    "slug": "akropolis",
+    "rel_path": "assets/cards/archaeology/akropolis.jpg",
+    "source": "wikipedia:en:Acropolis of Athens",
+    "ok": true,
+    "bytes": 27909
+  },
+  "archaeology:karnak tapınağı": {
+    "category": "archaeology",
+    "tr": "Karnak Tapınağı",
+    "slug": "karnak_tapinagi",
+    "rel_path": "assets/cards/archaeology/karnak_tapinagi.jpg",
+    "source": "wikipedia:en:Karnak",
+    "ok": true,
+    "bytes": 33132
+  },
+  "archaeology:abu simbel": {
+    "category": "archaeology",
+    "tr": "Abu Simbel",
+    "slug": "abu_simbel",
+    "rel_path": "assets/cards/archaeology/abu_simbel.jpg",
+    "source": "wikipedia:en:Abu Simbel",
+    "ok": true,
+    "bytes": 37459
+  },
+  "archaeology:sfenks": {
+    "category": "archaeology",
+    "tr": "Sfenks",
+    "slug": "sfenks",
+    "rel_path": "assets/cards/archaeology/sfenks.jpg",
+    "source": "wikipedia:en:Great Sphinx of Giza",
+    "ok": true,
+    "bytes": 23623
+  },
+  "archaeology:terracotta ordusu": {
+    "category": "archaeology",
+    "tr": "Terracotta Ordusu",
+    "slug": "terracotta_ordusu",
+    "rel_path": "assets/cards/archaeology/terracotta_ordusu.jpg",
+    "source": "wikipedia:en:Terracotta Army",
+    "ok": true,
+    "bytes": 33892
+  },
+  "archaeology:herculaneum": {
+    "category": "archaeology",
+    "tr": "Herculaneum",
+    "slug": "herculaneum",
+    "rel_path": "assets/cards/archaeology/herculaneum.jpg",
+    "source": "wikipedia:en:Herculaneum",
+    "ok": true,
+    "bytes": 34900
+  },
+  "archaeology:miken antik kenti": {
+    "category": "archaeology",
+    "tr": "Miken Antik Kenti",
+    "slug": "miken_antik_kenti",
+    "rel_path": "assets/cards/archaeology/miken_antik_kenti.jpg",
+    "source": "wikipedia:en:Mycenae",
+    "ok": true,
+    "bytes": 43320
+  },
+  "archaeology:persepolis": {
+    "category": "archaeology",
+    "tr": "Persepolis",
+    "slug": "persepolis",
+    "rel_path": "assets/cards/archaeology/persepolis.jpg",
+    "source": "wikipedia:en:Persepolis",
+    "ok": true,
+    "bytes": 28648
+  },
+  "archaeology:palmyra": {
+    "category": "archaeology",
+    "tr": "Palmyra",
+    "slug": "palmyra",
+    "rel_path": "assets/cards/archaeology/palmyra.jpg",
+    "source": "wikipedia:en:Palmyra",
+    "ok": true,
+    "bytes": 36509
+  },
+  "archaeology:angkor wat": {
+    "category": "archaeology",
+    "tr": "Angkor Wat",
+    "slug": "angkor_wat",
+    "rel_path": "assets/cards/archaeology/angkor_wat.jpg",
+    "source": "wikipedia:en:Angkor Wat",
+    "ok": true,
+    "bytes": 36075
+  },
+  "archaeology:borobudur": {
+    "category": "archaeology",
+    "tr": "Borobudur",
+    "slug": "borobudur",
+    "rel_path": "assets/cards/archaeology/borobudur.jpg",
+    "source": "wikipedia:en:Borobudur",
+    "ok": true,
+    "bytes": 39731
+  },
+  "archaeology:tikal": {
+    "category": "archaeology",
+    "tr": "Tikal",
+    "slug": "tikal",
+    "rel_path": "assets/cards/archaeology/tikal.jpg",
+    "source": "wikipedia:en:Tikal",
+    "ok": true,
+    "bytes": 33089
+  },
+  "archaeology:teotihuacan": {
+    "category": "archaeology",
+    "tr": "Teotihuacan",
+    "slug": "teotihuacan",
+    "rel_path": "assets/cards/archaeology/teotihuacan.jpg",
+    "source": "wikipedia:en:Teotihuacan",
+    "ok": true,
+    "bytes": 29765
+  },
+  "archaeology:nazca çizgileri": {
+    "category": "archaeology",
+    "tr": "Nazca Çizgileri",
+    "slug": "nazca_cizgileri",
+    "rel_path": "assets/cards/archaeology/nazca_cizgileri.jpg",
+    "source": "wikipedia:en:Nazca Lines",
+    "ok": true,
+    "bytes": 39206
+  },
+  "archaeology:paskalya adası": {
+    "category": "archaeology",
+    "tr": "Paskalya Adası",
+    "slug": "paskalya_adasi",
+    "rel_path": "assets/cards/archaeology/paskalya_adasi.jpg",
+    "source": "wikipedia:en:Easter Island",
+    "ok": true,
+    "bytes": 33525
+  },
+  "archaeology:lascaux mağarası": {
+    "category": "archaeology",
+    "tr": "Lascaux Mağarası",
+    "slug": "lascaux_magarasi",
+    "rel_path": "assets/cards/archaeology/lascaux_magarasi.jpg",
+    "source": "wikipedia:en:Lascaux",
+    "ok": true,
+    "bytes": 48532
+  },
+  "archaeology:altamira": {
+    "category": "archaeology",
+    "tr": "Altamira",
+    "slug": "altamira",
+    "rel_path": "assets/cards/archaeology/altamira.jpg",
+    "source": "wikipedia:en:Cave of Altamira",
+    "ok": true,
+    "bytes": 42134
+  },
+  "archaeology:hammurabi kanunları": {
+    "category": "archaeology",
+    "tr": "Hammurabi Kanunları",
+    "slug": "hammurabi_kanunlari",
+    "rel_path": "assets/cards/archaeology/hammurabi_kanunlari.jpg",
+    "source": "wikipedia:en:Code of Hammurabi",
+    "ok": true,
+    "bytes": 22418
+  },
+  "archaeology:gılgamış destanı": {
+    "category": "archaeology",
+    "tr": "Gılgamış Destanı",
+    "slug": "gilgamis_destani",
+    "rel_path": "assets/cards/archaeology/gilgamis_destani.jpg",
+    "source": "wikipedia:en:Epic of Gilgamesh",
+    "ok": true,
+    "bytes": 44570
+  },
+  "archaeology:antikythera düzeneği": {
+    "category": "archaeology",
+    "tr": "Antikythera Düzeneği",
+    "slug": "antikythera_duzenegi",
+    "rel_path": "assets/cards/archaeology/antikythera_duzenegi.jpg",
+    "source": "wikipedia:en:Antikythera mechanism",
+    "ok": true,
+    "bytes": 28620
+  },
+  "archaeology:phaistos diski": {
+    "category": "archaeology",
+    "tr": "Phaistos Diski",
+    "slug": "phaistos_diski",
+    "rel_path": "assets/cards/archaeology/phaistos_diski.jpg",
+    "source": "wikipedia:en:Phaistos Disc",
+    "ok": true,
+    "bytes": 30375
+  },
+  "archaeology:nebra gökyüzü tekeri": {
+    "category": "archaeology",
+    "tr": "Nebra Gökyüzü Tekeri",
+    "slug": "nebra_gokyuzu_tekeri",
+    "rel_path": "assets/cards/archaeology/nebra_gokyuzu_tekeri.jpg",
+    "source": "wikipedia:en:Nebra sky disc",
+    "ok": true,
+    "bytes": 35738
+  },
+  "archaeology:sutton hoo": {
+    "category": "archaeology",
+    "tr": "Sutton Hoo",
+    "slug": "sutton_hoo",
+    "rel_path": "assets/cards/archaeology/sutton_hoo.jpg",
+    "source": "wikipedia:en:Sutton Hoo",
+    "ok": true,
+    "bytes": 18982
+  },
+  "archaeology:oseberg gemisi": {
+    "category": "archaeology",
+    "tr": "Oseberg Gemisi",
+    "slug": "oseberg_gemisi",
+    "rel_path": "assets/cards/archaeology/oseberg_gemisi.jpg",
+    "source": "wikipedia:en:Oseberg Ship",
+    "ok": true,
+    "bytes": 21048
+  },
+  "archaeology:titanic enkazı": {
+    "category": "archaeology",
+    "tr": "Titanic Enkazı",
+    "slug": "titanic_enkazi",
+    "rel_path": "assets/cards/archaeology/titanic_enkazi.jpg",
+    "source": "wikipedia:en:Wreck of the Titanic",
+    "ok": true,
+    "bytes": 35531
+  },
+  "archaeology:mısır mumyası": {
+    "category": "archaeology",
+    "tr": "Mısır Mumyası",
+    "slug": "misir_mumyasi",
+    "rel_path": "assets/cards/archaeology/misir_mumyasi.jpg",
+    "source": "wikipedia:en:Egyptian mummy",
+    "ok": true,
+    "bytes": 52143
+  },
+  "archaeology:lahit": {
+    "category": "archaeology",
+    "tr": "Lahit",
+    "slug": "lahit",
+    "rel_path": "assets/cards/archaeology/lahit.jpg",
+    "source": "wikipedia:en:Sarcophagus",
+    "ok": true,
+    "bytes": 13604
+  },
+  "archaeology:tümülüs": {
+    "category": "archaeology",
+    "tr": "Tümülüs",
+    "slug": "tumulus",
+    "rel_path": "assets/cards/archaeology/tumulus.jpg",
+    "source": "wikipedia:en:Tumulus",
+    "ok": true,
+    "bytes": 26093
+  },
+  "archaeology:höyük": {
+    "category": "archaeology",
+    "tr": "Höyük",
+    "slug": "hoyuk",
+    "rel_path": "assets/cards/archaeology/hoyuk.jpg",
+    "source": "wikipedia:en:Tell (archaeology)",
+    "ok": true,
+    "bytes": 22561
+  },
+  "archaeology:mozaik": {
+    "category": "archaeology",
+    "tr": "Mozaik",
+    "slug": "mozaik",
+    "rel_path": "assets/cards/archaeology/mozaik.jpg",
+    "source": "wikipedia:en:Mosaic",
+    "ok": true,
+    "bytes": 49419
+  },
+  "archaeology:kazı alanı": {
+    "category": "archaeology",
+    "tr": "Kazı Alanı",
+    "slug": "kazi_alani",
+    "rel_path": "assets/cards/archaeology/kazi_alani.jpg",
+    "source": "wikipedia:en:Archaeological excavation",
+    "ok": true,
+    "bytes": 35691
+  },
+  "archaeology:amfitiyatro": {
+    "category": "archaeology",
+    "tr": "Amfitiyatro",
+    "slug": "amfitiyatro",
+    "rel_path": "assets/cards/archaeology/amfitiyatro.jpg",
+    "source": "wikipedia:en:Amphitheatre",
+    "ok": true,
+    "bytes": 24885
+  },
+  "archaeology:hazine": {
+    "category": "archaeology",
+    "tr": "Hazine",
+    "slug": "hazine",
+    "rel_path": "assets/cards/archaeology/hazine.jpg",
+    "source": "wikipedia:en:Hoard",
+    "ok": true,
+    "bytes": 46886
+  },
+  "yapilar:şato": {
+    "category": "yapilar",
+    "tr": "Şato",
+    "slug": "sato",
+    "rel_path": "assets/cards/yapilar/sato.jpg",
+    "source": "wikipedia:en:Chateau",
+    "ok": true,
+    "bytes": 42451
+  },
+  "yapilar:kale": {
+    "category": "yapilar",
+    "tr": "Kale",
+    "slug": "kale",
+    "rel_path": "assets/cards/yapilar/kale.jpg",
+    "source": "wikipedia:en:Castle",
+    "ok": true,
+    "bytes": 35426
+  },
+  "yapilar:köprü": {
+    "category": "yapilar",
+    "tr": "Köprü",
+    "slug": "kopru",
+    "rel_path": "assets/cards/yapilar/kopru.jpg",
+    "source": "wikipedia:en:Bridge",
+    "ok": true,
+    "bytes": 37823
+  },
+  "yapilar:kule": {
+    "category": "yapilar",
+    "tr": "Kule",
+    "slug": "kule",
+    "rel_path": "assets/cards/yapilar/kule.jpg",
+    "source": "wikipedia:en:Tower",
+    "ok": true,
+    "bytes": 12252
+  },
+  "yapilar:ev": {
+    "category": "yapilar",
+    "tr": "Ev",
+    "slug": "ev",
+    "rel_path": "assets/cards/yapilar/ev.jpg",
+    "source": "wikipedia:en:House",
+    "ok": true,
+    "bytes": 33439
+  },
+  "yapilar:gökdelen": {
+    "category": "yapilar",
+    "tr": "Gökdelen",
+    "slug": "gokdelen",
+    "rel_path": "assets/cards/yapilar/gokdelen.jpg",
+    "source": "wikipedia:en:Skyscraper",
+    "ok": true,
+    "bytes": 9307
+  },
+  "yapilar:saray": {
+    "category": "yapilar",
+    "tr": "Saray",
+    "slug": "saray",
+    "rel_path": "assets/cards/yapilar/saray.jpg",
+    "source": "wikipedia:en:Palace",
+    "ok": true,
+    "bytes": 55422
+  },
+  "yapilar:cami": {
+    "category": "yapilar",
+    "tr": "Cami",
+    "slug": "cami",
+    "rel_path": "assets/cards/yapilar/cami.jpg",
+    "source": "wikipedia:en:Mosque",
+    "ok": true,
+    "bytes": 41858
+  },
+  "yapilar:kilise": {
+    "category": "yapilar",
+    "tr": "Kilise",
+    "slug": "kilise",
+    "rel_path": "assets/cards/yapilar/kilise.jpg",
+    "source": "wikipedia:tr:Kilise",
+    "ok": true,
+    "bytes": 32899
+  },
+  "yapilar:tapınak": {
+    "category": "yapilar",
+    "tr": "Tapınak",
+    "slug": "tapinak",
+    "rel_path": "assets/cards/yapilar/tapinak.jpg",
+    "source": "wikipedia:en:Temple",
+    "ok": true,
+    "bytes": 28321
+  },
+  "yapilar:hastane": {
+    "category": "yapilar",
+    "tr": "Hastane",
+    "slug": "hastane",
+    "rel_path": "assets/cards/yapilar/hastane.jpg",
+    "source": "wikipedia:en:Hospital",
+    "ok": true,
+    "bytes": 29058
+  },
+  "yapilar:okul": {
+    "category": "yapilar",
+    "tr": "Okul",
+    "slug": "okul",
+    "rel_path": "assets/cards/yapilar/okul.jpg",
+    "source": "wikipedia:en:School",
+    "ok": true,
+    "bytes": 26810
+  },
+  "yapilar:üniversite": {
+    "category": "yapilar",
+    "tr": "Üniversite",
+    "slug": "universite",
+    "rel_path": "assets/cards/yapilar/universite.jpg",
+    "source": "wikipedia:en:University",
+    "ok": true,
+    "bytes": 29805
+  },
+  "yapilar:kütüphane": {
+    "category": "yapilar",
+    "tr": "Kütüphane",
+    "slug": "kutuphane",
+    "rel_path": "assets/cards/yapilar/kutuphane.jpg",
+    "source": "wikipedia:en:Library",
+    "ok": true,
+    "bytes": 44627
+  },
+  "yapilar:müze": {
+    "category": "yapilar",
+    "tr": "Müze",
+    "slug": "muze",
+    "rel_path": "assets/cards/yapilar/muze.jpg",
+    "source": "wikipedia:en:Museum",
+    "ok": true,
+    "bytes": 45682
+  },
+  "yapilar:tiyatro binası": {
+    "category": "yapilar",
+    "tr": "Tiyatro Binası",
+    "slug": "tiyatro_binasi",
+    "rel_path": "assets/cards/yapilar/tiyatro_binasi.jpg",
+    "source": "wikipedia:en:Theater",
+    "ok": true,
+    "bytes": 32293
+  },
+  "yapilar:stadyum": {
+    "category": "yapilar",
+    "tr": "Stadyum",
+    "slug": "stadyum",
+    "rel_path": "assets/cards/yapilar/stadyum.jpg",
+    "source": "wikipedia:en:Stadium",
+    "ok": true,
+    "bytes": 37162
+  },
+  "yapilar:fabrika": {
+    "category": "yapilar",
+    "tr": "Fabrika",
+    "slug": "fabrika",
+    "rel_path": "assets/cards/yapilar/fabrika.jpg",
+    "source": "wikipedia:en:Factory",
+    "ok": true,
+    "bytes": 19943
+  },
+  "yapilar:liman": {
+    "category": "yapilar",
+    "tr": "Liman",
+    "slug": "liman",
+    "rel_path": "assets/cards/yapilar/liman.jpg",
+    "source": "wikipedia:en:Port",
+    "ok": true,
+    "bytes": 38125
+  },
+  "yapilar:havalimanı": {
+    "category": "yapilar",
+    "tr": "Havalimanı",
+    "slug": "havalimani",
+    "rel_path": "assets/cards/yapilar/havalimani.jpg",
+    "source": "wikipedia:en:Airport",
+    "ok": true,
+    "bytes": 22492
+  },
+  "yapilar:istasyon": {
+    "category": "yapilar",
+    "tr": "İstasyon",
+    "slug": "istasyon",
+    "rel_path": "assets/cards/yapilar/istasyon.jpg",
+    "source": "wikipedia:en:Train station",
+    "ok": true,
+    "bytes": 39179
+  },
+  "yapilar:metro istasyonu": {
+    "category": "yapilar",
+    "tr": "Metro İstasyonu",
+    "slug": "metro_istasyonu",
+    "rel_path": "assets/cards/yapilar/metro_istasyonu.jpg",
+    "source": "wikipedia:en:Subway station",
+    "ok": true,
+    "bytes": 33358
+  },
+  "yapilar:deniz feneri": {
+    "category": "yapilar",
+    "tr": "Deniz Feneri",
+    "slug": "deniz_feneri",
+    "rel_path": "assets/cards/yapilar/deniz_feneri.jpg",
+    "source": "wikipedia:en:Lighthouse",
+    "ok": true,
+    "bytes": 33900
+  },
+  "yapilar:sera": {
+    "category": "yapilar",
+    "tr": "Sera",
+    "slug": "sera",
+    "rel_path": "assets/cards/yapilar/sera.jpg",
+    "source": "wikipedia:en:Greenhouse",
+    "ok": true,
+    "bytes": 46049
+  },
+  "yapilar:gözlemevi": {
+    "category": "yapilar",
+    "tr": "Gözlemevi",
+    "slug": "gozlemevi",
+    "rel_path": "assets/cards/yapilar/gozlemevi.jpg",
+    "source": "wikipedia:en:Observatory",
+    "ok": true,
+    "bytes": 37922
+  },
+  "yapilar:baraj": {
+    "category": "yapilar",
+    "tr": "Baraj",
+    "slug": "baraj",
+    "rel_path": "assets/cards/yapilar/baraj.jpg",
+    "source": "wikipedia:en:Dam",
+    "ok": true,
+    "bytes": 35413
+  },
+  "yapilar:su kemeri": {
+    "category": "yapilar",
+    "tr": "Su Kemeri",
+    "slug": "su_kemeri",
+    "rel_path": "assets/cards/yapilar/su_kemeri.jpg",
+    "source": "commons:Aqueduct",
+    "ok": true,
+    "bytes": 32389
+  },
+  "yapilar:anıt": {
+    "category": "yapilar",
+    "tr": "Anıt",
+    "slug": "anit",
+    "rel_path": "assets/cards/yapilar/anit.jpg",
+    "source": "wikipedia:en:Monument",
+    "ok": true,
+    "bytes": 15388
+  },
+  "yapilar:heykel": {
+    "category": "yapilar",
+    "tr": "Heykel",
+    "slug": "heykel",
+    "rel_path": "assets/cards/yapilar/heykel.jpg",
+    "source": "wikipedia:en:Statue",
+    "ok": true,
+    "bytes": 20035
+  },
+  "yapilar:kemer": {
+    "category": "yapilar",
+    "tr": "Kemer",
+    "slug": "kemer",
+    "rel_path": "assets/cards/yapilar/kemer.jpg",
+    "source": "wikipedia:en:Arch",
+    "ok": true,
+    "bytes": 19367
+  },
+  "yapilar:sütun": {
+    "category": "yapilar",
+    "tr": "Sütun",
+    "slug": "sutun",
+    "rel_path": "assets/cards/yapilar/sutun.jpg",
+    "source": "wikipedia:en:Column",
+    "ok": true,
+    "bytes": 36466
+  },
+  "yapilar:kubbe": {
+    "category": "yapilar",
+    "tr": "Kubbe",
+    "slug": "kubbe",
+    "rel_path": "assets/cards/yapilar/kubbe.jpg",
+    "source": "wikipedia:tr:Kubbe",
+    "ok": true,
+    "bytes": 63888
+  },
+  "yapilar:minare": {
+    "category": "yapilar",
+    "tr": "Minare",
+    "slug": "minare",
+    "rel_path": "assets/cards/yapilar/minare.jpg",
+    "source": "wikipedia:en:Minaret",
+    "ok": true,
+    "bytes": 15757
+  },
+  "yapilar:çan kulesi": {
+    "category": "yapilar",
+    "tr": "Çan Kulesi",
+    "slug": "can_kulesi",
+    "rel_path": "assets/cards/yapilar/can_kulesi.jpg",
+    "source": "wikipedia:en:Bell tower",
+    "ok": true,
+    "bytes": 36309
+  },
+  "yapilar:katedral": {
+    "category": "yapilar",
+    "tr": "Katedral",
+    "slug": "katedral",
+    "rel_path": "assets/cards/yapilar/katedral.jpg",
+    "source": "wikipedia:en:Cathedral",
+    "ok": true,
+    "bytes": 43860
+  },
+  "yapilar:sinagog": {
+    "category": "yapilar",
+    "tr": "Sinagog",
+    "slug": "sinagog",
+    "rel_path": "assets/cards/yapilar/sinagog.jpg",
+    "source": "wikipedia:en:Synagogue",
+    "ok": true,
+    "bytes": 39880
+  },
+  "yapilar:manastır": {
+    "category": "yapilar",
+    "tr": "Manastır",
+    "slug": "manastir",
+    "rel_path": "assets/cards/yapilar/manastir.jpg",
+    "source": "wikipedia:en:Monastery",
+    "ok": true,
+    "bytes": 32296
+  },
+  "yapilar:hamam": {
+    "category": "yapilar",
+    "tr": "Hamam",
+    "slug": "hamam",
+    "rel_path": "assets/cards/yapilar/hamam.jpg",
+    "source": "wikipedia:en:Turkish bath",
+    "ok": true,
+    "bytes": 32964
+  },
+  "yapilar:kervansaray": {
+    "category": "yapilar",
+    "tr": "Kervansaray",
+    "slug": "kervansaray",
+    "rel_path": "assets/cards/yapilar/kervansaray.jpg",
+    "source": "wikipedia:en:Caravanserai",
+    "ok": true,
+    "bytes": 37288
+  },
+  "yapilar:çarşı": {
+    "category": "yapilar",
+    "tr": "Çarşı",
+    "slug": "carsi",
+    "rel_path": "assets/cards/yapilar/carsi.jpg",
+    "source": "wikipedia:en:Bazaar",
+    "ok": true,
+    "bytes": 49343
+  },
+  "yapilar:plaza": {
+    "category": "yapilar",
+    "tr": "Plaza",
+    "slug": "plaza",
+    "rel_path": "assets/cards/yapilar/plaza.jpg",
+    "source": "wikipedia:tr:Plaza",
+    "ok": true,
+    "bytes": 27664
+  },
+  "yapilar:alışveriş merkezi": {
+    "category": "yapilar",
+    "tr": "Alışveriş Merkezi",
+    "slug": "alisveris_merkezi",
+    "rel_path": "assets/cards/yapilar/alisveris_merkezi.jpg",
+    "source": "wikipedia:en:Shopping mall",
+    "ok": true,
+    "bytes": 29262
+  },
+  "yapilar:otel": {
+    "category": "yapilar",
+    "tr": "Otel",
+    "slug": "otel",
+    "rel_path": "assets/cards/yapilar/otel.jpg",
+    "source": "wikipedia:en:Hotel",
+    "ok": true,
+    "bytes": 39575
+  },
+  "yapilar:restoran": {
+    "category": "yapilar",
+    "tr": "Restoran",
+    "slug": "restoran",
+    "rel_path": "assets/cards/yapilar/restoran.jpg",
+    "source": "wikipedia:en:Restaurant",
+    "ok": true,
+    "bytes": 44455
+  },
+  "yapilar:kafeterya": {
+    "category": "yapilar",
+    "tr": "Kafeterya",
+    "slug": "kafeterya",
+    "rel_path": "assets/cards/yapilar/kafeterya.jpg",
+    "source": "wikipedia:en:Cafeteria",
+    "ok": true,
+    "bytes": 42035
+  },
+  "yapilar:fırın (bina)": {
+    "category": "yapilar",
+    "tr": "Fırın (Bina)",
+    "slug": "firin_bina",
+    "rel_path": "assets/cards/yapilar/firin_bina.jpg",
+    "source": "wikipedia:en:Bakery",
+    "ok": true,
+    "bytes": 32359
+  },
+  "yapilar:banka": {
+    "category": "yapilar",
+    "tr": "Banka",
+    "slug": "banka",
+    "rel_path": "assets/cards/yapilar/banka.jpg",
+    "source": "wikipedia:en:Bank",
+    "ok": true,
+    "bytes": 44978
+  },
+  "yapilar:postane": {
+    "category": "yapilar",
+    "tr": "Postane",
+    "slug": "postane",
+    "rel_path": "assets/cards/yapilar/postane.jpg",
+    "source": "wikipedia:en:Post office",
+    "ok": true,
+    "bytes": 27504
+  },
+  "yapilar:karakol": {
+    "category": "yapilar",
+    "tr": "Karakol",
+    "slug": "karakol",
+    "rel_path": "assets/cards/yapilar/karakol.jpg",
+    "source": "wikipedia:en:Police station",
+    "ok": true,
+    "bytes": 38084
+  },
+  "yapilar:itfaiye": {
+    "category": "yapilar",
+    "tr": "İtfaiye",
+    "slug": "itfaiye",
+    "rel_path": "assets/cards/yapilar/itfaiye.jpg",
+    "source": "wikipedia:en:Fire station",
+    "ok": true,
+    "bytes": 36665
+  },
+  "yapilar:adliye": {
+    "category": "yapilar",
+    "tr": "Adliye",
+    "slug": "adliye",
+    "rel_path": "assets/cards/yapilar/adliye.jpg",
+    "source": "wikipedia:en:Courthouse",
+    "ok": true,
+    "bytes": 19977
+  },
+  "yapilar:cezaevi": {
+    "category": "yapilar",
+    "tr": "Cezaevi",
+    "slug": "cezaevi",
+    "rel_path": "assets/cards/yapilar/cezaevi.jpg",
+    "source": "wikipedia:en:Prison",
+    "ok": true,
+    "bytes": 42659
+  },
+  "yapilar:mezarlık": {
+    "category": "yapilar",
+    "tr": "Mezarlık",
+    "slug": "mezarlik",
+    "rel_path": "assets/cards/yapilar/mezarlik.jpg",
+    "source": "wikipedia:en:Cemetery",
+    "ok": true,
+    "bytes": 50158
+  },
+  "yapilar:park": {
+    "category": "yapilar",
+    "tr": "Park",
+    "slug": "park",
+    "rel_path": "assets/cards/yapilar/park.jpg",
+    "source": "wikipedia:en:Park",
+    "ok": true,
+    "bytes": 38099
+  },
+  "yapilar:meydan": {
+    "category": "yapilar",
+    "tr": "Meydan",
+    "slug": "meydan",
+    "rel_path": "assets/cards/yapilar/meydan.jpg",
+    "source": "wikipedia:en:Town square",
+    "ok": true,
+    "bytes": 33885
+  },
+  "yapilar:büyükelçilik": {
+    "category": "yapilar",
+    "tr": "Büyükelçilik",
+    "slug": "buyukelcilik",
+    "rel_path": "assets/cards/yapilar/buyukelcilik.jpg",
+    "source": "wikipedia:en:Embassy",
+    "ok": true,
+    "bytes": 42121
+  },
+  "yapilar:konsolosluk": {
+    "category": "yapilar",
+    "tr": "Konsolosluk",
+    "slug": "konsolosluk",
+    "rel_path": "assets/cards/yapilar/konsolosluk.jpg",
+    "source": "wikipedia:en:Consulate",
+    "ok": true,
+    "bytes": 38359
+  },
+  "yapilar:opera binası": {
+    "category": "yapilar",
+    "tr": "Opera Binası",
+    "slug": "opera_binasi",
+    "rel_path": "assets/cards/yapilar/opera_binasi.jpg",
+    "source": "wikipedia:en:Opera house",
+    "ok": true,
+    "bytes": 30936
+  },
+  "yapilar:sinema salonu": {
+    "category": "yapilar",
+    "tr": "Sinema Salonu",
+    "slug": "sinema_salonu",
+    "rel_path": "assets/cards/yapilar/sinema_salonu.jpg",
+    "source": "wikipedia:en:Movie theater",
+    "ok": true,
+    "bytes": 18496
+  },
+  "yapilar:sirk çadırı": {
+    "category": "yapilar",
+    "tr": "Sirk Çadırı",
+    "slug": "sirk_cadiri",
+    "rel_path": "assets/cards/yapilar/sirk_cadiri.jpg",
+    "source": "wikipedia:en:Circus tent",
+    "ok": true,
+    "bytes": 34781
+  },
+  "yapilar:rüzgar gülü": {
+    "category": "yapilar",
+    "tr": "Rüzgar Gülü",
+    "slug": "ruzgar_gulu",
+    "rel_path": "assets/cards/yapilar/ruzgar_gulu.jpg",
+    "source": "wikipedia:en:Windmill",
+    "ok": true,
+    "bytes": 23918
+  },
+  "yapilar:su değirmeni": {
+    "category": "yapilar",
+    "tr": "Su Değirmeni",
+    "slug": "su_degirmeni",
+    "rel_path": "assets/cards/yapilar/su_degirmeni.jpg",
+    "source": "wikipedia:en:Watermill",
+    "ok": true,
+    "bytes": 46586
+  },
+  "yapilar:ahır": {
+    "category": "yapilar",
+    "tr": "Ahır",
+    "slug": "ahir",
+    "rel_path": "assets/cards/yapilar/ahir.jpg",
+    "source": "wikipedia:en:Barn",
+    "ok": true,
+    "bytes": 29980
+  },
+  "yapilar:silo": {
+    "category": "yapilar",
+    "tr": "Silo",
+    "slug": "silo",
+    "rel_path": "assets/cards/yapilar/silo.jpg",
+    "source": "wikipedia:en:Silo",
+    "ok": true,
+    "bytes": 39075
+  },
+  "yapilar:türbe": {
+    "category": "yapilar",
+    "tr": "Türbe",
+    "slug": "turbe",
+    "rel_path": "assets/cards/yapilar/turbe.jpg",
+    "source": "wikipedia:en:Mausoleum",
+    "ok": true,
+    "bytes": 21385
+  },
+  "yapilar:şapel": {
+    "category": "yapilar",
+    "tr": "Şapel",
+    "slug": "sapel",
+    "rel_path": "assets/cards/yapilar/sapel.jpg",
+    "source": "wikipedia:en:Chapel",
+    "ok": true,
+    "bytes": 37771
+  },
+  "yapilar:şelale binası": {
+    "category": "yapilar",
+    "tr": "Şelale Binası",
+    "slug": "selale_binasi",
+    "rel_path": "assets/cards/yapilar/selale_binasi.jpg",
+    "source": "wikipedia:en:Fallingwater",
+    "ok": true,
+    "bytes": 44472
+  },
+  "yapilar:viyadük": {
+    "category": "yapilar",
+    "tr": "Viyadük",
+    "slug": "viyaduk",
+    "rel_path": "assets/cards/yapilar/viyaduk.jpg",
+    "source": "wikipedia:en:Viaduct",
+    "ok": true,
+    "bytes": 31602
+  },
+  "yapilar:mendirek": {
+    "category": "yapilar",
+    "tr": "Mendirek",
+    "slug": "mendirek",
+    "rel_path": "assets/cards/yapilar/mendirek.jpg",
+    "source": "wikipedia:tr:Mendirek",
+    "ok": true,
+    "bytes": 36295
+  },
+  "yapilar:tünel": {
+    "category": "yapilar",
+    "tr": "Tünel",
+    "slug": "tunel",
+    "rel_path": "assets/cards/yapilar/tunel.jpg",
+    "source": "wikipedia:en:Tunnel",
+    "ok": true,
+    "bytes": 34401
+  },
+  "tasitlar:araba": {
+    "category": "tasitlar",
+    "tr": "Araba",
+    "slug": "araba",
+    "rel_path": "assets/cards/tasitlar/araba.jpg",
+    "source": "wikipedia:en:Car",
+    "ok": true,
+    "bytes": 27558
+  },
+  "tasitlar:otobüs": {
+    "category": "tasitlar",
+    "tr": "Otobüs",
+    "slug": "otobus",
+    "rel_path": "assets/cards/tasitlar/otobus.jpg",
+    "source": "wikipedia:en:Bus",
+    "ok": true,
+    "bytes": 36991
+  },
+  "tasitlar:kamyon": {
+    "category": "tasitlar",
+    "tr": "Kamyon",
+    "slug": "kamyon",
+    "rel_path": "assets/cards/tasitlar/kamyon.jpg",
+    "source": "wikipedia:en:Truck",
+    "ok": true,
+    "bytes": 41498
+  },
+  "tasitlar:bisiklet": {
+    "category": "tasitlar",
+    "tr": "Bisiklet",
+    "slug": "bisiklet",
+    "rel_path": "assets/cards/tasitlar/bisiklet.jpg",
+    "source": "wikipedia:en:Bicycle",
+    "ok": true,
+    "bytes": 29272
+  },
+  "tasitlar:motosiklet": {
+    "category": "tasitlar",
+    "tr": "Motosiklet",
+    "slug": "motosiklet",
+    "rel_path": "assets/cards/tasitlar/motosiklet.jpg",
+    "source": "wikipedia:en:Motorcycle",
+    "ok": true,
+    "bytes": 46858
+  },
+  "tasitlar:tren": {
+    "category": "tasitlar",
+    "tr": "Tren",
+    "slug": "tren",
+    "rel_path": "assets/cards/tasitlar/tren.jpg",
+    "source": "wikipedia:en:Train",
+    "ok": true,
+    "bytes": 42263
+  },
+  "tasitlar:taksi": {
+    "category": "tasitlar",
+    "tr": "Taksi",
+    "slug": "taksi",
+    "rel_path": "assets/cards/tasitlar/taksi.jpg",
+    "source": "wikipedia:en:Taxi",
+    "ok": true,
+    "bytes": 18956
+  },
+  "tasitlar:minibüs": {
+    "category": "tasitlar",
+    "tr": "Minibüs",
+    "slug": "minibus",
+    "rel_path": "assets/cards/tasitlar/minibus.jpg",
+    "source": "wikipedia:en:Minibus",
+    "ok": true,
+    "bytes": 29068
+  },
+  "tasitlar:kamyonet": {
+    "category": "tasitlar",
+    "tr": "Kamyonet",
+    "slug": "kamyonet",
+    "rel_path": "assets/cards/tasitlar/kamyonet.jpg",
+    "source": "wikipedia:en:Pickup truck",
+    "ok": true,
+    "bytes": 33927
+  },
+  "tasitlar:traktör": {
+    "category": "tasitlar",
+    "tr": "Traktör",
+    "slug": "traktor",
+    "rel_path": "assets/cards/tasitlar/traktor.jpg",
+    "source": "wikipedia:en:Tractor",
+    "ok": true,
+    "bytes": 38745
+  },
+  "tasitlar:kepçe": {
+    "category": "tasitlar",
+    "tr": "Kepçe",
+    "slug": "kepce",
+    "rel_path": "assets/cards/tasitlar/kepce.jpg",
+    "source": "wikipedia:en:Backhoe loader",
+    "ok": true,
+    "bytes": 44402
+  },
+  "tasitlar:gemi": {
+    "category": "tasitlar",
+    "tr": "Gemi",
+    "slug": "gemi",
+    "rel_path": "assets/cards/tasitlar/gemi.jpg",
+    "source": "wikipedia:en:Ship",
+    "ok": true,
+    "bytes": 37851
+  },
+  "tasitlar:vapur": {
+    "category": "tasitlar",
+    "tr": "Vapur",
+    "slug": "vapur",
+    "rel_path": "assets/cards/tasitlar/vapur.jpg",
+    "source": "wikipedia:en:Passenger ferry",
+    "ok": true,
+    "bytes": 23121
+  },
+  "tasitlar:kayık": {
+    "category": "tasitlar",
+    "tr": "Kayık",
+    "slug": "kayik",
+    "rel_path": "assets/cards/tasitlar/kayik.jpg",
+    "source": "wikipedia:en:Rowboat",
+    "ok": true,
+    "bytes": 27275
+  },
+  "tasitlar:denizaltı": {
+    "category": "tasitlar",
+    "tr": "Denizaltı",
+    "slug": "denizalti",
+    "rel_path": "assets/cards/tasitlar/denizalti.jpg",
+    "source": "wikipedia:en:Submarine",
+    "ok": true,
+    "bytes": 29567
+  },
+  "tasitlar:uçak": {
+    "category": "tasitlar",
+    "tr": "Uçak",
+    "slug": "ucak",
+    "rel_path": "assets/cards/tasitlar/ucak.jpg",
+    "source": "wikipedia:en:Airplane",
+    "ok": true,
+    "bytes": 12094
+  },
+  "tasitlar:helikopter": {
+    "category": "tasitlar",
+    "tr": "Helikopter",
+    "slug": "helikopter",
+    "rel_path": "assets/cards/tasitlar/helikopter.jpg",
+    "source": "wikipedia:en:Helicopter",
+    "ok": true,
+    "bytes": 32199
+  },
+  "tasitlar:zeplin": {
+    "category": "tasitlar",
+    "tr": "Zeplin",
+    "slug": "zeplin",
+    "rel_path": "assets/cards/tasitlar/zeplin.jpg",
+    "source": "wikipedia:en:Zeppelin",
+    "ok": true,
+    "bytes": 17976
+  },
+  "tasitlar:uzay mekiği": {
+    "category": "tasitlar",
+    "tr": "Uzay Mekiği",
+    "slug": "uzay_mekigi",
+    "rel_path": "assets/cards/tasitlar/uzay_mekigi.jpg",
+    "source": "wikipedia:en:Space Shuttle",
+    "ok": true,
+    "bytes": 28558
+  },
+  "tasitlar:tramvay": {
+    "category": "tasitlar",
+    "tr": "Tramvay",
+    "slug": "tramvay",
+    "rel_path": "assets/cards/tasitlar/tramvay.jpg",
+    "source": "wikipedia:en:Tram",
+    "ok": true,
+    "bytes": 38190
+  },
+  "tasitlar:metro": {
+    "category": "tasitlar",
+    "tr": "Metro",
+    "slug": "metro",
+    "rel_path": "assets/cards/tasitlar/metro.jpg",
+    "source": "wikipedia:en:Subway",
+    "ok": true,
+    "bytes": 22117
+  },
+  "tasitlar:teleferik": {
+    "category": "tasitlar",
+    "tr": "Teleferik",
+    "slug": "teleferik",
+    "rel_path": "assets/cards/tasitlar/teleferik.jpg",
+    "source": "wikipedia:tr:Teleferik",
+    "ok": true,
+    "bytes": 37137
+  },
+  "tasitlar:fayton": {
+    "category": "tasitlar",
+    "tr": "Fayton",
+    "slug": "fayton",
+    "rel_path": "assets/cards/tasitlar/fayton.jpg",
+    "source": "wikipedia:tr:Fayton",
+    "ok": true,
+    "bytes": 29448
+  },
+  "tasitlar:kızak": {
+    "category": "tasitlar",
+    "tr": "Kızak",
+    "slug": "kizak",
+    "rel_path": "assets/cards/tasitlar/kizak.jpg",
+    "source": "wikipedia:en:Sled",
+    "ok": true,
+    "bytes": 28521
+  },
+  "tasitlar:kar aracı": {
+    "category": "tasitlar",
+    "tr": "Kar Aracı",
+    "slug": "kar_araci",
+    "rel_path": "assets/cards/tasitlar/kar_araci.jpg",
+    "source": "wikipedia:en:Snowmobile",
+    "ok": true,
+    "bytes": 27560
+  },
+  "tasitlar:ambulans": {
+    "category": "tasitlar",
+    "tr": "Ambulans",
+    "slug": "ambulans",
+    "rel_path": "assets/cards/tasitlar/ambulans.jpg",
+    "source": "wikipedia:en:Ambulance",
+    "ok": true,
+    "bytes": 31365
+  },
+  "tasitlar:itfaiye arabası": {
+    "category": "tasitlar",
+    "tr": "İtfaiye Arabası",
+    "slug": "itfaiye_arabasi",
+    "rel_path": "assets/cards/tasitlar/itfaiye_arabasi.jpg",
+    "source": "wikipedia:en:Fire engine",
+    "ok": true,
+    "bytes": 37960
+  },
+  "tasitlar:polis arabası": {
+    "category": "tasitlar",
+    "tr": "Polis Arabası",
+    "slug": "polis_arabasi",
+    "rel_path": "assets/cards/tasitlar/polis_arabasi.jpg",
+    "source": "wikipedia:en:Police car",
+    "ok": true,
+    "bytes": 35519
+  },
+  "tasitlar:tank": {
+    "category": "tasitlar",
+    "tr": "Tank",
+    "slug": "tank",
+    "rel_path": "assets/cards/tasitlar/tank.jpg",
+    "source": "wikipedia:en:Tank",
+    "ok": true,
+    "bytes": 32754
+  },
+  "tasitlar:zırhlı araç": {
+    "category": "tasitlar",
+    "tr": "Zırhlı Araç",
+    "slug": "zirhli_arac",
+    "rel_path": "assets/cards/tasitlar/zirhli_arac.jpg",
+    "source": "wikipedia:en:Armored vehicle",
+    "ok": true,
+    "bytes": 17649
+  },
+  "tasitlar:karavan": {
+    "category": "tasitlar",
+    "tr": "Karavan",
+    "slug": "karavan",
+    "rel_path": "assets/cards/tasitlar/karavan.jpg",
+    "source": "wikipedia:en:Campervan",
+    "ok": true,
+    "bytes": 25729
+  },
+  "tasitlar:yat": {
+    "category": "tasitlar",
+    "tr": "Yat",
+    "slug": "yat",
+    "rel_path": "assets/cards/tasitlar/yat.jpg",
+    "source": "wikipedia:en:Yacht",
+    "ok": true,
+    "bytes": 32436
+  },
+  "tasitlar:yelkenli": {
+    "category": "tasitlar",
+    "tr": "Yelkenli",
+    "slug": "yelkenli",
+    "rel_path": "assets/cards/tasitlar/yelkenli.jpg",
+    "source": "wikipedia:tr:Yelkenli",
+    "ok": true,
+    "bytes": 17205
+  },
+  "tasitlar:sandal": {
+    "category": "tasitlar",
+    "tr": "Sandal",
+    "slug": "sandal",
+    "rel_path": "assets/cards/tasitlar/sandal.jpg",
+    "source": "wikipedia:tr:Sandal",
+    "ok": true,
+    "bytes": 33979
+  },
+  "tasitlar:kano": {
+    "category": "tasitlar",
+    "tr": "Kano",
+    "slug": "kano",
+    "rel_path": "assets/cards/tasitlar/kano.jpg",
+    "source": "wikipedia:en:Canoe",
+    "ok": true,
+    "bytes": 34272
+  },
+  "tasitlar:sal": {
+    "category": "tasitlar",
+    "tr": "Sal",
+    "slug": "sal",
+    "rel_path": "assets/cards/tasitlar/sal.jpg",
+    "source": "wikipedia:en:Raft",
+    "ok": true,
+    "bytes": 56386
+  },
+  "tasitlar:planör": {
+    "category": "tasitlar",
+    "tr": "Planör",
+    "slug": "planor",
+    "rel_path": "assets/cards/tasitlar/planor.jpg",
+    "source": "wikipedia:tr:Planör",
+    "ok": true,
+    "bytes": 31066
+  },
+  "tasitlar:paraşüt": {
+    "category": "tasitlar",
+    "tr": "Paraşüt",
+    "slug": "parasut",
+    "rel_path": "assets/cards/tasitlar/parasut.jpg",
+    "source": "wikipedia:en:Parachute",
+    "ok": true,
+    "bytes": 22336
+  },
+  "tasitlar:roket": {
+    "category": "tasitlar",
+    "tr": "Roket",
+    "slug": "roket",
+    "rel_path": "assets/cards/tasitlar/roket.jpg",
+    "source": "wikipedia:en:Rocket",
+    "ok": true,
+    "bytes": 10925
+  },
+  "tasitlar:scooter": {
+    "category": "tasitlar",
+    "tr": "Scooter",
+    "slug": "scooter",
+    "rel_path": "assets/cards/tasitlar/scooter.jpg",
+    "source": "wikipedia:en:Kick scooter",
+    "ok": true,
+    "bytes": 27952
+  },
+  "tasitlar:kaykay": {
+    "category": "tasitlar",
+    "tr": "Kaykay",
+    "slug": "kaykay",
+    "rel_path": "assets/cards/tasitlar/kaykay.jpg",
+    "source": "wikipedia:en:Skateboard",
+    "ok": true,
+    "bytes": 33640
+  },
+  "tasitlar:paten": {
+    "category": "tasitlar",
+    "tr": "Paten",
+    "slug": "paten",
+    "rel_path": "assets/cards/tasitlar/paten.jpg",
+    "source": "wikipedia:en:Roller skates",
+    "ok": true,
+    "bytes": 30315
+  },
+  "tasitlar:forklift": {
+    "category": "tasitlar",
+    "tr": "Forklift",
+    "slug": "forklift",
+    "rel_path": "assets/cards/tasitlar/forklift.jpg",
+    "source": "wikipedia:tr:Forklift",
+    "ok": true,
+    "bytes": 25567
+  },
+  "tasitlar:vinç": {
+    "category": "tasitlar",
+    "tr": "Vinç",
+    "slug": "vinc",
+    "rel_path": "assets/cards/tasitlar/vinc.jpg",
+    "source": "commons:Crane",
+    "ok": true,
+    "bytes": 29355
+  },
+  "tasitlar:buldozer": {
+    "category": "tasitlar",
+    "tr": "Buldozer",
+    "slug": "buldozer",
+    "rel_path": "assets/cards/tasitlar/buldozer.jpg",
+    "source": "wikipedia:en:Bulldozer",
+    "ok": true,
+    "bytes": 42239
+  },
+  "tasitlar:greyder": {
+    "category": "tasitlar",
+    "tr": "Greyder",
+    "slug": "greyder",
+    "rel_path": "assets/cards/tasitlar/greyder.jpg",
+    "source": "wikipedia:en:Grader",
+    "ok": true,
+    "bytes": 41923
+  },
+  "tasitlar:silindir": {
+    "category": "tasitlar",
+    "tr": "Silindir",
+    "slug": "silindir",
+    "rel_path": "assets/cards/tasitlar/silindir.jpg",
+    "source": "wikipedia:en:Road roller",
+    "ok": true,
+    "bytes": 42470
+  },
+  "tasitlar:spor araba": {
+    "category": "tasitlar",
+    "tr": "Spor Araba",
+    "slug": "spor_araba",
+    "rel_path": "assets/cards/tasitlar/spor_araba.jpg",
+    "source": "wikipedia:en:Sports car",
+    "ok": true,
+    "bytes": 23388
+  },
+  "tasitlar:limuzin": {
+    "category": "tasitlar",
+    "tr": "Limuzin",
+    "slug": "limuzin",
+    "rel_path": "assets/cards/tasitlar/limuzin.jpg",
+    "source": "wikipedia:en:Limousine",
+    "ok": true,
+    "bytes": 38581
+  },
+  "tasitlar:suv": {
+    "category": "tasitlar",
+    "tr": "SUV",
+    "slug": "suv",
+    "rel_path": "assets/cards/tasitlar/suv.jpg",
+    "source": "wikipedia:en:Sport utility vehicle",
+    "ok": true,
+    "bytes": 32138
+  },
+  "tasitlar:çöp kamyonu": {
+    "category": "tasitlar",
+    "tr": "Çöp Kamyonu",
+    "slug": "cop_kamyonu",
+    "rel_path": "assets/cards/tasitlar/cop_kamyonu.jpg",
+    "source": "wikipedia:en:Garbage truck",
+    "ok": true,
+    "bytes": 26588
+  },
+  "tasitlar:yolcu uçağı": {
+    "category": "tasitlar",
+    "tr": "Yolcu Uçağı",
+    "slug": "yolcu_ucagi",
+    "rel_path": "assets/cards/tasitlar/yolcu_ucagi.jpg",
+    "source": "wikipedia:en:Airliner",
+    "ok": true,
+    "bytes": 18717
+  },
+  "tasitlar:savaş uçağı": {
+    "category": "tasitlar",
+    "tr": "Savaş Uçağı",
+    "slug": "savas_ucagi",
+    "rel_path": "assets/cards/tasitlar/savas_ucagi.jpg",
+    "source": "wikipedia:en:Fighter aircraft",
+    "ok": true,
+    "bytes": 12903
+  },
+  "tasitlar:jet ski": {
+    "category": "tasitlar",
+    "tr": "Jet Ski",
+    "slug": "jet_ski",
+    "rel_path": "assets/cards/tasitlar/jet_ski.jpg",
+    "source": "wikipedia:en:Personal watercraft",
+    "ok": true,
+    "bytes": 34809
+  },
+  "tasitlar:hoverkraft": {
+    "category": "tasitlar",
+    "tr": "Hoverkraft",
+    "slug": "hoverkraft",
+    "rel_path": "assets/cards/tasitlar/hoverkraft.jpg",
+    "source": "wikipedia:en:Hovercraft",
+    "ok": true,
+    "bytes": 39128
+  },
+  "tasitlar:biçerdöver": {
+    "category": "tasitlar",
+    "tr": "Biçerdöver",
+    "slug": "bicerdover",
+    "rel_path": "assets/cards/tasitlar/bicerdover.jpg",
+    "source": "wikipedia:en:Combine harvester",
+    "ok": true,
+    "bytes": 46582
+  },
+  "tasitlar:atv": {
+    "category": "tasitlar",
+    "tr": "ATV",
+    "slug": "atv",
+    "rel_path": "assets/cards/tasitlar/atv.jpg",
+    "source": "wikipedia:en:All-terrain vehicle",
+    "ok": true,
+    "bytes": 37187
+  },
+  "tasitlar:cabrio araba": {
+    "category": "tasitlar",
+    "tr": "Cabrio Araba",
+    "slug": "cabrio_araba",
+    "rel_path": "assets/cards/tasitlar/cabrio_araba.jpg",
+    "source": "wikipedia:en:Convertible",
+    "ok": true,
+    "bytes": 19407
+  },
+  "tasitlar:station wagon": {
+    "category": "tasitlar",
+    "tr": "Station Wagon",
+    "slug": "station_wagon",
+    "rel_path": "assets/cards/tasitlar/station_wagon.jpg",
+    "source": "wikipedia:en:Station wagon",
+    "ok": true,
+    "bytes": 26549
+  },
+  "tasitlar:panelvan": {
+    "category": "tasitlar",
+    "tr": "Panelvan",
+    "slug": "panelvan",
+    "rel_path": "assets/cards/tasitlar/panelvan.jpg",
+    "source": "wikipedia:en:Panel van",
+    "ok": true,
+    "bytes": 31052
+  },
+  "tasitlar:kar küreme aracı": {
+    "category": "tasitlar",
+    "tr": "Kar Küreme Aracı",
+    "slug": "kar_kureme_araci",
+    "rel_path": "assets/cards/tasitlar/kar_kureme_araci.jpg",
+    "source": "wikipedia:en:Snowplow",
+    "ok": true,
+    "bytes": 30744
+  },
+  "tasitlar:yol süpürme aracı": {
+    "category": "tasitlar",
+    "tr": "Yol Süpürme Aracı",
+    "slug": "yol_supurme_araci",
+    "rel_path": "assets/cards/tasitlar/yol_supurme_araci.jpg",
+    "source": "wikipedia:en:Street sweeper",
+    "ok": true,
+    "bytes": 40211
+  },
+  "tasitlar:okul otobüsü": {
+    "category": "tasitlar",
+    "tr": "Okul Otobüsü",
+    "slug": "okul_otobusu",
+    "rel_path": "assets/cards/tasitlar/okul_otobusu.jpg",
+    "source": "wikipedia:en:School bus",
+    "ok": true,
+    "bytes": 36348
+  },
+  "tasitlar:şehir içi otobüs": {
+    "category": "tasitlar",
+    "tr": "Şehir İçi Otobüs",
+    "slug": "sehir_ici_otobus",
+    "rel_path": "assets/cards/tasitlar/sehir_ici_otobus.jpg",
+    "source": "wikipedia:en:City bus",
+    "ok": true,
+    "bytes": 35949
+  },
+  "tasitlar:hızlı tren": {
+    "category": "tasitlar",
+    "tr": "Hızlı Tren",
+    "slug": "hizli_tren",
+    "rel_path": "assets/cards/tasitlar/hizli_tren.jpg",
+    "source": "wikipedia:en:High-speed rail",
+    "ok": true,
+    "bytes": 24055
+  },
+  "tasitlar:yük treni": {
+    "category": "tasitlar",
+    "tr": "Yük Treni",
+    "slug": "yuk_treni",
+    "rel_path": "assets/cards/tasitlar/yuk_treni.jpg",
+    "source": "wikipedia:en:Freight train",
+    "ok": true,
+    "bytes": 31850
+  },
+  "tasitlar:fırkateyn": {
+    "category": "tasitlar",
+    "tr": "Fırkateyn",
+    "slug": "firkateyn",
+    "rel_path": "assets/cards/tasitlar/firkateyn.jpg",
+    "source": "wikipedia:en:Frigate",
+    "ok": true,
+    "bytes": 28224
+  },
+  "tasitlar:uçak gemisi": {
+    "category": "tasitlar",
+    "tr": "Uçak Gemisi",
+    "slug": "ucak_gemisi",
+    "rel_path": "assets/cards/tasitlar/ucak_gemisi.jpg",
+    "source": "wikipedia:en:Aircraft carrier",
+    "ok": true,
+    "bytes": 27996
+  },
+  "tasitlar:kruvaziyer": {
+    "category": "tasitlar",
+    "tr": "Kruvaziyer",
+    "slug": "kruvaziyer",
+    "rel_path": "assets/cards/tasitlar/kruvaziyer.jpg",
+    "source": "wikipedia:en:Cruise ship",
+    "ok": true,
+    "bytes": 25273
+  },
+  "tasitlar:jet": {
+    "category": "tasitlar",
+    "tr": "Jet",
+    "slug": "jet",
+    "rel_path": "assets/cards/tasitlar/jet.jpg",
+    "source": "wikipedia:en:Jet aircraft",
+    "ok": true,
+    "bytes": 11588
+  },
+  "tasitlar:elektrikli araba": {
+    "category": "tasitlar",
+    "tr": "Elektrikli Araba",
+    "slug": "elektrikli_araba",
+    "rel_path": "assets/cards/tasitlar/elektrikli_araba.jpg",
+    "source": "wikipedia:en:Electric car",
+    "ok": true,
+    "bytes": 38354
+  },
+  "tasitlar:hibrit araba": {
+    "category": "tasitlar",
+    "tr": "Hibrit Araba",
+    "slug": "hibrit_araba",
+    "rel_path": "assets/cards/tasitlar/hibrit_araba.jpg",
+    "source": "wikipedia:en:Hybrid vehicle",
+    "ok": true,
+    "bytes": 33945
+  },
+  "tasitlar:otonom araç": {
+    "category": "tasitlar",
+    "tr": "Otonom Araç",
+    "slug": "otonom_arac",
+    "rel_path": "assets/cards/tasitlar/otonom_arac.jpg",
+    "source": "wikipedia:en:Self-driving car",
+    "ok": true,
+    "bytes": 34419
+  },
+  "tasitlar:itfaiye kamyonu": {
+    "category": "tasitlar",
+    "tr": "İtfaiye Kamyonu",
+    "slug": "itfaiye_kamyonu",
+    "rel_path": "assets/cards/tasitlar/itfaiye_kamyonu.jpg",
+    "source": "wikipedia:en:Fire truck",
+    "ok": true,
+    "bytes": 37960
+  },
+  "tasitlar:beton mikseri": {
+    "category": "tasitlar",
+    "tr": "Beton Mikseri",
+    "slug": "beton_mikseri",
+    "rel_path": "assets/cards/tasitlar/beton_mikseri.jpg",
+    "source": "wikipedia:en:Concrete mixer",
+    "ok": true,
+    "bytes": 27763
+  },
+  "tasitlar:çekici": {
+    "category": "tasitlar",
+    "tr": "Çekici",
+    "slug": "cekici",
+    "rel_path": "assets/cards/tasitlar/cekici.jpg",
+    "source": "wikipedia:en:Tow truck",
+    "ok": true,
+    "bytes": 38400
+  },
+  "tasitlar:dozer": {
+    "category": "tasitlar",
+    "tr": "Dozer",
+    "slug": "dozer",
+    "rel_path": "assets/cards/tasitlar/dozer.jpg",
+    "source": "wikipedia:en:Crawler dozer",
+    "ok": true,
+    "bytes": 42239
+  },
+  "tasitlar:ekskavatör": {
+    "category": "tasitlar",
+    "tr": "Ekskavatör",
+    "slug": "ekskavator",
+    "rel_path": "assets/cards/tasitlar/ekskavator.jpg",
+    "source": "wikipedia:en:Excavator",
+    "ok": true,
+    "bytes": 27387
+  },
+  "tasitlar:üç tekerlekli bisiklet": {
+    "category": "tasitlar",
+    "tr": "Üç Tekerlekli Bisiklet",
+    "slug": "uc_tekerlekli_bisiklet",
+    "rel_path": "assets/cards/tasitlar/uc_tekerlekli_bisiklet.jpg",
+    "source": "wikipedia:en:Tricycle",
+    "ok": true,
+    "bytes": 61495
+  },
+  "tasitlar:sıcak hava balonu": {
+    "category": "tasitlar",
+    "tr": "Sıcak Hava Balonu",
+    "slug": "sicak_hava_balonu",
+    "rel_path": "assets/cards/tasitlar/sicak_hava_balonu.jpg",
+    "source": "wikipedia:en:Hot air balloon",
+    "ok": true,
+    "bytes": 17777
+  },
+  "tasitlar:uydu": {
+    "category": "tasitlar",
+    "tr": "Uydu",
+    "slug": "uydu",
+    "rel_path": "assets/cards/tasitlar/uydu.jpg",
+    "source": "wikipedia:en:Artificial satellite",
+    "ok": true,
+    "bytes": 12343
+  },
+  "tasitlar:drone": {
+    "category": "tasitlar",
+    "tr": "Drone",
+    "slug": "drone",
+    "rel_path": "assets/cards/tasitlar/drone.jpg",
+    "source": "wikipedia:en:Unmanned aerial vehicle",
+    "ok": true,
+    "bytes": 17390
+  },
+  "tasitlar:feribot": {
+    "category": "tasitlar",
+    "tr": "Feribot",
+    "slug": "feribot",
+    "rel_path": "assets/cards/tasitlar/feribot.jpg",
+    "source": "wikipedia:tr:Feribot",
+    "ok": true,
+    "bytes": 28947
+  },
+  "tasitlar:tekne": {
+    "category": "tasitlar",
+    "tr": "Tekne",
+    "slug": "tekne",
+    "rel_path": "assets/cards/tasitlar/tekne.jpg",
+    "source": "wikipedia:en:Boat",
+    "ok": true,
+    "bytes": 19896
+  },
+  "tasitlar:hoverboard": {
+    "category": "tasitlar",
+    "tr": "Hoverboard",
+    "slug": "hoverboard",
+    "rel_path": "assets/cards/tasitlar/hoverboard.jpg",
+    "source": "wikipedia:en:Self-balancing scooter",
+    "ok": true,
+    "bytes": 17489
+  },
+  "tasitlar:triportör": {
+    "category": "tasitlar",
+    "tr": "Triportör",
+    "slug": "triportor",
+    "rel_path": "assets/cards/tasitlar/triportor.jpg",
+    "source": "wikipedia:en:Motorized tricycle",
+    "ok": true,
+    "bytes": 37531
+  },
+  "spor:futbol": {
+    "category": "spor",
+    "tr": "Futbol",
+    "slug": "futbol",
+    "rel_path": "assets/cards/spor/futbol.jpg",
+    "source": "wikipedia:en:Association football",
+    "ok": true,
+    "bytes": 30519
+  },
+  "spor:basketbol": {
+    "category": "spor",
+    "tr": "Basketbol",
+    "slug": "basketbol",
+    "rel_path": "assets/cards/spor/basketbol.jpg",
+    "source": "wikipedia:en:Basketball",
+    "ok": true,
+    "bytes": 36476
+  },
+  "spor:voleybol": {
+    "category": "spor",
+    "tr": "Voleybol",
+    "slug": "voleybol",
+    "rel_path": "assets/cards/spor/voleybol.jpg",
+    "source": "wikipedia:en:Volleyball",
+    "ok": true,
+    "bytes": 29327
+  },
+  "spor:tenis": {
+    "category": "spor",
+    "tr": "Tenis",
+    "slug": "tenis",
+    "rel_path": "assets/cards/spor/tenis.jpg",
+    "source": "wikipedia:en:Tennis",
+    "ok": true,
+    "bytes": 27957
+  },
+  "spor:yüzme": {
+    "category": "spor",
+    "tr": "Yüzme",
+    "slug": "yuzme",
+    "rel_path": "assets/cards/spor/yuzme.jpg",
+    "source": "wikipedia:en:Swimming",
+    "ok": true,
+    "bytes": 34436
+  },
+  "spor:koşu": {
+    "category": "spor",
+    "tr": "Koşu",
+    "slug": "kosu",
+    "rel_path": "assets/cards/spor/kosu.jpg",
+    "source": "wikipedia:en:Running",
+    "ok": true,
+    "bytes": 33475
+  },
+  "spor:güreş": {
+    "category": "spor",
+    "tr": "Güreş",
+    "slug": "gures",
+    "rel_path": "assets/cards/spor/gures.jpg",
+    "source": "wikipedia:en:Wrestling",
+    "ok": true,
+    "bytes": 27567
+  },
+  "spor:boks": {
+    "category": "spor",
+    "tr": "Boks",
+    "slug": "boks",
+    "rel_path": "assets/cards/spor/boks.jpg",
+    "source": "wikipedia:en:Boxing",
+    "ok": true,
+    "bytes": 20866
+  },
+  "spor:halter": {
+    "category": "spor",
+    "tr": "Halter",
+    "slug": "halter",
+    "rel_path": "assets/cards/spor/halter.jpg",
+    "source": "wikipedia:en:Weightlifting",
+    "ok": true,
+    "bytes": 22743
+  },
+  "spor:jimnastik": {
+    "category": "spor",
+    "tr": "Jimnastik",
+    "slug": "jimnastik",
+    "rel_path": "assets/cards/spor/jimnastik.jpg",
+    "source": "wikipedia:en:Gymnastics",
+    "ok": true,
+    "bytes": 17988
+  },
+  "spor:okçuluk": {
+    "category": "spor",
+    "tr": "Okçuluk",
+    "slug": "okculuk",
+    "rel_path": "assets/cards/spor/okculuk.jpg",
+    "source": "wikipedia:en:Archery",
+    "ok": true,
+    "bytes": 35622
+  },
+  "spor:binicilik": {
+    "category": "spor",
+    "tr": "Binicilik",
+    "slug": "binicilik",
+    "rel_path": "assets/cards/spor/binicilik.jpg",
+    "source": "wikipedia:en:Equestrianism",
+    "ok": true,
+    "bytes": 39489
+  },
+  "spor:kayak": {
+    "category": "spor",
+    "tr": "Kayak",
+    "slug": "kayak",
+    "rel_path": "assets/cards/spor/kayak.jpg",
+    "source": "wikipedia:tr:Kayak",
+    "ok": true,
+    "bytes": 42082
+  },
+  "spor:madalya": {
+    "category": "spor",
+    "tr": "Madalya",
+    "slug": "madalya",
+    "rel_path": "assets/cards/spor/madalya.jpg",
+    "source": "wikipedia:en:Medal",
+    "ok": true,
+    "bytes": 29389
+  },
+  "spor:kupa": {
+    "category": "spor",
+    "tr": "Kupa",
+    "slug": "kupa",
+    "rel_path": "assets/cards/spor/kupa.jpg",
+    "source": "wikipedia:en:Trophy",
+    "ok": true,
+    "bytes": 29940
+  },
+  "spor:raket": {
+    "category": "spor",
+    "tr": "Raket",
+    "slug": "raket",
+    "rel_path": "assets/cards/spor/raket.jpg",
+    "source": "wikipedia:tr:Raket",
+    "ok": true,
+    "bytes": 11741
+  },
+  "spor:basketbol topu": {
+    "category": "spor",
+    "tr": "Basketbol Topu",
+    "slug": "basketbol_topu",
+    "rel_path": "assets/cards/spor/basketbol_topu.jpg",
+    "source": "wikipedia:en:Basketball (ball)",
+    "ok": true,
+    "bytes": 20397
+  },
+  "spor:buz pateni": {
+    "category": "spor",
+    "tr": "Buz Pateni",
+    "slug": "buz_pateni",
+    "rel_path": "assets/cards/spor/buz_pateni.jpg",
+    "source": "wikipedia:en:Ice skating",
+    "ok": true,
+    "bytes": 27715
+  },
+  "spor:buz hokeyi": {
+    "category": "spor",
+    "tr": "Buz Hokeyi",
+    "slug": "buz_hokeyi",
+    "rel_path": "assets/cards/spor/buz_hokeyi.jpg",
+    "source": "wikipedia:en:Ice hockey",
+    "ok": true,
+    "bytes": 28431
+  },
+  "spor:golf": {
+    "category": "spor",
+    "tr": "Golf",
+    "slug": "golf",
+    "rel_path": "assets/cards/spor/golf.jpg",
+    "source": "wikipedia:en:Golf",
+    "ok": true,
+    "bytes": 32069
+  },
+  "spor:beyzbol": {
+    "category": "spor",
+    "tr": "Beyzbol",
+    "slug": "beyzbol",
+    "rel_path": "assets/cards/spor/beyzbol.jpg",
+    "source": "wikipedia:en:Baseball",
+    "ok": true,
+    "bytes": 35873
+  },
+  "spor:ragbi": {
+    "category": "spor",
+    "tr": "Ragbi",
+    "slug": "ragbi",
+    "rel_path": "assets/cards/spor/ragbi.jpg",
+    "source": "wikipedia:tr:Ragbi",
+    "ok": true,
+    "bytes": 45149
+  },
+  "spor:amerikan futbolu": {
+    "category": "spor",
+    "tr": "Amerikan Futbolu",
+    "slug": "amerikan_futbolu",
+    "rel_path": "assets/cards/spor/amerikan_futbolu.jpg",
+    "source": "wikipedia:en:American football",
+    "ok": true,
+    "bytes": 41366
+  },
+  "spor:hentbol": {
+    "category": "spor",
+    "tr": "Hentbol",
+    "slug": "hentbol",
+    "rel_path": "assets/cards/spor/hentbol.jpg",
+    "source": "wikipedia:en:Handball",
+    "ok": true,
+    "bytes": 53679
+  },
+  "spor:su topu": {
+    "category": "spor",
+    "tr": "Su Topu",
+    "slug": "su_topu",
+    "rel_path": "assets/cards/spor/su_topu.jpg",
+    "source": "wikipedia:en:Water polo",
+    "ok": true,
+    "bytes": 39895
+  },
+  "spor:masa tenisi": {
+    "category": "spor",
+    "tr": "Masa Tenisi",
+    "slug": "masa_tenisi",
+    "rel_path": "assets/cards/spor/masa_tenisi.jpg",
+    "source": "wikipedia:en:Table tennis",
+    "ok": true,
+    "bytes": 28723
+  },
+  "spor:badminton": {
+    "category": "spor",
+    "tr": "Badminton",
+    "slug": "badminton",
+    "rel_path": "assets/cards/spor/badminton.jpg",
+    "source": "wikipedia:en:Badminton",
+    "ok": true,
+    "bytes": 30839
+  },
+  "spor:squash": {
+    "category": "spor",
+    "tr": "Squash",
+    "slug": "squash",
+    "rel_path": "assets/cards/spor/squash.jpg",
+    "source": "wikipedia:en:Squash (sport)",
+    "ok": true,
+    "bytes": 24734
+  },
+  "spor:eskrim": {
+    "category": "spor",
+    "tr": "Eskrim",
+    "slug": "eskrim",
+    "rel_path": "assets/cards/spor/eskrim.jpg",
+    "source": "wikipedia:en:Fencing",
+    "ok": true,
+    "bytes": 18597
+  },
+  "spor:judo": {
+    "category": "spor",
+    "tr": "Judo",
+    "slug": "judo",
+    "rel_path": "assets/cards/spor/judo.jpg",
+    "source": "wikipedia:en:Judo",
+    "ok": true,
+    "bytes": 34423
+  },
+  "spor:karate": {
+    "category": "spor",
+    "tr": "Karate",
+    "slug": "karate",
+    "rel_path": "assets/cards/spor/karate.jpg",
+    "source": "wikipedia:en:Karate",
+    "ok": true,
+    "bytes": 20585
+  },
+  "spor:tekvando": {
+    "category": "spor",
+    "tr": "Tekvando",
+    "slug": "tekvando",
+    "rel_path": "assets/cards/spor/tekvando.jpg",
+    "source": "wikipedia:en:Taekwondo",
+    "ok": true,
+    "bytes": 26893
+  },
+  "spor:kürek": {
+    "category": "spor",
+    "tr": "Kürek",
+    "slug": "kurek",
+    "rel_path": "assets/cards/spor/kurek.jpg",
+    "source": "wikipedia:en:Rowing",
+    "ok": true,
+    "bytes": 27275
+  },
+  "spor:yelken": {
+    "category": "spor",
+    "tr": "Yelken",
+    "slug": "yelken",
+    "rel_path": "assets/cards/spor/yelken.jpg",
+    "source": "wikipedia:en:Sailing",
+    "ok": true,
+    "bytes": 27576
+  },
+  "spor:sörf": {
+    "category": "spor",
+    "tr": "Sörf",
+    "slug": "sorf",
+    "rel_path": "assets/cards/spor/sorf.jpg",
+    "source": "wikipedia:en:Surfing",
+    "ok": true,
+    "bytes": 24937
+  },
+  "spor:dalış": {
+    "category": "spor",
+    "tr": "Dalış",
+    "slug": "dalis",
+    "rel_path": "assets/cards/spor/dalis.jpg",
+    "source": "wikipedia:tr:Dalış",
+    "ok": true,
+    "bytes": 28648
+  },
+  "spor:dağcılık": {
+    "category": "spor",
+    "tr": "Dağcılık",
+    "slug": "dagcilik",
+    "rel_path": "assets/cards/spor/dagcilik.jpg",
+    "source": "wikipedia:en:Mountaineering",
+    "ok": true,
+    "bytes": 32972
+  },
+  "spor:kaya tırmanışı": {
+    "category": "spor",
+    "tr": "Kaya Tırmanışı",
+    "slug": "kaya_tirmanisi",
+    "rel_path": "assets/cards/spor/kaya_tirmanisi.jpg",
+    "source": "wikipedia:en:Rock climbing",
+    "ok": true,
+    "bytes": 18236
+  },
+  "spor:bisiklet sürme": {
+    "category": "spor",
+    "tr": "Bisiklet Sürme",
+    "slug": "bisiklet_surme",
+    "rel_path": "assets/cards/spor/bisiklet_surme.jpg",
+    "source": "wikipedia:en:Cycling",
+    "ok": true,
+    "bytes": 35724
+  },
+  "spor:motor sporları": {
+    "category": "spor",
+    "tr": "Motor Sporları",
+    "slug": "motor_sporlari",
+    "rel_path": "assets/cards/spor/motor_sporlari.jpg",
+    "source": "wikipedia:en:Motorsport",
+    "ok": true,
+    "bytes": 31267
+  },
+  "spor:turnuva": {
+    "category": "spor",
+    "tr": "Turnuva",
+    "slug": "turnuva",
+    "rel_path": "assets/cards/spor/turnuva.jpg",
+    "source": "commons:Tournament",
+    "ok": true,
+    "bytes": 53554
+  },
+  "spor:stadyum": {
+    "category": "spor",
+    "tr": "Stadyum",
+    "slug": "stadyum",
+    "rel_path": "assets/cards/spor/stadyum.jpg",
+    "source": "wikipedia:en:Stadium",
+    "ok": true,
+    "bytes": 37162
+  },
+  "spor:antrenman": {
+    "category": "spor",
+    "tr": "Antrenman",
+    "slug": "antrenman",
+    "rel_path": "assets/cards/spor/antrenman.jpg",
+    "source": "wikipedia:tr:Antrenman",
+    "ok": true,
+    "bytes": 50534
+  },
+  "spor:hakem": {
+    "category": "spor",
+    "tr": "Hakem",
+    "slug": "hakem",
+    "rel_path": "assets/cards/spor/hakem.jpg",
+    "source": "wikipedia:en:Referee",
+    "ok": true,
+    "bytes": 26900
+  },
+  "spor:taraftar": {
+    "category": "spor",
+    "tr": "Taraftar",
+    "slug": "taraftar",
+    "rel_path": "assets/cards/spor/taraftar.jpg",
+    "source": "wikipedia:en:Sports fan",
+    "ok": true,
+    "bytes": 37875
+  },
+  "spor:pist": {
+    "category": "spor",
+    "tr": "Pist",
+    "slug": "pist",
+    "rel_path": "assets/cards/spor/pist.jpg",
+    "source": "wikipedia:en:Running track",
+    "ok": true,
+    "bytes": 28435
+  },
+  "spor:kale (spor)": {
+    "category": "spor",
+    "tr": "Kale (Spor)",
+    "slug": "kale_spor",
+    "rel_path": "assets/cards/spor/kale_spor.jpg",
+    "source": "wikipedia:en:Goal (sports)",
+    "ok": true,
+    "bytes": 45423
+  },
+  "spor:skor": {
+    "category": "spor",
+    "tr": "Skor",
+    "slug": "skor",
+    "rel_path": "assets/cards/spor/skor.jpg",
+    "source": "wikipedia:en:Score (game)",
+    "ok": true,
+    "bytes": 6890
+  },
+  "spor:atletizm": {
+    "category": "spor",
+    "tr": "Atletizm",
+    "slug": "atletizm",
+    "rel_path": "assets/cards/spor/atletizm.jpg",
+    "source": "wikipedia:tr:Atletizm",
+    "ok": true,
+    "bytes": 42602
+  },
+  "spor:kros": {
+    "category": "spor",
+    "tr": "Kros",
+    "slug": "kros",
+    "rel_path": "assets/cards/spor/kros.jpg",
+    "source": "wikipedia:en:Cross country running",
+    "ok": true,
+    "bytes": 39856
+  },
+  "spor:dekatlon": {
+    "category": "spor",
+    "tr": "Dekatlon",
+    "slug": "dekatlon",
+    "rel_path": "assets/cards/spor/dekatlon.jpg",
+    "source": "wikipedia:en:Decathlon",
+    "ok": true,
+    "bytes": 21853
+  },
+  "spor:maraton": {
+    "category": "spor",
+    "tr": "Maraton",
+    "slug": "maraton",
+    "rel_path": "assets/cards/spor/maraton.jpg",
+    "source": "wikipedia:en:Marathon",
+    "ok": true,
+    "bytes": 38216
+  },
+  "spor:cirit atma": {
+    "category": "spor",
+    "tr": "Cirit Atma",
+    "slug": "cirit_atma",
+    "rel_path": "assets/cards/spor/cirit_atma.jpg",
+    "source": "wikipedia:en:Javelin throw",
+    "ok": true,
+    "bytes": 24237
+  },
+  "spor:gülle atma": {
+    "category": "spor",
+    "tr": "Gülle Atma",
+    "slug": "gulle_atma",
+    "rel_path": "assets/cards/spor/gulle_atma.jpg",
+    "source": "wikipedia:en:Shot put",
+    "ok": true,
+    "bytes": 38714
+  },
+  "sanat_kultur:gitar": {
+    "category": "sanat_kultur",
+    "tr": "Gitar",
+    "slug": "gitar",
+    "rel_path": "assets/cards/sanat_kultur/gitar.jpg",
+    "source": "wikipedia:en:Guitar",
+    "ok": true,
+    "bytes": 11625
+  },
+  "sanat_kultur:piyano": {
+    "category": "sanat_kultur",
+    "tr": "Piyano",
+    "slug": "piyano",
+    "rel_path": "assets/cards/sanat_kultur/piyano.jpg",
+    "source": "wikipedia:en:Piano",
+    "ok": true,
+    "bytes": 30971
+  },
+  "sanat_kultur:keman": {
+    "category": "sanat_kultur",
+    "tr": "Keman",
+    "slug": "keman",
+    "rel_path": "assets/cards/sanat_kultur/keman.jpg",
+    "source": "wikipedia:en:Violin",
+    "ok": true,
+    "bytes": 14617
+  },
+  "sanat_kultur:heykel": {
+    "category": "sanat_kultur",
+    "tr": "Heykel",
+    "slug": "heykel",
+    "rel_path": "assets/cards/sanat_kultur/heykel.jpg",
+    "source": "wikipedia:en:Sculpture",
+    "ok": true,
+    "bytes": 29363
+  },
+  "sanat_kultur:tiyatro": {
+    "category": "sanat_kultur",
+    "tr": "Tiyatro",
+    "slug": "tiyatro",
+    "rel_path": "assets/cards/sanat_kultur/tiyatro.jpg",
+    "source": "wikipedia:en:Theater",
+    "ok": true,
+    "bytes": 32293
+  },
+  "sanat_kultur:sinema": {
+    "category": "sanat_kultur",
+    "tr": "Sinema",
+    "slug": "sinema",
+    "rel_path": "assets/cards/sanat_kultur/sinema.jpg",
+    "source": "wikipedia:tr:Sinema",
+    "ok": true,
+    "bytes": 46257
+  },
+  "sanat_kultur:flüt": {
+    "category": "sanat_kultur",
+    "tr": "Flüt",
+    "slug": "flut",
+    "rel_path": "assets/cards/sanat_kultur/flut.jpg",
+    "source": "wikipedia:en:Flute",
+    "ok": true,
+    "bytes": 25707
+  },
+  "sanat_kultur:davul": {
+    "category": "sanat_kultur",
+    "tr": "Davul",
+    "slug": "davul",
+    "rel_path": "assets/cards/sanat_kultur/davul.jpg",
+    "source": "wikipedia:en:Drum",
+    "ok": true,
+    "bytes": 33125
+  },
+  "sanat_kultur:bağlama": {
+    "category": "sanat_kultur",
+    "tr": "Bağlama",
+    "slug": "baglama",
+    "rel_path": "assets/cards/sanat_kultur/baglama.jpg",
+    "source": "wikipedia:tr:Bağlama",
+    "ok": true,
+    "bytes": 17787
+  },
+  "sanat_kultur:roman": {
+    "category": "sanat_kultur",
+    "tr": "Roman",
+    "slug": "roman",
+    "rel_path": "assets/cards/sanat_kultur/roman.jpg",
+    "source": "wikipedia:en:Novel",
+    "ok": true,
+    "bytes": 33917
+  },
+  "sanat_kultur:destan": {
+    "category": "sanat_kultur",
+    "tr": "Destan",
+    "slug": "destan",
+    "rel_path": "assets/cards/sanat_kultur/destan.jpg",
+    "source": "commons:Epic",
+    "ok": true,
+    "bytes": 35138
+  },
+  "sanat_kultur:dans": {
+    "category": "sanat_kultur",
+    "tr": "Dans",
+    "slug": "dans",
+    "rel_path": "assets/cards/sanat_kultur/dans.jpg",
+    "source": "wikipedia:en:Dance",
+    "ok": true,
+    "bytes": 29824
+  },
+  "sanat_kultur:bale": {
+    "category": "sanat_kultur",
+    "tr": "Bale",
+    "slug": "bale",
+    "rel_path": "assets/cards/sanat_kultur/bale.jpg",
+    "source": "wikipedia:en:Ballet",
+    "ok": true,
+    "bytes": 32250
+  },
+  "sanat_kultur:opera": {
+    "category": "sanat_kultur",
+    "tr": "Opera",
+    "slug": "opera",
+    "rel_path": "assets/cards/sanat_kultur/opera.jpg",
+    "source": "wikipedia:en:Opera",
+    "ok": true,
+    "bytes": 40664
+  },
+  "sanat_kultur:resim": {
+    "category": "sanat_kultur",
+    "tr": "Resim",
+    "slug": "resim",
+    "rel_path": "assets/cards/sanat_kultur/resim.jpg",
+    "source": "wikipedia:en:Painting",
+    "ok": true,
+    "bytes": 27314
+  },
+  "sanat_kultur:fotoğraf": {
+    "category": "sanat_kultur",
+    "tr": "Fotoğraf",
+    "slug": "fotograf",
+    "rel_path": "assets/cards/sanat_kultur/fotograf.jpg",
+    "source": "wikipedia:en:Photograph",
+    "ok": true,
+    "bytes": 16602
+  },
+  "sanat_kultur:müzik": {
+    "category": "sanat_kultur",
+    "tr": "Müzik",
+    "slug": "muzik",
+    "rel_path": "assets/cards/sanat_kultur/muzik.jpg",
+    "source": "wikipedia:en:Music",
+    "ok": true,
+    "bytes": 19859
+  },
+  "sanat_kultur:şarkı": {
+    "category": "sanat_kultur",
+    "tr": "Şarkı",
+    "slug": "sarki",
+    "rel_path": "assets/cards/sanat_kultur/sarki.jpg",
+    "source": "wikipedia:en:Song",
+    "ok": true,
+    "bytes": 21748
+  },
+  "sanat_kultur:melodi": {
+    "category": "sanat_kultur",
+    "tr": "Melodi",
+    "slug": "melodi",
+    "rel_path": "assets/cards/sanat_kultur/melodi.jpg",
+    "source": "wikipedia:en:Melody",
+    "ok": true,
+    "bytes": 20780
+  },
+  "sanat_kultur:ritim": {
+    "category": "sanat_kultur",
+    "tr": "Ritim",
+    "slug": "ritim",
+    "rel_path": "assets/cards/sanat_kultur/ritim.jpg",
+    "source": "wikipedia:tr:Ritim",
+    "ok": true,
+    "bytes": 9690
+  },
+  "sanat_kultur:koro": {
+    "category": "sanat_kultur",
+    "tr": "Koro",
+    "slug": "koro",
+    "rel_path": "assets/cards/sanat_kultur/koro.jpg",
+    "source": "wikipedia:en:Choir",
+    "ok": true,
+    "bytes": 32222
+  },
+  "sanat_kultur:orkestra": {
+    "category": "sanat_kultur",
+    "tr": "Orkestra",
+    "slug": "orkestra",
+    "rel_path": "assets/cards/sanat_kultur/orkestra.jpg",
+    "source": "wikipedia:en:Orchestra",
+    "ok": true,
+    "bytes": 20346
+  },
+  "sanat_kultur:viyolonsel": {
+    "category": "sanat_kultur",
+    "tr": "Viyolonsel",
+    "slug": "viyolonsel",
+    "rel_path": "assets/cards/sanat_kultur/viyolonsel.jpg",
+    "source": "wikipedia:en:Cello",
+    "ok": true,
+    "bytes": 14288
+  },
+  "sanat_kultur:trompet": {
+    "category": "sanat_kultur",
+    "tr": "Trompet",
+    "slug": "trompet",
+    "rel_path": "assets/cards/sanat_kultur/trompet.jpg",
+    "source": "wikipedia:en:Trumpet",
+    "ok": true,
+    "bytes": 13225
+  },
+  "sanat_kultur:saksafon": {
+    "category": "sanat_kultur",
+    "tr": "Saksafon",
+    "slug": "saksafon",
+    "rel_path": "assets/cards/sanat_kultur/saksafon.jpg",
+    "source": "wikipedia:en:Saxophone",
+    "ok": true,
+    "bytes": 18288
+  },
+  "sanat_kultur:klarnet": {
+    "category": "sanat_kultur",
+    "tr": "Klarnet",
+    "slug": "klarnet",
+    "rel_path": "assets/cards/sanat_kultur/klarnet.jpg",
+    "source": "wikipedia:en:Clarinet",
+    "ok": true,
+    "bytes": 13556
+  },
+  "sanat_kultur:arp": {
+    "category": "sanat_kultur",
+    "tr": "Arp",
+    "slug": "arp",
+    "rel_path": "assets/cards/sanat_kultur/arp.jpg",
+    "source": "wikipedia:en:Harp",
+    "ok": true,
+    "bytes": 24878
+  },
+  "sanat_kultur:akordeon": {
+    "category": "sanat_kultur",
+    "tr": "Akordeon",
+    "slug": "akordeon",
+    "rel_path": "assets/cards/sanat_kultur/akordeon.jpg",
+    "source": "wikipedia:en:Accordion",
+    "ok": true,
+    "bytes": 34394
+  },
+  "sanat_kultur:zurna": {
+    "category": "sanat_kultur",
+    "tr": "Zurna",
+    "slug": "zurna",
+    "rel_path": "assets/cards/sanat_kultur/zurna.jpg",
+    "source": "wikipedia:tr:Zurna",
+    "ok": true,
+    "bytes": 29307
+  },
+  "sanat_kultur:kemençe": {
+    "category": "sanat_kultur",
+    "tr": "Kemençe",
+    "slug": "kemence",
+    "rel_path": "assets/cards/sanat_kultur/kemence.jpg",
+    "source": "wikipedia:tr:Kemençe",
+    "ok": true,
+    "bytes": 21752
+  },
+  "sanat_kultur:darbuka": {
+    "category": "sanat_kultur",
+    "tr": "Darbuka",
+    "slug": "darbuka",
+    "rel_path": "assets/cards/sanat_kultur/darbuka.jpg",
+    "source": "wikipedia:tr:Darbuka",
+    "ok": true,
+    "bytes": 35672
+  },
+  "sanat_kultur:mizah": {
+    "category": "sanat_kultur",
+    "tr": "Mizah",
+    "slug": "mizah",
+    "rel_path": "assets/cards/sanat_kultur/mizah.jpg",
+    "source": "wikipedia:en:Humor",
+    "ok": true,
+    "bytes": 23711
+  },
+  "sanat_kultur:komedi": {
+    "category": "sanat_kultur",
+    "tr": "Komedi",
+    "slug": "komedi",
+    "rel_path": "assets/cards/sanat_kultur/komedi.jpg",
+    "source": "wikipedia:en:Comedy",
+    "ok": true,
+    "bytes": 45652
+  },
+  "sanat_kultur:dram": {
+    "category": "sanat_kultur",
+    "tr": "Dram",
+    "slug": "dram",
+    "rel_path": "assets/cards/sanat_kultur/dram.jpg",
+    "source": "wikipedia:en:Drama",
+    "ok": true,
+    "bytes": 56134
+  },
+  "sanat_kultur:trajedi": {
+    "category": "sanat_kultur",
+    "tr": "Trajedi",
+    "slug": "trajedi",
+    "rel_path": "assets/cards/sanat_kultur/trajedi.jpg",
+    "source": "wikipedia:en:Tragedy",
+    "ok": true,
+    "bytes": 35631
+  },
+  "sanat_kultur:tuval": {
+    "category": "sanat_kultur",
+    "tr": "Tuval",
+    "slug": "tuval",
+    "rel_path": "assets/cards/sanat_kultur/tuval.jpg",
+    "source": "wikipedia:en:Canvas",
+    "ok": true,
+    "bytes": 30670
+  },
+  "sanat_kultur:fırça": {
+    "category": "sanat_kultur",
+    "tr": "Fırça",
+    "slug": "firca",
+    "rel_path": "assets/cards/sanat_kultur/firca.jpg",
+    "source": "wikipedia:en:Paintbrush",
+    "ok": true,
+    "bytes": 29546
+  },
+  "sanat_kultur:boya": {
+    "category": "sanat_kultur",
+    "tr": "Boya",
+    "slug": "boya",
+    "rel_path": "assets/cards/sanat_kultur/boya.jpg",
+    "source": "wikipedia:en:Paint",
+    "ok": true,
+    "bytes": 27789
+  },
+  "sanat_kultur:sulu boya": {
+    "category": "sanat_kultur",
+    "tr": "Sulu Boya",
+    "slug": "sulu_boya",
+    "rel_path": "assets/cards/sanat_kultur/sulu_boya.jpg",
+    "source": "wikipedia:en:Watercolor",
+    "ok": true,
+    "bytes": 21383
+  },
+  "sanat_kultur:pastel": {
+    "category": "sanat_kultur",
+    "tr": "Pastel",
+    "slug": "pastel",
+    "rel_path": "assets/cards/sanat_kultur/pastel.jpg",
+    "source": "wikipedia:en:Pastel",
+    "ok": true,
+    "bytes": 19825
+  },
+  "sanat_kultur:eskiz": {
+    "category": "sanat_kultur",
+    "tr": "Eskiz",
+    "slug": "eskiz",
+    "rel_path": "assets/cards/sanat_kultur/eskiz.jpg",
+    "source": "wikipedia:tr:Eskiz",
+    "ok": true,
+    "bytes": 37029
+  },
+  "sanat_kultur:portre": {
+    "category": "sanat_kultur",
+    "tr": "Portre",
+    "slug": "portre",
+    "rel_path": "assets/cards/sanat_kultur/portre.jpg",
+    "source": "wikipedia:en:Portrait",
+    "ok": true,
+    "bytes": 15350
+  },
+  "sanat_kultur:manzara": {
+    "category": "sanat_kultur",
+    "tr": "Manzara",
+    "slug": "manzara",
+    "rel_path": "assets/cards/sanat_kultur/manzara.jpg",
+    "source": "wikipedia:en:Landscape",
+    "ok": true,
+    "bytes": 21252
+  },
+  "sanat_kultur:sergi": {
+    "category": "sanat_kultur",
+    "tr": "Sergi",
+    "slug": "sergi",
+    "rel_path": "assets/cards/sanat_kultur/sergi.jpg",
+    "source": "wikipedia:en:Exhibition",
+    "ok": true,
+    "bytes": 43828
+  },
+  "sanat_kultur:galeri": {
+    "category": "sanat_kultur",
+    "tr": "Galeri",
+    "slug": "galeri",
+    "rel_path": "assets/cards/sanat_kultur/galeri.jpg",
+    "source": "wikipedia:en:Art Gallery",
+    "ok": true,
+    "bytes": 17849
+  },
+  "sanat_kultur:müze": {
+    "category": "sanat_kultur",
+    "tr": "Müze",
+    "slug": "muze",
+    "rel_path": "assets/cards/sanat_kultur/muze.jpg",
+    "source": "wikipedia:en:Museum",
+    "ok": true,
+    "bytes": 45682
+  },
+  "sanat_kultur:edebiyat": {
+    "category": "sanat_kultur",
+    "tr": "Edebiyat",
+    "slug": "edebiyat",
+    "rel_path": "assets/cards/sanat_kultur/edebiyat.jpg",
+    "source": "wikipedia:en:Literature",
+    "ok": true,
+    "bytes": 43504
+  },
+  "sanat_kultur:hikaye": {
+    "category": "sanat_kultur",
+    "tr": "Hikaye",
+    "slug": "hikaye",
+    "rel_path": "assets/cards/sanat_kultur/hikaye.jpg",
+    "source": "wikipedia:tr:Hikaye",
+    "ok": true,
+    "bytes": 23896
+  },
+  "sanat_kultur:masal": {
+    "category": "sanat_kultur",
+    "tr": "Masal",
+    "slug": "masal",
+    "rel_path": "assets/cards/sanat_kultur/masal.jpg",
+    "source": "wikipedia:en:Fairy Tale",
+    "ok": true,
+    "bytes": 37133
+  },
+  "sanat_kultur:deneme": {
+    "category": "sanat_kultur",
+    "tr": "Deneme",
+    "slug": "deneme",
+    "rel_path": "assets/cards/sanat_kultur/deneme.jpg",
+    "source": "wikipedia:en:Essay",
+    "ok": true,
+    "bytes": 50302
+  },
+  "sanat_kultur:biyografi": {
+    "category": "sanat_kultur",
+    "tr": "Biyografi",
+    "slug": "biyografi",
+    "rel_path": "assets/cards/sanat_kultur/biyografi.jpg",
+    "source": "wikipedia:en:Biography",
+    "ok": true,
+    "bytes": 40468
+  },
+  "sanat_kultur:otobiyografi": {
+    "category": "sanat_kultur",
+    "tr": "Otobiyografi",
+    "slug": "otobiyografi",
+    "rel_path": "assets/cards/sanat_kultur/otobiyografi.jpg",
+    "source": "wikipedia:en:Autobiography",
+    "ok": true,
+    "bytes": 35625
+  },
+  "sanat_kultur:mitoloji": {
+    "category": "sanat_kultur",
+    "tr": "Mitoloji",
+    "slug": "mitoloji",
+    "rel_path": "assets/cards/sanat_kultur/mitoloji.jpg",
+    "source": "wikipedia:en:Mythology",
+    "ok": true,
+    "bytes": 40298
+  },
+  "sanat_kultur:efsane": {
+    "category": "sanat_kultur",
+    "tr": "Efsane",
+    "slug": "efsane",
+    "rel_path": "assets/cards/sanat_kultur/efsane.jpg",
+    "source": "wikipedia:en:Legend",
+    "ok": true,
+    "bytes": 24283
+  },
+  "sanat_kultur:folklor": {
+    "category": "sanat_kultur",
+    "tr": "Folklor",
+    "slug": "folklor",
+    "rel_path": "assets/cards/sanat_kultur/folklor.jpg",
+    "source": "wikipedia:en:Folklore",
+    "ok": true,
+    "bytes": 58264
+  },
+  "sanat_kultur:gelenek": {
+    "category": "sanat_kultur",
+    "tr": "Gelenek",
+    "slug": "gelenek",
+    "rel_path": "assets/cards/sanat_kultur/gelenek.jpg",
+    "source": "wikipedia:en:Tradition",
+    "ok": true,
+    "bytes": 31870
+  },
+  "sanat_kultur:görenek": {
+    "category": "sanat_kultur",
+    "tr": "Görenek",
+    "slug": "gorenek",
+    "rel_path": "assets/cards/sanat_kultur/gorenek.jpg",
+    "source": "commons:Custom",
+    "ok": true,
+    "bytes": 63625
+  },
+  "sanat_kultur:kültür": {
+    "category": "sanat_kultur",
+    "tr": "Kültür",
+    "slug": "kultur",
+    "rel_path": "assets/cards/sanat_kultur/kultur.jpg",
+    "source": "wikipedia:en:Culture",
+    "ok": true,
+    "bytes": 42134
+  },
+  "sanat_kultur:medeniyet": {
+    "category": "sanat_kultur",
+    "tr": "Medeniyet",
+    "slug": "medeniyet",
+    "rel_path": "assets/cards/sanat_kultur/medeniyet.jpg",
+    "source": "wikipedia:en:Civilization",
+    "ok": true,
+    "bytes": 47754
+  },
+  "sanat_kultur:mimari": {
+    "category": "sanat_kultur",
+    "tr": "Mimari",
+    "slug": "mimari",
+    "rel_path": "assets/cards/sanat_kultur/mimari.jpg",
+    "source": "wikipedia:en:Architecture",
+    "ok": true,
+    "bytes": 41055
+  },
+  "sanat_kultur:hat sanatı": {
+    "category": "sanat_kultur",
+    "tr": "Hat Sanatı",
+    "slug": "hat_sanati",
+    "rel_path": "assets/cards/sanat_kultur/hat_sanati.jpg",
+    "source": "wikipedia:en:Calligraphy",
+    "ok": true,
+    "bytes": 38345
+  },
+  "sanat_kultur:ebru sanatı": {
+    "category": "sanat_kultur",
+    "tr": "Ebru Sanatı",
+    "slug": "ebru_sanati",
+    "rel_path": "assets/cards/sanat_kultur/ebru_sanati.jpg",
+    "source": "wikipedia:tr:Ebru Sanatı",
+    "ok": true,
+    "bytes": 59723
+  },
+  "sanat_kultur:minyatür": {
+    "category": "sanat_kultur",
+    "tr": "Minyatür",
+    "slug": "minyatur",
+    "rel_path": "assets/cards/sanat_kultur/minyatur.jpg",
+    "source": "wikipedia:tr:Minyatür",
+    "ok": true,
+    "bytes": 44497
+  },
+  "sanat_kultur:dokuma": {
+    "category": "sanat_kultur",
+    "tr": "Dokuma",
+    "slug": "dokuma",
+    "rel_path": "assets/cards/sanat_kultur/dokuma.jpg",
+    "source": "wikipedia:en:Weaving",
+    "ok": true,
+    "bytes": 44213
+  },
+  "sanat_kultur:halı": {
+    "category": "sanat_kultur",
+    "tr": "Halı",
+    "slug": "hali",
+    "rel_path": "assets/cards/sanat_kultur/hali.jpg",
+    "source": "wikipedia:en:Carpet",
+    "ok": true,
+    "bytes": 37847
+  },
+  "sanat_kultur:kilim": {
+    "category": "sanat_kultur",
+    "tr": "Kilim",
+    "slug": "kilim",
+    "rel_path": "assets/cards/sanat_kultur/kilim.jpg",
+    "source": "wikipedia:tr:Kilim",
+    "ok": true,
+    "bytes": 51622
+  },
+  "sanat_kultur:çömlekçilik": {
+    "category": "sanat_kultur",
+    "tr": "Çömlekçilik",
+    "slug": "comlekcilik",
+    "rel_path": "assets/cards/sanat_kultur/comlekcilik.jpg",
+    "source": "wikipedia:en:Pottery",
+    "ok": true,
+    "bytes": 23173
+  },
+  "sanat_kultur:fresk": {
+    "category": "sanat_kultur",
+    "tr": "Fresk",
+    "slug": "fresk",
+    "rel_path": "assets/cards/sanat_kultur/fresk.jpg",
+    "source": "wikipedia:en:Fresco",
+    "ok": true,
+    "bytes": 28948
+  },
+  "sanat_kultur:vitray": {
+    "category": "sanat_kultur",
+    "tr": "Vitray",
+    "slug": "vitray",
+    "rel_path": "assets/cards/sanat_kultur/vitray.jpg",
+    "source": "wikipedia:en:Stained Glass",
+    "ok": true,
+    "bytes": 58486
+  },
+  "sanat_kultur:hattat": {
+    "category": "sanat_kultur",
+    "tr": "Hattat",
+    "slug": "hattat",
+    "rel_path": "assets/cards/sanat_kultur/hattat.jpg",
+    "source": "wikipedia:en:Calligrapher",
+    "ok": true,
+    "bytes": 38345
+  },
+  "sanat_kultur:şövale": {
+    "category": "sanat_kultur",
+    "tr": "Şövale",
+    "slug": "sovale",
+    "rel_path": "assets/cards/sanat_kultur/sovale.jpg",
+    "source": "wikipedia:en:Easel",
+    "ok": true,
+    "bytes": 34224
+  },
+  "sanat_kultur:halay": {
+    "category": "sanat_kultur",
+    "tr": "Halay",
+    "slug": "halay",
+    "rel_path": "assets/cards/sanat_kultur/halay.jpg",
+    "source": "wikipedia:tr:Halay",
+    "ok": true,
+    "bytes": 33731
+  },
+  "sanat_kultur:horon": {
+    "category": "sanat_kultur",
+    "tr": "Horon",
+    "slug": "horon",
+    "rel_path": "assets/cards/sanat_kultur/horon.jpg",
+    "source": "wikipedia:tr:Horon",
+    "ok": true,
+    "bytes": 29081
+  },
+  "sanat_kultur:vals": {
+    "category": "sanat_kultur",
+    "tr": "Vals",
+    "slug": "vals",
+    "rel_path": "assets/cards/sanat_kultur/vals.jpg",
+    "source": "wikipedia:tr:Vals",
+    "ok": true,
+    "bytes": 34641
+  },
+  "sanat_kultur:tango": {
+    "category": "sanat_kultur",
+    "tr": "Tango",
+    "slug": "tango",
+    "rel_path": "assets/cards/sanat_kultur/tango.jpg",
+    "source": "wikipedia:en:Tango",
+    "ok": true,
+    "bytes": 30991
+  },
+  "gida_besin:bal": {
+    "category": "gida_besin",
+    "tr": "Bal",
+    "slug": "bal",
+    "rel_path": "assets/cards/gida_besin/bal.jpg",
+    "source": "wikipedia:en:Honey",
+    "ok": true,
+    "bytes": 29796
+  },
+  "gida_besin:peynir": {
+    "category": "gida_besin",
+    "tr": "Peynir",
+    "slug": "peynir",
+    "rel_path": "assets/cards/gida_besin/peynir.jpg",
+    "source": "wikipedia:en:Cheese",
+    "ok": true,
+    "bytes": 21573
+  },
+  "gida_besin:süt": {
+    "category": "gida_besin",
+    "tr": "Süt",
+    "slug": "sut",
+    "rel_path": "assets/cards/gida_besin/sut.jpg",
+    "source": "wikipedia:en:Milk",
+    "ok": true,
+    "bytes": 13422
+  },
+  "gida_besin:yumurta": {
+    "category": "gida_besin",
+    "tr": "Yumurta",
+    "slug": "yumurta",
+    "rel_path": "assets/cards/gida_besin/yumurta.jpg",
+    "source": "wikipedia:en:Egg",
+    "ok": true,
+    "bytes": 50268
+  },
+  "gida_besin:ekmek": {
+    "category": "gida_besin",
+    "tr": "Ekmek",
+    "slug": "ekmek",
+    "rel_path": "assets/cards/gida_besin/ekmek.jpg",
+    "source": "wikipedia:en:Bread",
+    "ok": true,
+    "bytes": 42342
+  },
+  "gida_besin:yoğurt": {
+    "category": "gida_besin",
+    "tr": "Yoğurt",
+    "slug": "yogurt",
+    "rel_path": "assets/cards/gida_besin/yogurt.jpg",
+    "source": "wikipedia:en:Yogurt",
+    "ok": true,
+    "bytes": 15203
+  },
+  "gida_besin:su": {
+    "category": "gida_besin",
+    "tr": "Su",
+    "slug": "su",
+    "rel_path": "assets/cards/gida_besin/su.jpg",
+    "source": "wikipedia:tr:Su",
+    "ok": true,
+    "bytes": 10786
+  },
+  "gida_besin:meyve suyu": {
+    "category": "gida_besin",
+    "tr": "Meyve Suyu",
+    "slug": "meyve_suyu",
+    "rel_path": "assets/cards/gida_besin/meyve_suyu.jpg",
+    "source": "wikipedia:en:Fruit juice",
+    "ok": true,
+    "bytes": 22571
+  },
+  "gida_besin:ayran": {
+    "category": "gida_besin",
+    "tr": "Ayran",
+    "slug": "ayran",
+    "rel_path": "assets/cards/gida_besin/ayran.jpg",
+    "source": "wikipedia:en:Ayran",
+    "ok": true,
+    "bytes": 25998
+  },
+  "gida_besin:şarap": {
+    "category": "gida_besin",
+    "tr": "Şarap",
+    "slug": "sarap",
+    "rel_path": "assets/cards/gida_besin/sarap.jpg",
+    "source": "wikipedia:en:Wine",
+    "ok": true,
+    "bytes": 15930
+  },
+  "gida_besin:bira": {
+    "category": "gida_besin",
+    "tr": "Bira",
+    "slug": "bira",
+    "rel_path": "assets/cards/gida_besin/bira.jpg",
+    "source": "wikipedia:en:Beer",
+    "ok": true,
+    "bytes": 16219
+  },
+  "gida_besin:çorba": {
+    "category": "gida_besin",
+    "tr": "Çorba",
+    "slug": "corba",
+    "rel_path": "assets/cards/gida_besin/corba.jpg",
+    "source": "wikipedia:en:Soup",
+    "ok": true,
+    "bytes": 33683
+  },
+  "gida_besin:et": {
+    "category": "gida_besin",
+    "tr": "Et",
+    "slug": "et",
+    "rel_path": "assets/cards/gida_besin/et.jpg",
+    "source": "wikipedia:en:Meat",
+    "ok": true,
+    "bytes": 28067
+  },
+  "gida_besin:tavuk eti": {
+    "category": "gida_besin",
+    "tr": "Tavuk Eti",
+    "slug": "tavuk_eti",
+    "rel_path": "assets/cards/gida_besin/tavuk_eti.jpg",
+    "source": "wikipedia:en:Chicken meat",
+    "ok": true,
+    "bytes": 31658
+  },
+  "gida_besin:balık eti": {
+    "category": "gida_besin",
+    "tr": "Balık Eti",
+    "slug": "balik_eti",
+    "rel_path": "assets/cards/gida_besin/balik_eti.jpg",
+    "source": "wikipedia:en:Fish as food",
+    "ok": true,
+    "bytes": 42035
+  },
+  "gida_besin:salata": {
+    "category": "gida_besin",
+    "tr": "Salata",
+    "slug": "salata",
+    "rel_path": "assets/cards/gida_besin/salata.jpg",
+    "source": "wikipedia:en:Salad",
+    "ok": true,
+    "bytes": 25316
+  },
+  "gida_besin:tatlı": {
+    "category": "gida_besin",
+    "tr": "Tatlı",
+    "slug": "tatli",
+    "rel_path": "assets/cards/gida_besin/tatli.jpg",
+    "source": "wikipedia:en:Dessert",
+    "ok": true,
+    "bytes": 42164
+  },
+  "gida_besin:dondurma": {
+    "category": "gida_besin",
+    "tr": "Dondurma",
+    "slug": "dondurma",
+    "rel_path": "assets/cards/gida_besin/dondurma.jpg",
+    "source": "wikipedia:en:Ice cream",
+    "ok": true,
+    "bytes": 19150
+  },
+  "gida_besin:çikolata": {
+    "category": "gida_besin",
+    "tr": "Çikolata",
+    "slug": "cikolata",
+    "rel_path": "assets/cards/gida_besin/cikolata.jpg",
+    "source": "wikipedia:en:Chocolate",
+    "ok": true,
+    "bytes": 15696
+  },
+  "gida_besin:şeker": {
+    "category": "gida_besin",
+    "tr": "Şeker",
+    "slug": "seker",
+    "rel_path": "assets/cards/gida_besin/seker.jpg",
+    "source": "wikipedia:en:Sugar",
+    "ok": true,
+    "bytes": 37492
+  },
+  "gida_besin:tuz": {
+    "category": "gida_besin",
+    "tr": "Tuz",
+    "slug": "tuz",
+    "rel_path": "assets/cards/gida_besin/tuz.jpg",
+    "source": "wikipedia:en:Salt",
+    "ok": true,
+    "bytes": 28283
+  },
+  "gida_besin:karabiber": {
+    "category": "gida_besin",
+    "tr": "Karabiber",
+    "slug": "karabiber",
+    "rel_path": "assets/cards/gida_besin/karabiber.jpg",
+    "source": "wikipedia:en:Black pepper",
+    "ok": true,
+    "bytes": 29335
+  },
+  "gida_besin:sıvı yağ": {
+    "category": "gida_besin",
+    "tr": "Sıvı Yağ",
+    "slug": "sivi_yag",
+    "rel_path": "assets/cards/gida_besin/sivi_yag.jpg",
+    "source": "wikipedia:en:Vegetable oil",
+    "ok": true,
+    "bytes": 19736
+  },
+  "gida_besin:tereyağı": {
+    "category": "gida_besin",
+    "tr": "Tereyağı",
+    "slug": "tereyagi",
+    "rel_path": "assets/cards/gida_besin/tereyagi.jpg",
+    "source": "wikipedia:en:Butter",
+    "ok": true,
+    "bytes": 17069
+  },
+  "gida_besin:zeytinyağı": {
+    "category": "gida_besin",
+    "tr": "Zeytinyağı",
+    "slug": "zeytinyagi",
+    "rel_path": "assets/cards/gida_besin/zeytinyagi.jpg",
+    "source": "wikipedia:en:Olive oil",
+    "ok": true,
+    "bytes": 12677
+  },
+  "gida_besin:sirke": {
+    "category": "gida_besin",
+    "tr": "Sirke",
+    "slug": "sirke",
+    "rel_path": "assets/cards/gida_besin/sirke.jpg",
+    "source": "wikipedia:en:Vinegar",
+    "ok": true,
+    "bytes": 43641
+  },
+  "gida_besin:limon suyu": {
+    "category": "gida_besin",
+    "tr": "Limon Suyu",
+    "slug": "limon_suyu",
+    "rel_path": "assets/cards/gida_besin/limon_suyu.jpg",
+    "source": "wikipedia:en:Lemon juice",
+    "ok": true,
+    "bytes": 35138
+  },
+  "gida_besin:soya sosu": {
+    "category": "gida_besin",
+    "tr": "Soya Sosu",
+    "slug": "soya_sosu",
+    "rel_path": "assets/cards/gida_besin/soya_sosu.jpg",
+    "source": "wikipedia:en:Soy sauce",
+    "ok": true,
+    "bytes": 12464
+  },
+  "gida_besin:ketçap": {
+    "category": "gida_besin",
+    "tr": "Ketçap",
+    "slug": "ketcap",
+    "rel_path": "assets/cards/gida_besin/ketcap.jpg",
+    "source": "wikipedia:en:Ketchup",
+    "ok": true,
+    "bytes": 29323
+  },
+  "gida_besin:mayonez": {
+    "category": "gida_besin",
+    "tr": "Mayonez",
+    "slug": "mayonez",
+    "rel_path": "assets/cards/gida_besin/mayonez.jpg",
+    "source": "wikipedia:en:Mayonnaise",
+    "ok": true,
+    "bytes": 20039
+  },
+  "gida_besin:hardal": {
+    "category": "gida_besin",
+    "tr": "Hardal",
+    "slug": "hardal",
+    "rel_path": "assets/cards/gida_besin/hardal.jpg",
+    "source": "wikipedia:tr:Hardal",
+    "ok": true,
+    "bytes": 43126
+  },
+  "gida_besin:reçel": {
+    "category": "gida_besin",
+    "tr": "Reçel",
+    "slug": "recel",
+    "rel_path": "assets/cards/gida_besin/recel.jpg",
+    "source": "wikipedia:en:Jam",
+    "ok": true,
+    "bytes": 21655
+  },
+  "gida_besin:marmelat": {
+    "category": "gida_besin",
+    "tr": "Marmelat",
+    "slug": "marmelat",
+    "rel_path": "assets/cards/gida_besin/marmelat.jpg",
+    "source": "wikipedia:en:Marmalade",
+    "ok": true,
+    "bytes": 18058
+  },
+  "gida_besin:pekmez": {
+    "category": "gida_besin",
+    "tr": "Pekmez",
+    "slug": "pekmez",
+    "rel_path": "assets/cards/gida_besin/pekmez.jpg",
+    "source": "wikipedia:tr:Pekmez",
+    "ok": true,
+    "bytes": 19120
+  },
+  "gida_besin:tahin": {
+    "category": "gida_besin",
+    "tr": "Tahin",
+    "slug": "tahin",
+    "rel_path": "assets/cards/gida_besin/tahin.jpg",
+    "source": "wikipedia:en:Tahini",
+    "ok": true,
+    "bytes": 23389
+  },
+  "gida_besin:fıstık ezmesi": {
+    "category": "gida_besin",
+    "tr": "Fıstık Ezmesi",
+    "slug": "fistik_ezmesi",
+    "rel_path": "assets/cards/gida_besin/fistik_ezmesi.jpg",
+    "source": "wikipedia:en:Peanut butter",
+    "ok": true,
+    "bytes": 26272
+  },
+  "gida_besin:makarna": {
+    "category": "gida_besin",
+    "tr": "Makarna",
+    "slug": "makarna",
+    "rel_path": "assets/cards/gida_besin/makarna.jpg",
+    "source": "wikipedia:en:Pasta",
+    "ok": true,
+    "bytes": 43489
+  },
+  "gida_besin:pilav": {
+    "category": "gida_besin",
+    "tr": "Pilav",
+    "slug": "pilav",
+    "rel_path": "assets/cards/gida_besin/pilav.jpg",
+    "source": "wikipedia:en:Pilaf",
+    "ok": true,
+    "bytes": 32444
+  },
+  "gida_besin:börek": {
+    "category": "gida_besin",
+    "tr": "Börek",
+    "slug": "borek",
+    "rel_path": "assets/cards/gida_besin/borek.jpg",
+    "source": "wikipedia:tr:Börek",
+    "ok": true,
+    "bytes": 26806
+  },
+  "gida_besin:mantı": {
+    "category": "gida_besin",
+    "tr": "Mantı",
+    "slug": "manti",
+    "rel_path": "assets/cards/gida_besin/manti.jpg",
+    "source": "wikipedia:tr:Mantı",
+    "ok": true,
+    "bytes": 27115
+  },
+  "gida_besin:lahmacun": {
+    "category": "gida_besin",
+    "tr": "Lahmacun",
+    "slug": "lahmacun",
+    "rel_path": "assets/cards/gida_besin/lahmacun.jpg",
+    "source": "wikipedia:en:Lahmacun",
+    "ok": true,
+    "bytes": 32514
+  },
+  "gida_besin:pizza": {
+    "category": "gida_besin",
+    "tr": "Pizza",
+    "slug": "pizza",
+    "rel_path": "assets/cards/gida_besin/pizza.jpg",
+    "source": "wikipedia:en:Pizza",
+    "ok": true,
+    "bytes": 46515
+  },
+  "gida_besin:hamburger": {
+    "category": "gida_besin",
+    "tr": "Hamburger",
+    "slug": "hamburger",
+    "rel_path": "assets/cards/gida_besin/hamburger.jpg",
+    "source": "wikipedia:en:Hamburger",
+    "ok": true,
+    "bytes": 30422
+  },
+  "gida_besin:sandviç": {
+    "category": "gida_besin",
+    "tr": "Sandviç",
+    "slug": "sandvic",
+    "rel_path": "assets/cards/gida_besin/sandvic.jpg",
+    "source": "wikipedia:en:Sandwich",
+    "ok": true,
+    "bytes": 21567
+  },
+  "gida_besin:döner": {
+    "category": "gida_besin",
+    "tr": "Döner",
+    "slug": "doner",
+    "rel_path": "assets/cards/gida_besin/doner.jpg",
+    "source": "wikipedia:en:Doner kebab",
+    "ok": true,
+    "bytes": 24965
+  },
+  "gida_besin:kebap": {
+    "category": "gida_besin",
+    "tr": "Kebap",
+    "slug": "kebap",
+    "rel_path": "assets/cards/gida_besin/kebap.jpg",
+    "source": "wikipedia:en:Kebab",
+    "ok": true,
+    "bytes": 31855
+  },
+  "gida_besin:köfte": {
+    "category": "gida_besin",
+    "tr": "Köfte",
+    "slug": "kofte",
+    "rel_path": "assets/cards/gida_besin/kofte.jpg",
+    "source": "wikipedia:en:Meatball",
+    "ok": true,
+    "bytes": 27998
+  },
+  "gida_besin:sosis": {
+    "category": "gida_besin",
+    "tr": "Sosis",
+    "slug": "sosis",
+    "rel_path": "assets/cards/gida_besin/sosis.jpg",
+    "source": "wikipedia:en:Sausage",
+    "ok": true,
+    "bytes": 36059
+  },
+  "gida_besin:sucuk": {
+    "category": "gida_besin",
+    "tr": "Sucuk",
+    "slug": "sucuk",
+    "rel_path": "assets/cards/gida_besin/sucuk.jpg",
+    "source": "wikipedia:en:Sujuk",
+    "ok": true,
+    "bytes": 14475
+  },
+  "gida_besin:salam": {
+    "category": "gida_besin",
+    "tr": "Salam",
+    "slug": "salam",
+    "rel_path": "assets/cards/gida_besin/salam.jpg",
+    "source": "wikipedia:en:Salami",
+    "ok": true,
+    "bytes": 34115
+  },
+  "gida_besin:pastırma": {
+    "category": "gida_besin",
+    "tr": "Pastırma",
+    "slug": "pastirma",
+    "rel_path": "assets/cards/gida_besin/pastirma.jpg",
+    "source": "wikipedia:en:Pastirma",
+    "ok": true,
+    "bytes": 23270
+  },
+  "gida_besin:kraker": {
+    "category": "gida_besin",
+    "tr": "Kraker",
+    "slug": "kraker",
+    "rel_path": "assets/cards/gida_besin/kraker.jpg",
+    "source": "wikipedia:tr:Kraker",
+    "ok": true,
+    "bytes": 13808
+  },
+  "gida_besin:bisküvi": {
+    "category": "gida_besin",
+    "tr": "Bisküvi",
+    "slug": "biskuvi",
+    "rel_path": "assets/cards/gida_besin/biskuvi.jpg",
+    "source": "wikipedia:en:Biscuit",
+    "ok": true,
+    "bytes": 18723
+  },
+  "gida_besin:kek": {
+    "category": "gida_besin",
+    "tr": "Kek",
+    "slug": "kek",
+    "rel_path": "assets/cards/gida_besin/kek.jpg",
+    "source": "wikipedia:en:Cake",
+    "ok": true,
+    "bytes": 31432
+  },
+  "gida_besin:pasta": {
+    "category": "gida_besin",
+    "tr": "Pasta",
+    "slug": "pasta",
+    "rel_path": "assets/cards/gida_besin/pasta.jpg",
+    "source": "wikipedia:en:Birthday cake",
+    "ok": true,
+    "bytes": 35839
+  },
+  "gida_besin:kurabiye": {
+    "category": "gida_besin",
+    "tr": "Kurabiye",
+    "slug": "kurabiye",
+    "rel_path": "assets/cards/gida_besin/kurabiye.jpg",
+    "source": "wikipedia:en:Cookie",
+    "ok": true,
+    "bytes": 36134
+  },
+  "gida_besin:baklava": {
+    "category": "gida_besin",
+    "tr": "Baklava",
+    "slug": "baklava",
+    "rel_path": "assets/cards/gida_besin/baklava.jpg",
+    "source": "wikipedia:en:Baklava",
+    "ok": true,
+    "bytes": 21867
+  },
+  "gida_besin:kadayıf": {
+    "category": "gida_besin",
+    "tr": "Kadayıf",
+    "slug": "kadayif",
+    "rel_path": "assets/cards/gida_besin/kadayif.jpg",
+    "source": "wikipedia:en:Kadayif",
+    "ok": true,
+    "bytes": 37696
+  },
+  "gida_besin:sütlaç": {
+    "category": "gida_besin",
+    "tr": "Sütlaç",
+    "slug": "sutlac",
+    "rel_path": "assets/cards/gida_besin/sutlac.jpg",
+    "source": "wikipedia:en:Rice pudding",
+    "ok": true,
+    "bytes": 17637
+  },
+  "gida_besin:lokum": {
+    "category": "gida_besin",
+    "tr": "Lokum",
+    "slug": "lokum",
+    "rel_path": "assets/cards/gida_besin/lokum.jpg",
+    "source": "wikipedia:en:Turkish delight",
+    "ok": true,
+    "bytes": 42082
+  },
+  "gida_besin:sakız": {
+    "category": "gida_besin",
+    "tr": "Sakız",
+    "slug": "sakiz",
+    "rel_path": "assets/cards/gida_besin/sakiz.jpg",
+    "source": "wikipedia:en:Chewing gum",
+    "ok": true,
+    "bytes": 14322
+  },
+  "gida_besin:çay": {
+    "category": "gida_besin",
+    "tr": "Çay",
+    "slug": "cay",
+    "rel_path": "assets/cards/gida_besin/cay.jpg",
+    "source": "wikipedia:en:Tea",
+    "ok": true,
+    "bytes": 22925
+  },
+  "gida_besin:kahve": {
+    "category": "gida_besin",
+    "tr": "Kahve",
+    "slug": "kahve",
+    "rel_path": "assets/cards/gida_besin/kahve.jpg",
+    "source": "wikipedia:en:Coffee",
+    "ok": true,
+    "bytes": 29536
+  },
+  "gida_besin:gazoz": {
+    "category": "gida_besin",
+    "tr": "Gazoz",
+    "slug": "gazoz",
+    "rel_path": "assets/cards/gida_besin/gazoz.jpg",
+    "source": "wikipedia:en:Lemon-lime soda",
+    "ok": true,
+    "bytes": 23744
+  },
+  "gida_besin:kola": {
+    "category": "gida_besin",
+    "tr": "Kola",
+    "slug": "kola",
+    "rel_path": "assets/cards/gida_besin/kola.jpg",
+    "source": "wikipedia:en:Cola",
+    "ok": true,
+    "bytes": 16873
+  },
+  "gida_besin:limonata": {
+    "category": "gida_besin",
+    "tr": "Limonata",
+    "slug": "limonata",
+    "rel_path": "assets/cards/gida_besin/limonata.jpg",
+    "source": "wikipedia:en:Lemonade",
+    "ok": true,
+    "bytes": 16004
+  },
+  "gida_besin:şalgam suyu": {
+    "category": "gida_besin",
+    "tr": "Şalgam Suyu",
+    "slug": "salgam_suyu",
+    "rel_path": "assets/cards/gida_besin/salgam_suyu.jpg",
+    "source": "wikipedia:en:Turnip juice",
+    "ok": true,
+    "bytes": 22148
+  },
+  "gida_besin:maden suyu": {
+    "category": "gida_besin",
+    "tr": "Maden Suyu",
+    "slug": "maden_suyu",
+    "rel_path": "assets/cards/gida_besin/maden_suyu.jpg",
+    "source": "wikipedia:en:Mineral water",
+    "ok": true,
+    "bytes": 25223
+  },
+  "gida_besin:boz": {
+    "category": "gida_besin",
+    "tr": "Boz",
+    "slug": "boz",
+    "rel_path": "assets/cards/gida_besin/boz.jpg",
+    "source": "wikipedia:en:Boza",
+    "ok": true,
+    "bytes": 27752
+  },
+  "gida_besin:sahlep": {
+    "category": "gida_besin",
+    "tr": "Sahlep",
+    "slug": "sahlep",
+    "rel_path": "assets/cards/gida_besin/sahlep.jpg",
+    "source": "wikipedia:en:Salep",
+    "ok": true,
+    "bytes": 24663
+  },
+  "gida_besin:tarhana": {
+    "category": "gida_besin",
+    "tr": "Tarhana",
+    "slug": "tarhana",
+    "rel_path": "assets/cards/gida_besin/tarhana.jpg",
+    "source": "wikipedia:en:Tarhana",
+    "ok": true,
+    "bytes": 32035
+  },
+  "gida_besin:sıcak çikolata": {
+    "category": "gida_besin",
+    "tr": "Sıcak Çikolata",
+    "slug": "sicak_cikolata",
+    "rel_path": "assets/cards/gida_besin/sicak_cikolata.jpg",
+    "source": "wikipedia:en:Hot chocolate",
+    "ok": true,
+    "bytes": 24645
+  },
+  "gida_besin:puding": {
+    "category": "gida_besin",
+    "tr": "Puding",
+    "slug": "puding",
+    "rel_path": "assets/cards/gida_besin/puding.jpg",
+    "source": "wikipedia:en:Pudding",
+    "ok": true,
+    "bytes": 10586
+  },
+  "gida_besin:krep": {
+    "category": "gida_besin",
+    "tr": "Krep",
+    "slug": "krep",
+    "rel_path": "assets/cards/gida_besin/krep.jpg",
+    "source": "wikipedia:en:Crepe",
+    "ok": true,
+    "bytes": 23375
+  },
+  "gida_besin:omlet": {
+    "category": "gida_besin",
+    "tr": "Omlet",
+    "slug": "omlet",
+    "rel_path": "assets/cards/gida_besin/omlet.jpg",
+    "source": "wikipedia:en:Omelette",
+    "ok": true,
+    "bytes": 22987
+  },
+  "gida_besin:tost": {
+    "category": "gida_besin",
+    "tr": "Tost",
+    "slug": "tost",
+    "rel_path": "assets/cards/gida_besin/tost.jpg",
+    "source": "wikipedia:en:Toastie",
+    "ok": true,
+    "bytes": 16848
+  },
+  "archaeology:ölü deniz parşömenleri": {
+    "category": "archaeology",
+    "tr": "Ölü Deniz Parşömenleri",
+    "slug": "olu_deniz_parsomenleri",
+    "rel_path": "assets/cards/archaeology/olu_deniz_parsomenleri.jpg",
+    "source": "wikipedia:en:Qumran Caves",
+    "ok": true,
+    "bytes": 37906
+  },
+  "archaeology:sümer tabletleri": {
+    "category": "archaeology",
+    "tr": "Sümer Tabletleri",
+    "slug": "sumer_tabletleri",
+    "rel_path": "assets/cards/archaeology/sumer_tabletleri.jpg",
+    "source": "wikipedia:en:Cuneiform",
+    "ok": true,
+    "bytes": 58032
+  },
+  "yapilar:han": {
+    "category": "yapilar",
+    "tr": "Han",
+    "slug": "han",
+    "rel_path": "assets/cards/yapilar/han.jpg",
+    "source": "wikipedia:en:Koza Han",
+    "ok": true,
+    "bytes": 50258
+  },
+  "yapilar:borsa binası": {
+    "category": "yapilar",
+    "tr": "Borsa Binası",
+    "slug": "borsa_binasi",
+    "rel_path": "assets/cards/yapilar/borsa_binasi.jpg",
+    "source": "wikipedia:en:New York Stock Exchange",
+    "ok": true,
+    "bytes": 41929
+  },
+  "tasitlar:balon": {
+    "category": "tasitlar",
+    "tr": "Balon",
+    "slug": "balon",
+    "rel_path": "assets/cards/tasitlar/balon.jpg",
+    "source": "wikipedia:en:Hot air balloon",
+    "ok": true,
+    "bytes": 17777
+  },
+  "tasitlar:sedan": {
+    "category": "tasitlar",
+    "tr": "Sedan",
+    "slug": "sedan",
+    "rel_path": "assets/cards/tasitlar/sedan.jpg",
+    "source": "wikipedia:en:Sedan (automobile)",
+    "ok": true,
+    "bytes": 36643
+  },
+  "spor:futbol topu": {
+    "category": "spor",
+    "tr": "Futbol Topu",
+    "slug": "futbol_topu",
+    "rel_path": "assets/cards/spor/futbol_topu.jpg",
+    "source": "wikipedia:en:Ball (association football)",
+    "ok": true,
+    "bytes": 24147
+  },
+  "spor:şampiyona": {
+    "category": "spor",
+    "tr": "Şampiyona",
+    "slug": "sampiyona",
+    "rel_path": "assets/cards/spor/sampiyona.jpg",
+    "source": "wikipedia:en:FIFA World Cup Trophy",
+    "ok": true,
+    "bytes": 39312
+  },
+  "spor:ağ": {
+    "category": "spor",
+    "tr": "Ağ",
+    "slug": "ag",
+    "rel_path": "assets/cards/spor/ag.jpg",
+    "source": "wikipedia:en:Goal (sports)",
+    "ok": true,
+    "bytes": 45423
+  },
+  "spor:rekor": {
+    "category": "spor",
+    "tr": "Rekor",
+    "slug": "rekor",
+    "rel_path": "assets/cards/spor/rekor.jpg",
+    "source": "wikipedia:en:Stopwatch",
+    "ok": true,
+    "bytes": 20830
+  },
+  "sanat_kultur:şiir": {
+    "category": "sanat_kultur",
+    "tr": "Şiir",
+    "slug": "siir",
+    "rel_path": "assets/cards/sanat_kultur/siir.jpg",
+    "source": "wikipedia:en:Quill",
+    "ok": true,
+    "bytes": 13938
+  },
+  "sanat_kultur:nota": {
+    "category": "sanat_kultur",
+    "tr": "Nota",
+    "slug": "nota",
+    "rel_path": "assets/cards/sanat_kultur/nota.jpg",
+    "source": "commons:Sheet music",
+    "ok": true,
+    "bytes": 44030
+  },
+  "sanat_kultur:yağlı boya": {
+    "category": "sanat_kultur",
+    "tr": "Yağlı Boya",
+    "slug": "yagli_boya",
+    "rel_path": "assets/cards/sanat_kultur/yagli_boya.jpg",
+    "source": "wikipedia:en:Oil painting",
+    "ok": true,
+    "bytes": 27314
+  },
+  "sanat_kultur:çini sanatı": {
+    "category": "sanat_kultur",
+    "tr": "Çini Sanatı",
+    "slug": "cini_sanati",
+    "rel_path": "assets/cards/sanat_kultur/cini_sanati.jpg",
+    "source": "wikipedia:en:Iznik pottery",
+    "ok": true,
+    "bytes": 47001
+  },
+  "sanat_kultur:palet": {
+    "category": "sanat_kultur",
+    "tr": "Palet",
+    "slug": "palet",
+    "rel_path": "assets/cards/sanat_kultur/palet.jpg",
+    "source": "wikipedia:en:Palette (painting)",
+    "ok": true,
+    "bytes": 35309
+  },
+  "sanat_kultur:zeybek": {
+    "category": "sanat_kultur",
+    "tr": "Zeybek",
+    "slug": "zeybek",
+    "rel_path": "assets/cards/sanat_kultur/zeybek.jpg",
+    "source": "wikipedia:en:Zeybek (dance)",
+    "ok": true,
+    "bytes": 54182
+  },
+  "archaeology:knossos sarayı": {
+    "category": "archaeology",
+    "tr": "Knossos Sarayı",
+    "slug": "knossos_sarayi",
+    "rel_path": "assets/cards/archaeology/knossos_sarayi.jpg",
+    "source": "cached",
+    "ok": true,
+    "bytes": 35077
+  },
+  "spor:olimpiyat": {
+    "category": "spor",
+    "tr": "Olimpiyat",
+    "slug": "olimpiyat",
+    "rel_path": "assets/cards/spor/olimpiyat.jpg",
+    "source": "cached",
+    "ok": true,
+    "bytes": 23166
+  },
+  "sanat_kultur:film": {
+    "category": "sanat_kultur",
+    "tr": "Film",
+    "slug": "film",
+    "rel_path": "assets/cards/sanat_kultur/film.jpg",
+    "source": "cached",
+    "ok": true,
+    "bytes": 29855
   }
 }

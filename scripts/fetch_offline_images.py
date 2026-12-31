@@ -150,6 +150,26 @@ TITLE_OVERRIDES = {
     "uzay:Gökadası Kümesi": "Abell 2744",
     "uzay:Uzay Yürüyüşü": "Extravehicular activity",
     "uzay:Işık Hızı": "Speed of light",
+    # Phase 2C overrides
+    "archaeology:Knossos Sarayı": "Minoan civilization",
+    "archaeology:Ölü Deniz Parşömenleri": "Qumran Caves",
+    "archaeology:Sümer Tabletleri": "Cuneiform",
+    "yapilar:Han": "Koza Han",
+    "yapilar:Borsa Binası": "New York Stock Exchange",
+    "tasitlar:Balon": "Hot air balloon",
+    "tasitlar:Sedan": "Sedan (automobile)",
+    "spor:Futbol Topu": "Ball (association football)",
+    "spor:Olimpiyat": "Olympic flame",
+    "spor:Şampiyona": "FIFA World Cup Trophy",
+    "spor:Ağ": "Goal (sports)",
+    "spor:Rekor": "Stopwatch",
+    "sanat_kultur:Şiir": "Quill",
+    "sanat_kultur:Film": "Clapperboard",
+    "sanat_kultur:Nota": "Sheet music",
+    "sanat_kultur:Yağlı Boya": "Oil painting",
+    "sanat_kultur:Çini Sanatı": "Iznik pottery",
+    "sanat_kultur:Palet": "Palette (painting)",
+    "sanat_kultur:Zeybek": "Zeybek (dance)",
 }
 
 
