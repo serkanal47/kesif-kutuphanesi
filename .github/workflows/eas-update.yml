@@ -1,0 +1,110 @@
+name: EAS Update (Expo Go Otomatik Güncelleme)
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: eas-update-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  publish-update:
+    name: Expo EAS Update Yayınla
+    runs-on: ubuntu-latest
+    if: "!contains(github.event.head_commit.message, '[skip ci]')"
+
+    steps:
+      - name: Depoyu indir
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Node.js 22 kur
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Bağımlılıkları yükle
+        run: npm ci
+
+      - name: Expo & EAS CLI kur
+        uses: expo/expo-github-action@v8
+        with:
+          eas-version: latest
+          token: ${{ secrets.EXPO_TOKEN }}
+
+      - name: EAS Projesini bağla (ilk kurulum otomatik)
+        id: link_project
+        env:
+          EXPO_TOKEN: ${{ secrets.EXPO_TOKEN }}
+        run: |
+          ACCOUNT=$(eas whoami | tr -d '\r\n' | awk '{print $NF}')
+          echo "Expo Hesabı: $ACCOUNT"
+          echo "account=$ACCOUNT" >> "$GITHUB_OUTPUT"
+
+          HAS_PROJECT_ID=$(node -e "const a = require('./app.json'); console.log(a.expo?.extra?.eas?.projectId || '');")
+          if [ -z "$HAS_PROJECT_ID" ]; then
+            echo "EAS Project ID bulunamadı, otomatik oluşturuluyor..."
+            eas init --force --non-interactive
+          fi
+
+          PROJECT_ID=$(node -e "
+            const fs = require('fs');
+            const a = JSON.parse(fs.readFileSync('./app.json', 'utf8'));
+            const pid = a.expo?.extra?.eas?.projectId || '';
+            if (pid) {
+              a.expo.updates = { ...(a.expo.updates || {}), url: 'https://u.expo.dev/' + pid };
+              fs.writeFileSync('./app.json', JSON.stringify(a, null, 2) + '\n');
+            }
+            console.log(pid);
+          ")
+
+          if [ -z "$PROJECT_ID" ]; then
+            echo "::error::EAS Project ID alınamadı. EXPO_TOKEN yetkilerini kontrol edin."
+            exit 1
+          fi
+
+          echo "project_id=$PROJECT_ID" >> "$GITHUB_OUTPUT"
+
+          if ! git diff --quiet app.json; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add app.json
+            git commit -m "chore: link EAS projectId and updates URL [skip ci]"
+            git push origin HEAD:main
+          fi
+
+      - name: EAS Update yayınla (main dalı)
+        id: eas_update
+        env:
+          EXPO_TOKEN: ${{ secrets.EXPO_TOKEN }}
+        run: |
+          COMMIT_MSG=$(git log -1 --pretty=%s)
+          eas update --branch main --message "$COMMIT_MSG" --non-interactive --json > update_result.json
+          cat update_result.json
+
+      - name: Özet bilgisi oluştur
+        run: |
+          PROJECT_ID="${{ steps.link_project.outputs.project_id }}"
+          ACCOUNT="${{ steps.link_project.outputs.account }}"
+          {
+            echo "## ✅ Expo Güncellemesi Yayınlandı!"
+            echo ""
+            echo "- **Expo Hesabı:** \`@$ACCOUNT\`"
+            echo "- **Proje:** \`kesif-kutuphanesi\`"
+            echo "- **Dal (Branch):** \`main\`"
+            echo "- **Project ID:** \`$PROJECT_ID\`"
+            echo "- **Expo Paneli:** https://expo.dev/accounts/$ACCOUNT/projects/kesif-kutuphanesi/updates"
+            echo ""
+            echo "### iPhone'da Expo Go ile Açma"
+            echo "1. iPhone'da **Expo Go** uygulamasını açın (\`@$ACCOUNT\` hesabınızla giriş yapmış olun)."
+            echo "2. **Projects** bölümünde **Keşif Kütüphanesi** projesine dokunun."
+            echo "3. **Branches → main** altındaki son güncellemeye dokunarak uygulamayı açın."
+          } >> "$GITHUB_STEP_SUMMARY"
