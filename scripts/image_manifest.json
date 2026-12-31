@@ -1438,5 +1438,3641 @@
     "source": "cached",
     "ok": true,
     "bytes": 18515
+  },
+  "hayvanlar:aslan": {
+    "category": "hayvanlar",
+    "tr": "Aslan",
+    "slug": "aslan",
+    "rel_path": "assets/cards/hayvanlar/aslan.jpg",
+    "source": "wikipedia:en:Lion",
+    "ok": true,
+    "bytes": 30108
+  },
+  "hayvanlar:kaplan": {
+    "category": "hayvanlar",
+    "tr": "Kaplan",
+    "slug": "kaplan",
+    "rel_path": "assets/cards/hayvanlar/kaplan.jpg",
+    "source": "wikipedia:en:Tiger",
+    "ok": true,
+    "bytes": 48615
+  },
+  "hayvanlar:kedi": {
+    "category": "hayvanlar",
+    "tr": "Kedi",
+    "slug": "kedi",
+    "rel_path": "assets/cards/hayvanlar/kedi.jpg",
+    "source": "wikipedia:en:Cat",
+    "ok": true,
+    "bytes": 27144
+  },
+  "hayvanlar:köpek": {
+    "category": "hayvanlar",
+    "tr": "Köpek",
+    "slug": "kopek",
+    "rel_path": "assets/cards/hayvanlar/kopek.jpg",
+    "source": "wikipedia:en:Dog",
+    "ok": true,
+    "bytes": 33027
+  },
+  "hayvanlar:kaplumbağa": {
+    "category": "hayvanlar",
+    "tr": "Kaplumbağa",
+    "slug": "kaplumbaga",
+    "rel_path": "assets/cards/hayvanlar/kaplumbaga.jpg",
+    "source": "wikipedia:en:Tortoise",
+    "ok": true,
+    "bytes": 33845
+  },
+  "hayvanlar:köpekbalığı": {
+    "category": "hayvanlar",
+    "tr": "Köpekbalığı",
+    "slug": "kopekbaligi",
+    "rel_path": "assets/cards/hayvanlar/kopekbaligi.jpg",
+    "source": "wikipedia:en:Shark",
+    "ok": true,
+    "bytes": 15311
+  },
+  "hayvanlar:deniz kaplumbağası": {
+    "category": "hayvanlar",
+    "tr": "Deniz Kaplumbağası",
+    "slug": "deniz_kaplumbagasi",
+    "rel_path": "assets/cards/hayvanlar/deniz_kaplumbagasi.jpg",
+    "source": "wikipedia:en:Sea turtle",
+    "ok": true,
+    "bytes": 41228
+  },
+  "hayvanlar:fil": {
+    "category": "hayvanlar",
+    "tr": "Fil",
+    "slug": "fil",
+    "rel_path": "assets/cards/hayvanlar/fil.jpg",
+    "source": "wikipedia:en:Elephant",
+    "ok": true,
+    "bytes": 25861
+  },
+  "hayvanlar:zürafa": {
+    "category": "hayvanlar",
+    "tr": "Zürafa",
+    "slug": "zurafa",
+    "rel_path": "assets/cards/hayvanlar/zurafa.jpg",
+    "source": "wikipedia:en:Giraffe",
+    "ok": true,
+    "bytes": 35372
+  },
+  "hayvanlar:maymun": {
+    "category": "hayvanlar",
+    "tr": "Maymun",
+    "slug": "maymun",
+    "rel_path": "assets/cards/hayvanlar/maymun.jpg",
+    "source": "wikipedia:en:Monkey",
+    "ok": true,
+    "bytes": 29445
+  },
+  "hayvanlar:zebra": {
+    "category": "hayvanlar",
+    "tr": "Zebra",
+    "slug": "zebra",
+    "rel_path": "assets/cards/hayvanlar/zebra.jpg",
+    "source": "wikipedia:en:Zebra",
+    "ok": true,
+    "bytes": 48422
+  },
+  "hayvanlar:ayı": {
+    "category": "hayvanlar",
+    "tr": "Ayı",
+    "slug": "ayi",
+    "rel_path": "assets/cards/hayvanlar/ayi.jpg",
+    "source": "wikipedia:en:Bear",
+    "ok": true,
+    "bytes": 45536
+  },
+  "hayvanlar:penguen": {
+    "category": "hayvanlar",
+    "tr": "Penguen",
+    "slug": "penguen",
+    "rel_path": "assets/cards/hayvanlar/penguen.jpg",
+    "source": "wikipedia:en:Penguin",
+    "ok": true,
+    "bytes": 23946
+  },
+  "hayvanlar:timsah": {
+    "category": "hayvanlar",
+    "tr": "Timsah",
+    "slug": "timsah",
+    "rel_path": "assets/cards/hayvanlar/timsah.jpg",
+    "source": "wikipedia:en:Crocodile",
+    "ok": true,
+    "bytes": 32699
+  },
+  "hayvanlar:kartal": {
+    "category": "hayvanlar",
+    "tr": "Kartal",
+    "slug": "kartal",
+    "rel_path": "assets/cards/hayvanlar/kartal.jpg",
+    "source": "wikipedia:en:Eagle",
+    "ok": true,
+    "bytes": 33773
+  },
+  "hayvanlar:balık": {
+    "category": "hayvanlar",
+    "tr": "Balık",
+    "slug": "balik",
+    "rel_path": "assets/cards/hayvanlar/balik.jpg",
+    "source": "wikipedia:en:Fish",
+    "ok": true,
+    "bytes": 22775
+  },
+  "hayvanlar:kurbağa": {
+    "category": "hayvanlar",
+    "tr": "Kurbağa",
+    "slug": "kurbaga",
+    "rel_path": "assets/cards/hayvanlar/kurbaga.jpg",
+    "source": "wikipedia:en:Frog",
+    "ok": true,
+    "bytes": 15270
+  },
+  "hayvanlar:yunus": {
+    "category": "hayvanlar",
+    "tr": "Yunus",
+    "slug": "yunus",
+    "rel_path": "assets/cards/hayvanlar/yunus.jpg",
+    "source": "wikipedia:en:Dolphin",
+    "ok": true,
+    "bytes": 37024
+  },
+  "hayvanlar:balina": {
+    "category": "hayvanlar",
+    "tr": "Balina",
+    "slug": "balina",
+    "rel_path": "assets/cards/hayvanlar/balina.jpg",
+    "source": "wikipedia:en:Whale",
+    "ok": true,
+    "bytes": 30081
+  },
+  "hayvanlar:sincap": {
+    "category": "hayvanlar",
+    "tr": "Sincap",
+    "slug": "sincap",
+    "rel_path": "assets/cards/hayvanlar/sincap.jpg",
+    "source": "wikipedia:en:Squirrel",
+    "ok": true,
+    "bytes": 47429
+  },
+  "hayvanlar:tavşan": {
+    "category": "hayvanlar",
+    "tr": "Tavşan",
+    "slug": "tavsan",
+    "rel_path": "assets/cards/hayvanlar/tavsan.jpg",
+    "source": "wikipedia:en:Rabbit",
+    "ok": true,
+    "bytes": 36795
+  },
+  "hayvanlar:inek": {
+    "category": "hayvanlar",
+    "tr": "İnek",
+    "slug": "inek",
+    "rel_path": "assets/cards/hayvanlar/inek.jpg",
+    "source": "wikipedia:en:Cow",
+    "ok": true,
+    "bytes": 42235
+  },
+  "hayvanlar:at": {
+    "category": "hayvanlar",
+    "tr": "At",
+    "slug": "at",
+    "rel_path": "assets/cards/hayvanlar/at.jpg",
+    "source": "wikipedia:en:Horse",
+    "ok": true,
+    "bytes": 30462
+  },
+  "hayvanlar:koyun": {
+    "category": "hayvanlar",
+    "tr": "Koyun",
+    "slug": "koyun",
+    "rel_path": "assets/cards/hayvanlar/koyun.jpg",
+    "source": "wikipedia:en:Sheep",
+    "ok": true,
+    "bytes": 39599
+  },
+  "hayvanlar:keçi": {
+    "category": "hayvanlar",
+    "tr": "Keçi",
+    "slug": "keci",
+    "rel_path": "assets/cards/hayvanlar/keci.jpg",
+    "source": "wikipedia:en:Goat",
+    "ok": true,
+    "bytes": 22178
+  },
+  "hayvanlar:baykuş": {
+    "category": "hayvanlar",
+    "tr": "Baykuş",
+    "slug": "baykus",
+    "rel_path": "assets/cards/hayvanlar/baykus.jpg",
+    "source": "wikipedia:en:Owl",
+    "ok": true,
+    "bytes": 25697
+  },
+  "hayvanlar:kelebek": {
+    "category": "hayvanlar",
+    "tr": "Kelebek",
+    "slug": "kelebek",
+    "rel_path": "assets/cards/hayvanlar/kelebek.jpg",
+    "source": "wikipedia:en:Butterfly",
+    "ok": true,
+    "bytes": 33687
+  },
+  "hayvanlar:arı": {
+    "category": "hayvanlar",
+    "tr": "Arı",
+    "slug": "ari",
+    "rel_path": "assets/cards/hayvanlar/ari.jpg",
+    "source": "wikipedia:en:Bee",
+    "ok": true,
+    "bytes": 16972
+  },
+  "hayvanlar:karınca": {
+    "category": "hayvanlar",
+    "tr": "Karınca",
+    "slug": "karinca",
+    "rel_path": "assets/cards/hayvanlar/karinca.jpg",
+    "source": "wikipedia:en:Ant",
+    "ok": true,
+    "bytes": 15558
+  },
+  "hayvanlar:yılan": {
+    "category": "hayvanlar",
+    "tr": "Yılan",
+    "slug": "yilan",
+    "rel_path": "assets/cards/hayvanlar/yilan.jpg",
+    "source": "wikipedia:en:Snake",
+    "ok": true,
+    "bytes": 24901
+  },
+  "hayvanlar:fare": {
+    "category": "hayvanlar",
+    "tr": "Fare",
+    "slug": "fare",
+    "rel_path": "assets/cards/hayvanlar/fare.jpg",
+    "source": "wikipedia:en:Mouse",
+    "ok": true,
+    "bytes": 11570
+  },
+  "hayvanlar:geyik": {
+    "category": "hayvanlar",
+    "tr": "Geyik",
+    "slug": "geyik",
+    "rel_path": "assets/cards/hayvanlar/geyik.jpg",
+    "source": "wikipedia:en:Deer",
+    "ok": true,
+    "bytes": 34581
+  },
+  "hayvanlar:kurt": {
+    "category": "hayvanlar",
+    "tr": "Kurt",
+    "slug": "kurt",
+    "rel_path": "assets/cards/hayvanlar/kurt.jpg",
+    "source": "wikipedia:en:Wolf",
+    "ok": true,
+    "bytes": 26001
+  },
+  "hayvanlar:tilki": {
+    "category": "hayvanlar",
+    "tr": "Tilki",
+    "slug": "tilki",
+    "rel_path": "assets/cards/hayvanlar/tilki.jpg",
+    "source": "wikipedia:en:Fox",
+    "ok": true,
+    "bytes": 26956
+  },
+  "hayvanlar:kuş": {
+    "category": "hayvanlar",
+    "tr": "Kuş",
+    "slug": "kus",
+    "rel_path": "assets/cards/hayvanlar/kus.jpg",
+    "source": "wikipedia:en:Bird",
+    "ok": true,
+    "bytes": 17546
+  },
+  "hayvanlar:ördek": {
+    "category": "hayvanlar",
+    "tr": "Ördek",
+    "slug": "ordek",
+    "rel_path": "assets/cards/hayvanlar/ordek.jpg",
+    "source": "wikipedia:en:Duck",
+    "ok": true,
+    "bytes": 25769
+  },
+  "hayvanlar:tavuk": {
+    "category": "hayvanlar",
+    "tr": "Tavuk",
+    "slug": "tavuk",
+    "rel_path": "assets/cards/hayvanlar/tavuk.jpg",
+    "source": "wikipedia:en:Chicken",
+    "ok": true,
+    "bytes": 29236
+  },
+  "hayvanlar:horoz": {
+    "category": "hayvanlar",
+    "tr": "Horoz",
+    "slug": "horoz",
+    "rel_path": "assets/cards/hayvanlar/horoz.jpg",
+    "source": "wikipedia:en:Rooster",
+    "ok": true,
+    "bytes": 29236
+  },
+  "hayvanlar:deve": {
+    "category": "hayvanlar",
+    "tr": "Deve",
+    "slug": "deve",
+    "rel_path": "assets/cards/hayvanlar/deve.jpg",
+    "source": "wikipedia:en:Camel",
+    "ok": true,
+    "bytes": 42505
+  },
+  "hayvanlar:yarasa": {
+    "category": "hayvanlar",
+    "tr": "Yarasa",
+    "slug": "yarasa",
+    "rel_path": "assets/cards/hayvanlar/yarasa.jpg",
+    "source": "wikipedia:en:Bat",
+    "ok": true,
+    "bytes": 19680
+  },
+  "hayvanlar:örümcek": {
+    "category": "hayvanlar",
+    "tr": "Örümcek",
+    "slug": "orumcek",
+    "rel_path": "assets/cards/hayvanlar/orumcek.jpg",
+    "source": "wikipedia:en:Spider",
+    "ok": true,
+    "bytes": 21098
+  },
+  "hayvanlar:sinek": {
+    "category": "hayvanlar",
+    "tr": "Sinek",
+    "slug": "sinek",
+    "rel_path": "assets/cards/hayvanlar/sinek.jpg",
+    "source": "wikipedia:en:Fly",
+    "ok": true,
+    "bytes": 20914
+  },
+  "hayvanlar:akrep": {
+    "category": "hayvanlar",
+    "tr": "Akrep",
+    "slug": "akrep",
+    "rel_path": "assets/cards/hayvanlar/akrep.jpg",
+    "source": "wikipedia:en:Scorpion",
+    "ok": true,
+    "bytes": 39029
+  },
+  "hayvanlar:ahtapot": {
+    "category": "hayvanlar",
+    "tr": "Ahtapot",
+    "slug": "ahtapot",
+    "rel_path": "assets/cards/hayvanlar/ahtapot.jpg",
+    "source": "wikipedia:en:Octopus",
+    "ok": true,
+    "bytes": 33751
+  },
+  "hayvanlar:panda": {
+    "category": "hayvanlar",
+    "tr": "Panda",
+    "slug": "panda",
+    "rel_path": "assets/cards/hayvanlar/panda.jpg",
+    "source": "wikipedia:en:Giant panda",
+    "ok": true,
+    "bytes": 32554
+  },
+  "hayvanlar:panter": {
+    "category": "hayvanlar",
+    "tr": "Panter",
+    "slug": "panter",
+    "rel_path": "assets/cards/hayvanlar/panter.jpg",
+    "source": "wikipedia:en:Black panther",
+    "ok": true,
+    "bytes": 45432
+  },
+  "hayvanlar:manda": {
+    "category": "hayvanlar",
+    "tr": "Manda",
+    "slug": "manda",
+    "rel_path": "assets/cards/hayvanlar/manda.jpg",
+    "source": "wikipedia:en:Water buffalo",
+    "ok": true,
+    "bytes": 40885
+  },
+  "hayvanlar:kaz": {
+    "category": "hayvanlar",
+    "tr": "Kaz",
+    "slug": "kaz",
+    "rel_path": "assets/cards/hayvanlar/kaz.jpg",
+    "source": "wikipedia:en:Goose",
+    "ok": true,
+    "bytes": 51791
+  },
+  "hayvanlar:deve kuşu": {
+    "category": "hayvanlar",
+    "tr": "Deve Kuşu",
+    "slug": "deve_kusu",
+    "rel_path": "assets/cards/hayvanlar/deve_kusu.jpg",
+    "source": "wikipedia:en:Ostrich",
+    "ok": true,
+    "bytes": 33316
+  },
+  "hayvanlar:koala": {
+    "category": "hayvanlar",
+    "tr": "Koala",
+    "slug": "koala",
+    "rel_path": "assets/cards/hayvanlar/koala.jpg",
+    "source": "wikipedia:en:Koala",
+    "ok": true,
+    "bytes": 32291
+  },
+  "hayvanlar:yengeç": {
+    "category": "hayvanlar",
+    "tr": "Yengeç",
+    "slug": "yengec",
+    "rel_path": "assets/cards/hayvanlar/yengec.jpg",
+    "source": "wikipedia:en:Crab",
+    "ok": true,
+    "bytes": 28670
+  },
+  "hayvanlar:denizanası": {
+    "category": "hayvanlar",
+    "tr": "Denizanası",
+    "slug": "denizanasi",
+    "rel_path": "assets/cards/hayvanlar/denizanasi.jpg",
+    "source": "wikipedia:en:Jellyfish",
+    "ok": true,
+    "bytes": 18467
+  },
+  "hayvanlar:leylek": {
+    "category": "hayvanlar",
+    "tr": "Leylek",
+    "slug": "leylek",
+    "rel_path": "assets/cards/hayvanlar/leylek.jpg",
+    "source": "wikipedia:en:Stork",
+    "ok": true,
+    "bytes": 19305
+  },
+  "hayvanlar:kuğu": {
+    "category": "hayvanlar",
+    "tr": "Kuğu",
+    "slug": "kugu",
+    "rel_path": "assets/cards/hayvanlar/kugu.jpg",
+    "source": "wikipedia:en:Swan",
+    "ok": true,
+    "bytes": 29717
+  },
+  "hayvanlar:martı": {
+    "category": "hayvanlar",
+    "tr": "Martı",
+    "slug": "marti",
+    "rel_path": "assets/cards/hayvanlar/marti.jpg",
+    "source": "wikipedia:en:Seagull",
+    "ok": true,
+    "bytes": 34975
+  },
+  "hayvanlar:pelikan": {
+    "category": "hayvanlar",
+    "tr": "Pelikan",
+    "slug": "pelikan",
+    "rel_path": "assets/cards/hayvanlar/pelikan.jpg",
+    "source": "wikipedia:en:Pelican",
+    "ok": true,
+    "bytes": 19409
+  },
+  "hayvanlar:karga": {
+    "category": "hayvanlar",
+    "tr": "Karga",
+    "slug": "karga",
+    "rel_path": "assets/cards/hayvanlar/karga.jpg",
+    "source": "wikipedia:en:Crow",
+    "ok": true,
+    "bytes": 31432
+  },
+  "hayvanlar:papağan": {
+    "category": "hayvanlar",
+    "tr": "Papağan",
+    "slug": "papagan",
+    "rel_path": "assets/cards/hayvanlar/papagan.jpg",
+    "source": "wikipedia:en:Parrot",
+    "ok": true,
+    "bytes": 23618
+  },
+  "hayvanlar:bukalemun": {
+    "category": "hayvanlar",
+    "tr": "Bukalemun",
+    "slug": "bukalemun",
+    "rel_path": "assets/cards/hayvanlar/bukalemun.jpg",
+    "source": "wikipedia:en:Chameleon",
+    "ok": true,
+    "bytes": 31206
+  },
+  "hayvanlar:kertenkele": {
+    "category": "hayvanlar",
+    "tr": "Kertenkele",
+    "slug": "kertenkele",
+    "rel_path": "assets/cards/hayvanlar/kertenkele.jpg",
+    "source": "wikipedia:en:Lizard",
+    "ok": true,
+    "bytes": 17453
+  },
+  "hayvanlar:kirpi": {
+    "category": "hayvanlar",
+    "tr": "Kirpi",
+    "slug": "kirpi",
+    "rel_path": "assets/cards/hayvanlar/kirpi.jpg",
+    "source": "wikipedia:en:Hedgehog",
+    "ok": true,
+    "bytes": 52705
+  },
+  "hayvanlar:kanguru": {
+    "category": "hayvanlar",
+    "tr": "Kanguru",
+    "slug": "kanguru",
+    "rel_path": "assets/cards/hayvanlar/kanguru.jpg",
+    "source": "wikipedia:en:Kangaroo",
+    "ok": true,
+    "bytes": 27201
+  },
+  "hayvanlar:gergedan": {
+    "category": "hayvanlar",
+    "tr": "Gergedan",
+    "slug": "gergedan",
+    "rel_path": "assets/cards/hayvanlar/gergedan.jpg",
+    "source": "wikipedia:en:Rhinoceros",
+    "ok": true,
+    "bytes": 24013
+  },
+  "hayvanlar:su aygırı": {
+    "category": "hayvanlar",
+    "tr": "Su Aygırı",
+    "slug": "su_aygiri",
+    "rel_path": "assets/cards/hayvanlar/su_aygiri.jpg",
+    "source": "wikipedia:en:Hippopotamus",
+    "ok": true,
+    "bytes": 26830
+  },
+  "hayvanlar:çita": {
+    "category": "hayvanlar",
+    "tr": "Çita",
+    "slug": "cita",
+    "rel_path": "assets/cards/hayvanlar/cita.jpg",
+    "source": "wikipedia:en:Cheetah",
+    "ok": true,
+    "bytes": 35690
+  },
+  "hayvanlar:leopar": {
+    "category": "hayvanlar",
+    "tr": "Leopar",
+    "slug": "leopar",
+    "rel_path": "assets/cards/hayvanlar/leopar.jpg",
+    "source": "wikipedia:en:Leopard",
+    "ok": true,
+    "bytes": 37908
+  },
+  "hayvanlar:vaşak": {
+    "category": "hayvanlar",
+    "tr": "Vaşak",
+    "slug": "vasak",
+    "rel_path": "assets/cards/hayvanlar/vasak.jpg",
+    "source": "wikipedia:en:Lynx",
+    "ok": true,
+    "bytes": 34188
+  },
+  "hayvanlar:sırtlan": {
+    "category": "hayvanlar",
+    "tr": "Sırtlan",
+    "slug": "sirtlan",
+    "rel_path": "assets/cards/hayvanlar/sirtlan.jpg",
+    "source": "wikipedia:en:Hyena",
+    "ok": true,
+    "bytes": 41036
+  },
+  "hayvanlar:çakal": {
+    "category": "hayvanlar",
+    "tr": "Çakal",
+    "slug": "cakal",
+    "rel_path": "assets/cards/hayvanlar/cakal.jpg",
+    "source": "wikipedia:en:Jackal",
+    "ok": true,
+    "bytes": 43406
+  },
+  "hayvanlar:şempanze": {
+    "category": "hayvanlar",
+    "tr": "Şempanze",
+    "slug": "sempanze",
+    "rel_path": "assets/cards/hayvanlar/sempanze.jpg",
+    "source": "wikipedia:en:Chimpanzee",
+    "ok": true,
+    "bytes": 37078
+  },
+  "hayvanlar:goril": {
+    "category": "hayvanlar",
+    "tr": "Goril",
+    "slug": "goril",
+    "rel_path": "assets/cards/hayvanlar/goril.jpg",
+    "source": "wikipedia:en:Gorilla",
+    "ok": true,
+    "bytes": 27431
+  },
+  "hayvanlar:orangutan": {
+    "category": "hayvanlar",
+    "tr": "Orangutan",
+    "slug": "orangutan",
+    "rel_path": "assets/cards/hayvanlar/orangutan.jpg",
+    "source": "wikipedia:en:Orangutan",
+    "ok": true,
+    "bytes": 29006
+  },
+  "hayvanlar:tembel hayvan": {
+    "category": "hayvanlar",
+    "tr": "Tembel Hayvan",
+    "slug": "tembel_hayvan",
+    "rel_path": "assets/cards/hayvanlar/tembel_hayvan.jpg",
+    "source": "wikipedia:en:Sloth",
+    "ok": true,
+    "bytes": 54981
+  },
+  "hayvanlar:karıncayiyen": {
+    "category": "hayvanlar",
+    "tr": "Karıncayiyen",
+    "slug": "karincayiyen",
+    "rel_path": "assets/cards/hayvanlar/karincayiyen.jpg",
+    "source": "wikipedia:en:Anteater",
+    "ok": true,
+    "bytes": 37416
+  },
+  "hayvanlar:armadillo": {
+    "category": "hayvanlar",
+    "tr": "Armadillo",
+    "slug": "armadillo",
+    "rel_path": "assets/cards/hayvanlar/armadillo.jpg",
+    "source": "wikipedia:en:Armadillo",
+    "ok": true,
+    "bytes": 41193
+  },
+  "hayvanlar:şinşilla": {
+    "category": "hayvanlar",
+    "tr": "Şinşilla",
+    "slug": "sinsilla",
+    "rel_path": "assets/cards/hayvanlar/sinsilla.jpg",
+    "source": "wikipedia:en:Chinchilla",
+    "ok": true,
+    "bytes": 44701
+  },
+  "hayvanlar:antilop": {
+    "category": "hayvanlar",
+    "tr": "Antilop",
+    "slug": "antilop",
+    "rel_path": "assets/cards/hayvanlar/antilop.jpg",
+    "source": "wikipedia:en:Antelope",
+    "ok": true,
+    "bytes": 23917
+  },
+  "hayvanlar:ceylan": {
+    "category": "hayvanlar",
+    "tr": "Ceylan",
+    "slug": "ceylan",
+    "rel_path": "assets/cards/hayvanlar/ceylan.jpg",
+    "source": "wikipedia:en:Gazelle",
+    "ok": true,
+    "bytes": 38027
+  },
+  "hayvanlar:bizon": {
+    "category": "hayvanlar",
+    "tr": "Bizon",
+    "slug": "bizon",
+    "rel_path": "assets/cards/hayvanlar/bizon.jpg",
+    "source": "wikipedia:en:Bison",
+    "ok": true,
+    "bytes": 33106
+  },
+  "hayvanlar:ren geyiği": {
+    "category": "hayvanlar",
+    "tr": "Ren Geyiği",
+    "slug": "ren_geyigi",
+    "rel_path": "assets/cards/hayvanlar/ren_geyigi.jpg",
+    "source": "wikipedia:en:Reindeer",
+    "ok": true,
+    "bytes": 30655
+  },
+  "hayvanlar:sığın": {
+    "category": "hayvanlar",
+    "tr": "Sığın",
+    "slug": "sigin",
+    "rel_path": "assets/cards/hayvanlar/sigin.jpg",
+    "source": "wikipedia:en:Moose",
+    "ok": true,
+    "bytes": 37627
+  },
+  "hayvanlar:porsuk": {
+    "category": "hayvanlar",
+    "tr": "Porsuk",
+    "slug": "porsuk",
+    "rel_path": "assets/cards/hayvanlar/porsuk.jpg",
+    "source": "wikipedia:en:Badger",
+    "ok": true,
+    "bytes": 32550
+  },
+  "hayvanlar:sansar": {
+    "category": "hayvanlar",
+    "tr": "Sansar",
+    "slug": "sansar",
+    "rel_path": "assets/cards/hayvanlar/sansar.jpg",
+    "source": "wikipedia:en:Marten",
+    "ok": true,
+    "bytes": 38996
+  },
+  "hayvanlar:gelincik": {
+    "category": "hayvanlar",
+    "tr": "Gelincik",
+    "slug": "gelincik",
+    "rel_path": "assets/cards/hayvanlar/gelincik.jpg",
+    "source": "wikipedia:en:Weasel",
+    "ok": true,
+    "bytes": 25437
+  },
+  "hayvanlar:vizon": {
+    "category": "hayvanlar",
+    "tr": "Vizon",
+    "slug": "vizon",
+    "rel_path": "assets/cards/hayvanlar/vizon.jpg",
+    "source": "wikipedia:en:Mink",
+    "ok": true,
+    "bytes": 22121
+  },
+  "hayvanlar:mors": {
+    "category": "hayvanlar",
+    "tr": "Mors",
+    "slug": "mors",
+    "rel_path": "assets/cards/hayvanlar/mors.jpg",
+    "source": "wikipedia:en:Walrus",
+    "ok": true,
+    "bytes": 23194
+  },
+  "hayvanlar:deniz ineği": {
+    "category": "hayvanlar",
+    "tr": "Deniz İneği",
+    "slug": "deniz_inegi",
+    "rel_path": "assets/cards/hayvanlar/deniz_inegi.jpg",
+    "source": "wikipedia:en:Manatee",
+    "ok": true,
+    "bytes": 35615
+  },
+  "hayvanlar:balaban": {
+    "category": "hayvanlar",
+    "tr": "Balaban",
+    "slug": "balaban",
+    "rel_path": "assets/cards/hayvanlar/balaban.jpg",
+    "source": "wikipedia:en:Eurasian bittern",
+    "ok": true,
+    "bytes": 26258
+  },
+  "hayvanlar:bıldırcın": {
+    "category": "hayvanlar",
+    "tr": "Bıldırcın",
+    "slug": "bildircin",
+    "rel_path": "assets/cards/hayvanlar/bildircin.jpg",
+    "source": "wikipedia:en:Quail",
+    "ok": true,
+    "bytes": 34591
+  },
+  "hayvanlar:sülün": {
+    "category": "hayvanlar",
+    "tr": "Sülün",
+    "slug": "sulun",
+    "rel_path": "assets/cards/hayvanlar/sulun.jpg",
+    "source": "wikipedia:en:Pheasant",
+    "ok": true,
+    "bytes": 30600
+  },
+  "hayvanlar:keklik": {
+    "category": "hayvanlar",
+    "tr": "Keklik",
+    "slug": "keklik",
+    "rel_path": "assets/cards/hayvanlar/keklik.jpg",
+    "source": "wikipedia:en:Partridge",
+    "ok": true,
+    "bytes": 32711
+  },
+  "hayvanlar:tavuskuşu": {
+    "category": "hayvanlar",
+    "tr": "Tavuskuşu",
+    "slug": "tavuskusu",
+    "rel_path": "assets/cards/hayvanlar/tavuskusu.jpg",
+    "source": "wikipedia:en:Peafowl",
+    "ok": true,
+    "bytes": 48135
+  },
+  "hayvanlar:turna": {
+    "category": "hayvanlar",
+    "tr": "Turna",
+    "slug": "turna",
+    "rel_path": "assets/cards/hayvanlar/turna.jpg",
+    "source": "wikipedia:en:Common crane",
+    "ok": true,
+    "bytes": 20854
+  },
+  "hayvanlar:kırlangıç": {
+    "category": "hayvanlar",
+    "tr": "Kırlangıç",
+    "slug": "kirlangic",
+    "rel_path": "assets/cards/hayvanlar/kirlangic.jpg",
+    "source": "wikipedia:en:Swallow",
+    "ok": true,
+    "bytes": 11439
+  },
+  "hayvanlar:serçe": {
+    "category": "hayvanlar",
+    "tr": "Serçe",
+    "slug": "serce",
+    "rel_path": "assets/cards/hayvanlar/serce.jpg",
+    "source": "wikipedia:tr:Serçe",
+    "ok": true,
+    "bytes": 20440
+  },
+  "hayvanlar:saka": {
+    "category": "hayvanlar",
+    "tr": "Saka",
+    "slug": "saka",
+    "rel_path": "assets/cards/hayvanlar/saka.jpg",
+    "source": "wikipedia:en:European goldfinch",
+    "ok": true,
+    "bytes": 23068
+  },
+  "hayvanlar:bülbül": {
+    "category": "hayvanlar",
+    "tr": "Bülbül",
+    "slug": "bulbul",
+    "rel_path": "assets/cards/hayvanlar/bulbul.jpg",
+    "source": "wikipedia:en:Nightingale",
+    "ok": true,
+    "bytes": 25638
+  },
+  "hayvanlar:kanarya": {
+    "category": "hayvanlar",
+    "tr": "Kanarya",
+    "slug": "kanarya",
+    "rel_path": "assets/cards/hayvanlar/kanarya.jpg",
+    "source": "wikipedia:tr:Kanarya",
+    "ok": true,
+    "bytes": 22862
+  },
+  "hayvanlar:komodo ejderi": {
+    "category": "hayvanlar",
+    "tr": "Komodo Ejderi",
+    "slug": "komodo_ejderi",
+    "rel_path": "assets/cards/hayvanlar/komodo_ejderi.jpg",
+    "source": "wikipedia:en:Komodo dragon",
+    "ok": true,
+    "bytes": 40186
+  },
+  "hayvanlar:piton": {
+    "category": "hayvanlar",
+    "tr": "Piton",
+    "slug": "piton",
+    "rel_path": "assets/cards/hayvanlar/piton.jpg",
+    "source": "wikipedia:tr:Piton",
+    "ok": true,
+    "bytes": 51698
+  },
+  "hayvanlar:kobra": {
+    "category": "hayvanlar",
+    "tr": "Kobra",
+    "slug": "kobra",
+    "rel_path": "assets/cards/hayvanlar/kobra.jpg",
+    "source": "wikipedia:en:Cobra",
+    "ok": true,
+    "bytes": 20573
+  },
+  "hayvanlar:boa yılanı": {
+    "category": "hayvanlar",
+    "tr": "Boa Yılanı",
+    "slug": "boa_yilani",
+    "rel_path": "assets/cards/hayvanlar/boa_yilani.jpg",
+    "source": "wikipedia:en:Boa constrictor",
+    "ok": true,
+    "bytes": 41844
+  },
+  "hayvanlar:engerek": {
+    "category": "hayvanlar",
+    "tr": "Engerek",
+    "slug": "engerek",
+    "rel_path": "assets/cards/hayvanlar/engerek.jpg",
+    "source": "wikipedia:en:Viper",
+    "ok": true,
+    "bytes": 48280
+  },
+  "hayvanlar:somon": {
+    "category": "hayvanlar",
+    "tr": "Somon",
+    "slug": "somon",
+    "rel_path": "assets/cards/hayvanlar/somon.jpg",
+    "source": "wikipedia:en:Salmon",
+    "ok": true,
+    "bytes": 14513
+  },
+  "hayvanlar:alabalık": {
+    "category": "hayvanlar",
+    "tr": "Alabalık",
+    "slug": "alabalik",
+    "rel_path": "assets/cards/hayvanlar/alabalik.jpg",
+    "source": "wikipedia:en:Trout",
+    "ok": true,
+    "bytes": 26655
+  },
+  "hayvanlar:hamsi": {
+    "category": "hayvanlar",
+    "tr": "Hamsi",
+    "slug": "hamsi",
+    "rel_path": "assets/cards/hayvanlar/hamsi.jpg",
+    "source": "wikipedia:en:Anchovy",
+    "ok": true,
+    "bytes": 29871
+  },
+  "hayvanlar:lüfer": {
+    "category": "hayvanlar",
+    "tr": "Lüfer",
+    "slug": "lufer",
+    "rel_path": "assets/cards/hayvanlar/lufer.jpg",
+    "source": "wikipedia:en:Bluefish",
+    "ok": true,
+    "bytes": 12795
+  },
+  "hayvanlar:palamut": {
+    "category": "hayvanlar",
+    "tr": "Palamut",
+    "slug": "palamut",
+    "rel_path": "assets/cards/hayvanlar/palamut.jpg",
+    "source": "wikipedia:en:Atlantic bonito",
+    "ok": true,
+    "bytes": 19146
+  },
+  "hayvanlar:istavrit": {
+    "category": "hayvanlar",
+    "tr": "İstavrit",
+    "slug": "istavrit",
+    "rel_path": "assets/cards/hayvanlar/istavrit.jpg",
+    "source": "wikipedia:tr:İstavrit",
+    "ok": true,
+    "bytes": 40852
+  },
+  "hayvanlar:kefal": {
+    "category": "hayvanlar",
+    "tr": "Kefal",
+    "slug": "kefal",
+    "rel_path": "assets/cards/hayvanlar/kefal.jpg",
+    "source": "wikipedia:en:Flathead grey mullet",
+    "ok": true,
+    "bytes": 18553
+  },
+  "hayvanlar:levrek": {
+    "category": "hayvanlar",
+    "tr": "Levrek",
+    "slug": "levrek",
+    "rel_path": "assets/cards/hayvanlar/levrek.jpg",
+    "source": "wikipedia:en:European seabass",
+    "ok": true,
+    "bytes": 18745
+  },
+  "hayvanlar:çipura": {
+    "category": "hayvanlar",
+    "tr": "Çipura",
+    "slug": "cipura",
+    "rel_path": "assets/cards/hayvanlar/cipura.jpg",
+    "source": "wikipedia:en:Gilt-head bream",
+    "ok": true,
+    "bytes": 30605
+  },
+  "hayvanlar:denizatı": {
+    "category": "hayvanlar",
+    "tr": "Denizatı",
+    "slug": "denizati",
+    "rel_path": "assets/cards/hayvanlar/denizati.jpg",
+    "source": "wikipedia:en:Seahorse",
+    "ok": true,
+    "bytes": 19769
+  },
+  "hayvanlar:mürekkep balığı": {
+    "category": "hayvanlar",
+    "tr": "Mürekkep Balığı",
+    "slug": "murekkep_baligi",
+    "rel_path": "assets/cards/hayvanlar/murekkep_baligi.jpg",
+    "source": "wikipedia:en:Cuttlefish",
+    "ok": true,
+    "bytes": 33009
+  },
+  "hayvanlar:midye": {
+    "category": "hayvanlar",
+    "tr": "Midye",
+    "slug": "midye",
+    "rel_path": "assets/cards/hayvanlar/midye.jpg",
+    "source": "wikipedia:en:Mussel",
+    "ok": true,
+    "bytes": 44795
+  },
+  "hayvanlar:istiridye": {
+    "category": "hayvanlar",
+    "tr": "İstiridye",
+    "slug": "istiridye",
+    "rel_path": "assets/cards/hayvanlar/istiridye.jpg",
+    "source": "wikipedia:en:Oyster",
+    "ok": true,
+    "bytes": 27231
+  },
+  "hayvanlar:denizkestanesi": {
+    "category": "hayvanlar",
+    "tr": "Denizkestanesi",
+    "slug": "denizkestanesi",
+    "rel_path": "assets/cards/hayvanlar/denizkestanesi.jpg",
+    "source": "wikipedia:en:Sea urchin",
+    "ok": true,
+    "bytes": 42717
+  },
+  "hayvanlar:denizyıldızı": {
+    "category": "hayvanlar",
+    "tr": "Denizyıldızı",
+    "slug": "denizyildizi",
+    "rel_path": "assets/cards/hayvanlar/denizyildizi.jpg",
+    "source": "wikipedia:en:Starfish",
+    "ok": true,
+    "bytes": 15980
+  },
+  "hayvanlar:kırkayak": {
+    "category": "hayvanlar",
+    "tr": "Kırkayak",
+    "slug": "kirkayak",
+    "rel_path": "assets/cards/hayvanlar/kirkayak.jpg",
+    "source": "wikipedia:en:Millipede",
+    "ok": true,
+    "bytes": 22571
+  },
+  "hayvanlar:kene": {
+    "category": "hayvanlar",
+    "tr": "Kene",
+    "slug": "kene",
+    "rel_path": "assets/cards/hayvanlar/kene.jpg",
+    "source": "wikipedia:en:Tick",
+    "ok": true,
+    "bytes": 20315
+  },
+  "hayvanlar:tahtakurusu": {
+    "category": "hayvanlar",
+    "tr": "Tahtakurusu",
+    "slug": "tahtakurusu",
+    "rel_path": "assets/cards/hayvanlar/tahtakurusu.jpg",
+    "source": "wikipedia:en:Bed bug",
+    "ok": true,
+    "bytes": 33016
+  },
+  "hayvanlar:peygamberdevesi": {
+    "category": "hayvanlar",
+    "tr": "Peygamberdevesi",
+    "slug": "peygamberdevesi",
+    "rel_path": "assets/cards/hayvanlar/peygamberdevesi.jpg",
+    "source": "wikipedia:en:Praying mantis",
+    "ok": true,
+    "bytes": 13963
+  },
+  "hayvanlar:karadul": {
+    "category": "hayvanlar",
+    "tr": "Karadul",
+    "slug": "karadul",
+    "rel_path": "assets/cards/hayvanlar/karadul.jpg",
+    "source": "wikipedia:en:Black widow spider",
+    "ok": true,
+    "bytes": 14948
+  },
+  "hayvanlar:tarantula": {
+    "category": "hayvanlar",
+    "tr": "Tarantula",
+    "slug": "tarantula",
+    "rel_path": "assets/cards/hayvanlar/tarantula.jpg",
+    "source": "wikipedia:en:Tarantula",
+    "ok": true,
+    "bytes": 19246
+  },
+  "hayvanlar:semender": {
+    "category": "hayvanlar",
+    "tr": "Semender",
+    "slug": "semender",
+    "rel_path": "assets/cards/hayvanlar/semender.jpg",
+    "source": "wikipedia:en:Salamander",
+    "ok": true,
+    "bytes": 19825
+  },
+  "hayvanlar:çöl tilkisi": {
+    "category": "hayvanlar",
+    "tr": "Çöl Tilkisi",
+    "slug": "col_tilkisi",
+    "rel_path": "assets/cards/hayvanlar/col_tilkisi.jpg",
+    "source": "wikipedia:en:Fennec fox",
+    "ok": true,
+    "bytes": 31972
+  },
+  "hayvanlar:mirket": {
+    "category": "hayvanlar",
+    "tr": "Mirket",
+    "slug": "mirket",
+    "rel_path": "assets/cards/hayvanlar/mirket.jpg",
+    "source": "wikipedia:en:Meerkat",
+    "ok": true,
+    "bytes": 31796
+  },
+  "hayvanlar:lemur": {
+    "category": "hayvanlar",
+    "tr": "Lemur",
+    "slug": "lemur",
+    "rel_path": "assets/cards/hayvanlar/lemur.jpg",
+    "source": "wikipedia:en:Lemur",
+    "ok": true,
+    "bytes": 24520
+  },
+  "hayvanlar:babun": {
+    "category": "hayvanlar",
+    "tr": "Babun",
+    "slug": "babun",
+    "rel_path": "assets/cards/hayvanlar/babun.jpg",
+    "source": "wikipedia:en:Baboon",
+    "ok": true,
+    "bytes": 33313
+  },
+  "hayvanlar:makak": {
+    "category": "hayvanlar",
+    "tr": "Makak",
+    "slug": "makak",
+    "rel_path": "assets/cards/hayvanlar/makak.jpg",
+    "source": "wikipedia:en:Macaque",
+    "ok": true,
+    "bytes": 23903
+  },
+  "hayvanlar:kar leoparı": {
+    "category": "hayvanlar",
+    "tr": "Kar Leoparı",
+    "slug": "kar_leopari",
+    "rel_path": "assets/cards/hayvanlar/kar_leopari.jpg",
+    "source": "wikipedia:en:Snow leopard",
+    "ok": true,
+    "bytes": 31402
+  },
+  "hayvanlar:karakulak": {
+    "category": "hayvanlar",
+    "tr": "Karakulak",
+    "slug": "karakulak",
+    "rel_path": "assets/cards/hayvanlar/karakulak.jpg",
+    "source": "wikipedia:en:Caracal",
+    "ok": true,
+    "bytes": 18114
+  },
+  "hayvanlar:yaban kedisi": {
+    "category": "hayvanlar",
+    "tr": "Yaban Kedisi",
+    "slug": "yaban_kedisi",
+    "rel_path": "assets/cards/hayvanlar/yaban_kedisi.jpg",
+    "source": "wikipedia:en:Wildcat",
+    "ok": true,
+    "bytes": 26720
+  },
+  "hayvanlar:dingo": {
+    "category": "hayvanlar",
+    "tr": "Dingo",
+    "slug": "dingo",
+    "rel_path": "assets/cards/hayvanlar/dingo.jpg",
+    "source": "wikipedia:en:Dingo",
+    "ok": true,
+    "bytes": 38835
+  },
+  "hayvanlar:koyote": {
+    "category": "hayvanlar",
+    "tr": "Koyote",
+    "slug": "koyote",
+    "rel_path": "assets/cards/hayvanlar/koyote.jpg",
+    "source": "wikipedia:en:Coyote",
+    "ok": true,
+    "bytes": 21129
+  },
+  "hayvanlar:bozayı": {
+    "category": "hayvanlar",
+    "tr": "Bozayı",
+    "slug": "bozayi",
+    "rel_path": "assets/cards/hayvanlar/bozayi.jpg",
+    "source": "wikipedia:en:Brown bear",
+    "ok": true,
+    "bytes": 28177
+  },
+  "hayvanlar:kutup ayısı": {
+    "category": "hayvanlar",
+    "tr": "Kutup Ayısı",
+    "slug": "kutup_ayisi",
+    "rel_path": "assets/cards/hayvanlar/kutup_ayisi.jpg",
+    "source": "wikipedia:en:Polar bear",
+    "ok": true,
+    "bytes": 18583
+  },
+  "hayvanlar:alpaka": {
+    "category": "hayvanlar",
+    "tr": "Alpaka",
+    "slug": "alpaka",
+    "rel_path": "assets/cards/hayvanlar/alpaka.jpg",
+    "source": "wikipedia:en:Alpaca",
+    "ok": true,
+    "bytes": 30486
+  },
+  "hayvanlar:misk öküzü": {
+    "category": "hayvanlar",
+    "tr": "Misk Öküzü",
+    "slug": "misk_okuzu",
+    "rel_path": "assets/cards/hayvanlar/misk_okuzu.jpg",
+    "source": "wikipedia:en:Muskox",
+    "ok": true,
+    "bytes": 43492
+  },
+  "hayvanlar:yak": {
+    "category": "hayvanlar",
+    "tr": "Yak",
+    "slug": "yak",
+    "rel_path": "assets/cards/hayvanlar/yak.jpg",
+    "source": "wikipedia:en:Yak",
+    "ok": true,
+    "bytes": 32374
+  },
+  "hayvanlar:tapir": {
+    "category": "hayvanlar",
+    "tr": "Tapir",
+    "slug": "tapir",
+    "rel_path": "assets/cards/hayvanlar/tapir.jpg",
+    "source": "wikipedia:en:Tapir",
+    "ok": true,
+    "bytes": 31884
+  },
+  "hayvanlar:kapibara": {
+    "category": "hayvanlar",
+    "tr": "Kapibara",
+    "slug": "kapibara",
+    "rel_path": "assets/cards/hayvanlar/kapibara.jpg",
+    "source": "wikipedia:en:Capybara",
+    "ok": true,
+    "bytes": 34865
+  },
+  "hayvanlar:oklu kirpi": {
+    "category": "hayvanlar",
+    "tr": "Oklu Kirpi",
+    "slug": "oklu_kirpi",
+    "rel_path": "assets/cards/hayvanlar/oklu_kirpi.jpg",
+    "source": "wikipedia:en:Porcupine",
+    "ok": true,
+    "bytes": 43919
+  },
+  "hayvanlar:vombat": {
+    "category": "hayvanlar",
+    "tr": "Vombat",
+    "slug": "vombat",
+    "rel_path": "assets/cards/hayvanlar/vombat.jpg",
+    "source": "wikipedia:en:Wombat",
+    "ok": true,
+    "bytes": 37757
+  },
+  "hayvanlar:tazmanya canavarı": {
+    "category": "hayvanlar",
+    "tr": "Tazmanya Canavarı",
+    "slug": "tazmanya_canavari",
+    "rel_path": "assets/cards/hayvanlar/tazmanya_canavari.jpg",
+    "source": "wikipedia:en:Tasmanian devil",
+    "ok": true,
+    "bytes": 34956
+  },
+  "hayvanlar:emu": {
+    "category": "hayvanlar",
+    "tr": "Emu",
+    "slug": "emu",
+    "rel_path": "assets/cards/hayvanlar/emu.jpg",
+    "source": "wikipedia:en:Emu",
+    "ok": true,
+    "bytes": 29091
+  },
+  "hayvanlar:kakadu": {
+    "category": "hayvanlar",
+    "tr": "Kakadu",
+    "slug": "kakadu",
+    "rel_path": "assets/cards/hayvanlar/kakadu.jpg",
+    "source": "wikipedia:en:Cockatoo",
+    "ok": true,
+    "bytes": 33449
+  },
+  "hayvanlar:makav": {
+    "category": "hayvanlar",
+    "tr": "Makav",
+    "slug": "makav",
+    "rel_path": "assets/cards/hayvanlar/makav.jpg",
+    "source": "wikipedia:en:Macaw",
+    "ok": true,
+    "bytes": 52303
+  },
+  "hayvanlar:tukan": {
+    "category": "hayvanlar",
+    "tr": "Tukan",
+    "slug": "tukan",
+    "rel_path": "assets/cards/hayvanlar/tukan.jpg",
+    "source": "wikipedia:en:Toucan",
+    "ok": true,
+    "bytes": 28060
+  },
+  "hayvanlar:albatros": {
+    "category": "hayvanlar",
+    "tr": "Albatros",
+    "slug": "albatros",
+    "rel_path": "assets/cards/hayvanlar/albatros.jpg",
+    "source": "wikipedia:en:Albatross",
+    "ok": true,
+    "bytes": 47379
+  },
+  "hayvanlar:sümsük kuşu": {
+    "category": "hayvanlar",
+    "tr": "Sümsük Kuşu",
+    "slug": "sumsuk_kusu",
+    "rel_path": "assets/cards/hayvanlar/sumsuk_kusu.jpg",
+    "source": "wikipedia:en:Blue-footed booby",
+    "ok": true,
+    "bytes": 25481
+  },
+  "hayvanlar:kılıçbalığı": {
+    "category": "hayvanlar",
+    "tr": "Kılıçbalığı",
+    "slug": "kilicbaligi",
+    "rel_path": "assets/cards/hayvanlar/kilicbaligi.jpg",
+    "source": "wikipedia:en:Swordfish",
+    "ok": true,
+    "bytes": 6767
+  },
+  "hayvanlar:vatoz": {
+    "category": "hayvanlar",
+    "tr": "Vatoz",
+    "slug": "vatoz",
+    "rel_path": "assets/cards/hayvanlar/vatoz.jpg",
+    "source": "wikipedia:en:Stingray",
+    "ok": true,
+    "bytes": 17097
+  },
+  "hayvanlar:piranha": {
+    "category": "hayvanlar",
+    "tr": "Piranha",
+    "slug": "piranha",
+    "rel_path": "assets/cards/hayvanlar/piranha.jpg",
+    "source": "wikipedia:en:Piranha",
+    "ok": true,
+    "bytes": 31216
+  },
+  "hayvanlar:yayın balığı": {
+    "category": "hayvanlar",
+    "tr": "Yayın Balığı",
+    "slug": "yayin_baligi",
+    "rel_path": "assets/cards/hayvanlar/yayin_baligi.jpg",
+    "source": "wikipedia:en:Catfish",
+    "ok": true,
+    "bytes": 24866
+  },
+  "hayvanlar:sazan": {
+    "category": "hayvanlar",
+    "tr": "Sazan",
+    "slug": "sazan",
+    "rel_path": "assets/cards/hayvanlar/sazan.jpg",
+    "source": "wikipedia:en:Common carp",
+    "ok": true,
+    "bytes": 24902
+  },
+  "hayvanlar:ton balığı": {
+    "category": "hayvanlar",
+    "tr": "Ton Balığı",
+    "slug": "ton_baligi",
+    "rel_path": "assets/cards/hayvanlar/ton_baligi.jpg",
+    "source": "wikipedia:en:Tuna",
+    "ok": true,
+    "bytes": 17102
+  },
+  "hayvanlar:uçan balık": {
+    "category": "hayvanlar",
+    "tr": "Uçan Balık",
+    "slug": "ucan_balik",
+    "rel_path": "assets/cards/hayvanlar/ucan_balik.jpg",
+    "source": "wikipedia:en:Flying fish",
+    "ok": true,
+    "bytes": 25786
+  },
+  "hayvanlar:fener balığı": {
+    "category": "hayvanlar",
+    "tr": "Fener Balığı",
+    "slug": "fener_baligi",
+    "rel_path": "assets/cards/hayvanlar/fener_baligi.jpg",
+    "source": "wikipedia:en:Anglerfish",
+    "ok": true,
+    "bytes": 30836
+  },
+  "hayvanlar:sülük": {
+    "category": "hayvanlar",
+    "tr": "Sülük",
+    "slug": "suluk",
+    "rel_path": "assets/cards/hayvanlar/suluk.jpg",
+    "source": "wikipedia:en:Leech",
+    "ok": true,
+    "bytes": 21486
+  },
+  "hayvanlar:sünger": {
+    "category": "hayvanlar",
+    "tr": "Sünger",
+    "slug": "sunger",
+    "rel_path": "assets/cards/hayvanlar/sunger.jpg",
+    "source": "wikipedia:en:Sea sponge",
+    "ok": true,
+    "bytes": 41506
+  },
+  "hayvanlar:mercan": {
+    "category": "hayvanlar",
+    "tr": "Mercan",
+    "slug": "mercan",
+    "rel_path": "assets/cards/hayvanlar/mercan.jpg",
+    "source": "wikipedia:en:Coral",
+    "ok": true,
+    "bytes": 39731
+  },
+  "hayvanlar:tırtıl": {
+    "category": "hayvanlar",
+    "tr": "Tırtıl",
+    "slug": "tirtil",
+    "rel_path": "assets/cards/hayvanlar/tirtil.jpg",
+    "source": "wikipedia:en:Caterpillar",
+    "ok": true,
+    "bytes": 18665
+  },
+  "hayvanlar:ağustos böceği": {
+    "category": "hayvanlar",
+    "tr": "Ağustos Böceği",
+    "slug": "agustos_bocegi",
+    "rel_path": "assets/cards/hayvanlar/agustos_bocegi.jpg",
+    "source": "wikipedia:en:Cicada",
+    "ok": true,
+    "bytes": 30346
+  },
+  "hayvanlar:güve": {
+    "category": "hayvanlar",
+    "tr": "Güve",
+    "slug": "guve",
+    "rel_path": "assets/cards/hayvanlar/guve.jpg",
+    "source": "wikipedia:en:Moth",
+    "ok": true,
+    "bytes": 26355
+  },
+  "hayvanlar:eşek arısı": {
+    "category": "hayvanlar",
+    "tr": "Eşek Arısı",
+    "slug": "esek_arisi",
+    "rel_path": "assets/cards/hayvanlar/esek_arisi.jpg",
+    "source": "wikipedia:en:Wasp",
+    "ok": true,
+    "bytes": 28179
+  },
+  "hayvanlar:hamamböceği": {
+    "category": "hayvanlar",
+    "tr": "Hamamböceği",
+    "slug": "hamambocegi",
+    "rel_path": "assets/cards/hayvanlar/hamambocegi.jpg",
+    "source": "wikipedia:en:Cockroach",
+    "ok": true,
+    "bytes": 20899
+  },
+  "hayvanlar:boğa": {
+    "category": "hayvanlar",
+    "tr": "Boğa",
+    "slug": "boga",
+    "rel_path": "assets/cards/hayvanlar/boga.jpg",
+    "source": "wikipedia:en:Bull",
+    "ok": true,
+    "bytes": 37406
+  },
+  "hayvanlar:buzağı": {
+    "category": "hayvanlar",
+    "tr": "Buzağı",
+    "slug": "buzagi",
+    "rel_path": "assets/cards/hayvanlar/buzagi.jpg",
+    "source": "wikipedia:tr:Buzağı",
+    "ok": true,
+    "bytes": 30689
+  },
+  "hayvanlar:kuzu": {
+    "category": "hayvanlar",
+    "tr": "Kuzu",
+    "slug": "kuzu",
+    "rel_path": "assets/cards/hayvanlar/kuzu.jpg",
+    "source": "wikipedia:tr:Kuzu",
+    "ok": true,
+    "bytes": 39599
+  },
+  "hayvanlar:oğlak": {
+    "category": "hayvanlar",
+    "tr": "Oğlak",
+    "slug": "oglak",
+    "rel_path": "assets/cards/hayvanlar/oglak.jpg",
+    "source": "wikipedia:tr:Oğlak",
+    "ok": true,
+    "bytes": 31545
+  },
+  "hayvanlar:tay": {
+    "category": "hayvanlar",
+    "tr": "Tay",
+    "slug": "tay",
+    "rel_path": "assets/cards/hayvanlar/tay.jpg",
+    "source": "wikipedia:en:Foal",
+    "ok": true,
+    "bytes": 28581
+  },
+  "hayvanlar:enik": {
+    "category": "hayvanlar",
+    "tr": "Enik",
+    "slug": "enik",
+    "rel_path": "assets/cards/hayvanlar/enik.jpg",
+    "source": "wikipedia:en:Puppy",
+    "ok": true,
+    "bytes": 34888
+  },
+  "hayvanlar:civciv": {
+    "category": "hayvanlar",
+    "tr": "Civciv",
+    "slug": "civciv",
+    "rel_path": "assets/cards/hayvanlar/civciv.jpg",
+    "source": "wikipedia:tr:Civciv",
+    "ok": true,
+    "bytes": 29236
+  },
+  "hayvanlar:puhu": {
+    "category": "hayvanlar",
+    "tr": "Puhu",
+    "slug": "puhu",
+    "rel_path": "assets/cards/hayvanlar/puhu.jpg",
+    "source": "wikipedia:en:Eurasian eagle-owl",
+    "ok": true,
+    "bytes": 30212
+  },
+  "hayvanlar:kerkenez": {
+    "category": "hayvanlar",
+    "tr": "Kerkenez",
+    "slug": "kerkenez",
+    "rel_path": "assets/cards/hayvanlar/kerkenez.jpg",
+    "source": "wikipedia:en:Common kestrel",
+    "ok": true,
+    "bytes": 16165
+  },
+  "hayvanlar:kumru": {
+    "category": "hayvanlar",
+    "tr": "Kumru",
+    "slug": "kumru",
+    "rel_path": "assets/cards/hayvanlar/kumru.jpg",
+    "source": "wikipedia:en:Eurasian collared dove",
+    "ok": true,
+    "bytes": 23053
+  },
+  "hayvanlar:kılıçdişli kaplan": {
+    "category": "hayvanlar",
+    "tr": "Kılıçdişli Kaplan",
+    "slug": "kilicdisli_kaplan",
+    "rel_path": "assets/cards/hayvanlar/kilicdisli_kaplan.jpg",
+    "source": "wikipedia:en:Smilodon",
+    "ok": true,
+    "bytes": 34567
+  },
+  "hayvanlar:mamut": {
+    "category": "hayvanlar",
+    "tr": "Mamut",
+    "slug": "mamut",
+    "rel_path": "assets/cards/hayvanlar/mamut.jpg",
+    "source": "wikipedia:en:Mammoth",
+    "ok": true,
+    "bytes": 29377
+  },
+  "hayvanlar:ağaçkakan": {
+    "category": "hayvanlar",
+    "tr": "Ağaçkakan",
+    "slug": "agackakan",
+    "rel_path": "assets/cards/hayvanlar/agackakan.jpg",
+    "source": "wikipedia:en:Woodpecker",
+    "ok": true,
+    "bytes": 33773
+  },
+  "hayvanlar:atmaca": {
+    "category": "hayvanlar",
+    "tr": "Atmaca",
+    "slug": "atmaca",
+    "rel_path": "assets/cards/hayvanlar/atmaca.jpg",
+    "source": "wikipedia:en:Eurasian sparrowhawk",
+    "ok": true,
+    "bytes": 22088
+  },
+  "hayvanlar:puma": {
+    "category": "hayvanlar",
+    "tr": "Puma",
+    "slug": "puma",
+    "rel_path": "assets/cards/hayvanlar/puma.jpg",
+    "source": "wikipedia:en:Cougar",
+    "ok": true,
+    "bytes": 26794
+  },
+  "hayvanlar:lama": {
+    "category": "hayvanlar",
+    "tr": "Lama",
+    "slug": "lama",
+    "rel_path": "assets/cards/hayvanlar/lama.jpg",
+    "source": "wikipedia:en:Llama",
+    "ok": true,
+    "bytes": 29038
+  },
+  "hayvanlar:jaguar": {
+    "category": "hayvanlar",
+    "tr": "Jaguar",
+    "slug": "jaguar",
+    "rel_path": "assets/cards/hayvanlar/jaguar.jpg",
+    "source": "wikipedia:en:Jaguar",
+    "ok": true,
+    "bytes": 42765
+  },
+  "hayvanlar:rakun": {
+    "category": "hayvanlar",
+    "tr": "Rakun",
+    "slug": "rakun",
+    "rel_path": "assets/cards/hayvanlar/rakun.jpg",
+    "source": "wikipedia:en:Raccoon",
+    "ok": true,
+    "bytes": 38507
+  },
+  "hayvanlar:kunduz": {
+    "category": "hayvanlar",
+    "tr": "Kunduz",
+    "slug": "kunduz",
+    "rel_path": "assets/cards/hayvanlar/kunduz.jpg",
+    "source": "wikipedia:en:Beaver",
+    "ok": true,
+    "bytes": 48440
+  },
+  "hayvanlar:fok": {
+    "category": "hayvanlar",
+    "tr": "Fok",
+    "slug": "fok",
+    "rel_path": "assets/cards/hayvanlar/fok.jpg",
+    "source": "wikipedia:en:True seal",
+    "ok": true,
+    "bytes": 26386
+  },
+  "hayvanlar:samur": {
+    "category": "hayvanlar",
+    "tr": "Samur",
+    "slug": "samur",
+    "rel_path": "assets/cards/hayvanlar/samur.jpg",
+    "source": "wikipedia:en:Sable",
+    "ok": true,
+    "bytes": 27469
+  },
+  "hayvanlar:midilli": {
+    "category": "hayvanlar",
+    "tr": "Midilli",
+    "slug": "midilli",
+    "rel_path": "assets/cards/hayvanlar/midilli.jpg",
+    "source": "wikipedia:en:Pony",
+    "ok": true,
+    "bytes": 34720
+  },
+  "hayvanlar:pitbull": {
+    "category": "hayvanlar",
+    "tr": "Pitbull",
+    "slug": "pitbull",
+    "rel_path": "assets/cards/hayvanlar/pitbull.jpg",
+    "source": "wikipedia:en:Pit bull",
+    "ok": true,
+    "bytes": 38738
+  },
+  "hayvanlar:kaniş": {
+    "category": "hayvanlar",
+    "tr": "Kaniş",
+    "slug": "kanis",
+    "rel_path": "assets/cards/hayvanlar/kanis.jpg",
+    "source": "wikipedia:en:Poodle",
+    "ok": true,
+    "bytes": 34127
+  },
+  "hayvanlar:doberman": {
+    "category": "hayvanlar",
+    "tr": "Doberman",
+    "slug": "doberman",
+    "rel_path": "assets/cards/hayvanlar/doberman.jpg",
+    "source": "wikipedia:en:Dobermann",
+    "ok": true,
+    "bytes": 28879
+  },
+  "hayvanlar:iguana": {
+    "category": "hayvanlar",
+    "tr": "İguana",
+    "slug": "iguana",
+    "rel_path": "assets/cards/hayvanlar/iguana.jpg",
+    "source": "wikipedia:en:Iguana",
+    "ok": true,
+    "bytes": 44411
+  },
+  "hayvanlar:akbaba": {
+    "category": "hayvanlar",
+    "tr": "Akbaba",
+    "slug": "akbaba",
+    "rel_path": "assets/cards/hayvanlar/akbaba.jpg",
+    "source": "wikipedia:en:Vulture",
+    "ok": true,
+    "bytes": 38703
+  },
+  "hayvanlar:oselot": {
+    "category": "hayvanlar",
+    "tr": "Oselot",
+    "slug": "oselot",
+    "rel_path": "assets/cards/hayvanlar/oselot.jpg",
+    "source": "wikipedia:en:Ocelot",
+    "ok": true,
+    "bytes": 39134
+  },
+  "hayvanlar:şahin": {
+    "category": "hayvanlar",
+    "tr": "Şahin",
+    "slug": "sahin",
+    "rel_path": "assets/cards/hayvanlar/sahin.jpg",
+    "source": "wikipedia:en:Common buzzard",
+    "ok": true,
+    "bytes": 24419
+  },
+  "hayvanlar:doğan": {
+    "category": "hayvanlar",
+    "tr": "Doğan",
+    "slug": "dogan",
+    "rel_path": "assets/cards/hayvanlar/dogan.jpg",
+    "source": "wikipedia:en:Falcon",
+    "ok": true,
+    "bytes": 21717
+  },
+  "hayvanlar:balıkçıl": {
+    "category": "hayvanlar",
+    "tr": "Balıkçıl",
+    "slug": "balikcil",
+    "rel_path": "assets/cards/hayvanlar/balikcil.jpg",
+    "source": "wikipedia:en:Heron",
+    "ok": true,
+    "bytes": 38395
+  },
+  "hayvanlar:salyangoz": {
+    "category": "hayvanlar",
+    "tr": "Salyangoz",
+    "slug": "salyangoz",
+    "rel_path": "assets/cards/hayvanlar/salyangoz.jpg",
+    "source": "wikipedia:en:Snail",
+    "ok": true,
+    "bytes": 37733
+  },
+  "hayvanlar:uğur böceği": {
+    "category": "hayvanlar",
+    "tr": "Uğur Böceği",
+    "slug": "ugur_bocegi",
+    "rel_path": "assets/cards/hayvanlar/ugur_bocegi.jpg",
+    "source": "wikipedia:en:Ladybug",
+    "ok": true,
+    "bytes": 18198
+  },
+  "hayvanlar:çekirge": {
+    "category": "hayvanlar",
+    "tr": "Çekirge",
+    "slug": "cekirge",
+    "rel_path": "assets/cards/hayvanlar/cekirge.jpg",
+    "source": "wikipedia:en:Grasshopper",
+    "ok": true,
+    "bytes": 26177
+  },
+  "hayvanlar:flamingo": {
+    "category": "hayvanlar",
+    "tr": "Flamingo",
+    "slug": "flamingo",
+    "rel_path": "assets/cards/hayvanlar/flamingo.jpg",
+    "source": "wikipedia:en:Flamingo",
+    "ok": true,
+    "bytes": 31872
+  },
+  "hayvanlar:stegozor": {
+    "category": "hayvanlar",
+    "tr": "Stegozor",
+    "slug": "stegozor",
+    "rel_path": "assets/cards/hayvanlar/stegozor.jpg",
+    "source": "wikipedia:en:Stegosaurus",
+    "ok": true,
+    "bytes": 21116
+  },
+  "hayvanlar:hindi": {
+    "category": "hayvanlar",
+    "tr": "Hindi",
+    "slug": "hindi",
+    "rel_path": "assets/cards/hayvanlar/hindi.jpg",
+    "source": "wikipedia:en:Wild turkey",
+    "ok": true,
+    "bytes": 41232
+  },
+  "hayvanlar:brakiyozor": {
+    "category": "hayvanlar",
+    "tr": "Brakiyozor",
+    "slug": "brakiyozor",
+    "rel_path": "assets/cards/hayvanlar/brakiyozor.jpg",
+    "source": "wikipedia:en:Brachiosaurus",
+    "ok": true,
+    "bytes": 13263
+  },
+  "hayvanlar:triseratops": {
+    "category": "hayvanlar",
+    "tr": "Triseratops",
+    "slug": "triseratops",
+    "rel_path": "assets/cards/hayvanlar/triseratops.jpg",
+    "source": "wikipedia:en:Triceratops",
+    "ok": true,
+    "bytes": 40733
+  },
+  "hayvanlar:velosiraptor": {
+    "category": "hayvanlar",
+    "tr": "Velosiraptor",
+    "slug": "velosiraptor",
+    "rel_path": "assets/cards/hayvanlar/velosiraptor.jpg",
+    "source": "wikipedia:en:Velociraptor",
+    "ok": true,
+    "bytes": 16804
+  },
+  "hayvanlar:sivrisinek": {
+    "category": "hayvanlar",
+    "tr": "Sivrisinek",
+    "slug": "sivrisinek",
+    "rel_path": "assets/cards/hayvanlar/sivrisinek.jpg",
+    "source": "wikipedia:en:Mosquito",
+    "ok": true,
+    "bytes": 15597
+  },
+  "hayvanlar:tiranozor": {
+    "category": "hayvanlar",
+    "tr": "Tiranozor",
+    "slug": "tiranozor",
+    "rel_path": "assets/cards/hayvanlar/tiranozor.jpg",
+    "source": "wikipedia:en:Tyrannosaurus",
+    "ok": true,
+    "bytes": 41169
+  },
+  "hayvanlar:eşek": {
+    "category": "hayvanlar",
+    "tr": "Eşek",
+    "slug": "esek",
+    "rel_path": "assets/cards/hayvanlar/esek.jpg",
+    "source": "wikipedia:en:Donkey",
+    "ok": true,
+    "bytes": 51404
+  },
+  "doga:şelale": {
+    "category": "doga",
+    "tr": "Şelale",
+    "slug": "selale",
+    "rel_path": "assets/cards/doga/selale.jpg",
+    "source": "wikipedia:en:Waterfall",
+    "ok": true,
+    "bytes": 42988
+  },
+  "doga:göl": {
+    "category": "doga",
+    "tr": "Göl",
+    "slug": "gol",
+    "rel_path": "assets/cards/doga/gol.jpg",
+    "source": "wikipedia:en:Lake",
+    "ok": true,
+    "bytes": 31490
+  },
+  "doga:nehir": {
+    "category": "doga",
+    "tr": "Nehir",
+    "slug": "nehir",
+    "rel_path": "assets/cards/doga/nehir.jpg",
+    "source": "wikipedia:en:River",
+    "ok": true,
+    "bytes": 26359
+  },
+  "doga:deniz": {
+    "category": "doga",
+    "tr": "Deniz",
+    "slug": "deniz",
+    "rel_path": "assets/cards/doga/deniz.jpg",
+    "source": "wikipedia:en:Sea",
+    "ok": true,
+    "bytes": 32557
+  },
+  "doga:okyanus": {
+    "category": "doga",
+    "tr": "Okyanus",
+    "slug": "okyanus",
+    "rel_path": "assets/cards/doga/okyanus.jpg",
+    "source": "wikipedia:en:Ocean",
+    "ok": true,
+    "bytes": 41416
+  },
+  "doga:gökkuşağı": {
+    "category": "doga",
+    "tr": "Gökkuşağı",
+    "slug": "gokkusagi",
+    "rel_path": "assets/cards/doga/gokkusagi.jpg",
+    "source": "wikipedia:en:Rainbow",
+    "ok": true,
+    "bytes": 26657
+  },
+  "doga:güneş ışığı": {
+    "category": "doga",
+    "tr": "Güneş Işığı",
+    "slug": "gunes_isigi",
+    "rel_path": "assets/cards/doga/gunes_isigi.jpg",
+    "source": "wikipedia:en:Sunlight",
+    "ok": true,
+    "bytes": 23813
+  },
+  "doga:gökyüzü": {
+    "category": "doga",
+    "tr": "Gökyüzü",
+    "slug": "gokyuzu",
+    "rel_path": "assets/cards/doga/gokyuzu.jpg",
+    "source": "wikipedia:en:Sky",
+    "ok": true,
+    "bytes": 24042
+  },
+  "doga:bulut": {
+    "category": "doga",
+    "tr": "Bulut",
+    "slug": "bulut",
+    "rel_path": "assets/cards/doga/bulut.jpg",
+    "source": "wikipedia:en:Cloud",
+    "ok": true,
+    "bytes": 24378
+  },
+  "doga:dağ": {
+    "category": "doga",
+    "tr": "Dağ",
+    "slug": "dag",
+    "rel_path": "assets/cards/doga/dag.jpg",
+    "source": "wikipedia:en:Mountain",
+    "ok": true,
+    "bytes": 22507
+  },
+  "doga:tepe": {
+    "category": "doga",
+    "tr": "Tepe",
+    "slug": "tepe",
+    "rel_path": "assets/cards/doga/tepe.jpg",
+    "source": "wikipedia:en:Hill",
+    "ok": true,
+    "bytes": 44188
+  },
+  "doga:orman": {
+    "category": "doga",
+    "tr": "Orman",
+    "slug": "orman",
+    "rel_path": "assets/cards/doga/orman.jpg",
+    "source": "wikipedia:en:Forest",
+    "ok": true,
+    "bytes": 31899
+  },
+  "doga:çöl": {
+    "category": "doga",
+    "tr": "Çöl",
+    "slug": "col",
+    "rel_path": "assets/cards/doga/col.jpg",
+    "source": "wikipedia:en:Desert",
+    "ok": true,
+    "bytes": 11718
+  },
+  "doga:ada": {
+    "category": "doga",
+    "tr": "Ada",
+    "slug": "ada",
+    "rel_path": "assets/cards/doga/ada.jpg",
+    "source": "wikipedia:en:Island",
+    "ok": true,
+    "bytes": 24346
+  },
+  "doga:vadi": {
+    "category": "doga",
+    "tr": "Vadi",
+    "slug": "vadi",
+    "rel_path": "assets/cards/doga/vadi.jpg",
+    "source": "wikipedia:en:Valley",
+    "ok": true,
+    "bytes": 36076
+  },
+  "doga:mağara": {
+    "category": "doga",
+    "tr": "Mağara",
+    "slug": "magara",
+    "rel_path": "assets/cards/doga/magara.jpg",
+    "source": "wikipedia:en:Cave",
+    "ok": true,
+    "bytes": 41013
+  },
+  "doga:yanardağ": {
+    "category": "doga",
+    "tr": "Yanardağ",
+    "slug": "yanardag",
+    "rel_path": "assets/cards/doga/yanardag.jpg",
+    "source": "wikipedia:en:Volcano",
+    "ok": true,
+    "bytes": 19856
+  },
+  "doga:bataklık": {
+    "category": "doga",
+    "tr": "Bataklık",
+    "slug": "bataklik",
+    "rel_path": "assets/cards/doga/bataklik.jpg",
+    "source": "wikipedia:en:Swamp",
+    "ok": true,
+    "bytes": 39948
+  },
+  "doga:buzul": {
+    "category": "doga",
+    "tr": "Buzul",
+    "slug": "buzul",
+    "rel_path": "assets/cards/doga/buzul.jpg",
+    "source": "wikipedia:en:Glacier",
+    "ok": true,
+    "bytes": 27655
+  },
+  "doga:şimşek": {
+    "category": "doga",
+    "tr": "Şimşek",
+    "slug": "simsek",
+    "rel_path": "assets/cards/doga/simsek.jpg",
+    "source": "wikipedia:en:Lightning",
+    "ok": true,
+    "bytes": 17136
+  },
+  "doga:yıldırım": {
+    "category": "doga",
+    "tr": "Yıldırım",
+    "slug": "yildirim",
+    "rel_path": "assets/cards/doga/yildirim.jpg",
+    "source": "wikipedia:en:Cloud-to-ground lightning",
+    "ok": true,
+    "bytes": 17136
+  },
+  "doga:kar": {
+    "category": "doga",
+    "tr": "Kar",
+    "slug": "kar",
+    "rel_path": "assets/cards/doga/kar.jpg",
+    "source": "wikipedia:en:Snow",
+    "ok": true,
+    "bytes": 17974
+  },
+  "doga:yağmur": {
+    "category": "doga",
+    "tr": "Yağmur",
+    "slug": "yagmur",
+    "rel_path": "assets/cards/doga/yagmur.jpg",
+    "source": "wikipedia:en:Rain",
+    "ok": true,
+    "bytes": 40704
+  },
+  "doga:fırtına": {
+    "category": "doga",
+    "tr": "Fırtına",
+    "slug": "firtina",
+    "rel_path": "assets/cards/doga/firtina.jpg",
+    "source": "wikipedia:en:Storm",
+    "ok": true,
+    "bytes": 19491
+  },
+  "doga:sis": {
+    "category": "doga",
+    "tr": "Sis",
+    "slug": "sis",
+    "rel_path": "assets/cards/doga/sis.jpg",
+    "source": "wikipedia:en:Fog",
+    "ok": true,
+    "bytes": 17520
+  },
+  "doga:toprak": {
+    "category": "doga",
+    "tr": "Toprak",
+    "slug": "toprak",
+    "rel_path": "assets/cards/doga/toprak.jpg",
+    "source": "wikipedia:en:Soil",
+    "ok": true,
+    "bytes": 58622
+  },
+  "doga:kaya": {
+    "category": "doga",
+    "tr": "Kaya",
+    "slug": "kaya",
+    "rel_path": "assets/cards/doga/kaya.jpg",
+    "source": "wikipedia:en:Rock (geology)",
+    "ok": true,
+    "bytes": 41956
+  },
+  "doga:kum": {
+    "category": "doga",
+    "tr": "Kum",
+    "slug": "kum",
+    "rel_path": "assets/cards/doga/kum.jpg",
+    "source": "wikipedia:en:Sand",
+    "ok": true,
+    "bytes": 8557
+  },
+  "doga:plaj": {
+    "category": "doga",
+    "tr": "Plaj",
+    "slug": "plaj",
+    "rel_path": "assets/cards/doga/plaj.jpg",
+    "source": "wikipedia:en:Beach",
+    "ok": true,
+    "bytes": 40759
+  },
+  "doga:yarımada": {
+    "category": "doga",
+    "tr": "Yarımada",
+    "slug": "yarimada",
+    "rel_path": "assets/cards/doga/yarimada.jpg",
+    "source": "wikipedia:en:Peninsula",
+    "ok": true,
+    "bytes": 41169
+  },
+  "doga:körfez": {
+    "category": "doga",
+    "tr": "Körfez",
+    "slug": "korfez",
+    "rel_path": "assets/cards/doga/korfez.jpg",
+    "source": "wikipedia:en:Gulf (geography)",
+    "ok": true,
+    "bytes": 21871
+  },
+  "doga:kaynak": {
+    "category": "doga",
+    "tr": "Kaynak",
+    "slug": "kaynak",
+    "rel_path": "assets/cards/doga/kaynak.jpg",
+    "source": "wikipedia:en:Spring (hydrology)",
+    "ok": true,
+    "bytes": 49379
+  },
+  "doga:şafak": {
+    "category": "doga",
+    "tr": "Şafak",
+    "slug": "safak",
+    "rel_path": "assets/cards/doga/safak.jpg",
+    "source": "wikipedia:en:Dawn",
+    "ok": true,
+    "bytes": 29024
+  },
+  "doga:çığ": {
+    "category": "doga",
+    "tr": "Çığ",
+    "slug": "cig",
+    "rel_path": "assets/cards/doga/cig.jpg",
+    "source": "wikipedia:en:Avalanche",
+    "ok": true,
+    "bytes": 29277
+  },
+  "doga:heyelan": {
+    "category": "doga",
+    "tr": "Heyelan",
+    "slug": "heyelan",
+    "rel_path": "assets/cards/doga/heyelan.jpg",
+    "source": "wikipedia:en:Landslide",
+    "ok": true,
+    "bytes": 52128
+  },
+  "doga:tsunami": {
+    "category": "doga",
+    "tr": "Tsunami",
+    "slug": "tsunami",
+    "rel_path": "assets/cards/doga/tsunami.jpg",
+    "source": "wikipedia:en:Tsunami",
+    "ok": true,
+    "bytes": 43371
+  },
+  "doga:deprem": {
+    "category": "doga",
+    "tr": "Deprem",
+    "slug": "deprem",
+    "rel_path": "assets/cards/doga/deprem.jpg",
+    "source": "wikipedia:en:Earthquake",
+    "ok": true,
+    "bytes": 37946
+  },
+  "doga:hortum": {
+    "category": "doga",
+    "tr": "Hortum",
+    "slug": "hortum",
+    "rel_path": "assets/cards/doga/hortum.jpg",
+    "source": "wikipedia:en:Tornado",
+    "ok": true,
+    "bytes": 11108
+  },
+  "doga:kasırga": {
+    "category": "doga",
+    "tr": "Kasırga",
+    "slug": "kasirga",
+    "rel_path": "assets/cards/doga/kasirga.jpg",
+    "source": "wikipedia:en:Tropical cyclone",
+    "ok": true,
+    "bytes": 25003
+  },
+  "doga:taşkın": {
+    "category": "doga",
+    "tr": "Taşkın",
+    "slug": "taskin",
+    "rel_path": "assets/cards/doga/taskin.jpg",
+    "source": "wikipedia:en:Flood",
+    "ok": true,
+    "bytes": 32790
+  },
+  "doga:tundra": {
+    "category": "doga",
+    "tr": "Tundra",
+    "slug": "tundra",
+    "rel_path": "assets/cards/doga/tundra.jpg",
+    "source": "wikipedia:en:Tundra",
+    "ok": true,
+    "bytes": 39391
+  },
+  "doga:bozkır": {
+    "category": "doga",
+    "tr": "Bozkır",
+    "slug": "bozkir",
+    "rel_path": "assets/cards/doga/bozkir.jpg",
+    "source": "wikipedia:en:Steppe",
+    "ok": true,
+    "bytes": 28510
+  },
+  "doga:savan": {
+    "category": "doga",
+    "tr": "Savan",
+    "slug": "savan",
+    "rel_path": "assets/cards/doga/savan.jpg",
+    "source": "wikipedia:en:Savanna",
+    "ok": true,
+    "bytes": 31239
+  },
+  "doga:vaha": {
+    "category": "doga",
+    "tr": "Vaha",
+    "slug": "vaha",
+    "rel_path": "assets/cards/doga/vaha.jpg",
+    "source": "wikipedia:en:Oasis",
+    "ok": true,
+    "bytes": 47419
+  },
+  "doga:fiyort": {
+    "category": "doga",
+    "tr": "Fiyort",
+    "slug": "fiyort",
+    "rel_path": "assets/cards/doga/fiyort.jpg",
+    "source": "wikipedia:en:Fjord",
+    "ok": true,
+    "bytes": 20525
+  },
+  "doga:kanyon": {
+    "category": "doga",
+    "tr": "Kanyon",
+    "slug": "kanyon",
+    "rel_path": "assets/cards/doga/kanyon.jpg",
+    "source": "wikipedia:en:Canyon",
+    "ok": true,
+    "bytes": 41313
+  },
+  "doga:plato": {
+    "category": "doga",
+    "tr": "Plato",
+    "slug": "plato",
+    "rel_path": "assets/cards/doga/plato.jpg",
+    "source": "wikipedia:en:Plateau",
+    "ok": true,
+    "bytes": 44097
+  },
+  "doga:ova": {
+    "category": "doga",
+    "tr": "Ova",
+    "slug": "ova",
+    "rel_path": "assets/cards/doga/ova.jpg",
+    "source": "wikipedia:en:Plain",
+    "ok": true,
+    "bytes": 19796
+  },
+  "doga:uçurum": {
+    "category": "doga",
+    "tr": "Uçurum",
+    "slug": "ucurum",
+    "rel_path": "assets/cards/doga/ucurum.jpg",
+    "source": "wikipedia:en:Cliff",
+    "ok": true,
+    "bytes": 23995
+  },
+  "doga:resif": {
+    "category": "doga",
+    "tr": "Resif",
+    "slug": "resif",
+    "rel_path": "assets/cards/doga/resif.jpg",
+    "source": "wikipedia:en:Reef",
+    "ok": true,
+    "bytes": 47595
+  },
+  "doga:atol": {
+    "category": "doga",
+    "tr": "Atol",
+    "slug": "atol",
+    "rel_path": "assets/cards/doga/atol.jpg",
+    "source": "wikipedia:en:Atoll",
+    "ok": true,
+    "bytes": 16726
+  },
+  "doga:gayzer": {
+    "category": "doga",
+    "tr": "Gayzer",
+    "slug": "gayzer",
+    "rel_path": "assets/cards/doga/gayzer.jpg",
+    "source": "wikipedia:en:Geyser",
+    "ok": true,
+    "bytes": 16835
+  },
+  "doga:kaplıca": {
+    "category": "doga",
+    "tr": "Kaplıca",
+    "slug": "kaplica",
+    "rel_path": "assets/cards/doga/kaplica.jpg",
+    "source": "wikipedia:en:Hot spring",
+    "ok": true,
+    "bytes": 32594
+  },
+  "doga:çayır": {
+    "category": "doga",
+    "tr": "Çayır",
+    "slug": "cayir",
+    "rel_path": "assets/cards/doga/cayir.jpg",
+    "source": "wikipedia:en:Meadow",
+    "ok": true,
+    "bytes": 42078
+  },
+  "doga:mera": {
+    "category": "doga",
+    "tr": "Mera",
+    "slug": "mera",
+    "rel_path": "assets/cards/doga/mera.jpg",
+    "source": "wikipedia:en:Pasture",
+    "ok": true,
+    "bytes": 35071
+  },
+  "doga:çalılık": {
+    "category": "doga",
+    "tr": "Çalılık",
+    "slug": "calilik",
+    "rel_path": "assets/cards/doga/calilik.jpg",
+    "source": "wikipedia:en:Shrubland",
+    "ok": true,
+    "bytes": 64788
+  },
+  "doga:koruluk": {
+    "category": "doga",
+    "tr": "Koruluk",
+    "slug": "koruluk",
+    "rel_path": "assets/cards/doga/koruluk.jpg",
+    "source": "wikipedia:en:Grove (nature)",
+    "ok": true,
+    "bytes": 51065
+  },
+  "doga:sazlık": {
+    "category": "doga",
+    "tr": "Sazlık",
+    "slug": "sazlik",
+    "rel_path": "assets/cards/doga/sazlik.jpg",
+    "source": "wikipedia:en:Reed bed",
+    "ok": true,
+    "bytes": 53123
+  },
+  "doga:turbalık": {
+    "category": "doga",
+    "tr": "Turbalık",
+    "slug": "turbalik",
+    "rel_path": "assets/cards/doga/turbalik.jpg",
+    "source": "wikipedia:en:Peatland",
+    "ok": true,
+    "bytes": 29641
+  },
+  "doga:kır": {
+    "category": "doga",
+    "tr": "Kır",
+    "slug": "kir",
+    "rel_path": "assets/cards/doga/kir.jpg",
+    "source": "wikipedia:en:Countryside",
+    "ok": true,
+    "bytes": 20535
+  },
+  "doga:yayla": {
+    "category": "doga",
+    "tr": "Yayla",
+    "slug": "yayla",
+    "rel_path": "assets/cards/doga/yayla.jpg",
+    "source": "wikipedia:tr:Yayla",
+    "ok": true,
+    "bytes": 32713
+  },
+  "doga:boğaz": {
+    "category": "doga",
+    "tr": "Boğaz",
+    "slug": "bogaz",
+    "rel_path": "assets/cards/doga/bogaz.jpg",
+    "source": "wikipedia:tr:Boğaz",
+    "ok": true,
+    "bytes": 8357
+  },
+  "doga:kanal": {
+    "category": "doga",
+    "tr": "Kanal",
+    "slug": "kanal",
+    "rel_path": "assets/cards/doga/kanal.jpg",
+    "source": "wikipedia:en:Channel (geography)",
+    "ok": true,
+    "bytes": 21942
+  },
+  "doga:yarık": {
+    "category": "doga",
+    "tr": "Yarık",
+    "slug": "yarik",
+    "rel_path": "assets/cards/doga/yarik.jpg",
+    "source": "wikipedia:en:Fissure",
+    "ok": true,
+    "bytes": 29529
+  },
+  "doga:obruk": {
+    "category": "doga",
+    "tr": "Obruk",
+    "slug": "obruk",
+    "rel_path": "assets/cards/doga/obruk.jpg",
+    "source": "wikipedia:en:Sinkhole",
+    "ok": true,
+    "bytes": 46177
+  },
+  "doga:krater": {
+    "category": "doga",
+    "tr": "Krater",
+    "slug": "krater",
+    "rel_path": "assets/cards/doga/krater.jpg",
+    "source": "wikipedia:en:Crater",
+    "ok": true,
+    "bytes": 30404
+  },
+  "doga:lav": {
+    "category": "doga",
+    "tr": "Lav",
+    "slug": "lav",
+    "rel_path": "assets/cards/doga/lav.jpg",
+    "source": "wikipedia:en:Lava",
+    "ok": true,
+    "bytes": 26551
+  },
+  "doga:magma": {
+    "category": "doga",
+    "tr": "Magma",
+    "slug": "magma",
+    "rel_path": "assets/cards/doga/magma.jpg",
+    "source": "wikipedia:tr:Magma",
+    "ok": true,
+    "bytes": 32909
+  },
+  "doga:kırağı": {
+    "category": "doga",
+    "tr": "Kırağı",
+    "slug": "kiragi",
+    "rel_path": "assets/cards/doga/kiragi.jpg",
+    "source": "wikipedia:en:Frost",
+    "ok": true,
+    "bytes": 45210
+  },
+  "doga:çiy": {
+    "category": "doga",
+    "tr": "Çiy",
+    "slug": "ciy",
+    "rel_path": "assets/cards/doga/ciy.jpg",
+    "source": "wikipedia:en:Dew",
+    "ok": true,
+    "bytes": 28437
+  },
+  "doga:dolu": {
+    "category": "doga",
+    "tr": "Dolu",
+    "slug": "dolu",
+    "rel_path": "assets/cards/doga/dolu.jpg",
+    "source": "wikipedia:en:Hail",
+    "ok": true,
+    "bytes": 18312
+  },
+  "doga:sulusepken": {
+    "category": "doga",
+    "tr": "Sulusepken",
+    "slug": "sulusepken",
+    "rel_path": "assets/cards/doga/sulusepken.jpg",
+    "source": "wikipedia:en:Rain and snow mixed",
+    "ok": true,
+    "bytes": 23462
+  },
+  "doga:muson": {
+    "category": "doga",
+    "tr": "Muson",
+    "slug": "muson",
+    "rel_path": "assets/cards/doga/muson.jpg",
+    "source": "wikipedia:en:Monsoon",
+    "ok": true,
+    "bytes": 30053
+  },
+  "doga:poyraz": {
+    "category": "doga",
+    "tr": "Poyraz",
+    "slug": "poyraz",
+    "rel_path": "assets/cards/doga/poyraz.jpg",
+    "source": "wikipedia:tr:Poyraz",
+    "ok": true,
+    "bytes": 38275
+  },
+  "doga:meltem": {
+    "category": "doga",
+    "tr": "Meltem",
+    "slug": "meltem",
+    "rel_path": "assets/cards/doga/meltem.jpg",
+    "source": "wikipedia:en:Sea breeze",
+    "ok": true,
+    "bytes": 16000
+  },
+  "doga:ışık": {
+    "category": "doga",
+    "tr": "Işık",
+    "slug": "isik",
+    "rel_path": "assets/cards/doga/isik.jpg",
+    "source": "wikipedia:en:Light",
+    "ok": true,
+    "bytes": 9899
+  },
+  "doga:gölge": {
+    "category": "doga",
+    "tr": "Gölge",
+    "slug": "golge",
+    "rel_path": "assets/cards/doga/golge.jpg",
+    "source": "wikipedia:en:Shadow",
+    "ok": true,
+    "bytes": 43346
+  },
+  "doga:karanlık": {
+    "category": "doga",
+    "tr": "Karanlık",
+    "slug": "karanlik",
+    "rel_path": "assets/cards/doga/karanlik.jpg",
+    "source": "wikipedia:en:Darkness",
+    "ok": true,
+    "bytes": 34691
+  },
+  "doga:aydınlık": {
+    "category": "doga",
+    "tr": "Aydınlık",
+    "slug": "aydinlik",
+    "rel_path": "assets/cards/doga/aydinlik.jpg",
+    "source": "wikipedia:en:Daylight",
+    "ok": true,
+    "bytes": 28409
+  },
+  "doga:mehtap": {
+    "category": "doga",
+    "tr": "Mehtap",
+    "slug": "mehtap",
+    "rel_path": "assets/cards/doga/mehtap.jpg",
+    "source": "wikipedia:en:Moonlight",
+    "ok": true,
+    "bytes": 11321
+  },
+  "doga:yakut": {
+    "category": "doga",
+    "tr": "Yakut",
+    "slug": "yakut",
+    "rel_path": "assets/cards/doga/yakut.jpg",
+    "source": "wikipedia:en:Ruby",
+    "ok": true,
+    "bytes": 20453
+  },
+  "doga:zümrüt": {
+    "category": "doga",
+    "tr": "Zümrüt",
+    "slug": "zumrut",
+    "rel_path": "assets/cards/doga/zumrut.jpg",
+    "source": "wikipedia:en:Emerald",
+    "ok": true,
+    "bytes": 26410
+  },
+  "doga:safir": {
+    "category": "doga",
+    "tr": "Safir",
+    "slug": "safir",
+    "rel_path": "assets/cards/doga/safir.jpg",
+    "source": "wikipedia:en:Sapphire",
+    "ok": true,
+    "bytes": 26017
+  },
+  "doga:elmas": {
+    "category": "doga",
+    "tr": "Elmas",
+    "slug": "elmas",
+    "rel_path": "assets/cards/doga/elmas.jpg",
+    "source": "wikipedia:en:Diamond",
+    "ok": true,
+    "bytes": 25649
+  },
+  "doga:altın": {
+    "category": "doga",
+    "tr": "Altın",
+    "slug": "altin",
+    "rel_path": "assets/cards/doga/altin.jpg",
+    "source": "wikipedia:en:Gold",
+    "ok": true,
+    "bytes": 27447
+  },
+  "doga:gümüş": {
+    "category": "doga",
+    "tr": "Gümüş",
+    "slug": "gumus",
+    "rel_path": "assets/cards/doga/gumus.jpg",
+    "source": "wikipedia:en:Silver",
+    "ok": true,
+    "bytes": 30409
+  },
+  "doga:bakır": {
+    "category": "doga",
+    "tr": "Bakır",
+    "slug": "bakir",
+    "rel_path": "assets/cards/doga/bakir.jpg",
+    "source": "wikipedia:en:Copper",
+    "ok": true,
+    "bytes": 32669
+  },
+  "doga:demir": {
+    "category": "doga",
+    "tr": "Demir",
+    "slug": "demir",
+    "rel_path": "assets/cards/doga/demir.jpg",
+    "source": "wikipedia:en:Iron",
+    "ok": true,
+    "bytes": 30569
+  },
+  "doga:kömür": {
+    "category": "doga",
+    "tr": "Kömür",
+    "slug": "komur",
+    "rel_path": "assets/cards/doga/komur.jpg",
+    "source": "wikipedia:en:Coal",
+    "ok": true,
+    "bytes": 19975
+  },
+  "doga:mermer": {
+    "category": "doga",
+    "tr": "Mermer",
+    "slug": "mermer",
+    "rel_path": "assets/cards/doga/mermer.jpg",
+    "source": "wikipedia:en:Marble",
+    "ok": true,
+    "bytes": 29337
+  },
+  "doga:kil": {
+    "category": "doga",
+    "tr": "Kil",
+    "slug": "kil",
+    "rel_path": "assets/cards/doga/kil.jpg",
+    "source": "wikipedia:en:Clay",
+    "ok": true,
+    "bytes": 26290
+  },
+  "doga:çamur": {
+    "category": "doga",
+    "tr": "Çamur",
+    "slug": "camur",
+    "rel_path": "assets/cards/doga/camur.jpg",
+    "source": "wikipedia:en:Mud",
+    "ok": true,
+    "bytes": 45387
+  },
+  "doga:toz": {
+    "category": "doga",
+    "tr": "Toz",
+    "slug": "toz",
+    "rel_path": "assets/cards/doga/toz.jpg",
+    "source": "wikipedia:en:Dust",
+    "ok": true,
+    "bytes": 18042
+  },
+  "doga:fosil": {
+    "category": "doga",
+    "tr": "Fosil",
+    "slug": "fosil",
+    "rel_path": "assets/cards/doga/fosil.jpg",
+    "source": "wikipedia:en:Fossil",
+    "ok": true,
+    "bytes": 35268
+  },
+  "doga:takımada": {
+    "category": "doga",
+    "tr": "Takımada",
+    "slug": "takimada",
+    "rel_path": "assets/cards/doga/takimada.jpg",
+    "source": "wikipedia:en:Archipelago",
+    "ok": true,
+    "bytes": 42154
+  },
+  "doga:kumsal": {
+    "category": "doga",
+    "tr": "Kumsal",
+    "slug": "kumsal",
+    "rel_path": "assets/cards/doga/kumsal.jpg",
+    "source": "wikipedia:tr:Kumsal",
+    "ok": true,
+    "bytes": 28669
+  },
+  "doga:falez": {
+    "category": "doga",
+    "tr": "Falez",
+    "slug": "falez",
+    "rel_path": "assets/cards/doga/falez.jpg",
+    "source": "wikipedia:tr:Falez",
+    "ok": true,
+    "bytes": 43909
+  },
+  "doga:pınar": {
+    "category": "doga",
+    "tr": "Pınar",
+    "slug": "pinar",
+    "rel_path": "assets/cards/doga/pinar.jpg",
+    "source": "wikipedia:en:Natural spring",
+    "ok": true,
+    "bytes": 49379
+  },
+  "doga:zirve": {
+    "category": "doga",
+    "tr": "Zirve",
+    "slug": "zirve",
+    "rel_path": "assets/cards/doga/zirve.jpg",
+    "source": "wikipedia:en:Summit",
+    "ok": true,
+    "bytes": 37156
+  },
+  "doga:çimen": {
+    "category": "doga",
+    "tr": "Çimen",
+    "slug": "cimen",
+    "rel_path": "assets/cards/doga/cimen.jpg",
+    "source": "wikipedia:en:Grass",
+    "ok": true,
+    "bytes": 20874
+  },
+  "doga:yaprak": {
+    "category": "doga",
+    "tr": "Yaprak",
+    "slug": "yaprak",
+    "rel_path": "assets/cards/doga/yaprak.jpg",
+    "source": "wikipedia:en:Leaf",
+    "ok": true,
+    "bytes": 23355
+  },
+  "doga:dal": {
+    "category": "doga",
+    "tr": "Dal",
+    "slug": "dal",
+    "rel_path": "assets/cards/doga/dal.jpg",
+    "source": "wikipedia:en:Branch",
+    "ok": true,
+    "bytes": 61450
+  },
+  "doga:kök": {
+    "category": "doga",
+    "tr": "Kök",
+    "slug": "kok",
+    "rel_path": "assets/cards/doga/kok.jpg",
+    "source": "wikipedia:en:Root",
+    "ok": true,
+    "bytes": 37871
+  },
+  "doga:tohum": {
+    "category": "doga",
+    "tr": "Tohum",
+    "slug": "tohum",
+    "rel_path": "assets/cards/doga/tohum.jpg",
+    "source": "wikipedia:en:Seed",
+    "ok": true,
+    "bytes": 30054
+  },
+  "doga:tomurcuk": {
+    "category": "doga",
+    "tr": "Tomurcuk",
+    "slug": "tomurcuk",
+    "rel_path": "assets/cards/doga/tomurcuk.jpg",
+    "source": "wikipedia:en:Bud",
+    "ok": true,
+    "bytes": 13160
+  },
+  "doga:çiçek": {
+    "category": "doga",
+    "tr": "Çiçek",
+    "slug": "cicek",
+    "rel_path": "assets/cards/doga/cicek.jpg",
+    "source": "wikipedia:en:Flower",
+    "ok": true,
+    "bytes": 26071
+  },
+  "doga:polen": {
+    "category": "doga",
+    "tr": "Polen",
+    "slug": "polen",
+    "rel_path": "assets/cards/doga/polen.jpg",
+    "source": "wikipedia:en:Pollen",
+    "ok": true,
+    "bytes": 37852
+  },
+  "doga:nektar": {
+    "category": "doga",
+    "tr": "Nektar",
+    "slug": "nektar",
+    "rel_path": "assets/cards/doga/nektar.jpg",
+    "source": "wikipedia:en:Nectar",
+    "ok": true,
+    "bytes": 25216
+  },
+  "doga:ağaç kabuğu": {
+    "category": "doga",
+    "tr": "Ağaç Kabuğu",
+    "slug": "agac_kabugu",
+    "rel_path": "assets/cards/doga/agac_kabugu.jpg",
+    "source": "wikipedia:en:Bark (botany)",
+    "ok": true,
+    "bytes": 59122
+  },
+  "doga:sarmaşık": {
+    "category": "doga",
+    "tr": "Sarmaşık",
+    "slug": "sarmasik",
+    "rel_path": "assets/cards/doga/sarmasik.jpg",
+    "source": "wikipedia:en:Ivy",
+    "ok": true,
+    "bytes": 37385
+  },
+  "doga:yosun": {
+    "category": "doga",
+    "tr": "Yosun",
+    "slug": "yosun",
+    "rel_path": "assets/cards/doga/yosun.jpg",
+    "source": "wikipedia:en:Moss",
+    "ok": true,
+    "bytes": 42912
+  },
+  "doga:liken": {
+    "category": "doga",
+    "tr": "Liken",
+    "slug": "liken",
+    "rel_path": "assets/cards/doga/liken.jpg",
+    "source": "wikipedia:en:Lichen",
+    "ok": true,
+    "bytes": 40674
+  },
+  "doga:gölet": {
+    "category": "doga",
+    "tr": "Gölet",
+    "slug": "golet",
+    "rel_path": "assets/cards/doga/golet.jpg",
+    "source": "wikipedia:en:Pond",
+    "ok": true,
+    "bytes": 42905
+  },
+  "doga:çay": {
+    "category": "doga",
+    "tr": "Çay",
+    "slug": "cay",
+    "rel_path": "assets/cards/doga/cay.jpg",
+    "source": "wikipedia:en:Stream",
+    "ok": true,
+    "bytes": 43970
+  },
+  "doga:ırmak": {
+    "category": "doga",
+    "tr": "Irmak",
+    "slug": "irmak",
+    "rel_path": "assets/cards/doga/irmak.jpg",
+    "source": "wikipedia:tr:Irmak",
+    "ok": true,
+    "bytes": 26359
+  },
+  "doga:girdap": {
+    "category": "doga",
+    "tr": "Girdap",
+    "slug": "girdap",
+    "rel_path": "assets/cards/doga/girdap.jpg",
+    "source": "wikipedia:en:Whirlpool",
+    "ok": true,
+    "bytes": 37932
+  },
+  "doga:dalga": {
+    "category": "doga",
+    "tr": "Dalga",
+    "slug": "dalga",
+    "rel_path": "assets/cards/doga/dalga.jpg",
+    "source": "wikipedia:en:Wind wave",
+    "ok": true,
+    "bytes": 26612
+  },
+  "doga:akıntı": {
+    "category": "doga",
+    "tr": "Akıntı",
+    "slug": "akinti",
+    "rel_path": "assets/cards/doga/akinti.jpg",
+    "source": "wikipedia:en:Ocean current",
+    "ok": true,
+    "bytes": 21608
+  },
+  "doga:gelgit": {
+    "category": "doga",
+    "tr": "Gelgit",
+    "slug": "gelgit",
+    "rel_path": "assets/cards/doga/gelgit.jpg",
+    "source": "wikipedia:tr:Gelgit",
+    "ok": true,
+    "bytes": 5453
+  },
+  "doga:opal": {
+    "category": "doga",
+    "tr": "Opal",
+    "slug": "opal",
+    "rel_path": "assets/cards/doga/opal.jpg",
+    "source": "wikipedia:en:Opal",
+    "ok": true,
+    "bytes": 37352
+  },
+  "doga:ametist": {
+    "category": "doga",
+    "tr": "Ametist",
+    "slug": "ametist",
+    "rel_path": "assets/cards/doga/ametist.jpg",
+    "source": "wikipedia:en:Amethyst",
+    "ok": true,
+    "bytes": 29153
+  },
+  "doga:kuvars": {
+    "category": "doga",
+    "tr": "Kuvars",
+    "slug": "kuvars",
+    "rel_path": "assets/cards/doga/kuvars.jpg",
+    "source": "wikipedia:en:Quartz",
+    "ok": true,
+    "bytes": 21169
+  },
+  "doga:kehribar": {
+    "category": "doga",
+    "tr": "Kehribar",
+    "slug": "kehribar",
+    "rel_path": "assets/cards/doga/kehribar.jpg",
+    "source": "wikipedia:en:Amber",
+    "ok": true,
+    "bytes": 22555
+  },
+  "doga:obsidyen": {
+    "category": "doga",
+    "tr": "Obsidyen",
+    "slug": "obsidyen",
+    "rel_path": "assets/cards/doga/obsidyen.jpg",
+    "source": "wikipedia:en:Obsidian",
+    "ok": true,
+    "bytes": 23640
+  },
+  "doga:granit": {
+    "category": "doga",
+    "tr": "Granit",
+    "slug": "granit",
+    "rel_path": "assets/cards/doga/granit.jpg",
+    "source": "wikipedia:en:Granite",
+    "ok": true,
+    "bytes": 42833
+  },
+  "doga:kireçtaşı": {
+    "category": "doga",
+    "tr": "Kireçtaşı",
+    "slug": "kirectasi",
+    "rel_path": "assets/cards/doga/kirectasi.jpg",
+    "source": "wikipedia:en:Limestone",
+    "ok": true,
+    "bytes": 45820
+  },
+  "doga:kumtaşı": {
+    "category": "doga",
+    "tr": "Kumtaşı",
+    "slug": "kumtasi",
+    "rel_path": "assets/cards/doga/kumtasi.jpg",
+    "source": "wikipedia:en:Sandstone",
+    "ok": true,
+    "bytes": 21710
+  },
+  "doga:bazalt": {
+    "category": "doga",
+    "tr": "Bazalt",
+    "slug": "bazalt",
+    "rel_path": "assets/cards/doga/bazalt.jpg",
+    "source": "wikipedia:en:Basalt",
+    "ok": true,
+    "bytes": 39876
+  },
+  "doga:pomza": {
+    "category": "doga",
+    "tr": "Pomza",
+    "slug": "pomza",
+    "rel_path": "assets/cards/doga/pomza.jpg",
+    "source": "wikipedia:en:Pumice",
+    "ok": true,
+    "bytes": 33150
+  },
+  "doga:balçık": {
+    "category": "doga",
+    "tr": "Balçık",
+    "slug": "balcik",
+    "rel_path": "assets/cards/doga/balcik.jpg",
+    "source": "wikipedia:en:Mire",
+    "ok": true,
+    "bytes": 29641
+  },
+  "doga:çakıl": {
+    "category": "doga",
+    "tr": "Çakıl",
+    "slug": "cakil",
+    "rel_path": "assets/cards/doga/cakil.jpg",
+    "source": "wikipedia:en:Gravel",
+    "ok": true,
+    "bytes": 64429
+  },
+  "doga:çakıl taşı": {
+    "category": "doga",
+    "tr": "Çakıl Taşı",
+    "slug": "cakil_tasi",
+    "rel_path": "assets/cards/doga/cakil_tasi.jpg",
+    "source": "wikipedia:en:Pebble",
+    "ok": true,
+    "bytes": 35852
+  },
+  "doga:sarkıt": {
+    "category": "doga",
+    "tr": "Sarkıt",
+    "slug": "sarkit",
+    "rel_path": "assets/cards/doga/sarkit.jpg",
+    "source": "wikipedia:en:Stalactite",
+    "ok": true,
+    "bytes": 49941
+  },
+  "doga:dikit": {
+    "category": "doga",
+    "tr": "Dikit",
+    "slug": "dikit",
+    "rel_path": "assets/cards/doga/dikit.jpg",
+    "source": "wikipedia:en:Stalagmite",
+    "ok": true,
+    "bytes": 49941
+  },
+  "doga:kıyı": {
+    "category": "doga",
+    "tr": "Kıyı",
+    "slug": "kiyi",
+    "rel_path": "assets/cards/doga/kiyi.jpg",
+    "source": "wikipedia:en:Coast",
+    "ok": true,
+    "bytes": 17878
+  },
+  "doga:ufuk": {
+    "category": "doga",
+    "tr": "Ufuk",
+    "slug": "ufuk",
+    "rel_path": "assets/cards/doga/ufuk.jpg",
+    "source": "commons:Horizon",
+    "ok": true,
+    "bytes": 19184
+  },
+  "doga:alüvyon": {
+    "category": "doga",
+    "tr": "Alüvyon",
+    "slug": "aluvyon",
+    "rel_path": "assets/cards/doga/aluvyon.jpg",
+    "source": "wikipedia:en:Alluvium",
+    "ok": true,
+    "bytes": 42013
+  },
+  "doga:delta": {
+    "category": "doga",
+    "tr": "Delta",
+    "slug": "delta",
+    "rel_path": "assets/cards/doga/delta.jpg",
+    "source": "wikipedia:en:River delta",
+    "ok": true,
+    "bytes": 53050
+  },
+  "tarim_bitkiler:buğday": {
+    "category": "tarim_bitkiler",
+    "tr": "Buğday",
+    "slug": "bugday",
+    "rel_path": "assets/cards/tarim_bitkiler/bugday.jpg",
+    "source": "wikipedia:en:Wheat",
+    "ok": true,
+    "bytes": 27446
+  },
+  "tarim_bitkiler:arpa": {
+    "category": "tarim_bitkiler",
+    "tr": "Arpa",
+    "slug": "arpa",
+    "rel_path": "assets/cards/tarim_bitkiler/arpa.jpg",
+    "source": "wikipedia:en:Barley",
+    "ok": true,
+    "bytes": 33137
+  },
+  "tarim_bitkiler:pamuk": {
+    "category": "tarim_bitkiler",
+    "tr": "Pamuk",
+    "slug": "pamuk",
+    "rel_path": "assets/cards/tarim_bitkiler/pamuk.jpg",
+    "source": "wikipedia:en:Cotton",
+    "ok": true,
+    "bytes": 18494
+  },
+  "tarim_bitkiler:ayçiçeği": {
+    "category": "tarim_bitkiler",
+    "tr": "Ayçiçeği",
+    "slug": "aycicegi",
+    "rel_path": "assets/cards/tarim_bitkiler/aycicegi.jpg",
+    "source": "wikipedia:en:Sunflower",
+    "ok": true,
+    "bytes": 27034
+  },
+  "tarim_bitkiler:pirinç": {
+    "category": "tarim_bitkiler",
+    "tr": "Pirinç",
+    "slug": "pirinc",
+    "rel_path": "assets/cards/tarim_bitkiler/pirinc.jpg",
+    "source": "wikipedia:en:Rice",
+    "ok": true,
+    "bytes": 42459
+  },
+  "tarim_bitkiler:gül": {
+    "category": "tarim_bitkiler",
+    "tr": "Gül",
+    "slug": "gul",
+    "rel_path": "assets/cards/tarim_bitkiler/gul.jpg",
+    "source": "wikipedia:en:Rose",
+    "ok": true,
+    "bytes": 32191
+  },
+  "tarim_bitkiler:mısır": {
+    "category": "tarim_bitkiler",
+    "tr": "Mısır",
+    "slug": "misir",
+    "rel_path": "assets/cards/tarim_bitkiler/misir.jpg",
+    "source": "wikipedia:en:Maize",
+    "ok": true,
+    "bytes": 39470
+  },
+  "tarim_bitkiler:yulaf": {
+    "category": "tarim_bitkiler",
+    "tr": "Yulaf",
+    "slug": "yulaf",
+    "rel_path": "assets/cards/tarim_bitkiler/yulaf.jpg",
+    "source": "wikipedia:en:Oat",
+    "ok": true,
+    "bytes": 52340
+  },
+  "tarim_bitkiler:çavdar": {
+    "category": "tarim_bitkiler",
+    "tr": "Çavdar",
+    "slug": "cavdar",
+    "rel_path": "assets/cards/tarim_bitkiler/cavdar.jpg",
+    "source": "wikipedia:en:Rye",
+    "ok": true,
+    "bytes": 30509
+  },
+  "tarim_bitkiler:çay": {
+    "category": "tarim_bitkiler",
+    "tr": "Çay",
+    "slug": "cay",
+    "rel_path": "assets/cards/tarim_bitkiler/cay.jpg",
+    "source": "wikipedia:en:Tea plant",
+    "ok": true,
+    "bytes": 45377
+  },
+  "tarim_bitkiler:kahve": {
+    "category": "tarim_bitkiler",
+    "tr": "Kahve",
+    "slug": "kahve",
+    "rel_path": "assets/cards/tarim_bitkiler/kahve.jpg",
+    "source": "wikipedia:en:Coffee plant",
+    "ok": true,
+    "bytes": 41390
+  },
+  "tarim_bitkiler:papatya": {
+    "category": "tarim_bitkiler",
+    "tr": "Papatya",
+    "slug": "papatya",
+    "rel_path": "assets/cards/tarim_bitkiler/papatya.jpg",
+    "source": "wikipedia:tr:Papatya",
+    "ok": true,
+    "bytes": 15092
+  },
+  "tarim_bitkiler:lale": {
+    "category": "tarim_bitkiler",
+    "tr": "Lale",
+    "slug": "lale",
+    "rel_path": "assets/cards/tarim_bitkiler/lale.jpg",
+    "source": "wikipedia:en:Tulip",
+    "ok": true,
+    "bytes": 54753
+  },
+  "tarim_bitkiler:zambak": {
+    "category": "tarim_bitkiler",
+    "tr": "Zambak",
+    "slug": "zambak",
+    "rel_path": "assets/cards/tarim_bitkiler/zambak.jpg",
+    "source": "wikipedia:en:Lily",
+    "ok": true,
+    "bytes": 26019
+  },
+  "tarim_bitkiler:orkide": {
+    "category": "tarim_bitkiler",
+    "tr": "Orkide",
+    "slug": "orkide",
+    "rel_path": "assets/cards/tarim_bitkiler/orkide.jpg",
+    "source": "wikipedia:en:Orchid",
+    "ok": true,
+    "bytes": 22714
+  },
+  "tarim_bitkiler:kaktüs": {
+    "category": "tarim_bitkiler",
+    "tr": "Kaktüs",
+    "slug": "kaktus",
+    "rel_path": "assets/cards/tarim_bitkiler/kaktus.jpg",
+    "source": "wikipedia:en:Cactus",
+    "ok": true,
+    "bytes": 42064
+  },
+  "tarim_bitkiler:soya fasulyesi": {
+    "category": "tarim_bitkiler",
+    "tr": "Soya Fasulyesi",
+    "slug": "soya_fasulyesi",
+    "rel_path": "assets/cards/tarim_bitkiler/soya_fasulyesi.jpg",
+    "source": "wikipedia:en:Soybean",
+    "ok": true,
+    "bytes": 23066
+  },
+  "tarim_bitkiler:mercimek": {
+    "category": "tarim_bitkiler",
+    "tr": "Mercimek",
+    "slug": "mercimek",
+    "rel_path": "assets/cards/tarim_bitkiler/mercimek.jpg",
+    "source": "wikipedia:en:Lentil",
+    "ok": true,
+    "bytes": 38570
+  },
+  "tarim_bitkiler:nohut": {
+    "category": "tarim_bitkiler",
+    "tr": "Nohut",
+    "slug": "nohut",
+    "rel_path": "assets/cards/tarim_bitkiler/nohut.jpg",
+    "source": "wikipedia:en:Chickpea",
+    "ok": true,
+    "bytes": 8658
+  },
+  "tarim_bitkiler:susam": {
+    "category": "tarim_bitkiler",
+    "tr": "Susam",
+    "slug": "susam",
+    "rel_path": "assets/cards/tarim_bitkiler/susam.jpg",
+    "source": "wikipedia:en:Sesame",
+    "ok": true,
+    "bytes": 33799
+  },
+  "tarim_bitkiler:keten": {
+    "category": "tarim_bitkiler",
+    "tr": "Keten",
+    "slug": "keten",
+    "rel_path": "assets/cards/tarim_bitkiler/keten.jpg",
+    "source": "wikipedia:en:Flax",
+    "ok": true,
+    "bytes": 28627
+  },
+  "tarim_bitkiler:kenevir": {
+    "category": "tarim_bitkiler",
+    "tr": "Kenevir",
+    "slug": "kenevir",
+    "rel_path": "assets/cards/tarim_bitkiler/kenevir.jpg",
+    "source": "wikipedia:en:Hemp",
+    "ok": true,
+    "bytes": 46154
+  },
+  "tarim_bitkiler:tütün": {
+    "category": "tarim_bitkiler",
+    "tr": "Tütün",
+    "slug": "tutun",
+    "rel_path": "assets/cards/tarim_bitkiler/tutun.jpg",
+    "source": "wikipedia:en:Tobacco plant",
+    "ok": true,
+    "bytes": 40971
+  },
+  "tarim_bitkiler:şeker pancarı": {
+    "category": "tarim_bitkiler",
+    "tr": "Şeker Pancarı",
+    "slug": "seker_pancari",
+    "rel_path": "assets/cards/tarim_bitkiler/seker_pancari.jpg",
+    "source": "wikipedia:en:Sugar beet",
+    "ok": true,
+    "bytes": 35501
+  },
+  "tarim_bitkiler:şeker kamışı": {
+    "category": "tarim_bitkiler",
+    "tr": "Şeker Kamışı",
+    "slug": "seker_kamisi",
+    "rel_path": "assets/cards/tarim_bitkiler/seker_kamisi.jpg",
+    "source": "wikipedia:en:Sugarcane",
+    "ok": true,
+    "bytes": 38157
+  },
+  "tarim_bitkiler:bambu": {
+    "category": "tarim_bitkiler",
+    "tr": "Bambu",
+    "slug": "bambu",
+    "rel_path": "assets/cards/tarim_bitkiler/bambu.jpg",
+    "source": "wikipedia:en:Bamboo",
+    "ok": true,
+    "bytes": 43565
+  },
+  "tarim_bitkiler:karanfil": {
+    "category": "tarim_bitkiler",
+    "tr": "Karanfil",
+    "slug": "karanfil",
+    "rel_path": "assets/cards/tarim_bitkiler/karanfil.jpg",
+    "source": "wikipedia:en:Carnation",
+    "ok": true,
+    "bytes": 17331
+  },
+  "tarim_bitkiler:menekşe": {
+    "category": "tarim_bitkiler",
+    "tr": "Menekşe",
+    "slug": "menekse",
+    "rel_path": "assets/cards/tarim_bitkiler/menekse.jpg",
+    "source": "wikipedia:tr:Menekşe",
+    "ok": true,
+    "bytes": 20076
+  },
+  "tarim_bitkiler:sümbül": {
+    "category": "tarim_bitkiler",
+    "tr": "Sümbül",
+    "slug": "sumbul",
+    "rel_path": "assets/cards/tarim_bitkiler/sumbul.jpg",
+    "source": "wikipedia:en:Hyacinth",
+    "ok": true,
+    "bytes": 41673
+  },
+  "tarim_bitkiler:nergis": {
+    "category": "tarim_bitkiler",
+    "tr": "Nergis",
+    "slug": "nergis",
+    "rel_path": "assets/cards/tarim_bitkiler/nergis.jpg",
+    "source": "wikipedia:en:Daffodil",
+    "ok": true,
+    "bytes": 47325
+  },
+  "tarim_bitkiler:ortanca": {
+    "category": "tarim_bitkiler",
+    "tr": "Ortanca",
+    "slug": "ortanca",
+    "rel_path": "assets/cards/tarim_bitkiler/ortanca.jpg",
+    "source": "wikipedia:en:Hydrangea",
+    "ok": true,
+    "bytes": 27475
+  },
+  "tarim_bitkiler:kasımpatı": {
+    "category": "tarim_bitkiler",
+    "tr": "Kasımpatı",
+    "slug": "kasimpati",
+    "rel_path": "assets/cards/tarim_bitkiler/kasimpati.jpg",
+    "source": "wikipedia:en:Chrysanthemum",
+    "ok": true,
+    "bytes": 25975
+  },
+  "tarim_bitkiler:sardunya": {
+    "category": "tarim_bitkiler",
+    "tr": "Sardunya",
+    "slug": "sardunya",
+    "rel_path": "assets/cards/tarim_bitkiler/sardunya.jpg",
+    "source": "wikipedia:en:Geranium",
+    "ok": true,
+    "bytes": 21960
+  },
+  "tarim_bitkiler:begonya": {
+    "category": "tarim_bitkiler",
+    "tr": "Begonya",
+    "slug": "begonya",
+    "rel_path": "assets/cards/tarim_bitkiler/begonya.jpg",
+    "source": "wikipedia:en:Begonia",
+    "ok": true,
+    "bytes": 31337
+  },
+  "tarim_bitkiler:glayöl": {
+    "category": "tarim_bitkiler",
+    "tr": "Glayöl",
+    "slug": "glayol",
+    "rel_path": "assets/cards/tarim_bitkiler/glayol.jpg",
+    "source": "wikipedia:en:Gladiolus",
+    "ok": true,
+    "bytes": 28408
+  },
+  "tarim_bitkiler:sarmaşık": {
+    "category": "tarim_bitkiler",
+    "tr": "Sarmaşık",
+    "slug": "sarmasik",
+    "rel_path": "assets/cards/tarim_bitkiler/sarmasik.jpg",
+    "source": "wikipedia:en:Ivy",
+    "ok": true,
+    "bytes": 37385
+  },
+  "tarim_bitkiler:yosun": {
+    "category": "tarim_bitkiler",
+    "tr": "Yosun",
+    "slug": "yosun",
+    "rel_path": "assets/cards/tarim_bitkiler/yosun.jpg",
+    "source": "wikipedia:en:Moss",
+    "ok": true,
+    "bytes": 42912
+  },
+  "tarim_bitkiler:mantar": {
+    "category": "tarim_bitkiler",
+    "tr": "Mantar",
+    "slug": "mantar",
+    "rel_path": "assets/cards/tarim_bitkiler/mantar.jpg",
+    "source": "wikipedia:en:Mushroom",
+    "ok": true,
+    "bytes": 45394
+  },
+  "tarim_bitkiler:eğrelti otu": {
+    "category": "tarim_bitkiler",
+    "tr": "Eğrelti Otu",
+    "slug": "egrelti_otu",
+    "rel_path": "assets/cards/tarim_bitkiler/egrelti_otu.jpg",
+    "source": "wikipedia:en:Fern",
+    "ok": true,
+    "bytes": 42028
+  },
+  "tarim_bitkiler:ısırgan otu": {
+    "category": "tarim_bitkiler",
+    "tr": "Isırgan Otu",
+    "slug": "isirgan_otu",
+    "rel_path": "assets/cards/tarim_bitkiler/isirgan_otu.jpg",
+    "source": "wikipedia:tr:Isırgan Otu",
+    "ok": true,
+    "bytes": 46576
+  },
+  "tarim_bitkiler:yonca": {
+    "category": "tarim_bitkiler",
+    "tr": "Yonca",
+    "slug": "yonca",
+    "rel_path": "assets/cards/tarim_bitkiler/yonca.jpg",
+    "source": "wikipedia:en:Clover",
+    "ok": true,
+    "bytes": 28067
+  },
+  "tarim_bitkiler:ağaç": {
+    "category": "tarim_bitkiler",
+    "tr": "Ağaç",
+    "slug": "agac",
+    "rel_path": "assets/cards/tarim_bitkiler/agac.jpg",
+    "source": "wikipedia:en:Tree",
+    "ok": true,
+    "bytes": 40286
+  },
+  "tarim_bitkiler:çam ağacı": {
+    "category": "tarim_bitkiler",
+    "tr": "Çam Ağacı",
+    "slug": "cam_agaci",
+    "rel_path": "assets/cards/tarim_bitkiler/cam_agaci.jpg",
+    "source": "wikipedia:en:Pine",
+    "ok": true,
+    "bytes": 41909
+  },
+  "tarim_bitkiler:meşe": {
+    "category": "tarim_bitkiler",
+    "tr": "Meşe",
+    "slug": "mese",
+    "rel_path": "assets/cards/tarim_bitkiler/mese.jpg",
+    "source": "wikipedia:en:Oak",
+    "ok": true,
+    "bytes": 28989
+  },
+  "tarim_bitkiler:kayın": {
+    "category": "tarim_bitkiler",
+    "tr": "Kayın",
+    "slug": "kayin",
+    "rel_path": "assets/cards/tarim_bitkiler/kayin.jpg",
+    "source": "wikipedia:en:Beech",
+    "ok": true,
+    "bytes": 53188
+  },
+  "tarim_bitkiler:kavak": {
+    "category": "tarim_bitkiler",
+    "tr": "Kavak",
+    "slug": "kavak",
+    "rel_path": "assets/cards/tarim_bitkiler/kavak.jpg",
+    "source": "wikipedia:en:Poplar",
+    "ok": true,
+    "bytes": 30275
+  },
+  "tarim_bitkiler:söğüt": {
+    "category": "tarim_bitkiler",
+    "tr": "Söğüt",
+    "slug": "sogut",
+    "rel_path": "assets/cards/tarim_bitkiler/sogut.jpg",
+    "source": "wikipedia:en:Willow",
+    "ok": true,
+    "bytes": 39542
+  },
+  "tarim_bitkiler:çınar": {
+    "category": "tarim_bitkiler",
+    "tr": "Çınar",
+    "slug": "cinar",
+    "rel_path": "assets/cards/tarim_bitkiler/cinar.jpg",
+    "source": "wikipedia:en:Plane tree",
+    "ok": true,
+    "bytes": 45982
+  },
+  "tarim_bitkiler:palmiye": {
+    "category": "tarim_bitkiler",
+    "tr": "Palmiye",
+    "slug": "palmiye",
+    "rel_path": "assets/cards/tarim_bitkiler/palmiye.jpg",
+    "source": "wikipedia:en:Palm tree",
+    "ok": true,
+    "bytes": 20868
+  },
+  "tarim_bitkiler:lavanta": {
+    "category": "tarim_bitkiler",
+    "tr": "Lavanta",
+    "slug": "lavanta",
+    "rel_path": "assets/cards/tarim_bitkiler/lavanta.jpg",
+    "source": "wikipedia:en:Lavender",
+    "ok": true,
+    "bytes": 25023
+  },
+  "hayvanlar:kivi kuşu": {
+    "category": "hayvanlar",
+    "tr": "Kivi Kuşu",
+    "slug": "kivi_kusu",
+    "rel_path": "assets/cards/hayvanlar/kivi_kusu.jpg",
+    "source": "cached",
+    "ok": true,
+    "bytes": 40308
+  },
+  "hayvanlar:sıpa": {
+    "category": "hayvanlar",
+    "tr": "Sıpa",
+    "slug": "sipa",
+    "rel_path": "assets/cards/hayvanlar/sipa.jpg",
+    "source": "cached",
+    "ok": true,
+    "bytes": 36952
+  },
+  "doga:rüzgar": {
+    "category": "doga",
+    "tr": "Rüzgar",
+    "slug": "ruzgar",
+    "rel_path": "assets/cards/doga/ruzgar.jpg",
+    "source": "cached",
+    "ok": true,
+    "bytes": 37348
+  },
+  "doga:alacakaranlık": {
+    "category": "doga",
+    "tr": "Alacakaranlık",
+    "slug": "alacakaranlik",
+    "rel_path": "assets/cards/doga/alacakaranlik.jpg",
+    "source": "cached",
+    "ok": true,
+    "bytes": 13396
+  },
+  "doga:lodos": {
+    "category": "doga",
+    "tr": "Lodos",
+    "slug": "lodos",
+    "rel_path": "assets/cards/doga/lodos.jpg",
+    "source": "cached",
+    "ok": true,
+    "bytes": 34892
+  },
+  "doga:kıta": {
+    "category": "doga",
+    "tr": "Kıta",
+    "slug": "kita",
+    "rel_path": "assets/cards/doga/kita.jpg",
+    "source": "cached",
+    "ok": true,
+    "bytes": 28118
   }
 }
