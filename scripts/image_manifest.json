@@ -13,7 +13,7 @@
     "tr": "Armut",
     "slug": "armut",
     "rel_path": "assets/cards/meyveler/armut.jpg",
-    "source": "commons:Pear",
+    "source": "commons_exact:Pears.jpg",
     "ok": true,
     "bytes": 40401
   },
@@ -58,7 +58,7 @@
     "tr": "Ananas",
     "slug": "ananas",
     "rel_path": "assets/cards/meyveler/ananas.jpg",
-    "source": "commons:Pineapple",
+    "source": "commons_curated:Bromeliaceae- Ananas comosus (pineapple of crownless variety",
     "ok": true,
     "bytes": 39665
   },
@@ -67,7 +67,7 @@
     "tr": "Hindistan Cevizi",
     "slug": "hindistan_cevizi",
     "rel_path": "assets/cards/meyveler/hindistan_cevizi.jpg",
-    "source": "commons:Hindistan Cevizi",
+    "source": "commons_exact:Brokencoconut.jpg",
     "ok": true,
     "bytes": 23996
   },
@@ -85,7 +85,7 @@
     "tr": "Böğürtlen",
     "slug": "bogurtlen",
     "rel_path": "assets/cards/meyveler/bogurtlen.jpg",
-    "source": "commons:Blackberry",
+    "source": "commons_curated:A bouquet of blackberries.jpg",
     "ok": true,
     "bytes": 11613
   },
@@ -103,7 +103,7 @@
     "tr": "Dut",
     "slug": "dut",
     "rel_path": "assets/cards/meyveler/dut.jpg",
-    "source": "commons:Morus",
+    "source": "commons_curated:-2021-07-31 Mulberry tree, St Botolph’s churchyard, Trunch, ",
     "ok": true,
     "bytes": 37111
   },
@@ -112,7 +112,7 @@
     "tr": "Ayva",
     "slug": "ayva",
     "rel_path": "assets/cards/meyveler/ayva.jpg",
-    "source": "commons:Quince",
+    "source": "commons_curated:Ayva ağacı..Cydonia oblonga. (quince tree) - panoramio.jpg",
     "ok": true,
     "bytes": 23706
   },
@@ -121,7 +121,7 @@
     "tr": "Karadut",
     "slug": "karadut",
     "rel_path": "assets/cards/meyveler/karadut.jpg",
-    "source": "commons:Karadut",
+    "source": "commons_curated:Black mulberry fruit (Morus nigra).jpg",
     "ok": true,
     "bytes": 32064
   },
@@ -148,7 +148,7 @@
     "tr": "Hurma",
     "slug": "hurma",
     "rel_path": "assets/cards/meyveler/hurma.jpg",
-    "source": "commons:Date",
+    "source": "commons_curated:Date-seller.jpg",
     "ok": true,
     "bytes": 30980
   },
@@ -157,7 +157,7 @@
     "tr": "Fıstık",
     "slug": "fistik",
     "rel_path": "assets/cards/meyveler/fistik.jpg",
-    "source": "commons:Peanut",
+    "source": "commons_exact:Boiled Groundnut.jpg",
     "ok": true,
     "bytes": 40981
   },
@@ -202,7 +202,7 @@
     "tr": "Çam Fıstığı",
     "slug": "cam_fistigi",
     "rel_path": "assets/cards/meyveler/cam_fistigi.jpg",
-    "source": "commons:Pine nut",
+    "source": "commons_curated:Pine nuts in various stages.jpg",
     "ok": true,
     "bytes": 25347
   },
@@ -211,7 +211,7 @@
     "tr": "Uydu (Doğal)",
     "slug": "uydu_dogal",
     "rel_path": "assets/cards/uzay/uydu_dogal.jpg",
-    "source": "wikipedia:en:Natural satellite",
+    "source": "gen3d:fix_space_grid_4_179",
     "ok": true,
     "bytes": 20083
   },
@@ -220,7 +220,7 @@
     "tr": "Exoplanet",
     "slug": "exoplanet",
     "rel_path": "assets/cards/uzay/exoplanet.jpg",
-    "source": "wikipedia:en:Exoplanet",
+    "source": "gen3d:fix_science_grid_3_1",
     "ok": true,
     "bytes": 4506
   },
@@ -265,7 +265,7 @@
     "tr": "Vişne",
     "slug": "visne",
     "rel_path": "assets/cards/meyveler/visne.jpg",
-    "source": "wikipedia:en:Prunus cerasus",
+    "source": "commons_curated:Prunus cerasus fruits.jpg",
     "ok": true,
     "bytes": 28398
   },
@@ -283,7 +283,7 @@
     "tr": "İncir",
     "slug": "incir",
     "rel_path": "assets/cards/meyveler/incir.jpg",
-    "source": "wikipedia:en:Fig",
+    "source": "commons_curated:Common fig - Ficus carica - İncir 2.JPG",
     "ok": true,
     "bytes": 38947
   },
@@ -337,7 +337,7 @@
     "tr": "Kivi",
     "slug": "kivi",
     "rel_path": "assets/cards/meyveler/kivi.jpg",
-    "source": "wikipedia:en:Kiwifruit",
+    "source": "commons_curated:Kiwi 21.jpg",
     "ok": true,
     "bytes": 37375
   },
@@ -355,7 +355,7 @@
     "tr": "Papaya",
     "slug": "papaya",
     "rel_path": "assets/cards/meyveler/papaya.jpg",
-    "source": "wikipedia:en:Papaya",
+    "source": "commons_curated:330Carica papaya seeds 01.jpg",
     "ok": true,
     "bytes": 44596
   },
@@ -382,7 +382,7 @@
     "tr": "Kestane",
     "slug": "kestane",
     "rel_path": "assets/cards/meyveler/kestane.jpg",
-    "source": "wikipedia:en:Chestnut",
+    "source": "commons_exact:Chestnuts roasted.jpg",
     "ok": true,
     "bytes": 32250
   },
@@ -409,7 +409,7 @@
     "tr": "Nektarin",
     "slug": "nektarin",
     "rel_path": "assets/cards/meyveler/nektarin.jpg",
-    "source": "wikipedia:en:Peach",
+    "source": "commons_curated:2019-07-01 20 33 14 Nectarines purchased from a Giant Superm",
     "ok": true,
     "bytes": 37763
   },
@@ -463,7 +463,7 @@
     "tr": "Karayemiş",
     "slug": "karayemis",
     "rel_path": "assets/cards/meyveler/karayemis.jpg",
-    "source": "wikipedia:en:Prunus laurocerasus",
+    "source": "commons_curated:Prunus laurocerasus macrophylla.jpg",
     "ok": true,
     "bytes": 45292
   },
@@ -481,7 +481,7 @@
     "tr": "İğde",
     "slug": "igde",
     "rel_path": "assets/cards/meyveler/igde.jpg",
-    "source": "wikipedia:en:Elaeagnus angustifolia",
+    "source": "commons_curated:20140706Elaeagnus angustifolia2.jpg",
     "ok": true,
     "bytes": 48178
   },
@@ -526,7 +526,7 @@
     "tr": "Yaban Çileği",
     "slug": "yaban_cilegi",
     "rel_path": "assets/cards/meyveler/yaban_cilegi.jpg",
-    "source": "wikipedia:en:Fragaria vesca",
+    "source": "commons_curated:20140511Fragaria vesca2.jpg",
     "ok": true,
     "bytes": 36123
   },
@@ -553,7 +553,7 @@
     "tr": "Menengiç",
     "slug": "menengic",
     "rel_path": "assets/cards/meyveler/menengic.jpg",
-    "source": "wikipedia:en:Pistacia terebinthus",
+    "source": "commons_curated:Pistacia terebinthus 20230910a.jpg",
     "ok": true,
     "bytes": 35166
   },
@@ -562,7 +562,7 @@
     "tr": "Frenk Üzümü",
     "slug": "frenk_uzumu",
     "rel_path": "assets/cards/meyveler/frenk_uzumu.jpg",
-    "source": "wikipedia:en:Redcurrant",
+    "source": "commons_curated:20140622Ribes rubrum1.jpg",
     "ok": true,
     "bytes": 54942
   },
@@ -571,7 +571,7 @@
     "tr": "Mürver",
     "slug": "murver",
     "rel_path": "assets/cards/meyveler/murver.jpg",
-    "source": "wikipedia:en:Sambucus nigra",
+    "source": "commons_curated:20140612Sambucus nigra.jpg",
     "ok": true,
     "bytes": 50130
   },
@@ -580,7 +580,7 @@
     "tr": "Çitlembik",
     "slug": "citlembik",
     "rel_path": "assets/cards/meyveler/citlembik.jpg",
-    "source": "wikipedia:en:Celtis australis",
+    "source": "commons_curated:Celtis australis fulles fruit P8030001 (51480206709).jpg",
     "ok": true,
     "bytes": 34091
   },
@@ -589,7 +589,7 @@
     "tr": "Kudret Narı",
     "slug": "kudret_nari",
     "rel_path": "assets/cards/meyveler/kudret_nari.jpg",
-    "source": "wikipedia:en:Momordica charantia",
+    "source": "commons_curated:HK food vegetable 苦瓜 Momordica charantia fruit July 2024 R12",
     "ok": true,
     "bytes": 24648
   },
@@ -625,7 +625,7 @@
     "tr": "Havuç",
     "slug": "havuc",
     "rel_path": "assets/cards/sebzeler/havuc.jpg",
-    "source": "wikipedia:en:Carrot",
+    "source": "commons_curated:10 heriloom carrots.jpg",
     "ok": true,
     "bytes": 26428
   },
@@ -670,7 +670,7 @@
     "tr": "Sarımsak",
     "slug": "sarimsak",
     "rel_path": "assets/cards/sebzeler/sarimsak.jpg",
-    "source": "wikipedia:en:Garlic",
+    "source": "commons_curated:001-Garlic.jpg",
     "ok": true,
     "bytes": 15352
   },
@@ -688,7 +688,7 @@
     "tr": "Ispanak",
     "slug": "ispanak",
     "rel_path": "assets/cards/sebzeler/ispanak.jpg",
-    "source": "wikipedia:en:Spinach",
+    "source": "commons_curated:'Pirali paleng' or Ceylon Spinach or Waterleaves.jpg",
     "ok": true,
     "bytes": 25569
   },
@@ -751,7 +751,7 @@
     "tr": "Nohut",
     "slug": "nohut",
     "rel_path": "assets/cards/sebzeler/nohut.jpg",
-    "source": "wikipedia:en:Chickpea",
+    "source": "commons_exact:Bengal gram, chickpea ( ছোলার ডাল).JPG",
     "ok": true,
     "bytes": 8658
   },
@@ -796,7 +796,7 @@
     "tr": "Kuşkonmaz",
     "slug": "kuskonmaz",
     "rel_path": "assets/cards/sebzeler/kuskonmaz.jpg",
-    "source": "wikipedia:tr:Kuşkonmaz",
+    "source": "commons_curated:Green Asparagus New York 11 May 2006.jpg",
     "ok": true,
     "bytes": 25240
   },
@@ -823,7 +823,7 @@
     "tr": "Roka",
     "slug": "roka",
     "rel_path": "assets/cards/sebzeler/roka.jpg",
-    "source": "wikipedia:en:Eruca vesicaria",
+    "source": "commons_exact:Eruca sativa sl11.jpg",
     "ok": true,
     "bytes": 23118
   },
@@ -841,7 +841,7 @@
     "tr": "Maydanoz",
     "slug": "maydanoz",
     "rel_path": "assets/cards/sebzeler/maydanoz.jpg",
-    "source": "wikipedia:en:Parsley",
+    "source": "commons_exact:Parsley100.jpg",
     "ok": true,
     "bytes": 21635
   },
@@ -850,7 +850,7 @@
     "tr": "Dereotu",
     "slug": "dereotu",
     "rel_path": "assets/cards/sebzeler/dereotu.jpg",
-    "source": "wikipedia:en:Dill",
+    "source": "commons_curated:Dill1 (cropped).jpg",
     "ok": true,
     "bytes": 37302
   },
@@ -859,7 +859,7 @@
     "tr": "Nane",
     "slug": "nane",
     "rel_path": "assets/cards/sebzeler/nane.jpg",
-    "source": "wikipedia:en:Mentha",
+    "source": "commons_curated:Pfefferminze natur peppermint.jpg",
     "ok": true,
     "bytes": 24178
   },
@@ -913,7 +913,7 @@
     "tr": "Hardal",
     "slug": "hardal",
     "rel_path": "assets/cards/sebzeler/hardal.jpg",
-    "source": "wikipedia:en:Sinapis alba",
+    "source": "commons_exact:Gele mosterd bloemen Sinapis alba.jpg",
     "ok": true,
     "bytes": 32409
   },
@@ -922,7 +922,7 @@
     "tr": "Zencefil",
     "slug": "zencefil",
     "rel_path": "assets/cards/sebzeler/zencefil.jpg",
-    "source": "wikipedia:en:Ginger",
+    "source": "commons_exact:Fresh ginger.jpg",
     "ok": true,
     "bytes": 35462
   },
@@ -931,7 +931,7 @@
     "tr": "Zerdeçal",
     "slug": "zerdecal",
     "rel_path": "assets/cards/sebzeler/zerdecal.jpg",
-    "source": "wikipedia:en:Turmeric",
+    "source": "commons_exact:Curcuma longa roots.jpg",
     "ok": true,
     "bytes": 21474
   },
@@ -940,7 +940,7 @@
     "tr": "Yerelması",
     "slug": "yerelmasi",
     "rel_path": "assets/cards/sebzeler/yerelmasi.jpg",
-    "source": "wikipedia:en:Jerusalem artichoke",
+    "source": "commons_curated:Topinambur H2ase1.jpg",
     "ok": true,
     "bytes": 18780
   },
@@ -949,7 +949,7 @@
     "tr": "Kırmızı Biber",
     "slug": "kirmizi_biber",
     "rel_path": "assets/cards/sebzeler/kirmizi_biber.jpg",
-    "source": "wikipedia:en:Chili pepper",
+    "source": "commons_curated:(Bell pepper, also known as Jon's Head or a pepper in the Un",
     "ok": true,
     "bytes": 19529
   },
@@ -958,7 +958,7 @@
     "tr": "Yeşil Biber",
     "slug": "yesil_biber",
     "rel_path": "assets/cards/sebzeler/yesil_biber.jpg",
-    "source": "wikipedia:en:Capsicum annuum",
+    "source": "commons_curated:1074783 Paprika.jpg",
     "ok": true,
     "bytes": 40943
   },
@@ -967,7 +967,7 @@
     "tr": "Göbek Marul",
     "slug": "gobek_marul",
     "rel_path": "assets/cards/sebzeler/gobek_marul.jpg",
-    "source": "wikipedia:en:Lettuce",
+    "source": "commons_curated:Iceberg lettuce (IJssla krop).jpg",
     "ok": true,
     "bytes": 56259
   },
@@ -976,7 +976,7 @@
     "tr": "Bakla",
     "slug": "bakla",
     "rel_path": "assets/cards/sebzeler/bakla.jpg",
-    "source": "wikipedia:en:Vicia faba",
+    "source": "commons_curated:Vicia faba, broad bean seed showing outer seed coating.jpg",
     "ok": true,
     "bytes": 34393
   },
@@ -985,7 +985,7 @@
     "tr": "Güneş",
     "slug": "gunes",
     "rel_path": "assets/cards/uzay/gunes.jpg",
-    "source": "wikipedia:en:Sun",
+    "source": "gen3d:fix_space_grid_4_179",
     "ok": true,
     "bytes": 9539
   },
@@ -1039,7 +1039,7 @@
     "tr": "Yıldız",
     "slug": "yildiz",
     "rel_path": "assets/cards/uzay/yildiz.jpg",
-    "source": "wikipedia:en:Star",
+    "source": "gen3d:fix_space_grid_4_179",
     "ok": true,
     "bytes": 9539
   },
@@ -1075,7 +1075,7 @@
     "tr": "Meteor",
     "slug": "meteor",
     "rel_path": "assets/cards/uzay/meteor.jpg",
-    "source": "commons:Meteoroid",
+    "source": "gen3d:fix_space_grid_4_179",
     "ok": true,
     "bytes": 14942
   },
@@ -1147,7 +1147,7 @@
     "tr": "Güneş Sistemi",
     "slug": "gunes_sistemi",
     "rel_path": "assets/cards/uzay/gunes_sistemi.jpg",
-    "source": "wikipedia:en:Solar System",
+    "source": "gen3d:fix_science_grid_3_1",
     "ok": true,
     "bytes": 8928
   },
@@ -1156,7 +1156,7 @@
     "tr": "Evren",
     "slug": "evren",
     "rel_path": "assets/cards/uzay/evren.jpg",
-    "source": "wikipedia:en:Observable universe",
+    "source": "gen3d:fix_science_grid_3_1",
     "ok": true,
     "bytes": 24410
   },
@@ -1273,7 +1273,7 @@
     "tr": "Karanlık Madde",
     "slug": "karanlik_madde",
     "rel_path": "assets/cards/uzay/karanlik_madde.jpg",
-    "source": "wikipedia:en:Bullet Cluster",
+    "source": "gen3d:fix_science_grid_3_1",
     "ok": true,
     "bytes": 14841
   },
@@ -1282,7 +1282,7 @@
     "tr": "Yerçekimi",
     "slug": "yercekimi",
     "rel_path": "assets/cards/uzay/yercekimi.jpg",
-    "source": "wikipedia:en:Earthrise",
+    "source": "gen3d:fix_space_grid_4_179",
     "ok": true,
     "bytes": 8095
   },
@@ -1318,7 +1318,7 @@
     "tr": "Ekinoks",
     "slug": "ekinoks",
     "rel_path": "assets/cards/uzay/ekinoks.jpg",
-    "source": "wikipedia:tr:Ekinoks",
+    "source": "gen3d:fix_science_grid_3_1",
     "ok": true,
     "bytes": 13739
   },
@@ -1363,7 +1363,7 @@
     "tr": "Orion",
     "slug": "orion",
     "rel_path": "assets/cards/uzay/orion.jpg",
-    "source": "commons:Orion (constellation)",
+    "source": "gen3d:fix_space_grid_4_179",
     "ok": true,
     "bytes": 15334
   },
@@ -1372,7 +1372,7 @@
     "tr": "Kutup Yıldızı",
     "slug": "kutup_yildizi",
     "rel_path": "assets/cards/uzay/kutup_yildizi.jpg",
-    "source": "wikipedia:tr:Kutup Yıldızı",
+    "source": "gen3d:fix_space_grid_4_179",
     "ok": true,
     "bytes": 15468
   },
@@ -1408,7 +1408,7 @@
     "tr": "Işık Hızı",
     "slug": "isik_hizi",
     "rel_path": "assets/cards/uzay/isik_hizi.jpg",
-    "source": "wikipedia:en:Speed of light",
+    "source": "gen3d:fix_space_grid_4_179",
     "ok": true,
     "bytes": 8398
   },
@@ -1453,7 +1453,7 @@
     "tr": "Kaplan",
     "slug": "kaplan",
     "rel_path": "assets/cards/hayvanlar/kaplan.jpg",
-    "source": "wikipedia:en:Tiger",
+    "source": "commons_curated:Tiger Drinking Pond Mudumalai Mar21 DSC01310.jpg",
     "ok": true,
     "bytes": 48615
   },
@@ -1516,7 +1516,7 @@
     "tr": "Zürafa",
     "slug": "zurafa",
     "rel_path": "assets/cards/hayvanlar/zurafa.jpg",
-    "source": "wikipedia:en:Giraffe",
+    "source": "commons_curated:Angolan giraffe (Giraffa camelopardalis angolensis) female w",
     "ok": true,
     "bytes": 35372
   },
@@ -1570,7 +1570,7 @@
     "tr": "Kartal",
     "slug": "kartal",
     "rel_path": "assets/cards/hayvanlar/kartal.jpg",
-    "source": "wikipedia:en:Eagle",
+    "source": "commons_curated:Golden Eagle - Aquila chrysaetos.jpg",
     "ok": true,
     "bytes": 33773
   },
@@ -1615,7 +1615,7 @@
     "tr": "Sincap",
     "slug": "sincap",
     "rel_path": "assets/cards/hayvanlar/sincap.jpg",
-    "source": "wikipedia:en:Squirrel",
+    "source": "commons_curated:Eurasian red squirrel (Sciurus vulgaris).JPG",
     "ok": true,
     "bytes": 47429
   },
@@ -1687,7 +1687,7 @@
     "tr": "Arı",
     "slug": "ari",
     "rel_path": "assets/cards/hayvanlar/ari.jpg",
-    "source": "wikipedia:en:Bee",
+    "source": "commons_curated:Apis mellifera (abeja doméstica).jpg",
     "ok": true,
     "bytes": 16972
   },
@@ -1714,7 +1714,7 @@
     "tr": "Fare",
     "slug": "fare",
     "rel_path": "assets/cards/hayvanlar/fare.jpg",
-    "source": "wikipedia:en:Mouse",
+    "source": "commons_curated:House mouse (Mus musculus) 2808.jpg",
     "ok": true,
     "bytes": 11570
   },
@@ -1768,7 +1768,7 @@
     "tr": "Tavuk",
     "slug": "tavuk",
     "rel_path": "assets/cards/hayvanlar/tavuk.jpg",
-    "source": "wikipedia:en:Chicken",
+    "source": "commons_curated:\"Hen of Salem\".JPG",
     "ok": true,
     "bytes": 29236
   },
@@ -1876,7 +1876,7 @@
     "tr": "Deve Kuşu",
     "slug": "deve_kusu",
     "rel_path": "assets/cards/hayvanlar/deve_kusu.jpg",
-    "source": "wikipedia:en:Ostrich",
+    "source": "commons_curated:Amakhala Game Reserve ostriches male and female.jpg",
     "ok": true,
     "bytes": 33316
   },
@@ -2101,7 +2101,7 @@
     "tr": "Karıncayiyen",
     "slug": "karincayiyen",
     "rel_path": "assets/cards/hayvanlar/karincayiyen.jpg",
-    "source": "wikipedia:en:Anteater",
+    "source": "commons_exact:Myresluger2.jpg",
     "ok": true,
     "bytes": 37416
   },
@@ -2362,7 +2362,7 @@
     "tr": "Engerek",
     "slug": "engerek",
     "rel_path": "assets/cards/hayvanlar/engerek.jpg",
-    "source": "wikipedia:en:Viper",
+    "source": "commons_exact:Common European viper (Vipera berus) female Pieniny.jpg",
     "ok": true,
     "bytes": 48280
   },
@@ -2371,7 +2371,7 @@
     "tr": "Somon",
     "slug": "somon",
     "rel_path": "assets/cards/hayvanlar/somon.jpg",
-    "source": "wikipedia:en:Salmon",
+    "source": "commons_curated:Atlantic Salmon (9680675578).jpg",
     "ok": true,
     "bytes": 14513
   },
@@ -2398,7 +2398,7 @@
     "tr": "Lüfer",
     "slug": "lufer",
     "rel_path": "assets/cards/hayvanlar/lufer.jpg",
-    "source": "wikipedia:en:Bluefish",
+    "source": "commons_curated:Bluefish - Pomatomus saltatrix.jpg",
     "ok": true,
     "bytes": 12795
   },
@@ -2407,7 +2407,7 @@
     "tr": "Palamut",
     "slug": "palamut",
     "rel_path": "assets/cards/hayvanlar/palamut.jpg",
-    "source": "wikipedia:en:Atlantic bonito",
+    "source": "commons_curated:BonitolMPF.jpg",
     "ok": true,
     "bytes": 19146
   },
@@ -2605,7 +2605,7 @@
     "tr": "Makak",
     "slug": "makak",
     "rel_path": "assets/cards/hayvanlar/makak.jpg",
-    "source": "wikipedia:en:Macaque",
+    "source": "commons_exact:Japanese_Snow_Monkey_(Macaque)_Mother_Grooms_Her_Young.jpg",
     "ok": true,
     "bytes": 23903
   },
@@ -2722,7 +2722,7 @@
     "tr": "Oklu Kirpi",
     "slug": "oklu_kirpi",
     "rel_path": "assets/cards/hayvanlar/oklu_kirpi.jpg",
-    "source": "wikipedia:en:Porcupine",
+    "source": "commons_exact:Hystrix_cristata_qtl1.jpg",
     "ok": true,
     "bytes": 43919
   },
@@ -2812,7 +2812,7 @@
     "tr": "Vatoz",
     "slug": "vatoz",
     "rel_path": "assets/cards/hayvanlar/vatoz.jpg",
-    "source": "wikipedia:en:Stingray",
+    "source": "commons_exact:Raya_de_arrecife_(Taeniura_lymma),_mar_Rojo,_Egipto,_2023_(c",
     "ok": true,
     "bytes": 17097
   },
@@ -2830,7 +2830,7 @@
     "tr": "Yayın Balığı",
     "slug": "yayin_baligi",
     "rel_path": "assets/cards/hayvanlar/yayin_baligi.jpg",
-    "source": "wikipedia:en:Catfish",
+    "source": "commons_curated:European Catfish (Silurus glanis) (13532570755).jpg",
     "ok": true,
     "bytes": 24866
   },
@@ -2839,7 +2839,7 @@
     "tr": "Sazan",
     "slug": "sazan",
     "rel_path": "assets/cards/hayvanlar/sazan.jpg",
-    "source": "wikipedia:en:Common carp",
+    "source": "commons_exact:Ojiya_Nishikigoi_no_Sato_ac_(3).jpg",
     "ok": true,
     "bytes": 24902
   },
@@ -2848,7 +2848,7 @@
     "tr": "Ton Balığı",
     "slug": "ton_baligi",
     "rel_path": "assets/cards/hayvanlar/ton_baligi.jpg",
-    "source": "wikipedia:en:Tuna",
+    "source": "commons_curated:Atlantic Bluefin Tuna.jpg",
     "ok": true,
     "bytes": 17102
   },
@@ -2857,7 +2857,7 @@
     "tr": "Uçan Balık",
     "slug": "ucan_balik",
     "rel_path": "assets/cards/hayvanlar/ucan_balik.jpg",
-    "source": "wikipedia:en:Flying fish",
+    "source": "commons_exact:Sailfin_flyingfish.jpg",
     "ok": true,
     "bytes": 25786
   },
@@ -2866,7 +2866,7 @@
     "tr": "Fener Balığı",
     "slug": "fener_baligi",
     "rel_path": "assets/cards/hayvanlar/fener_baligi.jpg",
-    "source": "wikipedia:en:Anglerfish",
+    "source": "commons_curated:Scarlet frogfish-Antennarius coccineus BK.jpg",
     "ok": true,
     "bytes": 30836
   },
@@ -2938,7 +2938,7 @@
     "tr": "Hamamböceği",
     "slug": "hamambocegi",
     "rel_path": "assets/cards/hayvanlar/hamambocegi.jpg",
-    "source": "wikipedia:en:Cockroach",
+    "source": "commons_curated:Cockroach \"Periplaneta americana\" before neurobiology experi",
     "ok": true,
     "bytes": 20899
   },
@@ -2965,7 +2965,7 @@
     "tr": "Kuzu",
     "slug": "kuzu",
     "rel_path": "assets/cards/hayvanlar/kuzu.jpg",
-    "source": "wikipedia:tr:Kuzu",
+    "source": "commons_curated:A girl with a sheep and its lamb in Umm Haratayn al-Gharbiya",
     "ok": true,
     "bytes": 39599
   },
@@ -3001,7 +3001,7 @@
     "tr": "Civciv",
     "slug": "civciv",
     "rel_path": "assets/cards/hayvanlar/civciv.jpg",
-    "source": "wikipedia:tr:Civciv",
+    "source": "commons_curated:2021-10-07 17 51 54 Wild chicken and babies on the lawn at P",
     "ok": true,
     "bytes": 29236
   },
@@ -3091,7 +3091,7 @@
     "tr": "Jaguar",
     "slug": "jaguar",
     "rel_path": "assets/cards/hayvanlar/jaguar.jpg",
-    "source": "wikipedia:en:Jaguar",
+    "source": "commons_curated:Jaguar (Panthera onca palustris) female Piquiri River.JPG",
     "ok": true,
     "bytes": 42765
   },
@@ -3361,7 +3361,7 @@
     "tr": "Deniz",
     "slug": "deniz",
     "rel_path": "assets/cards/doga/deniz.jpg",
-    "source": "wikipedia:en:Sea",
+    "source": "commons_exact:Porto_Covo_Outubro_2014-3.jpg",
     "ok": true,
     "bytes": 32557
   },
@@ -3658,7 +3658,7 @@
     "tr": "Deprem",
     "slug": "deprem",
     "rel_path": "assets/cards/doga/deprem.jpg",
-    "source": "wikipedia:en:Earthquake",
+    "source": "commons_curated:2011 Oklahoma earthquake damage.jpg",
     "ok": true,
     "bytes": 37946
   },
@@ -3685,7 +3685,7 @@
     "tr": "Taşkın",
     "slug": "taskin",
     "rel_path": "assets/cards/doga/taskin.jpg",
-    "source": "wikipedia:en:Flood",
+    "source": "commons_curated:Jeddah Flood - King Abdullah Street.jpg",
     "ok": true,
     "bytes": 32790
   },
@@ -3703,7 +3703,7 @@
     "tr": "Bozkır",
     "slug": "bozkir",
     "rel_path": "assets/cards/doga/bozkir.jpg",
-    "source": "wikipedia:en:Steppe",
+    "source": "commons_curated:Eurasian steppe belt.jpg",
     "ok": true,
     "bytes": 28510
   },
@@ -3856,7 +3856,7 @@
     "tr": "Turbalık",
     "slug": "turbalik",
     "rel_path": "assets/cards/doga/turbalik.jpg",
-    "source": "wikipedia:en:Peatland",
+    "source": "commons_curated:Cloonchambers Bog, Co Roscommon.jpg",
     "ok": true,
     "bytes": 29641
   },
@@ -3883,7 +3883,7 @@
     "tr": "Boğaz",
     "slug": "bogaz",
     "rel_path": "assets/cards/doga/bogaz.jpg",
-    "source": "wikipedia:tr:Boğaz",
+    "source": "commons_exact:Bosphorus Bridge.jpg",
     "ok": true,
     "bytes": 8357
   },
@@ -3946,7 +3946,7 @@
     "tr": "Kırağı",
     "slug": "kiragi",
     "rel_path": "assets/cards/doga/kiragi.jpg",
-    "source": "wikipedia:en:Frost",
+    "source": "commons_curated:Aa frostdeposit 636.jpg",
     "ok": true,
     "bytes": 45210
   },
@@ -4027,7 +4027,7 @@
     "tr": "Karanlık",
     "slug": "karanlik",
     "rel_path": "assets/cards/doga/karanlik.jpg",
-    "source": "wikipedia:en:Darkness",
+    "source": "commons_curated:Starry Night at La Silla.jpg",
     "ok": true,
     "bytes": 34691
   },
@@ -4081,7 +4081,7 @@
     "tr": "Elmas",
     "slug": "elmas",
     "rel_path": "assets/cards/doga/elmas.jpg",
-    "source": "wikipedia:en:Diamond",
+    "source": "commons_exact:Apollo synthetic diamond.jpg",
     "ok": true,
     "bytes": 25649
   },
@@ -4396,7 +4396,7 @@
     "tr": "Gelgit",
     "slug": "gelgit",
     "rel_path": "assets/cards/doga/gelgit.jpg",
-    "source": "wikipedia:tr:Gelgit",
+    "source": "gen3d:fix_space_grid_4_179",
     "ok": true,
     "bytes": 5453
   },
@@ -4495,7 +4495,7 @@
     "tr": "Balçık",
     "slug": "balcik",
     "rel_path": "assets/cards/doga/balcik.jpg",
-    "source": "wikipedia:en:Mire",
+    "source": "commons_curated:Dead Trees and Mudflat at Low Tide (15735879971).jpg",
     "ok": true,
     "bytes": 29641
   },
@@ -4630,7 +4630,7 @@
     "tr": "Mısır",
     "slug": "misir",
     "rel_path": "assets/cards/tarim_bitkiler/misir.jpg",
-    "source": "wikipedia:en:Maize",
+    "source": "commons_exact:VegCorn.jpg",
     "ok": true,
     "bytes": 39470
   },
@@ -4711,7 +4711,7 @@
     "tr": "Kaktüs",
     "slug": "kaktus",
     "rel_path": "assets/cards/tarim_bitkiler/kaktus.jpg",
-    "source": "wikipedia:en:Cactus",
+    "source": "commons_curated:Carnegiea gigantea - Cactus forest.jpg",
     "ok": true,
     "bytes": 42064
   },
@@ -4738,7 +4738,7 @@
     "tr": "Nohut",
     "slug": "nohut",
     "rel_path": "assets/cards/tarim_bitkiler/nohut.jpg",
-    "source": "wikipedia:en:Chickpea",
+    "source": "commons_curated:Chickpea (Cicer arietinum) plant with green pods in field, I",
     "ok": true,
     "bytes": 8658
   },
@@ -4747,7 +4747,7 @@
     "tr": "Susam",
     "slug": "susam",
     "rel_path": "assets/cards/tarim_bitkiler/susam.jpg",
-    "source": "wikipedia:en:Sesame",
+    "source": "commons_curated:Sesame Seed Ball (Candy).jpg",
     "ok": true,
     "bytes": 33799
   },
@@ -4756,7 +4756,7 @@
     "tr": "Keten",
     "slug": "keten",
     "rel_path": "assets/cards/tarim_bitkiler/keten.jpg",
-    "source": "wikipedia:en:Flax",
+    "source": "commons_curated:Common Flax or Linseed (Linum usitatissimum) flower. Chapelt",
     "ok": true,
     "bytes": 28627
   },
@@ -4783,7 +4783,7 @@
     "tr": "Şeker Pancarı",
     "slug": "seker_pancari",
     "rel_path": "assets/cards/tarim_bitkiler/seker_pancari.jpg",
-    "source": "wikipedia:en:Sugar beet",
+    "source": "commons_curated:-2018-07-26 Sugar Beet plant (Beta vulgaris), Trimingham.JPG",
     "ok": true,
     "bytes": 35501
   },
@@ -4792,7 +4792,7 @@
     "tr": "Şeker Kamışı",
     "slug": "seker_kamisi",
     "rel_path": "assets/cards/tarim_bitkiler/seker_kamisi.jpg",
-    "source": "wikipedia:en:Sugarcane",
+    "source": "commons_exact:Cut sugarcane.jpg",
     "ok": true,
     "bytes": 38157
   },
@@ -4918,7 +4918,7 @@
     "tr": "Eğrelti Otu",
     "slug": "egrelti_otu",
     "rel_path": "assets/cards/tarim_bitkiler/egrelti_otu.jpg",
-    "source": "wikipedia:en:Fern",
+    "source": "commons_exact:California Arena Point fern.jpg",
     "ok": true,
     "bytes": 42028
   },
@@ -4927,7 +4927,7 @@
     "tr": "Isırgan Otu",
     "slug": "isirgan_otu",
     "rel_path": "assets/cards/tarim_bitkiler/isirgan_otu.jpg",
-    "source": "wikipedia:tr:Isırgan Otu",
+    "source": "commons_curated:Arundo donax - Urtica dioica 3825.JPG",
     "ok": true,
     "bytes": 46576
   },
@@ -4936,7 +4936,7 @@
     "tr": "Yonca",
     "slug": "yonca",
     "rel_path": "assets/cards/tarim_bitkiler/yonca.jpg",
-    "source": "wikipedia:en:Clover",
+    "source": "commons_curated:20170503Trifolium repens1.jpg",
     "ok": true,
     "bytes": 28067
   },
@@ -4981,7 +4981,7 @@
     "tr": "Kavak",
     "slug": "kavak",
     "rel_path": "assets/cards/tarim_bitkiler/kavak.jpg",
-    "source": "wikipedia:en:Poplar",
+    "source": "commons_curated:Populus nigra sl4.jpg",
     "ok": true,
     "bytes": 30275
   },
@@ -5224,7 +5224,7 @@
     "tr": "Zeugma",
     "slug": "zeugma",
     "rel_path": "assets/cards/archaeology/zeugma.jpg",
-    "source": "wikipedia:en:Zeugma (Commagene)",
+    "source": "commons_curated:Zeugma.jpg",
     "ok": true,
     "bytes": 29883
   },
@@ -5449,7 +5449,7 @@
     "tr": "Sutton Hoo",
     "slug": "sutton_hoo",
     "rel_path": "assets/cards/archaeology/sutton_hoo.jpg",
-    "source": "wikipedia:en:Sutton Hoo",
+    "source": "commons_curated:Original Sutton Hoo Helmet.jpg",
     "ok": true,
     "bytes": 18982
   },
@@ -5584,7 +5584,7 @@
     "tr": "Ev",
     "slug": "ev",
     "rel_path": "assets/cards/yapilar/ev.jpg",
-    "source": "wikipedia:en:House",
+    "source": "commons_curated:Snout house Overland Park KS Ex 1.jpg",
     "ok": true,
     "bytes": 33439
   },
@@ -5656,7 +5656,7 @@
     "tr": "Üniversite",
     "slug": "universite",
     "rel_path": "assets/cards/yapilar/universite.jpg",
-    "source": "wikipedia:en:University",
+    "source": "commons_exact:1 christ church hall 2012.jpg",
     "ok": true,
     "bytes": 29805
   },
@@ -5683,7 +5683,7 @@
     "tr": "Tiyatro Binası",
     "slug": "tiyatro_binasi",
     "rel_path": "assets/cards/yapilar/tiyatro_binasi.jpg",
-    "source": "wikipedia:en:Theater",
+    "source": "commons_curated:Opera Garnier Grand Escalier.jpg",
     "ok": true,
     "bytes": 32293
   },
@@ -5719,7 +5719,7 @@
     "tr": "Havalimanı",
     "slug": "havalimani",
     "rel_path": "assets/cards/yapilar/havalimani.jpg",
-    "source": "wikipedia:en:Airport",
+    "source": "commons_exact:2013-02-22 10-06-11 South Africa Kwa Zulu Natal Tongaat King",
     "ok": true,
     "bytes": 22492
   },
@@ -5782,7 +5782,7 @@
     "tr": "Su Kemeri",
     "slug": "su_kemeri",
     "rel_path": "assets/cards/yapilar/su_kemeri.jpg",
-    "source": "commons:Aqueduct",
+    "source": "commons_curated:Pont Du Gard From River.JPG",
     "ok": true,
     "bytes": 32389
   },
@@ -5800,7 +5800,7 @@
     "tr": "Heykel",
     "slug": "heykel",
     "rel_path": "assets/cards/yapilar/heykel.jpg",
-    "source": "wikipedia:en:Statue",
+    "source": "commons_curated:20210627 99 New York Harbor & Statue of Liberty (51801301592",
     "ok": true,
     "bytes": 20035
   },
@@ -5908,7 +5908,7 @@
     "tr": "Plaza",
     "slug": "plaza",
     "rel_path": "assets/cards/yapilar/plaza.jpg",
-    "source": "wikipedia:tr:Plaza",
+    "source": "commons_exact:30 St Mary Axe from Leadenhall Street.jpg",
     "ok": true,
     "bytes": 27664
   },
@@ -6007,7 +6007,7 @@
     "tr": "Cezaevi",
     "slug": "cezaevi",
     "rel_path": "assets/cards/yapilar/cezaevi.jpg",
-    "source": "wikipedia:en:Prison",
+    "source": "commons_curated:Alcatraz (34647310233).jpg",
     "ok": true,
     "bytes": 42659
   },
@@ -6052,7 +6052,7 @@
     "tr": "Konsolosluk",
     "slug": "konsolosluk",
     "rel_path": "assets/cards/yapilar/konsolosluk.jpg",
-    "source": "wikipedia:en:Consulate",
+    "source": "commons_curated:Argentina Embassy Ecuador.jpg",
     "ok": true,
     "bytes": 38359
   },
@@ -6079,7 +6079,7 @@
     "tr": "Sirk Çadırı",
     "slug": "sirk_cadiri",
     "rel_path": "assets/cards/yapilar/sirk_cadiri.jpg",
-    "source": "wikipedia:en:Circus tent",
+    "source": "commons_curated:2019 Tent.jpg",
     "ok": true,
     "bytes": 34781
   },
@@ -6160,7 +6160,7 @@
     "tr": "Mendirek",
     "slug": "mendirek",
     "rel_path": "assets/cards/yapilar/mendirek.jpg",
-    "source": "wikipedia:tr:Mendirek",
+    "source": "commons_curated:Ala Wai Harbor, Honolulu.jpg",
     "ok": true,
     "bytes": 36295
   },
@@ -6196,7 +6196,7 @@
     "tr": "Kamyon",
     "slug": "kamyon",
     "rel_path": "assets/cards/tasitlar/kamyon.jpg",
-    "source": "wikipedia:en:Truck",
+    "source": "commons_curated:Chereau-semi-remorque-Plancoet-byRundvald-Oki-Wiki.jpg",
     "ok": true,
     "bytes": 41498
   },
@@ -6232,7 +6232,7 @@
     "tr": "Taksi",
     "slug": "taksi",
     "rel_path": "assets/cards/tasitlar/taksi.jpg",
-    "source": "wikipedia:en:Taxi",
+    "source": "commons_curated:Ford Crown Victoria taxicab in Washington, DC.jpg",
     "ok": true,
     "bytes": 18956
   },
@@ -6358,7 +6358,7 @@
     "tr": "Metro",
     "slug": "metro",
     "rel_path": "assets/cards/tasitlar/metro.jpg",
-    "source": "wikipedia:en:Subway",
+    "source": "commons_curated:Sydney Metro train approaching Kellyville 01 (2).jpg",
     "ok": true,
     "bytes": 22117
   },
@@ -6430,7 +6430,7 @@
     "tr": "Tank",
     "slug": "tank",
     "rel_path": "assets/cards/tasitlar/tank.jpg",
-    "source": "wikipedia:en:Tank",
+    "source": "commons_exact:Leopard_2_A7V_313_Bad_Frankenhausen_2024.JPG",
     "ok": true,
     "bytes": 32754
   },
@@ -6493,7 +6493,7 @@
     "tr": "Sal",
     "slug": "sal",
     "rel_path": "assets/cards/tasitlar/sal.jpg",
-    "source": "wikipedia:en:Raft",
+    "source": "commons_curated:Rafting on the Dunajec River.jpg",
     "ok": true,
     "bytes": 56386
   },
@@ -6565,7 +6565,7 @@
     "tr": "Vinç",
     "slug": "vinc",
     "rel_path": "assets/cards/tasitlar/vinc.jpg",
-    "source": "commons:Crane",
+    "source": "commons_curated:Arcomet tower crane.JPG",
     "ok": true,
     "bytes": 29355
   },
@@ -6610,7 +6610,7 @@
     "tr": "Limuzin",
     "slug": "limuzin",
     "rel_path": "assets/cards/tasitlar/limuzin.jpg",
-    "source": "wikipedia:en:Limousine",
+    "source": "commons_curated:1940 LaSalle Stretched Limousine hot rod (5409399215).jpg",
     "ok": true,
     "bytes": 38581
   },
@@ -6727,7 +6727,7 @@
     "tr": "Yol Süpürme Aracı",
     "slug": "yol_supurme_araci",
     "rel_path": "assets/cards/tasitlar/yol_supurme_araci.jpg",
-    "source": "wikipedia:en:Street sweeper",
+    "source": "commons_exact:Street_sweeper_in_Minneapolis_neighborhood_University.jpg",
     "ok": true,
     "bytes": 40211
   },
@@ -6844,7 +6844,7 @@
     "tr": "Beton Mikseri",
     "slug": "beton_mikseri",
     "rel_path": "assets/cards/tasitlar/beton_mikseri.jpg",
-    "source": "wikipedia:en:Concrete mixer",
+    "source": "commons_exact:Small-transit-mixer.jpg",
     "ok": true,
     "bytes": 27763
   },
@@ -7069,7 +7069,7 @@
     "tr": "Madalya",
     "slug": "madalya",
     "rel_path": "assets/cards/spor/madalya.jpg",
-    "source": "wikipedia:en:Medal",
+    "source": "commons_curated:Commemorative medal for participants at the 1896 Olympic Gam",
     "ok": true,
     "bytes": 29389
   },
@@ -7105,7 +7105,7 @@
     "tr": "Buz Pateni",
     "slug": "buz_pateni",
     "rel_path": "assets/cards/spor/buz_pateni.jpg",
-    "source": "wikipedia:en:Ice skating",
+    "source": "commons_curated:Figure skating - national competition.jpg",
     "ok": true,
     "bytes": 27715
   },
@@ -7312,7 +7312,7 @@
     "tr": "Turnuva",
     "slug": "turnuva",
     "rel_path": "assets/cards/spor/turnuva.jpg",
-    "source": "commons:Tournament",
+    "source": "commons_curated:2012 Stanley Cup Champions (7188929889).jpg",
     "ok": true,
     "bytes": 53554
   },
@@ -7375,7 +7375,7 @@
     "tr": "Skor",
     "slug": "skor",
     "rel_path": "assets/cards/spor/skor.jpg",
-    "source": "wikipedia:en:Score (game)",
+    "source": "commons_curated:Dell City School scoreboard.jpg",
     "ok": true,
     "bytes": 6890
   },
@@ -7519,7 +7519,7 @@
     "tr": "Roman",
     "slug": "roman",
     "rel_path": "assets/cards/sanat_kultur/roman.jpg",
-    "source": "wikipedia:en:Novel",
+    "source": "commons_exact:Old book bindings.jpg",
     "ok": true,
     "bytes": 33917
   },
@@ -7600,7 +7600,7 @@
     "tr": "Melodi",
     "slug": "melodi",
     "rel_path": "assets/cards/sanat_kultur/melodi.jpg",
-    "source": "wikipedia:en:Melody",
+    "source": "commons_curated:BU Ganesh Prasad playing the violin outdoors.jpg",
     "ok": true,
     "bytes": 20780
   },
@@ -7609,7 +7609,7 @@
     "tr": "Ritim",
     "slug": "ritim",
     "rel_path": "assets/cards/sanat_kultur/ritim.jpg",
-    "source": "wikipedia:tr:Ritim",
+    "source": "commons_exact:4-piece drum set in a music school.jpg",
     "ok": true,
     "bytes": 9690
   },
@@ -7699,7 +7699,7 @@
     "tr": "Kemençe",
     "slug": "kemence",
     "rel_path": "assets/cards/sanat_kultur/kemence.jpg",
-    "source": "wikipedia:tr:Kemençe",
+    "source": "commons_curated:Kemence Sezgin (1).jpg",
     "ok": true,
     "bytes": 21752
   },
@@ -7735,7 +7735,7 @@
     "tr": "Dram",
     "slug": "dram",
     "rel_path": "assets/cards/sanat_kultur/dram.jpg",
-    "source": "wikipedia:en:Drama",
+    "source": "commons_curated:A Christmas Carol Adelphi Theatre 1844 crop.jpg",
     "ok": true,
     "bytes": 56134
   },
@@ -7744,7 +7744,7 @@
     "tr": "Trajedi",
     "slug": "trajedi",
     "rel_path": "assets/cards/sanat_kultur/trajedi.jpg",
-    "source": "wikipedia:en:Tragedy",
+    "source": "commons_exact:3304 - Athens - Stoà of Attalus Museum - Theatre mask - Phot",
     "ok": true,
     "bytes": 35631
   },
@@ -7753,7 +7753,7 @@
     "tr": "Tuval",
     "slug": "tuval",
     "rel_path": "assets/cards/sanat_kultur/tuval.jpg",
-    "source": "wikipedia:en:Canvas",
+    "source": "commons_exact:3D Schildersdoek.JPG",
     "ok": true,
     "bytes": 30670
   },
@@ -7789,7 +7789,7 @@
     "tr": "Pastel",
     "slug": "pastel",
     "rel_path": "assets/cards/sanat_kultur/pastel.jpg",
-    "source": "wikipedia:en:Pastel",
+    "source": "commons_curated:Commercial pastels.JPG",
     "ok": true,
     "bytes": 19825
   },
@@ -7807,7 +7807,7 @@
     "tr": "Portre",
     "slug": "portre",
     "rel_path": "assets/cards/sanat_kultur/portre.jpg",
-    "source": "wikipedia:en:Portrait",
+    "source": "commons_exact:1665 Girl with a Pearl Earring.jpg",
     "ok": true,
     "bytes": 15350
   },
@@ -7861,7 +7861,7 @@
     "tr": "Hikaye",
     "slug": "hikaye",
     "rel_path": "assets/cards/sanat_kultur/hikaye.jpg",
-    "source": "wikipedia:tr:Hikaye",
+    "source": "commons_curated:A single mother reading a book to her two children (P055043-",
     "ok": true,
     "bytes": 23896
   },
@@ -7879,7 +7879,7 @@
     "tr": "Deneme",
     "slug": "deneme",
     "rel_path": "assets/cards/sanat_kultur/deneme.jpg",
-    "source": "wikipedia:en:Essay",
+    "source": "commons_exact:Fountain pen writing (literacy).jpg",
     "ok": true,
     "bytes": 50302
   },
@@ -7915,7 +7915,7 @@
     "tr": "Efsane",
     "slug": "efsane",
     "rel_path": "assets/cards/sanat_kultur/efsane.jpg",
-    "source": "wikipedia:en:Legend",
+    "source": "commons_exact:Schloss_Neuschwanstein_(45_mm).jpg",
     "ok": true,
     "bytes": 24283
   },
@@ -7933,7 +7933,7 @@
     "tr": "Gelenek",
     "slug": "gelenek",
     "rel_path": "assets/cards/sanat_kultur/gelenek.jpg",
-    "source": "wikipedia:en:Tradition",
+    "source": "commons_curated:2026 Yuanmingyuan Spring Festival Lantern Show 20260217.jpg",
     "ok": true,
     "bytes": 31870
   },
@@ -7942,7 +7942,7 @@
     "tr": "Görenek",
     "slug": "gorenek",
     "rel_path": "assets/cards/sanat_kultur/gorenek.jpg",
-    "source": "commons:Custom",
+    "source": "commons_curated:Turkish tea2.jpg",
     "ok": true,
     "bytes": 63625
   },
@@ -8005,7 +8005,7 @@
     "tr": "Dokuma",
     "slug": "dokuma",
     "rel_path": "assets/cards/sanat_kultur/dokuma.jpg",
-    "source": "wikipedia:en:Weaving",
+    "source": "commons_curated:A convicted prisoner trained as a weaver during confinement ",
     "ok": true,
     "bytes": 44213
   },
@@ -8059,7 +8059,7 @@
     "tr": "Hattat",
     "slug": "hattat",
     "rel_path": "assets/cards/sanat_kultur/hattat.jpg",
-    "source": "wikipedia:en:Calligrapher",
+    "source": "commons_exact:Artisian calligrapher at work in Saint Leonard de Noblat, Fr",
     "ok": true,
     "bytes": 38345
   },
@@ -8068,7 +8068,7 @@
     "tr": "Şövale",
     "slug": "sovale",
     "rel_path": "assets/cards/sanat_kultur/sovale.jpg",
-    "source": "wikipedia:en:Easel",
+    "source": "commons_exact:Peinture_de_plein_air.jpg",
     "ok": true,
     "bytes": 34224
   },
@@ -8077,7 +8077,7 @@
     "tr": "Halay",
     "slug": "halay",
     "rel_path": "assets/cards/sanat_kultur/halay.jpg",
-    "source": "wikipedia:tr:Halay",
+    "source": "commons_curated:Turkey folk dance.jpg",
     "ok": true,
     "bytes": 33731
   },
@@ -8140,7 +8140,7 @@
     "tr": "Yumurta",
     "slug": "yumurta",
     "rel_path": "assets/cards/gida_besin/yumurta.jpg",
-    "source": "wikipedia:en:Egg",
+    "source": "commons_curated:A box of Chicken eggs in Yuen Long Market.jpg",
     "ok": true,
     "bytes": 50268
   },
@@ -8293,7 +8293,7 @@
     "tr": "Tuz",
     "slug": "tuz",
     "rel_path": "assets/cards/gida_besin/tuz.jpg",
-    "source": "wikipedia:en:Salt",
+    "source": "commons_curated:Rock salt (halitite) (Billianwala Salt Member, Salt Range Fo",
     "ok": true,
     "bytes": 28283
   },
@@ -8302,7 +8302,7 @@
     "tr": "Karabiber",
     "slug": "karabiber",
     "rel_path": "assets/cards/gida_besin/karabiber.jpg",
-    "source": "wikipedia:en:Black pepper",
+    "source": "commons_exact:Dried Peppercorns.jpg",
     "ok": true,
     "bytes": 29335
   },
@@ -8347,7 +8347,7 @@
     "tr": "Limon Suyu",
     "slug": "limon_suyu",
     "rel_path": "assets/cards/gida_besin/limon_suyu.jpg",
-    "source": "wikipedia:en:Lemon juice",
+    "source": "commons_exact:Lemonade - 27682817724.jpg",
     "ok": true,
     "bytes": 35138
   },
@@ -8392,7 +8392,7 @@
     "tr": "Reçel",
     "slug": "recel",
     "rel_path": "assets/cards/gida_besin/recel.jpg",
-    "source": "wikipedia:en:Jam",
+    "source": "commons_curated:Az-Strawberry jam, making by e-citizen (moonsun1981).JPG",
     "ok": true,
     "bytes": 21655
   },
@@ -8716,7 +8716,7 @@
     "tr": "Maden Suyu",
     "slug": "maden_suyu",
     "rel_path": "assets/cards/gida_besin/maden_suyu.jpg",
-    "source": "wikipedia:en:Mineral water",
+    "source": "commons_exact:Perrier (1562070194).jpg",
     "ok": true,
     "bytes": 25223
   },
@@ -8788,7 +8788,7 @@
     "tr": "Tost",
     "slug": "tost",
     "rel_path": "assets/cards/gida_besin/tost.jpg",
-    "source": "wikipedia:en:Toastie",
+    "source": "commons_curated:-2022-02-16 Cheese and onion toastie sandwich, Trimingham, N",
     "ok": true,
     "bytes": 16848
   },
@@ -8797,7 +8797,7 @@
     "tr": "Ölü Deniz Parşömenleri",
     "slug": "olu_deniz_parsomenleri",
     "rel_path": "assets/cards/archaeology/olu_deniz_parsomenleri.jpg",
-    "source": "wikipedia:en:Qumran Caves",
+    "source": "commons_curated:Dead Sea Scroll, Pesher Isaiah, from Qumran Cave 4, the Jord",
     "ok": true,
     "bytes": 37906
   },
@@ -8896,7 +8896,7 @@
     "tr": "Nota",
     "slug": "nota",
     "rel_path": "assets/cards/sanat_kultur/nota.jpg",
-    "source": "commons:Sheet music",
+    "source": "commons_curated:EarlyMusicNotation.JPG",
     "ok": true,
     "bytes": 44030
   },
@@ -8905,7 +8905,7 @@
     "tr": "Yağlı Boya",
     "slug": "yagli_boya",
     "rel_path": "assets/cards/sanat_kultur/yagli_boya.jpg",
-    "source": "wikipedia:en:Oil painting",
+    "source": "commons_curated:Black and white oil paint tubes 3.jpg",
     "ok": true,
     "bytes": 27314
   },
@@ -8968,7 +8968,7 @@
     "tr": "Masa",
     "slug": "masa",
     "rel_path": "assets/cards/esyalar/masa.jpg",
-    "source": "wikipedia:en:Table (furniture)",
+    "source": "commons_curated:500px photo Elegant dining table.jpg",
     "ok": true,
     "bytes": 8561
   },
@@ -9067,7 +9067,7 @@
     "tr": "Radyo",
     "slug": "radyo",
     "rel_path": "assets/cards/esyalar/radyo.jpg",
-    "source": "wikipedia:en:Radio",
+    "source": "commons_curated:DDR Transistor Radio Sternchen.jpg",
     "ok": true,
     "bytes": 34732
   },
@@ -9076,7 +9076,7 @@
     "tr": "Fırın",
     "slug": "firin",
     "rel_path": "assets/cards/esyalar/firin.jpg",
-    "source": "wikipedia:en:Oven",
+    "source": "commons_curated:Industrial hearth deck oven and rotary rack oven.JPG",
     "ok": true,
     "bytes": 23813
   },
@@ -9121,7 +9121,7 @@
     "tr": "Tencere",
     "slug": "tencere",
     "rel_path": "assets/cards/esyalar/tencere.jpg",
-    "source": "wikipedia:en:Cookware and bakeware",
+    "source": "commons_exact:Cooking pot kockum.JPG",
     "ok": true,
     "bytes": 27224
   },
@@ -9283,7 +9283,7 @@
     "tr": "Bilgisayar",
     "slug": "bilgisayar",
     "rel_path": "assets/cards/esyalar/bilgisayar.jpg",
-    "source": "wikipedia:en:Computer",
+    "source": "commons_curated:20151025Microsoft Windows 7 Desktop computer in South KoreaD",
     "ok": true,
     "bytes": 40450
   },
@@ -9301,7 +9301,7 @@
     "tr": "Şarj Aleti",
     "slug": "sarj_aleti",
     "rel_path": "assets/cards/esyalar/sarj_aleti.jpg",
-    "source": "wikipedia:en:Battery charger",
+    "source": "commons_curated:ArrayOfPhoneChargers.jpg",
     "ok": true,
     "bytes": 31954
   },
@@ -9418,7 +9418,7 @@
     "tr": "Sehpa",
     "slug": "sehpa",
     "rel_path": "assets/cards/esyalar/sehpa.jpg",
-    "source": "commons:Coffee table",
+    "source": "commons_curated:Acacia 2026-10-09 coffee table 01.jpg",
     "ok": true,
     "bytes": 22938
   },
@@ -9742,7 +9742,7 @@
     "tr": "Pense",
     "slug": "pense",
     "rel_path": "assets/cards/esyalar/pense.jpg",
-    "source": "wikipedia:en:Pliers",
+    "source": "commons_curated:Small green bent nose pliers - D.jpg",
     "ok": true,
     "bytes": 38829
   },
@@ -9751,7 +9751,7 @@
     "tr": "Çivi",
     "slug": "civi",
     "rel_path": "assets/cards/esyalar/civi.jpg",
-    "source": "wikipedia:en:Nail (fastener)",
+    "source": "commons_exact:A roofing nail.jpg",
     "ok": true,
     "bytes": 9303
   },
@@ -9778,7 +9778,7 @@
     "tr": "Kerpeten",
     "slug": "kerpeten",
     "rel_path": "assets/cards/esyalar/kerpeten.jpg",
-    "source": "wikipedia:en:Pincers (tool)",
+    "source": "commons_curated:Pliers on the wall.jpg",
     "ok": true,
     "bytes": 29130
   },
@@ -9796,7 +9796,7 @@
     "tr": "Fırça",
     "slug": "firca",
     "rel_path": "assets/cards/esyalar/firca.jpg",
-    "source": "wikipedia:en:Brush",
+    "source": "commons_exact:Hairbrush flat.JPG",
     "ok": true,
     "bytes": 29083
   },
@@ -9823,7 +9823,7 @@
     "tr": "Tırmık",
     "slug": "tirmik",
     "rel_path": "assets/cards/esyalar/tirmik.jpg",
-    "source": "wikipedia:en:Rake (tool)",
+    "source": "commons_curated:Wooden rake.jpg",
     "ok": true,
     "bytes": 16559
   },
@@ -9904,7 +9904,7 @@
     "tr": "Başlık",
     "slug": "baslik",
     "rel_path": "assets/cards/esyalar/baslik.jpg",
-    "source": "wikipedia:tr:Başlık",
+    "source": "commons_exact:Bed in hotel room 5.jpg",
     "ok": true,
     "bytes": 37798
   },
@@ -10084,7 +10084,7 @@
     "tr": "Kepçe",
     "slug": "kepce",
     "rel_path": "assets/cards/esyalar/kepce.jpg",
-    "source": "wikipedia:en:Ladle (spoon)",
+    "source": "commons_exact:0900 Schoepfkelle anagoria.JPG",
     "ok": true,
     "bytes": 5533
   },
@@ -10102,15 +10102,15 @@
     "tr": "Spatula",
     "slug": "spatula",
     "rel_path": "assets/cards/esyalar/spatula.jpg",
-    "source": "wikipedia:tr:Spatula",
+    "source": "commons_exact:Fishslice1.jpg",
     "ok": true,
     "bytes": 34535
   },
   "esyalar:maşa": {
     "category": "esyalar",
     "tr": "Maşa",
-    "slug": "masa",
-    "rel_path": "assets/cards/esyalar/masa.jpg",
+    "slug": "masa_tongs",
+    "rel_path": "assets/cards/esyalar/masa_tongs.jpg",
     "source": "wikipedia:en:Tongs",
     "ok": true,
     "bytes": 8561
@@ -10210,7 +10210,7 @@
     "tr": "Yağlık",
     "slug": "yaglik",
     "rel_path": "assets/cards/esyalar/yaglik.jpg",
-    "source": "commons:Oil cruet",
+    "source": "commons_exact:Italian olive oil 2007.jpg",
     "ok": true,
     "bytes": 24744
   },
@@ -10237,7 +10237,7 @@
     "tr": "Saç Kremi",
     "slug": "sac_kremi",
     "rel_path": "assets/cards/esyalar/sac_kremi.jpg",
-    "source": "wikipedia:en:Hair conditioner",
+    "source": "commons_exact:Herbalessencebottles.jpg",
     "ok": true,
     "bytes": 38743
   },
@@ -10246,7 +10246,7 @@
     "tr": "Duş Jeli",
     "slug": "dus_jeli",
     "rel_path": "assets/cards/esyalar/dus_jeli.jpg",
-    "source": "wikipedia:en:Shower gel",
+    "source": "commons_curated:Refillable bottles with two different types of shower gel.jp",
     "ok": true,
     "bytes": 33729
   },
@@ -10282,7 +10282,7 @@
     "tr": "Leğen",
     "slug": "legen",
     "rel_path": "assets/cards/esyalar/legen.jpg",
-    "source": "wikipedia:en:Washbasin",
+    "source": "commons_curated:Late 1800s wooden bowl Solberga parish Kungaelv municipality",
     "ok": true,
     "bytes": 17494
   },
@@ -10300,7 +10300,7 @@
     "tr": "Takım Çantası",
     "slug": "takim_cantasi",
     "rel_path": "assets/cards/esyalar/takim_cantasi.jpg",
-    "source": "wikipedia:en:Toolbox",
+    "source": "commons_curated:20060513 toolbox.jpg",
     "ok": true,
     "bytes": 27160
   },
@@ -10417,7 +10417,7 @@
     "tr": "Ressam",
     "slug": "ressam",
     "rel_path": "assets/cards/meslekler/ressam.jpg",
-    "source": "wikipedia:en:Painter",
+    "source": "commons_exact:00 Henryk Rostowicz, In my atelier, oil on canvas, 60x80 cm.",
     "ok": true,
     "bytes": 27314
   },
@@ -10525,7 +10525,7 @@
     "tr": "Bakkal",
     "slug": "bakkal",
     "rel_path": "assets/cards/meslekler/bakkal.jpg",
-    "source": "wikipedia:en:Grocer",
+    "source": "commons_curated:Fruit-greengrocery at ulica Starowiejska, Gdynia.jpg",
     "ok": true,
     "bytes": 40305
   },
@@ -10543,7 +10543,7 @@
     "tr": "Veteriner",
     "slug": "veteriner",
     "rel_path": "assets/cards/meslekler/veteriner.jpg",
-    "source": "wikipedia:en:Veterinarian",
+    "source": "commons_curated:A member of a Department of Health and Human Services Nation",
     "ok": true,
     "bytes": 22479
   },
@@ -10633,7 +10633,7 @@
     "tr": "Belediye Başkanı",
     "slug": "belediye_baskani",
     "rel_path": "assets/cards/meslekler/belediye_baskani.jpg",
-    "source": "wikipedia:en:Mayor",
+    "source": "commons_exact:Aaley Mohammad Iqbal.jpg",
     "ok": true,
     "bytes": 43237
   },
@@ -10642,7 +10642,7 @@
     "tr": "Muhtar",
     "slug": "muhtar",
     "rel_path": "assets/cards/meslekler/muhtar.jpg",
-    "source": "wikipedia:en:Village head",
+    "source": "commons_curated:Kahve Uzmanı Yunus Çakmak portresi.jpg",
     "ok": true,
     "bytes": 13864
   },
@@ -10822,7 +10822,7 @@
     "tr": "Kuyumcu",
     "slug": "kuyumcu",
     "rel_path": "assets/cards/meslekler/kuyumcu.jpg",
-    "source": "wikipedia:en:Jeweler",
+    "source": "commons_curated:A Myanmar Goldsmith.JPG",
     "ok": true,
     "bytes": 38165
   },
@@ -10858,7 +10858,7 @@
     "tr": "Editör",
     "slug": "editor",
     "rel_path": "assets/cards/meslekler/editor.jpg",
-    "source": "wikipedia:en:Editor",
+    "source": "commons_exact:Editing Department of Faculty of Dramatic Arts in Belgrade, ",
     "ok": true,
     "bytes": 35431
   },
@@ -10867,7 +10867,7 @@
     "tr": "Gazeteci",
     "slug": "gazeteci",
     "rel_path": "assets/cards/meslekler/gazeteci.jpg",
-    "source": "wikipedia:en:Journalist",
+    "source": "commons_curated:Colonel John T. Brennan, USAF, (right), Commander 48 Fighter",
     "ok": true,
     "bytes": 22086
   },
@@ -10876,7 +10876,7 @@
     "tr": "Muhabir",
     "slug": "muhabir",
     "rel_path": "assets/cards/meslekler/muhabir.jpg",
-    "source": "wikipedia:en:Reporter",
+    "source": "commons_exact:InterviewAT.jpg",
     "ok": true,
     "bytes": 22086
   },
@@ -10903,7 +10903,7 @@
     "tr": "Çevirmen",
     "slug": "cevirmen",
     "rel_path": "assets/cards/meslekler/cevirmen.jpg",
-    "source": "wikipedia:en:Translator",
+    "source": "commons_curated:A booth in the corner of a hall room.jpg",
     "ok": true,
     "bytes": 45339
   },
@@ -10939,7 +10939,7 @@
     "tr": "Bankacı",
     "slug": "bankaci",
     "rel_path": "assets/cards/meslekler/bankaci.jpg",
-    "source": "wikipedia:en:Banker",
+    "source": "commons_exact:A1 Houston Office Oil Traders on Monday.jpg",
     "ok": true,
     "bytes": 44978
   },
@@ -10948,7 +10948,7 @@
     "tr": "Sigortacı",
     "slug": "sigortaci",
     "rel_path": "assets/cards/meslekler/sigortaci.jpg",
-    "source": "wikipedia:en:Insurance agent",
+    "source": "commons_exact:Filling_out_a_form_(9787696074).jpg",
     "ok": true,
     "bytes": 30180
   },
@@ -10957,7 +10957,7 @@
     "tr": "Emlakçı",
     "slug": "emlakci",
     "rel_path": "assets/cards/meslekler/emlakci.jpg",
-    "source": "wikipedia:en:Real estate agent",
+    "source": "commons_curated:Couples in Real Estate Agent's Office.jpg",
     "ok": true,
     "bytes": 45110
   },
@@ -10966,7 +10966,7 @@
     "tr": "Pazarlamacı",
     "slug": "pazarlamaci",
     "rel_path": "assets/cards/meslekler/pazarlamaci.jpg",
-    "source": "wikipedia:en:Marketer",
+    "source": "commons_exact:Frank_Schulenburg_giving_a_presentation_at_Wikimania_2011.jp",
     "ok": true,
     "bytes": 18290
   },
@@ -11011,7 +11011,7 @@
     "tr": "Çöpçü",
     "slug": "copcu",
     "rel_path": "assets/cards/meslekler/copcu.jpg",
-    "source": "wikipedia:en:Sanitation worker",
+    "source": "commons_curated:10-01-10 Agencia de Control-Decomiso de mercadería (42665651",
     "ok": true,
     "bytes": 42123
   },
@@ -11029,7 +11029,7 @@
     "tr": "Kurye",
     "slug": "kurye",
     "rel_path": "assets/cards/meslekler/kurye.jpg",
-    "source": "wikipedia:en:Courier",
+    "source": "commons_curated:Bicycle messenger DSC06428 C.JPG",
     "ok": true,
     "bytes": 38259
   },
@@ -11038,7 +11038,7 @@
     "tr": "Hostes",
     "slug": "hostes",
     "rel_path": "assets/cards/meslekler/hostes.jpg",
-    "source": "wikipedia:en:Flight attendant",
+    "source": "commons_curated:Aba flight attendants 1947 Gullers.jpg",
     "ok": true,
     "bytes": 15379
   },
@@ -11119,7 +11119,7 @@
     "tr": "Atlet",
     "slug": "atlet",
     "rel_path": "assets/cards/meslekler/atlet.jpg",
-    "source": "wikipedia:en:Track and field athlete",
+    "source": "commons_curated:ABDELMALICK LAHOULOU 3e à la finale du 400 mètres haies.jpg",
     "ok": true,
     "bytes": 36322
   },
@@ -11137,7 +11137,7 @@
     "tr": "Halterci",
     "slug": "halterci",
     "rel_path": "assets/cards/meslekler/halterci.jpg",
-    "source": "wikipedia:en:Weightlifter",
+    "source": "commons_curated:Olympics 2012 Women's 75kg Weightlifting.jpg",
     "ok": true,
     "bytes": 22743
   },
@@ -11191,7 +11191,7 @@
     "tr": "Heykeltıraş",
     "slug": "heykeltiras",
     "rel_path": "assets/cards/meslekler/heykeltiras.jpg",
-    "source": "wikipedia:en:Sculptor",
+    "source": "commons_curated:A sculptor focusing.jpg",
     "ok": true,
     "bytes": 29363
   },
@@ -11200,7 +11200,7 @@
     "tr": "Şair",
     "slug": "sair",
     "rel_path": "assets/cards/meslekler/sair.jpg",
-    "source": "wikipedia:en:Poet",
+    "source": "commons_curated:Barrett Warner at a Poetry Reading.jpg",
     "ok": true,
     "bytes": 19806
   },
@@ -11236,7 +11236,7 @@
     "tr": "Tarihçi",
     "slug": "tarihci",
     "rel_path": "assets/cards/meslekler/tarihci.jpg",
-    "source": "wikipedia:en:Historian",
+    "source": "commons_exact:20170420 Beinecke Rare Book Library Interior Yale University",
     "ok": true,
     "bytes": 20643
   },
@@ -11245,7 +11245,7 @@
     "tr": "Sosyolog",
     "slug": "sosyolog",
     "rel_path": "assets/cards/meslekler/sosyolog.jpg",
-    "source": "wikipedia:tr:Sosyolog",
+    "source": "commons_exact:ADFA_Lecture_Theatres.jpg",
     "ok": true,
     "bytes": 15641
   },
@@ -11254,7 +11254,7 @@
     "tr": "Psikolog",
     "slug": "psikolog",
     "rel_path": "assets/cards/meslekler/psikolog.jpg",
-    "source": "wikipedia:en:Psychologist",
+    "source": "commons_exact:Gruppovaya-psihoterapiya.jpg",
     "ok": true,
     "bytes": 31661
   },
@@ -11290,7 +11290,7 @@
     "tr": "Pedagog",
     "slug": "pedagog",
     "rel_path": "assets/cards/meslekler/pedagog.jpg",
-    "source": "wikipedia:en:Pedagogue",
+    "source": "commons_curated:A public high school teacher in a classroom in the United St",
     "ok": true,
     "bytes": 58076
   },
@@ -11308,7 +11308,7 @@
     "tr": "Çoban",
     "slug": "coban",
     "rel_path": "assets/cards/meslekler/coban.jpg",
-    "source": "wikipedia:en:Shepherd",
+    "source": "commons_curated:Agriculture, etc. Shepherd scenes. Sunset scene with sheep a",
     "ok": true,
     "bytes": 24263
   },
@@ -11326,7 +11326,7 @@
     "tr": "Beyin",
     "slug": "beyin",
     "rel_path": "assets/cards/vucudumuz/beyin.jpg",
-    "source": "wikipedia:en:Brain",
+    "source": "gen3d:fix_body_grid_1_1798",
     "ok": true,
     "bytes": 27924
   },
@@ -11353,7 +11353,7 @@
     "tr": "Göz",
     "slug": "goz",
     "rel_path": "assets/cards/vucudumuz/goz.jpg",
-    "source": "wikipedia:en:Eye",
+    "source": "gen3d:fix_body_grid_3_1798",
     "ok": true,
     "bytes": 25327
   },
@@ -11380,7 +11380,7 @@
     "tr": "Kas",
     "slug": "kas",
     "rel_path": "assets/cards/vucudumuz/kas.jpg",
-    "source": "wikipedia:tr:Kas",
+    "source": "gen3d:fix_body_grid_3_1798",
     "ok": true,
     "bytes": 18831
   },
@@ -11389,7 +11389,7 @@
     "tr": "Diş",
     "slug": "dis",
     "rel_path": "assets/cards/vucudumuz/dis.jpg",
-    "source": "wikipedia:en:Tooth",
+    "source": "gen3d:fix_body_grid_3_1798",
     "ok": true,
     "bytes": 25722
   },
@@ -11407,7 +11407,7 @@
     "tr": "Deri",
     "slug": "deri",
     "rel_path": "assets/cards/vucudumuz/deri.jpg",
-    "source": "wikipedia:en:Skin",
+    "source": "commons_exact:Hand,_fingers_-_back.jpg",
     "ok": true,
     "bytes": 48673
   },
@@ -11416,7 +11416,7 @@
     "tr": "Saç",
     "slug": "sac",
     "rel_path": "assets/cards/vucudumuz/sac.jpg",
-    "source": "wikipedia:en:Hair",
+    "source": "commons_curated:Blow-drying hair.jpg",
     "ok": true,
     "bytes": 45972
   },
@@ -11425,7 +11425,7 @@
     "tr": "Baş",
     "slug": "bas",
     "rel_path": "assets/cards/vucudumuz/bas.jpg",
-    "source": "wikipedia:en:Head",
+    "source": "commons_exact:A moment in the garden.jpg",
     "ok": true,
     "bytes": 26383
   },
@@ -11434,7 +11434,7 @@
     "tr": "Yüz",
     "slug": "yuz",
     "rel_path": "assets/cards/vucudumuz/yuz.jpg",
-    "source": "wikipedia:en:Face",
+    "source": "commons_exact:Little_kid_smiling..jpg",
     "ok": true,
     "bytes": 18689
   },
@@ -11443,7 +11443,7 @@
     "tr": "Burun",
     "slug": "burun",
     "rel_path": "assets/cards/vucudumuz/burun.jpg",
-    "source": "wikipedia:en:Nose",
+    "source": "commons_curated:Child nose.jpg",
     "ok": true,
     "bytes": 31427
   },
@@ -11452,7 +11452,7 @@
     "tr": "Ağız",
     "slug": "agiz",
     "rel_path": "assets/cards/vucudumuz/agiz.jpg",
-    "source": "wikipedia:en:Mouth",
+    "source": "commons_exact:Mouth.jpg",
     "ok": true,
     "bytes": 29542
   },
@@ -11639,8 +11639,8 @@
   "vucudumuz:kaş": {
     "category": "vucudumuz",
     "tr": "Kaş",
-    "slug": "kas",
-    "rel_path": "assets/cards/vucudumuz/kas.jpg",
+    "slug": "kas_eyebrow",
+    "rel_path": "assets/cards/vucudumuz/kas_eyebrow.jpg",
     "source": "wikipedia:en:Eyebrow",
     "ok": true,
     "bytes": 18831
@@ -11677,7 +11677,7 @@
     "tr": "Şakak",
     "slug": "sakak",
     "rel_path": "assets/cards/vucudumuz/sakak.jpg",
-    "source": "wikipedia:en:Temple",
+    "source": "gen3d:fix_body_grid_3_1798",
     "ok": true,
     "bytes": 28321
   },
@@ -11749,7 +11749,7 @@
     "tr": "Dalak",
     "slug": "dalak",
     "rel_path": "assets/cards/vucudumuz/dalak.jpg",
-    "source": "wikipedia:tr:Dalak",
+    "source": "gen3d:fix_body_grid_1_1798",
     "ok": true,
     "bytes": 18079
   },
@@ -11767,7 +11767,7 @@
     "tr": "Bağırsak",
     "slug": "bagirsak",
     "rel_path": "assets/cards/vucudumuz/bagirsak.jpg",
-    "source": "commons:Intestine",
+    "source": "gen3d:fix_body_grid_1_1798",
     "ok": true,
     "bytes": 47101
   },
@@ -11776,7 +11776,7 @@
     "tr": "Damar",
     "slug": "damar",
     "rel_path": "assets/cards/vucudumuz/damar.jpg",
-    "source": "commons:Blood Vessel",
+    "source": "gen3d:fix_body_grid_1_1798",
     "ok": true,
     "bytes": 35605
   },
@@ -11857,7 +11857,7 @@
     "tr": "Kıkırdak",
     "slug": "kikirdak",
     "rel_path": "assets/cards/vucudumuz/kikirdak.jpg",
-    "source": "wikipedia:en:Cartilage",
+    "source": "gen3d:fix_body_grid_2_1798",
     "ok": true,
     "bytes": 34241
   },
@@ -11866,7 +11866,7 @@
     "tr": "Tendon",
     "slug": "tendon",
     "rel_path": "assets/cards/vucudumuz/tendon.jpg",
-    "source": "wikipedia:en:Tendon",
+    "source": "gen3d:fix_body_grid_3_1798",
     "ok": true,
     "bytes": 24289
   },
@@ -11875,7 +11875,7 @@
     "tr": "İlik",
     "slug": "ilik",
     "rel_path": "assets/cards/vucudumuz/ilik.jpg",
-    "source": "wikipedia:en:Bone Marrow",
+    "source": "gen3d:fix_body_grid_2_1798",
     "ok": true,
     "bytes": 22802
   },
@@ -11902,7 +11902,7 @@
     "tr": "Sistem",
     "slug": "sistem",
     "rel_path": "assets/cards/vucudumuz/sistem.jpg",
-    "source": "wikipedia:tr:Sistem",
+    "source": "gen3d:fix_body_grid_3_1798",
     "ok": true,
     "bytes": 38964
   },
@@ -11911,7 +11911,7 @@
     "tr": "İskelet",
     "slug": "iskelet",
     "rel_path": "assets/cards/vucudumuz/iskelet.jpg",
-    "source": "wikipedia:en:Skeleton",
+    "source": "gen3d:fix_body_grid_2_1798",
     "ok": true,
     "bytes": 29169
   },
@@ -11947,7 +11947,7 @@
     "tr": "Gözyaşı",
     "slug": "gozyasi",
     "rel_path": "assets/cards/vucudumuz/gozyasi.jpg",
-    "source": "wikipedia:tr:Gözyaşı",
+    "source": "commons_curated:Crying-girl.jpg",
     "ok": true,
     "bytes": 19875
   },
@@ -11965,7 +11965,7 @@
     "tr": "Ses",
     "slug": "ses",
     "rel_path": "assets/cards/vucudumuz/ses.jpg",
-    "source": "wikipedia:en:Voice",
+    "source": "gen3d:fix_body_grid_2_1798",
     "ok": true,
     "bytes": 34947
   },
@@ -12001,7 +12001,7 @@
     "tr": "Esneme",
     "slug": "esneme",
     "rel_path": "assets/cards/vucudumuz/esneme.jpg",
-    "source": "wikipedia:en:Yawning",
+    "source": "commons_exact:Joseph Ducreux (French) - Self-Portrait, Yawning - Google Ar",
     "ok": true,
     "bytes": 34705
   },
@@ -12028,7 +12028,7 @@
     "tr": "Avuç İçi",
     "slug": "avuc_ici",
     "rel_path": "assets/cards/vucudumuz/avuc_ici.jpg",
-    "source": "commons:Palm",
+    "source": "commons_curated:Right hand palm against wall.jpg",
     "ok": true,
     "bytes": 36322
   },
@@ -12217,7 +12217,7 @@
     "tr": "Ekran",
     "slug": "ekran",
     "rel_path": "assets/cards/bilim_teknoloji/ekran.jpg",
-    "source": "wikipedia:en:Display device",
+    "source": "commons_exact:Monitor-Eizo-CG277-BK-27inches-01.jpg",
     "ok": true,
     "bytes": 21722
   },
@@ -12235,7 +12235,7 @@
     "tr": "Veri",
     "slug": "veri",
     "rel_path": "assets/cards/bilim_teknoloji/veri.jpg",
-    "source": "wikipedia:tr:Veri",
+    "source": "gen3d:fix_science_grid_2_1",
     "ok": true,
     "bytes": 30627
   },
@@ -12244,7 +12244,7 @@
     "tr": "Sunucu",
     "slug": "sunucu",
     "rel_path": "assets/cards/bilim_teknoloji/sunucu.jpg",
-    "source": "commons:Server",
+    "source": "commons_curated:Wikimedia Servers-0051 10.jpg",
     "ok": true,
     "bytes": 20634
   },
@@ -12262,7 +12262,7 @@
     "tr": "Bulut",
     "slug": "bulut",
     "rel_path": "assets/cards/bilim_teknoloji/bulut.jpg",
-    "source": "wikipedia:tr:Bulut",
+    "source": "gen3d:fix_science_grid_1_1",
     "ok": true,
     "bytes": 24378
   },
@@ -12271,7 +12271,7 @@
     "tr": "Algoritma",
     "slug": "algoritma",
     "rel_path": "assets/cards/bilim_teknoloji/algoritma.jpg",
-    "source": "commons:Algorithm",
+    "source": "gen3d:fix_science_grid_1_1",
     "ok": true,
     "bytes": 14878
   },
@@ -12298,7 +12298,7 @@
     "tr": "Uygulama",
     "slug": "uygulama",
     "rel_path": "assets/cards/bilim_teknoloji/uygulama.jpg",
-    "source": "wikipedia:en:Application software",
+    "source": "gen3d:fix_science_grid_2_1",
     "ok": true,
     "bytes": 21922
   },
@@ -12307,7 +12307,7 @@
     "tr": "Tarayıcı",
     "slug": "tarayici",
     "rel_path": "assets/cards/bilim_teknoloji/tarayici.jpg",
-    "source": "wikipedia:en:Web browser",
+    "source": "commons_exact:Laptop computer.jpeg",
     "ok": true,
     "bytes": 12085
   },
@@ -12316,7 +12316,7 @@
     "tr": "Arama Motoru",
     "slug": "arama_motoru",
     "rel_path": "assets/cards/bilim_teknoloji/arama_motoru.jpg",
-    "source": "wikipedia:en:Search engine",
+    "source": "gen3d:fix_science_grid_1_1",
     "ok": true,
     "bytes": 13927
   },
@@ -12334,7 +12334,7 @@
     "tr": "E-posta",
     "slug": "e_posta",
     "rel_path": "assets/cards/bilim_teknoloji/e_posta.jpg",
-    "source": "wikipedia:en:Email",
+    "source": "gen3d:fix_science_grid_1_1",
     "ok": true,
     "bytes": 24911
   },
@@ -12343,7 +12343,7 @@
     "tr": "Şifre",
     "slug": "sifre",
     "rel_path": "assets/cards/bilim_teknoloji/sifre.jpg",
-    "source": "wikipedia:en:Password",
+    "source": "gen3d:fix_science_grid_3_1",
     "ok": true,
     "bytes": 14041
   },
@@ -12352,7 +12352,7 @@
     "tr": "Virüs",
     "slug": "virus",
     "rel_path": "assets/cards/bilim_teknoloji/virus.jpg",
-    "source": "wikipedia:en:Computer virus",
+    "source": "gen3d:fix_science_grid_2_1",
     "ok": true,
     "bytes": 46488
   },
@@ -12361,7 +12361,7 @@
     "tr": "Antivirüs",
     "slug": "antivirus",
     "rel_path": "assets/cards/bilim_teknoloji/antivirus.jpg",
-    "source": "wikipedia:en:Antivirus software",
+    "source": "gen3d:fix_science_grid_1_1",
     "ok": true,
     "bytes": 18111
   },
@@ -12379,7 +12379,7 @@
     "tr": "Şifreleme",
     "slug": "sifreleme",
     "rel_path": "assets/cards/bilim_teknoloji/sifreleme.jpg",
-    "source": "wikipedia:en:Encryption",
+    "source": "gen3d:fix_science_grid_3_1",
     "ok": true,
     "bytes": 28514
   },
@@ -12388,7 +12388,7 @@
     "tr": "Kripto",
     "slug": "kripto",
     "rel_path": "assets/cards/bilim_teknoloji/kripto.jpg",
-    "source": "wikipedia:tr:Kripto",
+    "source": "gen3d:fix_science_grid_2_1",
     "ok": true,
     "bytes": 33006
   },
@@ -12460,7 +12460,7 @@
     "tr": "Klonlama",
     "slug": "klonlama",
     "rel_path": "assets/cards/bilim_teknoloji/klonlama.jpg",
-    "source": "wikipedia:en:Cloning",
+    "source": "gen3d:fix_science_grid_2_1",
     "ok": true,
     "bytes": 33383
   },
@@ -12469,7 +12469,7 @@
     "tr": "Kök Hücre",
     "slug": "kok_hucre",
     "rel_path": "assets/cards/bilim_teknoloji/kok_hucre.jpg",
-    "source": "wikipedia:en:Stem cell",
+    "source": "gen3d:fix_science_grid_2_1",
     "ok": true,
     "bytes": 46203
   },
@@ -12496,7 +12496,7 @@
     "tr": "Röntgen",
     "slug": "rontgen",
     "rel_path": "assets/cards/bilim_teknoloji/rontgen.jpg",
-    "source": "wikipedia:en:X-ray",
+    "source": "gen3d:fix_science_grid_3_1",
     "ok": true,
     "bytes": 13905
   },
@@ -12532,7 +12532,7 @@
     "tr": "Sonar",
     "slug": "sonar",
     "rel_path": "assets/cards/bilim_teknoloji/sonar.jpg",
-    "source": "wikipedia:en:Sonar",
+    "source": "gen3d:fix_science_grid_3_1",
     "ok": true,
     "bytes": 35790
   },
@@ -12577,7 +12577,7 @@
     "tr": "Boylam",
     "slug": "boylam",
     "rel_path": "assets/cards/bilim_teknoloji/boylam.jpg",
-    "source": "commons:Longitude",
+    "source": "gen3d:fix_science_grid_1_1",
     "ok": true,
     "bytes": 39425
   },
@@ -12595,7 +12595,7 @@
     "tr": "Kutup",
     "slug": "kutup",
     "rel_path": "assets/cards/bilim_teknoloji/kutup.jpg",
-    "source": "wikipedia:en:Geographical pole",
+    "source": "gen3d:fix_science_grid_2_1",
     "ok": true,
     "bytes": 26613
   },
@@ -12622,7 +12622,7 @@
     "tr": "Takvim",
     "slug": "takvim",
     "rel_path": "assets/cards/bilim_teknoloji/takvim.jpg",
-    "source": "wikipedia:en:Calendar",
+    "source": "commons_exact:1911 Ottoman Calendar.jpg",
     "ok": true,
     "bytes": 26551
   },
@@ -12667,7 +12667,7 @@
     "tr": "Mikrometre",
     "slug": "mikrometre",
     "rel_path": "assets/cards/bilim_teknoloji/mikrometre.jpg",
-    "source": "wikipedia:tr:Mikrometre",
+    "source": "commons_curated:2 Micrometers.JPG",
     "ok": true,
     "bytes": 7380
   },
@@ -12685,7 +12685,7 @@
     "tr": "Kimya",
     "slug": "kimya",
     "rel_path": "assets/cards/bilim_teknoloji/kimya.jpg",
-    "source": "commons:Chemistry",
+    "source": "commons_exact:Lab_glassware.jpg",
     "ok": true,
     "bytes": 27060
   },
@@ -12712,7 +12712,7 @@
     "tr": "Mantık",
     "slug": "mantik",
     "rel_path": "assets/cards/bilim_teknoloji/mantik.jpg",
-    "source": "wikipedia:en:Logic",
+    "source": "gen3d:fix_science_grid_2_1",
     "ok": true,
     "bytes": 5532
   },
@@ -12811,7 +12811,7 @@
     "tr": "Elf",
     "slug": "elf",
     "rel_path": "assets/cards/legenderis/elf.jpg",
-    "source": "wikipedia:en:Elf",
+    "source": "commons_exact:Elfo Dagda.jpg",
     "ok": true,
     "bytes": 24120
   },
@@ -12991,7 +12991,7 @@
     "tr": "Dede Korkut",
     "slug": "dede_korkut",
     "rel_path": "assets/cards/legenderis/dede_korkut.jpg",
-    "source": "wikipedia:en:Book of Dede Korkut",
+    "source": "commons_curated:Dede Korkut carpet (2024-02-06) 05.jpg",
     "ok": true,
     "bytes": 24820
   },
@@ -13009,7 +13009,7 @@
     "tr": "Keloğlan",
     "slug": "keloglan",
     "rel_path": "assets/cards/legenderis/keloglan.jpg",
-    "source": "wikipedia:en:Keloğlan",
+    "source": "commons_exact:Harikalar Diyari Nasrettin Hoca 05981 nevit.jpg",
     "ok": true,
     "bytes": 35525
   },
@@ -13054,7 +13054,7 @@
     "tr": "Maui",
     "slug": "maui",
     "rel_path": "assets/cards/legenderis/maui.jpg",
-    "source": "wikipedia:tr:Maui",
+    "source": "commons_curated:Détail d’un tiki marquisien sculpté par Joseph Kimitete.jpg",
     "ok": true,
     "bytes": 35552
   },
@@ -13135,7 +13135,7 @@
     "tr": "Güzel",
     "slug": "guzel",
     "rel_path": "assets/cards/legenderis/guzel.jpg",
-    "source": "wikipedia:tr:Güzel",
+    "source": "commons_exact:Warwick Goble Beauty and Beast.jpg",
     "ok": true,
     "bytes": 18409
   },
@@ -13207,7 +13207,7 @@
     "tr": "Korkmuş",
     "slug": "korkmus",
     "rel_path": "assets/cards/duygular/korkmus.jpg",
-    "source": "wikipedia:en:Scared",
+    "source": "gen3d:fix_emotions_grid_4_",
     "ok": true,
     "bytes": 29597
   },
@@ -13216,7 +13216,7 @@
     "tr": "Şaşırmış",
     "slug": "sasirmis",
     "rel_path": "assets/cards/duygular/sasirmis.jpg",
-    "source": "wikipedia:en:Surprised",
+    "source": "gen3d:fix_body_grid_3_1798",
     "ok": true,
     "bytes": 39351
   },
@@ -13243,7 +13243,7 @@
     "tr": "Cesur",
     "slug": "cesur",
     "rel_path": "assets/cards/duygular/cesur.jpg",
-    "source": "wikipedia:tr:Cesur",
+    "source": "gen3d:fix_emotions_grid_1_",
     "ok": true,
     "bytes": 35092
   },
@@ -13252,7 +13252,7 @@
     "tr": "Umutlu",
     "slug": "umutlu",
     "rel_path": "assets/cards/duygular/umutlu.jpg",
-    "source": "commons:Hopeful",
+    "source": "gen3d:fix_emotions_grid_2_",
     "ok": true,
     "bytes": 29775
   },
@@ -13261,7 +13261,7 @@
     "tr": "Kıskanç",
     "slug": "kiskanc",
     "rel_path": "assets/cards/duygular/kiskanc.jpg",
-    "source": "wikipedia:en:Jealous",
+    "source": "gen3d:fix_emotions_grid_4_",
     "ok": true,
     "bytes": 44887
   },
@@ -13279,7 +13279,7 @@
     "tr": "Rahat",
     "slug": "rahat",
     "rel_path": "assets/cards/duygular/rahat.jpg",
-    "source": "wikipedia:tr:Rahat",
+    "source": "gen3d:fix_emotions_grid_2_",
     "ok": true,
     "bytes": 39525
   },
@@ -13288,7 +13288,7 @@
     "tr": "Güvende",
     "slug": "guvende",
     "rel_path": "assets/cards/duygular/guvende.jpg",
-    "source": "wikipedia:en:Safe",
+    "source": "gen3d:fix_emotions_grid_1_",
     "ok": true,
     "bytes": 16322
   },
@@ -13297,7 +13297,7 @@
     "tr": "Neşeli",
     "slug": "neseli",
     "rel_path": "assets/cards/duygular/neseli.jpg",
-    "source": "wikipedia:en:Cheerful",
+    "source": "gen3d:fix_emotions_grid_5_",
     "ok": true,
     "bytes": 21856
   },
@@ -13306,7 +13306,7 @@
     "tr": "Coşkulu",
     "slug": "coskulu",
     "rel_path": "assets/cards/duygular/coskulu.jpg",
-    "source": "wikipedia:en:Enthusiastic",
+    "source": "gen3d:fix_emotions_grid_3_",
     "ok": true,
     "bytes": 34185
   },
@@ -13324,7 +13324,7 @@
     "tr": "Hoşgörülü",
     "slug": "hosgorulu",
     "rel_path": "assets/cards/duygular/hosgorulu.jpg",
-    "source": "wikipedia:en:Tolerant",
+    "source": "gen3d:fix_emotions_grid_1_",
     "ok": true,
     "bytes": 38416
   },
@@ -13333,7 +13333,7 @@
     "tr": "Anlayışlı",
     "slug": "anlayisli",
     "rel_path": "assets/cards/duygular/anlayisli.jpg",
-    "source": "commons:Understanding",
+    "source": "gen3d:fix_emotions_grid_1_",
     "ok": true,
     "bytes": 37021
   },
@@ -13342,7 +13342,7 @@
     "tr": "Affedici",
     "slug": "affedici",
     "rel_path": "assets/cards/duygular/affedici.jpg",
-    "source": "wikipedia:en:Forgiving",
+    "source": "gen3d:fix_emotions_grid_3_",
     "ok": true,
     "bytes": 40134
   },
@@ -13351,7 +13351,7 @@
     "tr": "İyimser",
     "slug": "iyimser",
     "rel_path": "assets/cards/duygular/iyimser.jpg",
-    "source": "wikipedia:en:Optimistic",
+    "source": "gen3d:fix_emotions_grid_3_",
     "ok": true,
     "bytes": 9586
   },
@@ -13360,7 +13360,7 @@
     "tr": "Başarılı",
     "slug": "basarili",
     "rel_path": "assets/cards/duygular/basarili.jpg",
-    "source": "wikipedia:en:Successful",
+    "source": "gen3d:fix_emotions_grid_1_",
     "ok": true,
     "bytes": 27280
   },
@@ -13369,7 +13369,7 @@
     "tr": "Özgüvenli",
     "slug": "ozguvenli",
     "rel_path": "assets/cards/duygular/ozguvenli.jpg",
-    "source": "wikipedia:en:Confident",
+    "source": "gen3d:fix_emotions_grid_5_",
     "ok": true,
     "bytes": 33652
   },
@@ -13378,7 +13378,7 @@
     "tr": "Afallamış",
     "slug": "afallamis",
     "rel_path": "assets/cards/duygular/afallamis.jpg",
-    "source": "wikipedia:en:Stunned",
+    "source": "gen3d:fix_emotions_grid_1_",
     "ok": true,
     "bytes": 38618
   },
@@ -13387,7 +13387,7 @@
     "tr": "Hayran",
     "slug": "hayran",
     "rel_path": "assets/cards/duygular/hayran.jpg",
-    "source": "wikipedia:tr:Hayran",
+    "source": "gen3d:fix_emotions_grid_3_",
     "ok": true,
     "bytes": 32705
   },
@@ -13405,7 +13405,7 @@
     "tr": "İstekli",
     "slug": "istekli",
     "rel_path": "assets/cards/duygular/istekli.jpg",
-    "source": "commons:Willing",
+    "source": "gen3d:fix_emotions_grid_1_",
     "ok": true,
     "bytes": 19966
   },
@@ -13414,7 +13414,7 @@
     "tr": "Şüpheci",
     "slug": "supheci",
     "rel_path": "assets/cards/duygular/supheci.jpg",
-    "source": "commons:Skeptical",
+    "source": "gen3d:fix_emotions_grid_2_",
     "ok": true,
     "bytes": 21239
   },
@@ -13423,7 +13423,7 @@
     "tr": "Endişeli",
     "slug": "endiseli",
     "rel_path": "assets/cards/duygular/endiseli.jpg",
-    "source": "wikipedia:en:Worried",
+    "source": "gen3d:fix_emotions_grid_1_",
     "ok": true,
     "bytes": 29659
   },
@@ -13441,7 +13441,7 @@
     "tr": "Tedirgin",
     "slug": "tedirgin",
     "rel_path": "assets/cards/duygular/tedirgin.jpg",
-    "source": "commons:Uneasy",
+    "source": "gen3d:fix_emotions_grid_2_",
     "ok": true,
     "bytes": 31079
   },
@@ -13450,7 +13450,7 @@
     "tr": "Öfkeli",
     "slug": "ofkeli",
     "rel_path": "assets/cards/duygular/ofkeli.jpg",
-    "source": "commons:Furious",
+    "source": "gen3d:fix_emotions_grid_2_",
     "ok": true,
     "bytes": 8883
   },
@@ -13459,7 +13459,7 @@
     "tr": "Çılgın",
     "slug": "cilgin",
     "rel_path": "assets/cards/duygular/cilgin.jpg",
-    "source": "commons:Wild",
+    "source": "gen3d:fix_emotions_grid_2_",
     "ok": true,
     "bytes": 51119
   },
@@ -13468,7 +13468,7 @@
     "tr": "İğrenmiş",
     "slug": "igrenmis",
     "rel_path": "assets/cards/duygular/igrenmis.jpg",
-    "source": "wikipedia:en:Disgusted",
+    "source": "gen3d:fix_emotions_grid_4_",
     "ok": true,
     "bytes": 38863
   },
@@ -13477,7 +13477,7 @@
     "tr": "Hayal Kırıklığına Uğramış",
     "slug": "hayal_kirikligina_ugramis",
     "rel_path": "assets/cards/duygular/hayal_kirikligina_ugramis.jpg",
-    "source": "wikipedia:en:Disappointed",
+    "source": "gen3d:fix_emotions_grid_3_",
     "ok": true,
     "bytes": 22975
   },
@@ -13486,7 +13486,7 @@
     "tr": "Kederli",
     "slug": "kederli",
     "rel_path": "assets/cards/duygular/kederli.jpg",
-    "source": "wikipedia:en:Sorrowful",
+    "source": "gen3d:fix_emotions_grid_4_",
     "ok": true,
     "bytes": 37513
   },
@@ -13504,7 +13504,7 @@
     "tr": "Karamsar",
     "slug": "karamsar",
     "rel_path": "assets/cards/duygular/karamsar.jpg",
-    "source": "wikipedia:en:Pessimistic",
+    "source": "gen3d:fix_emotions_grid_4_",
     "ok": true,
     "bytes": 31448
   },
@@ -13513,7 +13513,7 @@
     "tr": "Kimsesiz",
     "slug": "kimsesiz",
     "rel_path": "assets/cards/duygular/kimsesiz.jpg",
-    "source": "commons:Friendless",
+    "source": "gen3d:fix_emotions_grid_2_",
     "ok": true,
     "bytes": 35743
   },
@@ -13522,7 +13522,7 @@
     "tr": "Pişman",
     "slug": "pisman",
     "rel_path": "assets/cards/duygular/pisman.jpg",
-    "source": "wikipedia:tr:Pişman",
+    "source": "gen3d:fix_emotions_grid_5_",
     "ok": true,
     "bytes": 23939
   },
@@ -13558,7 +13558,7 @@
     "tr": "Tereddütlü",
     "slug": "tereddutlu",
     "rel_path": "assets/cards/duygular/tereddutlu.jpg",
-    "source": "wikipedia:en:Hesitant",
+    "source": "gen3d:fix_emotions_grid_5_",
     "ok": true,
     "bytes": 25279
   },
@@ -13567,7 +13567,7 @@
     "tr": "Bitkin",
     "slug": "bitkin",
     "rel_path": "assets/cards/duygular/bitkin.jpg",
-    "source": "wikipedia:en:Exhausted",
+    "source": "gen3d:fix_emotions_grid_3_",
     "ok": true,
     "bytes": 22055
   },
@@ -13576,7 +13576,7 @@
     "tr": "Merhametli",
     "slug": "merhametli",
     "rel_path": "assets/cards/duygular/merhametli.jpg",
-    "source": "wikipedia:en:Merciful",
+    "source": "gen3d:fix_emotions_grid_4_",
     "ok": true,
     "bytes": 35856
   },
@@ -13585,7 +13585,7 @@
     "tr": "Acımasız",
     "slug": "acimasiz",
     "rel_path": "assets/cards/duygular/acimasiz.jpg",
-    "source": "wikipedia:en:Cruel",
+    "source": "gen3d:fix_emotions_grid_1_",
     "ok": true,
     "bytes": 57701
   },
@@ -13603,7 +13603,7 @@
     "tr": "Tutkulu",
     "slug": "tutkulu",
     "rel_path": "assets/cards/duygular/tutkulu.jpg",
-    "source": "wikipedia:en:Passionate",
+    "source": "gen3d:fix_emotions_grid_5_",
     "ok": true,
     "bytes": 23180
   },
@@ -13612,7 +13612,7 @@
     "tr": "Coşku",
     "slug": "cosku",
     "rel_path": "assets/cards/duygular/cosku.jpg",
-    "source": "wikipedia:en:Enthusiasm",
+    "source": "gen3d:fix_emotions_grid_3_",
     "ok": true,
     "bytes": 34185
   },
@@ -13621,7 +13621,7 @@
     "tr": "Şaşkınlık",
     "slug": "saskinlik",
     "rel_path": "assets/cards/duygular/saskinlik.jpg",
-    "source": "wikipedia:tr:Şaşkınlık",
+    "source": "gen3d:fix_emotions_grid_5_",
     "ok": true,
     "bytes": 32582
   },
@@ -13630,7 +13630,7 @@
     "tr": "Utanç",
     "slug": "utanc",
     "rel_path": "assets/cards/duygular/utanc.jpg",
-    "source": "wikipedia:en:Shame",
+    "source": "gen3d:fix_emotions_grid_5_",
     "ok": true,
     "bytes": 16269
   },
@@ -13639,7 +13639,7 @@
     "tr": "Minnet",
     "slug": "minnet",
     "rel_path": "assets/cards/duygular/minnet.jpg",
-    "source": "wikipedia:en:Gratitude",
+    "source": "gen3d:fix_emotions_grid_4_",
     "ok": true,
     "bytes": 23425
   },
@@ -13648,7 +13648,7 @@
     "tr": "Özlem",
     "slug": "ozlem",
     "rel_path": "assets/cards/duygular/ozlem.jpg",
-    "source": "wikipedia:tr:Özlem",
+    "source": "gen3d:fix_emotions_grid_2_",
     "ok": true,
     "bytes": 18419
   },
@@ -13666,7 +13666,7 @@
     "tr": "Lambader",
     "slug": "lambader",
     "rel_path": "assets/cards/esyalar/lambader.jpg",
-    "source": "commons:Torchiere",
+    "source": "commons_curated:Floor-to-ceiling lamp with brass pole and glass tube shade.j",
     "ok": true,
     "bytes": 30159
   },
@@ -13675,7 +13675,7 @@
     "tr": "Baharatlık",
     "slug": "baharatlik",
     "rel_path": "assets/cards/esyalar/baharatlik.jpg",
-    "source": "wikipedia:en:Spice",
+    "source": "commons_curated:Kitchen Wall Spice Rack and Old Fire Extinguisher.jpg",
     "ok": true,
     "bytes": 47566
   },
@@ -13702,7 +13702,7 @@
     "tr": "Araştırmacı",
     "slug": "arastirmaci",
     "rel_path": "assets/cards/meslekler/arastirmaci.jpg",
-    "source": "wikipedia:en:Laboratory",
+    "source": "commons_curated:A group of scientists working in a laboratory Esculab.jpg",
     "ok": true,
     "bytes": 38915
   },
@@ -13711,7 +13711,7 @@
     "tr": "Vali",
     "slug": "vali",
     "rel_path": "assets/cards/meslekler/vali.jpg",
-    "source": "wikipedia:en:City hall",
+    "source": "commons_curated:Governor Khyber Pakhtunkhwa, Faisal Karim Kundi.jpg",
     "ok": true,
     "bytes": 28748
   },
@@ -13720,7 +13720,7 @@
     "tr": "Senarist",
     "slug": "senarist",
     "rel_path": "assets/cards/meslekler/senarist.jpg",
-    "source": "wikipedia:en:Typewriter",
+    "source": "commons_exact:Bilal Siddiqi at a launch event for his book, The Stardust A",
     "ok": true,
     "bytes": 29039
   },
@@ -13729,7 +13729,7 @@
     "tr": "Muhasebeci",
     "slug": "muhasebeci",
     "rel_path": "assets/cards/meslekler/muhasebeci.jpg",
-    "source": "wikipedia:en:Abacus",
+    "source": "commons_curated:Accountants by Lai Afong c1880s.jpg",
     "ok": true,
     "bytes": 34745
   },
@@ -13738,7 +13738,7 @@
     "tr": "Asistan",
     "slug": "asistan",
     "rel_path": "assets/cards/meslekler/asistan.jpg",
-    "source": "wikipedia:en:Office",
+    "source": "commons_curated:A busy day in the office 01.jpg",
     "ok": true,
     "bytes": 30624
   },
@@ -13747,7 +13747,7 @@
     "tr": "Boksör",
     "slug": "boksor",
     "rel_path": "assets/cards/meslekler/boksor.jpg",
-    "source": "wikipedia:en:Muhammad Ali",
+    "source": "commons_exact:2011 boxing event in Stožice Arena-Dejan zavec IV.jpg",
     "ok": true,
     "bytes": 17595
   },
@@ -13756,7 +13756,7 @@
     "tr": "Gözlemci",
     "slug": "gozlemci",
     "rel_path": "assets/cards/meslekler/gozlemci.jpg",
-    "source": "wikipedia:en:Binoculars",
+    "source": "commons_exact:NMAAHC_Bird_Walk.jpg",
     "ok": true,
     "bytes": 15120
   },
@@ -13774,7 +13774,7 @@
     "tr": "Kılcal Damar",
     "slug": "kilcal_damar",
     "rel_path": "assets/cards/vucudumuz/kilcal_damar.jpg",
-    "source": "wikipedia:en:Red blood cell",
+    "source": "gen3d:fix_body_grid_2_1798",
     "ok": true,
     "bytes": 10218
   },
@@ -13783,7 +13783,7 @@
     "tr": "Eklem",
     "slug": "eklem",
     "rel_path": "assets/cards/vucudumuz/eklem.jpg",
-    "source": "wikipedia:en:Knee",
+    "source": "gen3d:fix_body_grid_1_1798",
     "ok": true,
     "bytes": 12949
   },
@@ -13792,7 +13792,7 @@
     "tr": "Bağ",
     "slug": "bag",
     "rel_path": "assets/cards/vucudumuz/bag.jpg",
-    "source": "wikipedia:en:Tendon",
+    "source": "gen3d:fix_body_grid_1_1798",
     "ok": true,
     "bytes": 24289
   },
@@ -13801,7 +13801,7 @@
     "tr": "Hücre",
     "slug": "hucre",
     "rel_path": "assets/cards/vucudumuz/hucre.jpg",
-    "source": "wikipedia:en:Eukaryote",
+    "source": "gen3d:fix_body_grid_1_1798",
     "ok": true,
     "bytes": 9662
   },
@@ -13810,7 +13810,7 @@
     "tr": "Nabız",
     "slug": "nabiz",
     "rel_path": "assets/cards/vucudumuz/nabiz.jpg",
-    "source": "wikipedia:en:Stethoscope",
+    "source": "gen3d:fix_body_grid_3_1798",
     "ok": true,
     "bytes": 10990
   },
@@ -13846,7 +13846,7 @@
     "tr": "Enlem",
     "slug": "enlem",
     "rel_path": "assets/cards/bilim_teknoloji/enlem.jpg",
-    "source": "wikipedia:en:Globe",
+    "source": "gen3d:fix_science_grid_1_1",
     "ok": true,
     "bytes": 23454
   },
@@ -13864,7 +13864,7 @@
     "tr": "Cebir",
     "slug": "cebir",
     "rel_path": "assets/cards/bilim_teknoloji/cebir.jpg",
-    "source": "wikipedia:en:Chalkboard",
+    "source": "gen3d:fix_science_grid_1_1",
     "ok": true,
     "bytes": 28008
   },
@@ -13873,7 +13873,7 @@
     "tr": "İstatistik",
     "slug": "istatistik",
     "rel_path": "assets/cards/bilim_teknoloji/istatistik.jpg",
-    "source": "wikipedia:en:Bar chart",
+    "source": "gen3d:fix_science_grid_1_1",
     "ok": true,
     "bytes": 22464
   },
@@ -13891,7 +13891,7 @@
     "tr": "Anka Kuşu",
     "slug": "anka_kusu",
     "rel_path": "assets/cards/legenderis/anka_kusu.jpg",
-    "source": "wikipedia:en:Firebird (Slavic folklore)",
+    "source": "commons_curated:Phoenix-Fabelwesen.jpg",
     "ok": true,
     "bytes": 44848
   },
@@ -13900,7 +13900,7 @@
     "tr": "Chupacabra",
     "slug": "chupacabra",
     "rel_path": "assets/cards/legenderis/chupacabra.jpg",
-    "source": "wikipedia:en:Coyote",
+    "source": "commons_exact:Lycaon Transformed into a Wolf LACMA M.71.76.9.jpg",
     "ok": true,
     "bytes": 21129
   },
@@ -14152,7 +14152,7 @@
     "tr": "Gardırop",
     "slug": "gardirop",
     "rel_path": "assets/cards/esyalar/gardirop.jpg",
-    "source": "wikipedia:en:Closet",
+    "source": "commons_exact:Sliding-wardrobe.jpg",
     "ok": true,
     "bytes": 14037
   },
@@ -14161,7 +14161,7 @@
     "tr": "Ses Teli",
     "slug": "ses_teli",
     "rel_path": "assets/cards/vucudumuz/ses_teli.jpg",
-    "source": "wikipedia:en:Singing",
+    "source": "gen3d:fix_body_grid_2_1798",
     "ok": true,
     "bytes": 26483
   },
@@ -14170,7 +14170,7 @@
     "tr": "Kör Bağırsak",
     "slug": "kor_bagirsak",
     "rel_path": "assets/cards/vucudumuz/kor_bagirsak.jpg",
-    "source": "commons:Appendix (anatomy)",
+    "source": "gen3d:fix_body_grid_2_1798",
     "ok": true,
     "bytes": 34068
   },
@@ -14179,7 +14179,7 @@
     "tr": "Atardamar",
     "slug": "atardamar",
     "rel_path": "assets/cards/vucudumuz/atardamar.jpg",
-    "source": "wikipedia:en:Blood",
+    "source": "gen3d:fix_body_grid_1_1798",
     "ok": true,
     "bytes": 22932
   },
@@ -14188,7 +14188,7 @@
     "tr": "Omur",
     "slug": "omur",
     "rel_path": "assets/cards/vucudumuz/omur.jpg",
-    "source": "wikipedia:en:Human skeleton",
+    "source": "gen3d:fix_body_grid_2_1798",
     "ok": true,
     "bytes": 24945
   },
@@ -14197,7 +14197,7 @@
     "tr": "Kürek Kemiği",
     "slug": "kurek_kemigi",
     "rel_path": "assets/cards/vucudumuz/kurek_kemigi.jpg",
-    "source": "wikipedia:en:Shoulder",
+    "source": "gen3d:fix_body_grid_2_1798",
     "ok": true,
     "bytes": 12738
   },
@@ -14206,7 +14206,7 @@
     "tr": "Hıçkırık",
     "slug": "hickirik",
     "rel_path": "assets/cards/vucudumuz/hickirik.jpg",
-    "source": "wikipedia:en:Chest",
+    "source": "gen3d:fix_body_grid_1_1798",
     "ok": true,
     "bytes": 18739
   },
@@ -14215,7 +14215,7 @@
     "tr": "İşletim Sistemi",
     "slug": "isletim_sistemi",
     "rel_path": "assets/cards/bilim_teknoloji/isletim_sistemi.jpg",
-    "source": "wikipedia:en:Personal computer",
+    "source": "gen3d:fix_science_grid_2_1",
     "ok": true,
     "bytes": 24220
   },
@@ -14242,7 +14242,7 @@
     "tr": "Terk Edilmiş",
     "slug": "terk_edilmis",
     "rel_path": "assets/cards/duygular/terk_edilmis.jpg",
-    "source": "wikipedia:en:Loneliness",
+    "source": "gen3d:fix_emotions_grid_5_",
     "ok": true,
     "bytes": 55668
   },
@@ -14260,7 +14260,7 @@
     "tr": "Kayıtsız",
     "slug": "kayitsiz",
     "rel_path": "assets/cards/duygular/kayitsiz.jpg",
-    "source": "wikipedia:en:Shrug",
+    "source": "gen3d:fix_emotions_grid_4_",
     "ok": true,
     "bytes": 25763
   },
@@ -14269,7 +14269,7 @@
     "tr": "Kararsız",
     "slug": "kararsiz",
     "rel_path": "assets/cards/duygular/kararsiz.jpg",
-    "source": "wikipedia:en:The Thinker",
+    "source": "gen3d:fix_emotions_grid_4_",
     "ok": true,
     "bytes": 28092
   },
@@ -14278,7 +14278,7 @@
     "tr": "Acılı",
     "slug": "acili",
     "rel_path": "assets/cards/duygular/acili.jpg",
-    "source": "wikipedia:en:Pain",
+    "source": "gen3d:fix_emotions_grid_2_",
     "ok": true,
     "bytes": 8156
   },
@@ -14287,7 +14287,7 @@
     "tr": "Gıpta",
     "slug": "gipta",
     "rel_path": "assets/cards/duygular/gipta.jpg",
-    "source": "wikipedia:en:Envy",
+    "source": "gen3d:fix_emotions_grid_3_",
     "ok": true,
     "bytes": 20995
   },
@@ -14305,7 +14305,7 @@
     "tr": "Suçlu",
     "slug": "suclu",
     "rel_path": "assets/cards/duygular/suclu.jpg",
-    "source": "wikipedia:en:Shame",
+    "source": "gen3d:fix_emotions_grid_5_",
     "ok": true,
     "bytes": 16269
   },
@@ -14314,7 +14314,7 @@
     "tr": "İlgisiz",
     "slug": "ilgisiz",
     "rel_path": "assets/cards/duygular/ilgisiz.jpg",
-    "source": "wikipedia:en:Daydreaming",
+    "source": "gen3d:fix_emotions_grid_3_",
     "ok": true,
     "bytes": 14325
   },
@@ -14323,7 +14323,7 @@
     "tr": "Yemek Borusu",
     "slug": "yemek_borusu",
     "rel_path": "assets/cards/vucudumuz/yemek_borusu.jpg",
-    "source": "wikipedia:en:Gastroscopy",
+    "source": "gen3d:fix_body_grid_3_1798",
     "ok": true,
     "bytes": 16158
   },
@@ -14332,7 +14332,7 @@
     "tr": "Nefes",
     "slug": "nefes",
     "rel_path": "assets/cards/vucudumuz/nefes.jpg",
-    "source": "wikipedia:en:Pranayama",
+    "source": "commons_curated:A traveler lost in meditation in Meghalaya.jpg",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Nadishodhana_Pranayama_-_International_Day_of_Yoga_Celebration_-_NCSM_-_Kolkata_2017-06-21_2455.JPG/500px-Nadishodhana_Pranayama_-_International_Day_of_Yoga_Celebration_-_NCSM_-_Kolkata_2017-06-21_2455.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "ok": true,
     "bytes": 26185
