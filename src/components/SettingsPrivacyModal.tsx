@@ -2,8 +2,10 @@ import {
   CheckCircle2,
   Database,
   KeyRound,
+  Music,
   ShieldCheck,
   Sparkles,
+  Volume2,
   X,
 } from 'lucide-react-native';
 import React, { useEffect, useState } from 'react';
@@ -14,6 +16,7 @@ import {
   Pressable,
   ScrollView,
   StyleSheet,
+  Switch,
   Text,
   TextInput,
   View,
@@ -27,7 +30,7 @@ import {
   saveGeminiApiKey,
   saveGeminiProxyUrl,
 } from '../services/configService';
-import { hapticSuccess } from '../utils/haptics';
+import { hapticSelection, hapticSuccess } from '../utils/haptics';
 
 export const SettingsPrivacyModal: React.FC = () => {
   const insets = useSafeAreaInsets();
@@ -38,6 +41,10 @@ export const SettingsPrivacyModal: React.FC = () => {
     isAiReady,
     refreshAiStatus,
     showToast,
+    sfxEnabled,
+    ambientEnabled,
+    toggleSfx,
+    toggleAmbient,
   } = useApp();
 
   const [apiKeyInput, setApiKeyInput] = useState('');
@@ -125,6 +132,88 @@ export const SettingsPrivacyModal: React.FC = () => {
                   Depolama: {isCloudMode ? 'Firebase Bulut' : 'Cihaz İçi (Kalıcı)'}
                 </Text>
               </View>
+            </View>
+          </View>
+
+          {/* Sound & Ambience Settings */}
+          <View style={styles.section}>
+            <View style={styles.sectionTitleRow}>
+              <Music size={18} color={COLORS.purple600} />
+              <Text style={styles.sectionTitle}>Ses ve Ambiyans Ayarları</Text>
+            </View>
+            <Text style={styles.sectionHint}>
+              Kart çevirme efektleri ve her kategoriye özel 18 çevrimdışı ambiyans
+              müziğini dilediğiniz gibi yönetebilirsiniz.
+            </Text>
+
+            <View
+              style={{
+                flexDirection: 'row',
+                alignItems: 'center',
+                justifyContent: 'space-between',
+                backgroundColor: COLORS.surfaceMuted,
+                borderRadius: 16,
+                paddingHorizontal: 14,
+                paddingVertical: 11,
+                borderWidth: 1,
+                borderColor: COLORS.borderLight,
+              }}
+            >
+              <View style={{ flexDirection: 'row', alignItems: 'center', gap: 10, flex: 1 }}>
+                <Volume2 size={19} color={COLORS.indigo600} />
+                <View style={{ flex: 1 }}>
+                  <Text style={{ fontSize: 13.5, fontWeight: '800', color: COLORS.textPrimary }}>
+                    Efekt Sesleri (Kart, Sekme, Oyun)
+                  </Text>
+                  <Text style={{ fontSize: 11.5, fontWeight: '600', color: COLORS.textSubtle }}>
+                    Çevirme, sayfa geçişi ve başarı sesleri
+                  </Text>
+                </View>
+              </View>
+              <Switch
+                value={sfxEnabled}
+                onValueChange={() => {
+                  hapticSelection();
+                  toggleSfx();
+                }}
+                trackColor={{ false: COLORS.border, true: COLORS.indigo500 }}
+                thumbColor="#FFFFFF"
+              />
+            </View>
+
+            <View
+              style={{
+                flexDirection: 'row',
+                alignItems: 'center',
+                justifyContent: 'space-between',
+                backgroundColor: COLORS.surfaceMuted,
+                borderRadius: 16,
+                paddingHorizontal: 14,
+                paddingVertical: 11,
+                borderWidth: 1,
+                borderColor: COLORS.borderLight,
+              }}
+            >
+              <View style={{ flexDirection: 'row', alignItems: 'center', gap: 10, flex: 1 }}>
+                <Music size={19} color={COLORS.purple600} />
+                <View style={{ flex: 1 }}>
+                  <Text style={{ fontSize: 13.5, fontWeight: '800', color: COLORS.textPrimary }}>
+                    Kategori Ambiyans Müziği
+                  </Text>
+                  <Text style={{ fontSize: 11.5, fontWeight: '600', color: COLORS.textSubtle }}>
+                    18 kategoriye özel sakin arka plan sesleri
+                  </Text>
+                </View>
+              </View>
+              <Switch
+                value={ambientEnabled}
+                onValueChange={() => {
+                  hapticSelection();
+                  toggleAmbient();
+                }}
+                trackColor={{ false: COLORS.border, true: COLORS.purple600 }}
+                thumbColor="#FFFFFF"
+              />
             </View>
           </View>
 

@@ -12,7 +12,7 @@ interface TabConfig {
   label: string;
   activeBg: string;
   activeColor: string;
-  renderIcon: (color: string) => React.ReactNode;
+  renderIcon: (color: string, active: boolean) => React.ReactNode;
 }
 
 const TAB_CONFIGS: TabConfig[] = [
@@ -21,41 +21,51 @@ const TAB_CONFIGS: TabConfig[] = [
     label: 'Keşfet',
     activeBg: COLORS.sky50,
     activeColor: COLORS.sky600,
-    renderIcon: (color) => <Search size={22} color={color} strokeWidth={2.3} />,
+    renderIcon: (color, active) => (
+      <Search size={21} color={color} strokeWidth={active ? 2.6 : 2.1} />
+    ),
   },
   {
     name: 'assistant',
     label: 'Asistan',
     activeBg: COLORS.indigo50,
     activeColor: COLORS.indigo600,
-    renderIcon: (color) => <Bot size={22} color={color} strokeWidth={2.3} />,
+    renderIcon: (color, active) => (
+      <Bot size={21} color={color} strokeWidth={active ? 2.6 : 2.1} />
+    ),
   },
   {
     name: 'workshop',
     label: 'Atölye',
     activeBg: COLORS.fuchsia50,
     activeColor: COLORS.fuchsia600,
-    renderIcon: (color) => <Brain size={22} color={color} strokeWidth={2.3} />,
+    renderIcon: (color, active) => (
+      <Brain size={21} color={color} strokeWidth={active ? 2.6 : 2.1} />
+    ),
   },
   {
     name: 'memory',
     label: 'Hafıza',
     activeBg: COLORS.blue50,
     activeColor: COLORS.blue600,
-    renderIcon: (color) => <Database size={22} color={color} strokeWidth={2.3} />,
+    renderIcon: (color, active) => (
+      <Database size={21} color={color} strokeWidth={active ? 2.6 : 2.1} />
+    ),
   },
   {
     name: 'manage',
     label: 'Yönetim',
     activeBg: COLORS.teal50,
     activeColor: COLORS.teal600,
-    renderIcon: (color) => <List size={22} color={color} strokeWidth={2.3} />,
+    renderIcon: (color, active) => (
+      <List size={21} color={color} strokeWidth={active ? 2.6 : 2.1} />
+    ),
   },
 ];
 
 export default function TabsLayout() {
   const insets = useSafeAreaInsets();
-  const { knownCards, isSaving, stopAudio } = useApp();
+  const { knownCards, isSaving, stopAudio, playSfx } = useApp();
 
   return (
     <Tabs
@@ -73,8 +83,8 @@ export default function TabsLayout() {
                 TAB_CONFIGS.find((t) => t.name === route.name) || TAB_CONFIGS[0];
               const isFocused = state.index === index;
               const color = isFocused ? cfg.activeColor : COLORS.textSubtle;
-              const showMemoryDot =
-                route.name === 'memory' && knownCards.length > 0 && !isFocused;
+              const showMemoryCount =
+                route.name === 'memory' && knownCards.length > 0;
 
               return (
                 <Pressable
@@ -87,19 +97,28 @@ export default function TabsLayout() {
                     hapticSelection();
                     stopAudio();
                     if (!isFocused) {
+                      playSfx('tab_switch');
                       navigateToTab(route.key);
                     }
                   }}
-                  style={[
+                  style={({ pressed }) => [
                     styles.tabBtn,
                     isFocused && {
                       backgroundColor: cfg.activeBg,
-                      ...SHADOWS.sm,
                     },
+                    pressed && styles.tabPressed,
                     isSaving && { opacity: 0.5 },
                   ]}
                 >
-                  {cfg.renderIcon(color)}
+                  {isFocused && (
+                    <View
+                      style={[
+                        styles.activeTopIndicator,
+                        { backgroundColor: cfg.activeColor },
+                      ]}
+                    />
+                  )}
+                  {cfg.renderIcon(color, isFocused)}
                   <Text
                     style={[
                       styles.tabLabel,
@@ -110,7 +129,18 @@ export default function TabsLayout() {
                   >
                     {cfg.label}
                   </Text>
-                  {showMemoryDot && <View style={styles.memoryDot} />}
+                  {showMemoryCount && (
+                    <View
+                      style={[
+                        styles.memoryBadge,
+                        isFocused && { backgroundColor: cfg.activeColor },
+                      ]}
+                    >
+                      <Text style={styles.memoryBadgeText}>
+                        {knownCards.length > 99 ? '99+' : knownCards.length}
+                      </Text>
+                    </View>
+                  )}
                 </Pressable>
               );
             })}
@@ -129,10 +159,10 @@ export default function TabsLayout() {
 
 const styles = StyleSheet.create({
   tabBarOuter: {
-    backgroundColor: 'rgba(255,255,255,0.97)',
+    backgroundColor: 'rgba(255,255,255,0.98)',
     borderTopWidth: 1,
     borderTopColor: COLORS.border,
-    paddingTop: 8,
+    paddingTop: 7,
     ...SHADOWS.lg,
   },
   tabBarInner: {
@@ -142,35 +172,56 @@ const styles = StyleSheet.create({
     flexDirection: 'row',
     justifyContent: 'space-between',
     paddingHorizontal: 10,
-    gap: 4,
+    gap: 5,
   },
   tabBtn: {
     flex: 1,
     alignItems: 'center',
     justifyContent: 'center',
-    paddingVertical: 9,
+    paddingTop: 9,
+    paddingBottom: 8,
     borderRadius: 18,
     position: 'relative',
+    overflow: 'visible',
+  },
+  tabPressed: {
+    transform: [{ scale: 0.94 }],
+  },
+  activeTopIndicator: {
+    position: 'absolute',
+    top: 0,
+    width: 22,
+    height: 3,
+    borderBottomLeftRadius: 3,
+    borderBottomRightRadius: 3,
   },
   tabLabel: {
     fontSize: 9.5,
-    fontWeight: '900',
+    fontWeight: '800',
     textTransform: 'uppercase',
-    letterSpacing: 0.5,
-    marginTop: 5,
+    letterSpacing: 0.45,
+    marginTop: 4,
   },
   tabLabelActive: {
     fontWeight: '900',
   },
-  memoryDot: {
+  memoryBadge: {
     position: 'absolute',
-    top: 7,
-    right: 12,
-    width: 9,
-    height: 9,
-    borderRadius: 5,
+    top: 4,
+    right: 6,
+    minWidth: 18,
+    height: 16,
+    paddingHorizontal: 4,
+    borderRadius: 9,
     backgroundColor: COLORS.blue500,
-    borderWidth: 2,
+    borderWidth: 1.5,
     borderColor: '#FFFFFF',
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+  memoryBadgeText: {
+    color: '#FFFFFF',
+    fontSize: 8.5,
+    fontWeight: '900',
   },
 });

@@ -1,10 +1,10 @@
 import { Platform } from 'react-native';
 
 export const COLORS = {
-  background: '#F3F4F6',
+  background: '#F4F6FB',
   surface: '#FFFFFF',
   surfaceMuted: '#F8FAFC',
-  surfaceSubtle: '#F1F5F9',
+  surfaceSubtle: '#EEF2F7',
   border: '#E2E8F0',
   borderLight: '#F1F5F9',
 

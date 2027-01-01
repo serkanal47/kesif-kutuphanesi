@@ -1,3 +1,4 @@
+import { LinearGradient } from 'expo-linear-gradient';
 import {
   BookOpen,
   Globe,
@@ -16,6 +17,7 @@ import {
 } from 'react-native';
 import { COLORS, SHADOWS } from '../constants/theme';
 import { askCharacterQuestion } from '../services/geminiService';
+import { playSfx } from '../services/soundService';
 import { DiscoveryCard, NewDiscoveryCard } from '../types';
 import { hapticLight, hapticSelection } from '../utils/haptics';
 
@@ -35,17 +37,32 @@ const PRESET_QUESTIONS = [
 
 const InfoRow: React.FC<{
   icon: React.ReactNode;
+  iconBg: string;
   rowTitle: string;
   value: string;
   highlight?: boolean;
-}> = ({ icon, rowTitle, value, highlight }) => (
+}> = ({ icon, iconBg, rowTitle, value, highlight }) => (
   <View
     style={[
       styles.infoRow,
       highlight ? styles.infoRowHighlight : styles.infoRowDefault,
     ]}
   >
-    <View style={styles.infoIcon}>{icon}</View>
+    <View
+      style={[
+        styles.infoIcon,
+        {
+          backgroundColor: iconBg,
+          width: 38,
+          height: 38,
+          borderRadius: 12,
+          alignItems: 'center',
+          justifyContent: 'center',
+        },
+      ]}
+    >
+      {icon}
+    </View>
     <View style={styles.infoTextWrap}>
       <Text
         style={[
@@ -82,6 +99,7 @@ export const DetailedCardInfo: React.FC<DetailedCardInfoProps> = React.memo(
 
     const handleAskQuestion = async (question: string) => {
       hapticSelection();
+      playSfx('tap');
       setIsChatting(true);
       setChatQ(question);
       setChatAns(null);
@@ -89,6 +107,7 @@ export const DetailedCardInfo: React.FC<DetailedCardInfoProps> = React.memo(
       try {
         const answer = await askCharacterQuestion(card, question);
         setChatAns(answer);
+        playSfx('category_select');
       } catch (err) {
         if (err instanceof Error && err.message === 'MISSING_API_KEY') {
           setChatAns(
@@ -113,17 +132,17 @@ export const DetailedCardInfo: React.FC<DetailedCardInfoProps> = React.memo(
         <View style={styles.badgeRow}>
           <View style={[styles.badge, styles.badgeTr]}>
             <Text style={[styles.badgeText, styles.badgeTrText]}>
-              TR: {card.name}
+              🇹🇷 {card.name}
             </Text>
           </View>
           <View style={[styles.badge, styles.badgeEn]}>
             <Text style={[styles.badgeText, styles.badgeEnText]}>
-              EN: {card.name_en || 'English'}
+              🇬🇧 {card.name_en || 'English'}
             </Text>
           </View>
           <View style={[styles.badge, styles.badgeKu]}>
             <Text style={[styles.badgeText, styles.badgeKuText]}>
-              KU: {card.name_ku || 'Kurdî'}
+              ☀️ {card.name_ku || 'Kurdî'}
             </Text>
           </View>
         </View>
@@ -131,22 +150,26 @@ export const DetailedCardInfo: React.FC<DetailedCardInfoProps> = React.memo(
         {/* 4 Encyclopedic Info Rows */}
         <View style={styles.infoList}>
           <InfoRow
-            icon={<BookOpen size={22} color={COLORS.sky500} strokeWidth={2.2} />}
+            icon={<BookOpen size={19} color={COLORS.sky600} strokeWidth={2.3} />}
+            iconBg={COLORS.sky100}
             rowTitle="Sınıflandırma / Tür"
             value={clsOrigin}
           />
           <InfoRow
-            icon={<Globe size={22} color={COLORS.sky500} strokeWidth={2.2} />}
+            icon={<Globe size={19} color={COLORS.teal600} strokeWidth={2.3} />}
+            iconBg={COLORS.teal100}
             rowTitle="Konum / İşlev / Görev"
             value={locFunc}
           />
           <InfoRow
-            icon={<Microscope size={22} color={COLORS.sky500} strokeWidth={2.2} />}
+            icon={<Microscope size={19} color={COLORS.indigo600} strokeWidth={2.3} />}
+            iconBg={COLORS.indigo100}
             rowTitle="Belirgin Özellik"
             value={feature}
           />
           <InfoRow
-            icon={<Star size={22} color={COLORS.amber500} strokeWidth={2.2} />}
+            icon={<Star size={19} color={COLORS.amber600} strokeWidth={2.3} />}
+            iconBg={COLORS.amber200}
             rowTitle="Şaşırtıcı Detay"
             value={detail}
             highlight
@@ -159,28 +182,40 @@ export const DetailedCardInfo: React.FC<DetailedCardInfoProps> = React.memo(
           accessibilityLabel={`${card.name} ile ilgili tüm bilgileri sesli olarak dinle`}
           onPress={() => {
             hapticLight();
+            playSfx('tap');
             const fullText = `${card.name}. İngilizcesi: ${card.name_en}. Kürtçesi: ${card.name_ku || 'belirtilmedi'}. Açıklama: ${card.description}. Özellik: ${feature}. Sır: ${detail}`;
             onPlayAudio(fullText, setLocalSpeaking);
           }}
           style={({ pressed }) => [
-            styles.audioBtn,
+            { borderRadius: 18, overflow: 'hidden', ...SHADOWS.sm },
             pressed && styles.pressed,
           ]}
         >
-          {localSpeaking ? (
-            <ActivityIndicator size="small" color={COLORS.sky700} />
-          ) : (
-            <Volume2 size={22} color={COLORS.sky700} strokeWidth={2.3} />
-          )}
-          <Text style={styles.audioBtnText}>
-            {localSpeaking ? 'SESLENDİRİLİYOR...' : 'TÜM BİLGİLERİ SESLİ DİNLE'}
-          </Text>
+          <LinearGradient
+            colors={
+              localSpeaking
+                ? [COLORS.indigo600, COLORS.purple600]
+                : [COLORS.sky500, COLORS.indigo600]
+            }
+            start={{ x: 0, y: 0 }}
+            end={{ x: 1, y: 0 }}
+            style={[styles.audioBtn, { backgroundColor: 'transparent', borderWidth: 0 }]}
+          >
+            {localSpeaking ? (
+              <ActivityIndicator size="small" color="#FFFFFF" />
+            ) : (
+              <Volume2 size={21} color="#FFFFFF" strokeWidth={2.4} />
+            )}
+            <Text style={[styles.audioBtnText, { color: '#FFFFFF' }]}>
+              {localSpeaking ? 'SESLENDİRİLİYOR...' : 'TÜM BİLGİLERİ SESLİ DİNLE'}
+            </Text>
+          </LinearGradient>
         </Pressable>
 
         {/* Character Chat Section */}
         <View style={styles.chatSection}>
           <View style={styles.chatHeader}>
-            <MessageCircle size={18} color={COLORS.textMuted} strokeWidth={2.2} />
+            <MessageCircle size={18} color={COLORS.indigo500} strokeWidth={2.3} />
             <Text style={styles.chatHeaderTitle}>KARAKTERLE KONUŞ & ÖĞREN</Text>
           </View>
 

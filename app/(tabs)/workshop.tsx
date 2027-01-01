@@ -32,7 +32,7 @@ import { hapticError, hapticSelection, hapticSuccess } from '../../src/utils/hap
 import { maskNameInText } from '../../src/utils/text';
 
 export default function WorkshopScreen() {
-  const { knownCards, showToast, playAudio } = useApp();
+  const { knownCards, showToast, playAudio, playSfx } = useApp();
 
   const [magicType, setMagicType] = useState<MagicMode>(null);
   const [isLoading, setIsLoading] = useState(false);
@@ -56,11 +56,13 @@ export default function WorkshopScreen() {
 
   const startTest = (type: QuizType) => {
     if (knownCards.length < 5) {
+      playSfx('wrong');
       showToast('Testleri açmak için en az 5 kelime öğrenmelisin!');
       return;
     }
 
     hapticSelection();
+    playSfx('card_next');
     if (nextTimerRef.current) clearTimeout(nextTimerRef.current);
 
     setIsLoading(true);
@@ -177,18 +179,22 @@ export default function WorkshopScreen() {
     if (correct) {
       setTestScore(nextScore);
       hapticSuccess();
+      playSfx('correct');
       playAudio('Tebrikler, doğru cevap!');
     } else {
       hapticError();
+      playSfx('wrong');
       playAudio('Maalesef yanlış.');
     }
 
     nextTimerRef.current = setTimeout(() => {
       if (testCurrentQuestion < testQuestions.length - 1) {
+        playSfx('card_next');
         setTestCurrentQuestion((prev) => prev + 1);
         setSelectedAnswer(null);
       } else {
         setTestFinished(true);
+        playSfx(nextScore >= 3 ? 'level_up' : 'save_sparkle');
         playAudio(
           `Test bitti! ${testQuestions.length} sorudan ${nextScore} tanesini doğru bildin.`,
         );
@@ -198,11 +204,13 @@ export default function WorkshopScreen() {
 
   const startRiddle = async () => {
     if (knownCards.length < 1) {
+      playSfx('wrong');
       showToast('Bilmece için en az 1 kelime öğrenmelisin!');
       return;
     }
 
     hapticSelection();
+    playSfx('card_next');
     setIsLoading(true);
     setMagicType('riddle');
     setRiddleData(null);
@@ -212,8 +220,10 @@ export default function WorkshopScreen() {
     try {
       const riddleText = await generateRiddleText(targetCard);
       setRiddleData({ text: riddleText, answerCard: targetCard });
+      playSfx('category_select');
     } catch (err) {
       hapticError();
+      playSfx('wrong');
       if (err instanceof Error && err.message === 'MISSING_API_KEY') {
         showToast('Yapay zeka bilmecesi için Ayarlardan API anahtarı eklemelisiniz!');
       } else {

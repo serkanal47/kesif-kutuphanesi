@@ -1,6 +1,9 @@
+import { LinearGradient } from 'expo-linear-gradient';
+import { useFocusEffect } from 'expo-router';
 import {
   CheckCircle2,
-  Microscope,
+  Compass,
+  Sparkles,
   XCircle,
 } from 'lucide-react-native';
 import React, { useCallback, useEffect, useRef, useState } from 'react';
@@ -13,6 +16,7 @@ import {
   View,
 } from 'react-native';
 import { CategoryBar } from '../../src/components/CategoryBar';
+import { CategoryIcon } from '../../src/components/CategoryIcon';
 import { DetailedCardInfo } from '../../src/components/DetailedCardInfo';
 import { ReversibleCard } from '../../src/components/ReversibleCard';
 import { BASE_WORDS } from '../../src/constants/baseWords';
@@ -33,6 +37,9 @@ export default function DiscoveryScreen() {
     isSaving,
     showToast,
     playAudio,
+    ambientEnabled,
+    setActiveAmbientCategory,
+    playSfx,
   } = useApp();
 
   const [currentCategory, setCurrentCategory] = useState<Category>(CATEGORIES[0]);
@@ -41,6 +48,12 @@ export default function DiscoveryScreen() {
   const [isCardFlipped, setIsCardFlipped] = useState(false);
 
   const activeRequestId = useRef(0);
+
+  useFocusEffect(
+    useCallback(() => {
+      setActiveAmbientCategory(currentCategory.id);
+    }, [currentCategory.id, setActiveAmbientCategory]),
+  );
 
   useEffect(() => {
     setIsCardFlipped(false);
@@ -65,6 +78,7 @@ export default function DiscoveryScreen() {
 
       if (availableItems.length === 0) {
         if (reqId === activeRequestId.current) {
+          playSfx('level_up');
           showToast('Tebrikler! Bu kategorideki tüm harika kelimeleri keşfettin!');
           setIsLoading(false);
         }
@@ -85,13 +99,14 @@ export default function DiscoveryScreen() {
           if (autoRetryDepth < 2) {
             generateCard(targetCategory, autoRetryDepth + 1);
           } else {
+            playSfx('wrong');
             showToast('Görsel üretilemedi, lütfen tekrar deneyin!');
             setIsLoading(false);
           }
         }
       }
     },
-    [currentCategory, addedDiscovery, getForbiddenNames, showToast],
+    [currentCategory, addedDiscovery, getForbiddenNames, showToast, playSfx],
   );
 
   const handleKnownPress = async () => {
@@ -107,9 +122,17 @@ export default function DiscoveryScreen() {
   const handleUnknownPress = () => {
     if (isLoading || isSaving) return;
     hapticSelection();
+    playSfx('card_next');
     showToast('Yeni bir kelimeye geçiyoruz! 🚀');
     generateCard(currentCategory);
   };
+
+  const currentProgress = categoryProgresses[currentCategory.id] || {
+    learned: 0,
+    total: 0,
+    percent: 0,
+  };
+  const remainingCount = Math.max(0, currentProgress.total - currentProgress.learned);
 
   return (
     <ScrollView
@@ -117,22 +140,35 @@ export default function DiscoveryScreen() {
       contentContainerStyle={styles.scrollContent}
       showsVerticalScrollIndicator={false}
     >
+      <LinearGradient
+        colors={[`${currentCategory.color}22`, 'transparent']}
+        style={styles.auraBackdrop}
+        pointerEvents="none"
+      />
+
       <View style={styles.maxWidthWrap}>
         <CategoryBar
           selectedCategoryId={currentCategory.id}
           progresses={categoryProgresses}
           disabled={isLoading || isSaving}
+          showAmbientBadge={ambientEnabled}
           onSelect={(cat) => {
             setCurrentCategory(cat);
             setCurrentCard(null);
+            setActiveAmbientCategory(cat.id);
           }}
         />
 
         <View style={styles.cardStage}>
           {isLoading ? (
             <View style={styles.loadingCard}>
-              <View style={styles.loadingSpinnerWrap}>
-                <ActivityIndicator size="large" color={COLORS.sky500} />
+              <View
+                style={[
+                  styles.loadingSpinnerWrap,
+                  { backgroundColor: `${currentCategory.color}18` },
+                ]}
+              >
+                <ActivityIndicator size="large" color={currentCategory.color} />
               </View>
               <Text style={styles.loadingText}>
                 KEŞİF KARTI{'\n'}HAZIRLANIYOR...
@@ -163,7 +199,7 @@ export default function DiscoveryScreen() {
                     pressed && styles.pressed,
                   ]}
                 >
-                  <XCircle size={26} color={COLORS.textMuted} strokeWidth={2.2} />
+                  <XCircle size={24} color={COLORS.textMuted} strokeWidth={2.2} />
                   <Text style={styles.skipBtnText}>GEÇ</Text>
                 </Pressable>
 
@@ -173,19 +209,26 @@ export default function DiscoveryScreen() {
                   disabled={isSaving}
                   onPress={handleKnownPress}
                   style={({ pressed }) => [
-                    styles.saveBtn,
+                    styles.saveBtnOuter,
                     isSaving && styles.disabled,
                     pressed && styles.pressed,
                   ]}
                 >
-                  {isSaving ? (
-                    <ActivityIndicator size="small" color="#FFFFFF" />
-                  ) : (
-                    <CheckCircle2 size={26} color="#FFFFFF" strokeWidth={2.2} />
-                  )}
-                  <Text style={styles.saveBtnText}>
-                    {isSaving ? 'KAYDEDİLİYOR' : 'HAFIZAYA AL'}
-                  </Text>
+                  <LinearGradient
+                    colors={[currentCategory.color, COLORS.indigo600]}
+                    start={{ x: 0, y: 0 }}
+                    end={{ x: 1, y: 1 }}
+                    style={styles.saveBtn}
+                  >
+                    {isSaving ? (
+                      <ActivityIndicator size="small" color="#FFFFFF" />
+                    ) : (
+                      <CheckCircle2 size={24} color="#FFFFFF" strokeWidth={2.3} />
+                    )}
+                    <Text style={styles.saveBtnText}>
+                      {isSaving ? 'KAYDEDİLİYOR' : 'HAFIZAYA AL'}
+                    </Text>
+                  </LinearGradient>
                 </Pressable>
               </View>
             </ReversibleCard>
@@ -195,18 +238,74 @@ export default function DiscoveryScreen() {
               accessibilityLabel={`${currentCategory.name} kategorisinde yeni bir bilgi ara`}
               onPress={() => {
                 hapticLight();
+                playSfx('card_next');
                 generateCard(currentCategory);
               }}
               style={({ pressed }) => [
                 styles.emptyStartBtn,
+                { borderColor: `${currentCategory.color}38` },
                 pressed && styles.pressed,
               ]}
             >
-              <View style={styles.emptyIconCircle}>
-                <Microscope size={64} color={COLORS.sky500} strokeWidth={1.8} />
-              </View>
-              <Text style={styles.emptyTitle}>YENİ KELİME ARA</Text>
-              <Text style={styles.emptyCategoryHint}>{currentCategory.name}</Text>
+              <LinearGradient
+                colors={[`${currentCategory.color}16`, '#FFFFFF', '#FFFFFF']}
+                start={{ x: 0.5, y: 0 }}
+                end={{ x: 0.5, y: 1 }}
+                style={styles.emptyStartInner}
+              >
+                <View
+                  style={[
+                    styles.emptyOrbRing,
+                    { borderColor: `${currentCategory.color}28` },
+                  ]}
+                >
+                  <LinearGradient
+                    colors={[currentCategory.color, COLORS.indigo600]}
+                    start={{ x: 0, y: 0 }}
+                    end={{ x: 1, y: 1 }}
+                    style={styles.emptyIconCircle}
+                  >
+                    <CategoryIcon
+                      categoryId={currentCategory.id}
+                      size={52}
+                      color="#FFFFFF"
+                    />
+                  </LinearGradient>
+                </View>
+
+                <Text style={styles.emptyCategoryTitle}>
+                  {currentCategory.name}
+                </Text>
+
+                <View
+                  style={[
+                    styles.remainingPill,
+                    { backgroundColor: `${currentCategory.color}18` },
+                  ]}
+                >
+                  <Sparkles size={13} color={currentCategory.color} strokeWidth={2.4} />
+                  <Text
+                    style={[
+                      styles.remainingText,
+                      { color: currentCategory.color },
+                    ]}
+                  >
+                    {remainingCount > 0
+                      ? `${remainingCount} kart keşfedilmeyi bekliyor`
+                      : 'Tüm kartlar keşfedildi! 🎉'}
+                  </Text>
+                </View>
+
+                <LinearGradient
+                  colors={[currentCategory.color, COLORS.indigo600]}
+                  start={{ x: 0, y: 0 }}
+                  end={{ x: 1, y: 0 }}
+                  style={styles.ctaPill}
+                >
+                  <Compass size={19} color="#FFFFFF" strokeWidth={2.4} />
+                  <Text style={styles.ctaText}>YENİ KELİME KEŞFET</Text>
+                </LinearGradient>
+              </LinearGradient>
             </Pressable>
           )}
         </View>
@@ -220,61 +319,45 @@ const styles = StyleSheet.create({
     flex: 1,
     backgroundColor: COLORS.background,
   },
+  auraBackdrop: {
+    position: 'absolute',
+    top: 0,
+    left: 0,
+    right: 0,
+    height: 240,
+  },
   scrollContent: {
-    paddingBottom: 32,
+    paddingBottom: 34,
   },
   maxWidthWrap: {
     width: '100%',
     maxWidth: LAYOUT.maxContentWidth,
     alignSelf: 'center',
   },
-  aiHintBanner: {
-    marginHorizontal: 16,
-    marginBottom: 12,
-    backgroundColor: COLORS.indigo50,
-    borderWidth: 1.5,
-    borderColor: COLORS.indigo200,
-    borderRadius: 16,
-    paddingHorizontal: 14,
-    paddingVertical: 10,
-    flexDirection: 'row',
-    alignItems: 'center',
-    gap: 10,
-  },
-  aiHintText: {
-    flex: 1,
-    fontSize: 12,
-    fontWeight: '700',
-    color: COLORS.indigo700,
-    lineHeight: 17,
-  },
   cardStage: {
     paddingHorizontal: 16,
     paddingTop: 4,
-    minHeight: 460,
+    minHeight: 450,
   },
   loadingCard: {
     width: '100%',
-    minHeight: 440,
+    minHeight: 430,
     backgroundColor: COLORS.surface,
     borderRadius: 34,
-    borderWidth: 3,
-    borderStyle: 'dashed',
+    borderWidth: 2,
     borderColor: COLORS.border,
     alignItems: 'center',
     justifyContent: 'center',
     padding: 24,
-    ...SHADOWS.sm,
+    ...SHADOWS.md,
   },
   loadingSpinnerWrap: {
     width: 84,
     height: 84,
     borderRadius: 42,
-    backgroundColor: COLORS.sky50,
     alignItems: 'center',
     justifyContent: 'center',
     marginBottom: 20,
-    ...SHADOWS.sm,
   },
   loadingText: {
     fontSize: 13,
@@ -286,43 +369,75 @@ const styles = StyleSheet.create({
   },
   emptyStartBtn: {
     width: '100%',
-    aspectRatio: 1,
-    maxHeight: 420,
+    minHeight: 410,
+    borderRadius: 36,
+    borderWidth: 2,
+    overflow: 'hidden',
     backgroundColor: COLORS.surface,
-    borderRadius: 38,
-    borderWidth: 3,
-    borderStyle: 'dashed',
-    borderColor: COLORS.border,
+    ...SHADOWS.md,
+  },
+  emptyStartInner: {
+    flex: 1,
+    minHeight: 406,
     alignItems: 'center',
     justifyContent: 'center',
-    padding: 24,
-    ...SHADOWS.sm,
+    padding: 28,
+    gap: 14,
+  },
+  emptyOrbRing: {
+    width: 136,
+    height: 136,
+    borderRadius: 68,
+    borderWidth: 6,
+    alignItems: 'center',
+    justifyContent: 'center',
+    marginBottom: 4,
   },
   emptyIconCircle: {
-    width: 128,
-    height: 128,
-    borderRadius: 64,
-    backgroundColor: COLORS.sky50,
-    borderWidth: 2,
-    borderColor: COLORS.sky100,
+    width: 112,
+    height: 112,
+    borderRadius: 56,
     alignItems: 'center',
     justifyContent: 'center',
-    marginBottom: 20,
+    ...SHADOWS.md,
   },
-  emptyTitle: {
-    fontSize: 22,
+  emptyCategoryTitle: {
+    fontSize: 25,
     fontWeight: '900',
     color: COLORS.textPrimary,
-    letterSpacing: -0.3,
+    letterSpacing: -0.4,
+    textAlign: 'center',
   },
-  emptyCategoryHint: {
-    fontSize: 13,
+  remainingPill: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 6,
+    paddingHorizontal: 14,
+    paddingVertical: 7,
+    borderRadius: 99,
+  },
+  remainingText: {
+    fontSize: 12.5,
     fontWeight: '800',
-    color: COLORS.textSubtle,
-    marginTop: 6,
+  },
+  ctaPill: {
+    marginTop: 8,
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 9,
+    paddingHorizontal: 26,
+    paddingVertical: 15,
+    borderRadius: 99,
+    ...SHADOWS.md,
+  },
+  ctaText: {
+    color: '#FFFFFF',
+    fontSize: 13.5,
+    fontWeight: '900',
+    letterSpacing: 0.9,
   },
   cardName: {
-    fontSize: 32,
+    fontSize: 31,
     fontWeight: '900',
     color: COLORS.textPrimary,
     marginBottom: 12,
@@ -347,7 +462,7 @@ const styles = StyleSheet.create({
     gap: 12,
     marginTop: 22,
     paddingTop: 18,
-    borderTopWidth: 2,
+    borderTopWidth: 1.5,
     borderTopColor: COLORS.borderLight,
   },
   skipBtn: {
@@ -357,7 +472,7 @@ const styles = StyleSheet.create({
     paddingVertical: 15,
     alignItems: 'center',
     justifyContent: 'center',
-    gap: 6,
+    gap: 5,
   },
   skipBtnText: {
     fontSize: 11,
@@ -365,15 +480,18 @@ const styles = StyleSheet.create({
     color: COLORS.textMuted,
     letterSpacing: 1,
   },
+  saveBtnOuter: {
+    flex: 1.35,
+    borderRadius: 20,
+    overflow: 'hidden',
+    ...SHADOWS.md,
+  },
   saveBtn: {
     flex: 1,
-    backgroundColor: COLORS.sky500,
-    borderRadius: 20,
     paddingVertical: 15,
     alignItems: 'center',
     justifyContent: 'center',
-    gap: 6,
-    ...SHADOWS.md,
+    gap: 5,
   },
   saveBtnText: {
     fontSize: 11,

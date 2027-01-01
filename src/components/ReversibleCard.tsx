@@ -8,10 +8,13 @@ import {
   Text,
   View,
 } from 'react-native';
+import { getCategoryById } from '../constants/categories';
 import { COLORS, SHADOWS } from '../constants/theme';
+import { playSfx } from '../services/soundService';
 import { DiscoveryCard, NewDiscoveryCard } from '../types';
 import { hapticLight } from '../utils/haptics';
 import { CardImage } from './CardImage';
+import { CategoryIcon } from './CategoryIcon';
 
 interface ReversibleCardProps {
   card: DiscoveryCard | NewDiscoveryCard;
@@ -32,10 +35,13 @@ export const ReversibleCard: React.FC<ReversibleCardProps> = ({
 }) => {
   const fadeAnim = useRef(new Animated.Value(1)).current;
   const scaleAnim = useRef(new Animated.Value(1)).current;
+  const tiltAnim = useRef(new Animated.Value(0)).current;
+  const catObj = getCategoryById(card.category);
 
   useEffect(() => {
-    fadeAnim.setValue(0.85);
-    scaleAnim.setValue(0.97);
+    fadeAnim.setValue(0.78);
+    scaleAnim.setValue(0.95);
+    tiltAnim.setValue(isFlipped ? -1 : 1);
     Animated.parallel([
       Animated.timing(fadeAnim, {
         toValue: 1,
@@ -45,18 +51,32 @@ export const ReversibleCard: React.FC<ReversibleCardProps> = ({
       Animated.spring(scaleAnim, {
         toValue: 1,
         friction: 7,
-        tension: 90,
+        tension: 85,
+        useNativeDriver: true,
+      }),
+      Animated.spring(tiltAnim, {
+        toValue: 0,
+        friction: 8,
+        tension: 70,
         useNativeDriver: true,
       }),
     ]).start();
-  }, [isFlipped, fadeAnim, scaleAnim]);
+  }, [isFlipped, card.name, fadeAnim, scaleAnim, tiltAnim]);
+
+  const rotateY = tiltAnim.interpolate({
+    inputRange: [-1, 0, 1],
+    outputRange: ['-14deg', '0deg', '14deg'],
+  });
 
   if (!isFlipped) {
     return (
       <Animated.View
         style={[
           styles.frontWrapper,
-          { opacity: fadeAnim, transform: [{ scale: scaleAnim }] },
+          {
+            opacity: fadeAnim,
+            transform: [{ perspective: 1200 }, { rotateY }, { scale: scaleAnim }],
+          },
         ]}
       >
         <Pressable
@@ -64,10 +84,12 @@ export const ReversibleCard: React.FC<ReversibleCardProps> = ({
           accessibilityLabel="Kartı çevirip detayları görmek için dokunun"
           onPress={() => {
             hapticLight();
+            playSfx('card_flip');
             setIsFlipped(true);
           }}
           style={({ pressed }) => [
             styles.frontCard,
+            { borderColor: `${catObj.color}55` },
             pressed && styles.pressedCard,
           ]}
         >
@@ -79,14 +101,27 @@ export const ReversibleCard: React.FC<ReversibleCardProps> = ({
             accessibilityLabel="Keşif Görseli"
           />
 
+          {/* Kategori tema etiketi (kelime adını kesinlikle gizli tutar) */}
+          <View style={styles.frontTopBadge} pointerEvents="none">
+            <View
+              style={[
+                styles.frontCatIconDot,
+                { backgroundColor: catObj.color },
+              ]}
+            >
+              <CategoryIcon categoryId={catObj.id} size={13} color="#FFFFFF" />
+            </View>
+            <Text style={styles.frontCatText}>{catObj.name}</Text>
+          </View>
+
           {/* Ön yüzde isim ve metin gösterilmez; sadece dokunup çevirme ipucu yer alır */}
           <LinearGradient
-            colors={['transparent', 'rgba(0,0,0,0.45)']}
+            colors={['transparent', 'rgba(15, 23, 42, 0.58)']}
             style={styles.frontOverlay}
             pointerEvents="none"
           >
             <View style={styles.hintPill}>
-              <Sparkles size={16} color={COLORS.amber300} strokeWidth={2.4} />
+              <Sparkles size={15} color={COLORS.amber300} strokeWidth={2.5} />
               <Text style={styles.hintText}>DOKUN & KEŞFET</Text>
             </View>
           </LinearGradient>
@@ -100,15 +135,23 @@ export const ReversibleCard: React.FC<ReversibleCardProps> = ({
       accessibilityLabel={`${card.name} Bilgi Kartı`}
       style={[
         styles.backCard,
-        { opacity: fadeAnim, transform: [{ scale: scaleAnim }] },
+        {
+          opacity: fadeAnim,
+          transform: [{ perspective: 1200 }, { rotateY }, { scale: scaleAnim }],
+        },
       ]}
     >
+      <View
+        style={[styles.backAccentStrip, { backgroundColor: catObj.color }]}
+      />
+
       {!disableFlipBack && (
         <Pressable
           accessibilityRole="button"
           accessibilityLabel="Kartı Geri Çevir"
           onPress={() => {
             hapticLight();
+            playSfx('card_flip');
             setIsFlipped(false);
           }}
           style={({ pressed }) => [
@@ -116,7 +159,7 @@ export const ReversibleCard: React.FC<ReversibleCardProps> = ({
             pressed && { opacity: 0.8, transform: [{ scale: 0.94 }] },
           ]}
         >
-          <RefreshCw size={22} color={COLORS.slate700} strokeWidth={2.3} />
+          <RefreshCw size={20} color={COLORS.slate700} strokeWidth={2.4} />
         </Pressable>
       )}
 
@@ -130,6 +173,14 @@ export const ReversibleCard: React.FC<ReversibleCardProps> = ({
           style={styles.backImage}
           accessibilityLabel={card.name}
         />
+        <View style={styles.backCatPill} pointerEvents="none">
+          <View
+            style={[styles.frontCatIconDot, { backgroundColor: catObj.color }]}
+          >
+            <CategoryIcon categoryId={catObj.id} size={12} color="#FFFFFF" />
+          </View>
+          <Text style={styles.backCatPillText}>{catObj.name}</Text>
+        </View>
       </View>
 
       <View style={styles.backBody}>{children}</View>
@@ -148,8 +199,7 @@ const styles = StyleSheet.create({
     backgroundColor: COLORS.slate900,
     borderRadius: 34,
     overflow: 'hidden',
-    borderWidth: 4,
-    borderColor: COLORS.surfaceSubtle,
+    borderWidth: 3.5,
     ...SHADOWS.lg,
   },
   pressedCard: {
@@ -159,12 +209,40 @@ const styles = StyleSheet.create({
     width: '100%',
     height: '100%',
   },
+  frontTopBadge: {
+    position: 'absolute',
+    top: 16,
+    left: 16,
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 7,
+    backgroundColor: 'rgba(15, 23, 42, 0.62)',
+    borderWidth: 1,
+    borderColor: 'rgba(255, 255, 255, 0.22)',
+    paddingLeft: 6,
+    paddingRight: 13,
+    paddingVertical: 5,
+    borderRadius: 99,
+  },
+  frontCatIconDot: {
+    width: 22,
+    height: 22,
+    borderRadius: 11,
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+  frontCatText: {
+    color: '#FFFFFF',
+    fontSize: 11,
+    fontWeight: '900',
+    letterSpacing: 0.4,
+  },
   frontOverlay: {
     position: 'absolute',
     left: 0,
     right: 0,
     bottom: 0,
-    height: 140,
+    height: 148,
     justifyContent: 'flex-end',
     alignItems: 'center',
     paddingBottom: 22,
@@ -173,56 +251,80 @@ const styles = StyleSheet.create({
     flexDirection: 'row',
     alignItems: 'center',
     gap: 8,
-    backgroundColor: 'rgba(15, 23, 42, 0.68)',
-    borderWidth: 1,
-    borderColor: 'rgba(255, 255, 255, 0.25)',
-    paddingHorizontal: 20,
-    paddingVertical: 10,
+    backgroundColor: 'rgba(15, 23, 42, 0.72)',
+    borderWidth: 1.5,
+    borderColor: 'rgba(255, 255, 255, 0.28)',
+    paddingHorizontal: 22,
+    paddingVertical: 11,
     borderRadius: 99,
+    ...SHADOWS.md,
   },
   hintText: {
     color: '#FFFFFF',
     fontSize: 12,
     fontWeight: '900',
-    letterSpacing: 1.1,
+    letterSpacing: 1.2,
   },
   backCard: {
     width: '100%',
     backgroundColor: COLORS.surface,
     borderRadius: 34,
     overflow: 'hidden',
-    borderWidth: 2,
-    borderColor: COLORS.borderLight,
+    borderWidth: 1.5,
+    borderColor: COLORS.border,
     ...SHADOWS.lg,
     position: 'relative',
   },
+  backAccentStrip: {
+    height: 5,
+    width: '100%',
+  },
   flipBackBtn: {
     position: 'absolute',
-    top: 16,
-    left: 16,
+    top: 20,
+    left: 18,
     zIndex: 30,
-    backgroundColor: 'rgba(255,255,255,0.92)',
-    width: 46,
-    height: 46,
-    borderRadius: 16,
+    backgroundColor: 'rgba(255,255,255,0.94)',
+    width: 44,
+    height: 44,
+    borderRadius: 15,
     alignItems: 'center',
     justifyContent: 'center',
     ...SHADOWS.md,
   },
   backImageBox: {
     width: '100%',
-    height: 268,
+    height: 272,
     backgroundColor: COLORS.surfaceSubtle,
     paddingHorizontal: 14,
     paddingTop: 14,
+    position: 'relative',
   },
   backImage: {
     width: '100%',
     height: '100%',
-    borderTopLeftRadius: 24,
-    borderTopRightRadius: 24,
+    borderRadius: 24,
+  },
+  backCatPill: {
+    position: 'absolute',
+    bottom: 12,
+    left: 24,
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 6,
+    backgroundColor: 'rgba(255,255,255,0.94)',
+    paddingLeft: 5,
+    paddingRight: 11,
+    paddingVertical: 4,
+    borderRadius: 99,
+    ...SHADOWS.sm,
+  },
+  backCatPillText: {
+    fontSize: 11,
+    fontWeight: '900',
+    color: COLORS.textPrimary,
   },
   backBody: {
-    padding: 22,
+    padding: 20,
   },
 });

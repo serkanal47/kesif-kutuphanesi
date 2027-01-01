@@ -1,4 +1,5 @@
-import { Bot, CheckCircle2, Send, XCircle } from 'lucide-react-native';
+import { LinearGradient } from 'expo-linear-gradient';
+import { Bot, CheckCircle2, Send, Sparkles, XCircle } from 'lucide-react-native';
 import React, { useEffect, useState } from 'react';
 import {
   ActivityIndicator,
@@ -18,11 +19,14 @@ import { COLORS, LAYOUT, SHADOWS } from '../../src/constants/theme';
 import { useApp } from '../../src/context/AppContext';
 import { generateCustomCardData } from '../../src/services/geminiService';
 import { NewDiscoveryCard } from '../../src/types';
-import { hapticError, hapticLight } from '../../src/utils/haptics';
+import { hapticError, hapticLight, hapticSelection } from '../../src/utils/haptics';
 import { normalizeName } from '../../src/utils/text';
 
+const QUICK_SUGGESTIONS = ['Tiranozor', 'Astronot', 'Gökkuşağı', 'Piramit', 'Kelebek'];
+
 export default function AssistantScreen() {
-  const { knownCards, saveCardToKnown, isSaving, showToast, playAudio } = useApp();
+  const { knownCards, saveCardToKnown, isSaving, showToast, playAudio, playSfx } =
+    useApp();
 
   const [customInput, setCustomInput] = useState('');
   const [customCardData, setCustomCardData] = useState<NewDiscoveryCard | null>(null);
@@ -40,8 +44,10 @@ export default function AssistantScreen() {
     try {
       const card = await generateCustomCardData(targetName);
       setCustomCardData(card);
+      playSfx('card_next');
     } catch (err) {
       hapticError();
+      playSfx('wrong');
       if (err instanceof Error && err.message === 'MISSING_API_KEY') {
         showToast('Özel kart oluşturmak için Ayarlardan API anahtarı eklemelisiniz!');
       } else {
@@ -54,8 +60,8 @@ export default function AssistantScreen() {
     }
   };
 
-  const handleSubmit = (override = false) => {
-    const searchName = customInput.trim();
+  const handleSubmit = (override = false, explicitWord?: string) => {
+    const searchName = (explicitWord ?? customInput).trim();
     if (!searchName) return;
 
     if (!override) {
@@ -72,6 +78,7 @@ export default function AssistantScreen() {
 
     setDuplicateName(null);
     hapticLight();
+    playSfx('tap');
     runCustomGeneration(searchName);
   };
 
@@ -95,19 +102,82 @@ export default function AssistantScreen() {
         keyboardShouldPersistTaps="handled"
         showsVerticalScrollIndicator={false}
       >
+        <LinearGradient
+          colors={[`${COLORS.indigo500}16`, 'transparent']}
+          style={{
+            position: 'absolute',
+            top: 0,
+            left: 0,
+            right: 0,
+            height: 220,
+          }}
+          pointerEvents="none"
+        />
         <View style={styles.maxWidthWrap}>
           {!customCardData && !isLoading ? (
             <View style={styles.formCard}>
-              <View style={styles.botBadge}>
-                <Bot size={46} color={COLORS.indigo500} strokeWidth={2} />
-              </View>
+              <LinearGradient
+                colors={[COLORS.indigo500, COLORS.purple600]}
+                start={{ x: 0, y: 0 }}
+                end={{ x: 1, y: 1 }}
+                style={[styles.botBadge, { borderWidth: 0, ...SHADOWS.md }]}
+              >
+                <Bot size={44} color="#FFFFFF" strokeWidth={2.1} />
+              </LinearGradient>
 
               <View style={styles.textBlock}>
                 <Text style={styles.title}>ÖZEL KEŞİF ASİSTANI</Text>
                 <Text style={styles.subtitle}>
                   Merak ettiğin herhangi bir canlıyı, mesleği, duyguyu veya kavramı
-                  yaz, yapay zeka hemen üç dilli bir kart hazırlasın!
+                  yaz, hemen üç dilli ansiklopedi kartını hazırlayalım!
                 </Text>
+              </View>
+
+              <View
+                style={{
+                  flexDirection: 'row',
+                  flexWrap: 'wrap',
+                  justifyContent: 'center',
+                  gap: 8,
+                  marginBottom: 4,
+                }}
+              >
+                {QUICK_SUGGESTIONS.map((word) => (
+                  <Pressable
+                    key={word}
+                    accessibilityRole="button"
+                    onPress={() => {
+                      hapticSelection();
+                      playSfx('tap');
+                      setCustomInput(word);
+                    }}
+                    style={({ pressed }) => [
+                      {
+                        flexDirection: 'row',
+                        alignItems: 'center',
+                        gap: 5,
+                        backgroundColor: COLORS.indigo50,
+                        borderWidth: 1,
+                        borderColor: COLORS.indigo100,
+                        paddingHorizontal: 11,
+                        paddingVertical: 6,
+                        borderRadius: 99,
+                      },
+                      pressed && styles.pressed,
+                    ]}
+                  >
+                    <Sparkles size={12} color={COLORS.indigo500} />
+                    <Text
+                      style={{
+                        fontSize: 12,
+                        fontWeight: '800',
+                        color: COLORS.indigo700,
+                      }}
+                    >
+                      {word}
+                    </Text>
+                  </Pressable>
+                ))}
               </View>
 
               <View style={styles.inputGroup}>
@@ -144,7 +214,7 @@ export default function AssistantScreen() {
                 <ActivityIndicator size="large" color={COLORS.indigo500} />
               </View>
               <Text style={styles.loadingText}>
-                YAPAY ZEKA{'\n'}ÖZEL KART HAZIRLIYOR...
+                ÖZEL KART{'\n'}HAZIRLANIYOR...
               </Text>
             </View>
           ) : customCardData ? (

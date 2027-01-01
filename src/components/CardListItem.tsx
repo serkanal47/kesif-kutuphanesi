@@ -1,36 +1,54 @@
-import { Trash2 } from 'lucide-react-native';
+import { CheckCircle2, Search, Trash2 } from 'lucide-react-native';
 import React from 'react';
 import { Pressable, StyleSheet, Text, View } from 'react-native';
-import { COLORS, SHADOWS } from '../constants/theme';
+import { COLORS } from '../constants/theme';
+import { playSfx } from '../services/soundService';
 import { hapticLight } from '../utils/haptics';
 
+export const CARD_LIST_ITEM_HEIGHT = 76;
+
 interface CardListItemProps {
+  id: string;
   title: string;
   subtitle: string;
+  accentColor?: string;
   isCustomBadge?: boolean;
-  moveIcon: React.ReactNode;
-  moveLabel: string;
-  onMove: () => void;
-  onDelete: () => void;
+  moveKind: 'toDiscovery' | 'toLearned';
+  onMoveById: (id: string) => void;
+  onDeleteById: (id: string) => void;
   disabled?: boolean;
 }
 
 export const CardListItem: React.FC<CardListItemProps> = React.memo(
   ({
+    id,
     title,
     subtitle,
+    accentColor = COLORS.indigo500,
     isCustomBadge,
-    moveIcon,
-    moveLabel,
-    onMove,
-    onDelete,
+    moveKind,
+    onMoveById,
+    onDeleteById,
     disabled,
   }) => {
+    const moveLabel =
+      moveKind === 'toDiscovery'
+        ? "Keşfedilecekler'e Taşı"
+        : "Öğrenilmişler'e Taşı";
+
     return (
       <View style={styles.row} accessibilityLabel={`${title} kartı`}>
         <View style={styles.left}>
-          <View style={styles.avatar}>
-            <Text style={styles.avatarText}>
+          <View
+            style={[
+              styles.avatar,
+              {
+                backgroundColor: `${accentColor}16`,
+                borderColor: `${accentColor}30`,
+              },
+            ]}
+          >
+            <Text style={[styles.avatarText, { color: accentColor }]}>
               {title ? title.charAt(0).toLocaleUpperCase('tr-TR') : '?'}
             </Text>
           </View>
@@ -60,15 +78,21 @@ export const CardListItem: React.FC<CardListItemProps> = React.memo(
             accessibilityLabel={`${title} ${moveLabel}`}
             onPress={() => {
               hapticLight();
-              onMove();
+              playSfx('tap');
+              onMoveById(id);
             }}
             style={({ pressed }) => [
               styles.moveBtn,
+              moveKind === 'toLearned' && styles.moveBtnLearned,
               disabled && styles.disabled,
               pressed && styles.pressed,
             ]}
           >
-            {moveIcon}
+            {moveKind === 'toDiscovery' ? (
+              <Search size={18} color={COLORS.indigo600} strokeWidth={2.3} />
+            ) : (
+              <CheckCircle2 size={18} color={COLORS.teal600} strokeWidth={2.3} />
+            )}
           </Pressable>
 
           <Pressable
@@ -77,7 +101,8 @@ export const CardListItem: React.FC<CardListItemProps> = React.memo(
             accessibilityLabel={`${title} Tamamen Sil`}
             onPress={() => {
               hapticLight();
-              onDelete();
+              playSfx('tap');
+              onDeleteById(id);
             }}
             style={({ pressed }) => [
               styles.deleteBtn,
@@ -95,16 +120,16 @@ export const CardListItem: React.FC<CardListItemProps> = React.memo(
 
 const styles = StyleSheet.create({
   row: {
+    height: CARD_LIST_ITEM_HEIGHT - 10,
     backgroundColor: COLORS.surface,
-    borderRadius: 20,
-    padding: 13,
+    borderRadius: 18,
+    paddingHorizontal: 12,
     borderWidth: 1,
-    borderColor: COLORS.borderLight,
+    borderColor: COLORS.border,
     flexDirection: 'row',
     alignItems: 'center',
     justifyContent: 'space-between',
     marginBottom: 10,
-    ...SHADOWS.sm,
   },
   left: {
     flex: 1,
@@ -114,17 +139,16 @@ const styles = StyleSheet.create({
     marginRight: 10,
   },
   avatar: {
-    width: 44,
-    height: 44,
+    width: 42,
+    height: 42,
     borderRadius: 14,
-    backgroundColor: COLORS.surfaceSubtle,
+    borderWidth: 1.5,
     alignItems: 'center',
     justifyContent: 'center',
   },
   avatarText: {
     fontSize: 17,
     fontWeight: '900',
-    color: COLORS.textSubtle,
   },
   textWrap: {
     flex: 1,
@@ -136,13 +160,13 @@ const styles = StyleSheet.create({
   },
   title: {
     fontSize: 15,
-    fontWeight: '900',
+    fontWeight: '800',
     color: COLORS.textPrimary,
     flexShrink: 1,
   },
   subtitle: {
     fontSize: 12,
-    fontWeight: '700',
+    fontWeight: '600',
     color: COLORS.textSubtle,
     marginTop: 2,
   },
@@ -162,16 +186,19 @@ const styles = StyleSheet.create({
     gap: 8,
   },
   moveBtn: {
-    width: 44,
-    height: 44,
+    width: 42,
+    height: 42,
     borderRadius: 13,
     backgroundColor: COLORS.indigo50,
     alignItems: 'center',
     justifyContent: 'center',
   },
+  moveBtnLearned: {
+    backgroundColor: COLORS.teal50,
+  },
   deleteBtn: {
-    width: 44,
-    height: 44,
+    width: 42,
+    height: 42,
     borderRadius: 13,
     backgroundColor: COLORS.red50,
     alignItems: 'center',

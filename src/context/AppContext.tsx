@@ -35,6 +35,16 @@ import {
   deleteLocalCardImage,
   persistImageLocally,
 } from '../services/imageService';
+import { AppState } from 'react-native';
+import {
+  handleAppStateAudio,
+  loadSoundPrefs,
+  playSfx as playSoundEffect,
+  saveSoundPrefs,
+  setAmbientCategory,
+  setAmbientDucked,
+  SfxName,
+} from '../services/soundService';
 import { speakTurkish, stopSpeech } from '../services/speechService';
 import {
   loadLocalState,
@@ -106,6 +116,15 @@ interface AppContextValue {
 
   playAudio: (text: string, onSpeakingChange?: (speaking: boolean) => void) => Promise<void>;
   stopAudio: () => Promise<void>;
+
+  sfxEnabled: boolean;
+  ambientEnabled: boolean;
+  activeAmbientCategory: CategoryId | null;
+  toggleSfx: () => void;
+  toggleAmbient: () => void;
+  toggleMasterSound: () => void;
+  setActiveAmbientCategory: (categoryId: CategoryId | null) => void;
+  playSfx: (name: SfxName) => void;
 }
 
 const AppContext = createContext<AppContextValue | null>(null);
@@ -126,6 +145,10 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
   const [showSettings, setShowSettings] = useState(false);
   const [parentalAction, setParentalAction] = useState<ParentalAction>(null);
   const [importPreview, setImportPreview] = useState<ImportPreview | null>(null);
+  const [sfxEnabled, setSfxEnabled] = useState(true);
+  const [ambientEnabled, setAmbientEnabled] = useState(true);
+  const [activeAmbientCategory, setActiveAmbientCategoryState] =
+    useState<CategoryId | null>(null);
 
   const forbiddenBuffer = useRef<Set<string>>(new Set());
   const toastTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
@@ -147,9 +170,20 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
 
   useEffect(() => {
     refreshAiStatus();
+    loadSoundPrefs().then((prefs) => {
+      setSfxEnabled(prefs.sfxEnabled);
+      setAmbientEnabled(prefs.ambientEnabled);
+    });
+
+    const sub = AppState.addEventListener('change', (nextState) => {
+      handleAppStateAudio(nextState === 'active');
+    });
+
     return () => {
+      sub.remove();
       if (toastTimerRef.current) clearTimeout(toastTimerRef.current);
       stopSpeech();
+      handleAppStateAudio(false);
     };
   }, [refreshAiStatus]);
 
@@ -341,8 +375,10 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
 
       if (nextLvl.level > currentLvl.level) {
         showToast(`🌟 TEBRİKLER! Yeni Ünvanın: ${nextLvl.title}`);
+        playSoundEffect('level_up');
       } else {
         showToast(`✨ Bilgilerine eklendi: ${cardToSave.name}`);
+        playSoundEffect('save_sparkle');
       }
       hapticSuccess();
 
@@ -943,6 +979,58 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
     }
   }, [parentalAction]);
 
+  const toggleSfx = useCallback(() => {
+    setSfxEnabled((prev) => {
+      const next = !prev;
+      saveSoundPrefs({ sfxEnabled: next, ambientEnabled });
+      if (next) playSoundEffect('tap');
+      return next;
+    });
+  }, [ambientEnabled]);
+
+  const toggleAmbient = useCallback(() => {
+    setAmbientEnabled((prev) => {
+      const next = !prev;
+      saveSoundPrefs({ sfxEnabled, ambientEnabled: next });
+      return next;
+    });
+  }, [sfxEnabled]);
+
+  const toggleMasterSound = useCallback(() => {
+    const currentlyAnyOn = sfxEnabled || ambientEnabled;
+    const next = !currentlyAnyOn;
+    setSfxEnabled(next);
+    setAmbientEnabled(next);
+    saveSoundPrefs({ sfxEnabled: next, ambientEnabled: next });
+    if (next) {
+      playSoundEffect('category_select');
+    }
+  }, [sfxEnabled, ambientEnabled]);
+
+  const setActiveAmbientCategory = useCallback((categoryId: CategoryId | null) => {
+    setActiveAmbientCategoryState(categoryId);
+    setAmbientCategory(categoryId).catch(() => {});
+  }, []);
+
+  const playSfx = useCallback((name: SfxName) => {
+    playSoundEffect(name).catch(() => {});
+  }, []);
+
+  const playAudioWithDucking = useCallback(
+    async (text: string, onSpeakingChange?: (speaking: boolean) => void) => {
+      await speakTurkish(text, (speaking) => {
+        setAmbientDucked(speaking);
+        onSpeakingChange?.(speaking);
+      });
+    },
+    [],
+  );
+
+  const stopAudioWithDucking = useCallback(async () => {
+    setAmbientDucked(false);
+    await stopSpeech();
+  }, []);
+
   const value = useMemo<AppContextValue>(
     () => ({
       user,
@@ -982,8 +1070,16 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
       handleExportBackup,
       handlePickImportBackup,
       executeImportBackup,
-      playAudio: speakTurkish,
-      stopAudio: stopSpeech,
+      playAudio: playAudioWithDucking,
+      stopAudio: stopAudioWithDucking,
+      sfxEnabled,
+      ambientEnabled,
+      activeAmbientCategory,
+      toggleSfx,
+      toggleAmbient,
+      toggleMasterSound,
+      setActiveAmbientCategory,
+      playSfx,
     }),
     [
       user,
@@ -1019,6 +1115,16 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
       handleExportBackup,
       handlePickImportBackup,
       executeImportBackup,
+      playAudioWithDucking,
+      stopAudioWithDucking,
+      sfxEnabled,
+      ambientEnabled,
+      activeAmbientCategory,
+      toggleSfx,
+      toggleAmbient,
+      toggleMasterSound,
+      setActiveAmbientCategory,
+      playSfx,
     ],
   );
 
