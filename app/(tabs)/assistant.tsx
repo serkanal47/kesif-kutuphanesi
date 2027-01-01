@@ -1,6 +1,7 @@
 import { LinearGradient } from 'expo-linear-gradient';
+import { useFocusEffect } from 'expo-router';
 import { Bot, CheckCircle2, Send, Sparkles, XCircle } from 'lucide-react-native';
-import React, { useEffect, useState } from 'react';
+import React, { useCallback, useEffect, useState } from 'react';
 import {
   ActivityIndicator,
   KeyboardAvoidingView,
@@ -25,8 +26,21 @@ import { normalizeName } from '../../src/utils/text';
 const QUICK_SUGGESTIONS = ['Tiranozor', 'Astronot', 'Gökkuşağı', 'Piramit', 'Kelebek'];
 
 export default function AssistantScreen() {
-  const { knownCards, saveCardToKnown, isSaving, showToast, playAudio, playSfx } =
-    useApp();
+  const {
+    knownCards,
+    saveCardToKnown,
+    isSaving,
+    showToast,
+    playAudio,
+    playSfx,
+    setActiveAmbientCategory,
+  } = useApp();
+
+  useFocusEffect(
+    useCallback(() => {
+      setActiveAmbientCategory(null);
+    }, [setActiveAmbientCategory]),
+  );
 
   const [customInput, setCustomInput] = useState('');
   const [customCardData, setCustomCardData] = useState<NewDiscoveryCard | null>(null);

@@ -1,3 +1,4 @@
+import { useFocusEffect } from 'expo-router';
 import {
   ChevronDown,
   Download,
@@ -54,7 +55,14 @@ export default function ManageScreen() {
     addBulkWordsToDiscovery,
     handleExportBackup,
     handlePickImportBackup,
+    setActiveAmbientCategory,
   } = useApp();
+
+  useFocusEffect(
+    useCallback(() => {
+      setActiveAmbientCategory(null);
+    }, [setActiveAmbientCategory]),
+  );
 
   const [manageTab, setManageTab] = useState<ManageSubTab>('learned');
   const [selectedCategory, setSelectedCategory] = useState<CategoryId>(

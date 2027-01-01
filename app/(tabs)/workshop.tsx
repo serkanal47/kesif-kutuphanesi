@@ -1,4 +1,5 @@
 import { LinearGradient } from 'expo-linear-gradient';
+import { useFocusEffect } from 'expo-router';
 import {
   ArrowLeft,
   Bot,
@@ -12,7 +13,7 @@ import {
   Trophy,
   XCircle,
 } from 'lucide-react-native';
-import React, { useEffect, useRef, useState } from 'react';
+import React, { useCallback, useEffect, useRef, useState } from 'react';
 import {
   ActivityIndicator,
   Pressable,
@@ -32,7 +33,14 @@ import { hapticError, hapticSelection, hapticSuccess } from '../../src/utils/hap
 import { maskNameInText } from '../../src/utils/text';
 
 export default function WorkshopScreen() {
-  const { knownCards, showToast, playAudio, playSfx } = useApp();
+  const { knownCards, showToast, playAudio, playSfx, setActiveAmbientCategory } =
+    useApp();
+
+  useFocusEffect(
+    useCallback(() => {
+      setActiveAmbientCategory(null);
+    }, [setActiveAmbientCategory]),
+  );
 
   const [magicType, setMagicType] = useState<MagicMode>(null);
   const [isLoading, setIsLoading] = useState(false);

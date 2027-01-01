@@ -2,6 +2,7 @@ import * as Speech from 'expo-speech';
 
 let preferredTurkishVoiceId: string | undefined;
 let activeCallbackCleanup: (() => void) | null = null;
+let currentSpokenText: string | null = null;
 
 const resolveTurkishVoice = async (): Promise<string | undefined> => {
   if (preferredTurkishVoiceId) return preferredTurkishVoiceId;
@@ -30,6 +31,7 @@ const resolveTurkishVoice = async (): Promise<string | undefined> => {
 };
 
 export const stopSpeech = async (): Promise<void> => {
+  currentSpokenText = null;
   try {
     await Speech.stop();
   } catch {
@@ -46,36 +48,39 @@ export const speakTurkish = async (
   onSpeakingChange?: (speaking: boolean) => void,
 ): Promise<void> => {
   if (!text || !text.trim()) return;
+  const cleanText = text.replace(/[*_#~`]/g, '').trim();
 
   const isCurrentlySpeaking = await Speech.isSpeakingAsync().catch(() => false);
   if (isCurrentlySpeaking) {
+    const isSameText = currentSpokenText === cleanText;
     await stopSpeech();
-    onSpeakingChange?.(false);
-    return;
+    if (isSameText) {
+      onSpeakingChange?.(false);
+      return;
+    }
   }
 
-  const cleanText = text.replace(/[*_#~`]/g, '').trim();
   const voice = await resolveTurkishVoice();
 
+  currentSpokenText = cleanText;
   onSpeakingChange?.(true);
   activeCallbackCleanup = () => onSpeakingChange?.(false);
+
+  const finish = () => {
+    if (currentSpokenText === cleanText) {
+      currentSpokenText = null;
+      onSpeakingChange?.(false);
+      activeCallbackCleanup = null;
+    }
+  };
 
   Speech.speak(cleanText, {
     language: 'tr-TR',
     rate: 0.95,
     pitch: 1.05,
     voice,
-    onDone: () => {
-      onSpeakingChange?.(false);
-      activeCallbackCleanup = null;
-    },
-    onStopped: () => {
-      onSpeakingChange?.(false);
-      activeCallbackCleanup = null;
-    },
-    onError: () => {
-      onSpeakingChange?.(false);
-      activeCallbackCleanup = null;
-    },
+    onDone: finish,
+    onStopped: finish,
+    onError: finish,
   });
 };

@@ -19,9 +19,9 @@ export interface SoundPrefs {
 }
 
 const PREFS_KEY = '@kesif_sound_prefs_v1';
-const AMBIENT_NORMAL_VOLUME = 0.22;
-const AMBIENT_DUCKED_VOLUME = 0.04;
-const SFX_DEFAULT_VOLUME = 0.62;
+const AMBIENT_NORMAL_VOLUME = 0.19;
+const AMBIENT_DUCKED_VOLUME = 0.03;
+const SFX_DEFAULT_VOLUME = 0.65;
 
 const SFX_SOURCES: Record<SfxName, AudioSource> = {
   tap: require('../../assets/sounds/sfx/tap.m4a'),
@@ -57,14 +57,64 @@ const AMBIENT_SOURCES: Record<CategoryId, AudioSource> = {
 };
 
 let audioModeConfigured = false;
+let prefsLoaded = false;
+let prefsPromise: Promise<SoundPrefs> | null = null;
 let sfxEnabledState = true;
 let ambientEnabledState = true;
 let isAppActive = true;
 let isSpeechDucking = false;
 let activeAmbientCategory: CategoryId | null = null;
+let ambientTransitionToken = 0;
+let fadeTimer: ReturnType<typeof setInterval> | null = null;
 
 const sfxPlayers: Partial<Record<SfxName, AudioPlayer>> = {};
 let ambientPlayer: AudioPlayer | null = null;
+
+const clearFade = () => {
+  if (fadeTimer) {
+    clearInterval(fadeTimer);
+    fadeTimer = null;
+  }
+};
+
+const getTargetAmbientVolume = (): number =>
+  isSpeechDucking ? AMBIENT_DUCKED_VOLUME : AMBIENT_NORMAL_VOLUME;
+
+const fadeAmbientTo = (
+  targetVol: number,
+  durationMs: number,
+  onDone?: () => void,
+) => {
+  clearFade();
+  if (!ambientPlayer) {
+    onDone?.();
+    return;
+  }
+  const steps = Math.max(1, Math.round(durationMs / 30));
+  let startVol = 0;
+  try {
+    startVol = ambientPlayer.volume;
+  } catch {
+    startVol = targetVol;
+  }
+  let step = 0;
+  fadeTimer = setInterval(() => {
+    step += 1;
+    const t = Math.min(1, step / steps);
+    const nextVol = startVol + (targetVol - startVol) * t;
+    try {
+      if (ambientPlayer) {
+        ambientPlayer.volume = Math.max(0, Math.min(1, nextVol));
+      }
+    } catch {
+      // Ignore disposed player
+    }
+    if (step >= steps) {
+      clearFade();
+      onDone?.();
+    }
+  }, 30);
+};
 
 const ensureAudioMode = async (): Promise<void> => {
   if (audioModeConfigured) return;
@@ -81,25 +131,38 @@ const ensureAudioMode = async (): Promise<void> => {
 };
 
 export const loadSoundPrefs = async (): Promise<SoundPrefs> => {
-  try {
-    const raw = await AsyncStorage.getItem(PREFS_KEY);
-    if (raw) {
-      const parsed = JSON.parse(raw) as Partial<SoundPrefs>;
-      sfxEnabledState = parsed.sfxEnabled ?? true;
-      ambientEnabledState = parsed.ambientEnabled ?? true;
-    }
-  } catch {
-    // Use defaults
+  if (prefsLoaded) {
+    return {
+      sfxEnabled: sfxEnabledState,
+      ambientEnabled: ambientEnabledState,
+    };
   }
-  return {
-    sfxEnabled: sfxEnabledState,
-    ambientEnabled: ambientEnabledState,
-  };
+  if (!prefsPromise) {
+    prefsPromise = (async () => {
+      try {
+        const raw = await AsyncStorage.getItem(PREFS_KEY);
+        if (raw) {
+          const parsed = JSON.parse(raw) as Partial<SoundPrefs>;
+          sfxEnabledState = parsed.sfxEnabled ?? true;
+          ambientEnabledState = parsed.ambientEnabled ?? true;
+        }
+      } catch {
+        // Use defaults
+      }
+      prefsLoaded = true;
+      return {
+        sfxEnabled: sfxEnabledState,
+        ambientEnabled: ambientEnabledState,
+      };
+    })();
+  }
+  return prefsPromise;
 };
 
 export const saveSoundPrefs = async (prefs: SoundPrefs): Promise<void> => {
   sfxEnabledState = prefs.sfxEnabled;
   ambientEnabledState = prefs.ambientEnabled;
+  prefsLoaded = true;
   try {
     await AsyncStorage.setItem(PREFS_KEY, JSON.stringify(prefs));
   } catch {
@@ -107,13 +170,17 @@ export const saveSoundPrefs = async (prefs: SoundPrefs): Promise<void> => {
   }
 
   if (!ambientEnabledState) {
-    pauseAmbient();
+    pauseAmbient(true);
   } else if (activeAmbientCategory && isAppActive) {
     await startAmbientForCategory(activeAmbientCategory);
   }
 };
 
-export const playSfx = async (name: SfxName, volume = SFX_DEFAULT_VOLUME): Promise<void> => {
+export const playSfx = async (
+  name: SfxName,
+  volume = SFX_DEFAULT_VOLUME,
+): Promise<void> => {
+  await loadSoundPrefs();
   if (!sfxEnabledState || !isAppActive) return;
   try {
     await ensureAudioMode();
@@ -131,36 +198,43 @@ export const playSfx = async (name: SfxName, volume = SFX_DEFAULT_VOLUME): Promi
   }
 };
 
-const applyAmbientVolume = () => {
-  if (!ambientPlayer) return;
-  try {
-    ambientPlayer.volume = isSpeechDucking
-      ? AMBIENT_DUCKED_VOLUME
-      : AMBIENT_NORMAL_VOLUME;
-  } catch {
-    // Ignore
-  }
-};
-
 const startAmbientForCategory = async (categoryId: CategoryId): Promise<void> => {
+  await loadSoundPrefs();
+  const token = ++ambientTransitionToken;
   if (!ambientEnabledState || !isAppActive) return;
+
   try {
     await ensureAudioMode();
+    if (token !== ambientTransitionToken || !ambientEnabledState || !isAppActive) {
+      return;
+    }
     const src = AMBIENT_SOURCES[categoryId];
     if (!src) return;
 
-    if (!ambientPlayer) {
-      ambientPlayer = createAudioPlayer(src);
-      ambientPlayer.loop = true;
-      applyAmbientVolume();
-      ambientPlayer.play();
-      return;
-    }
+    const beginPlay = () => {
+      if (token !== ambientTransitionToken || !ambientEnabledState || !isAppActive) {
+        return;
+      }
+      try {
+        if (!ambientPlayer) {
+          ambientPlayer = createAudioPlayer(src);
+        } else {
+          ambientPlayer.replace(src);
+        }
+        ambientPlayer.loop = true;
+        ambientPlayer.volume = 0;
+        ambientPlayer.play();
+        fadeAmbientTo(getTargetAmbientVolume(), 360);
+      } catch {
+        // Safe fallback
+      }
+    };
 
-    ambientPlayer.replace(src);
-    ambientPlayer.loop = true;
-    applyAmbientVolume();
-    ambientPlayer.play();
+    if (ambientPlayer && ambientPlayer.playing) {
+      fadeAmbientTo(0, 180, beginPlay);
+    } else {
+      beginPlay();
+    }
   } catch {
     // Safe fallback
   }
@@ -169,38 +243,56 @@ const startAmbientForCategory = async (categoryId: CategoryId): Promise<void> =>
 export const setAmbientCategory = async (
   categoryId: CategoryId | null,
 ): Promise<void> => {
-  if (categoryId === activeAmbientCategory && ambientPlayer?.playing) {
+  await loadSoundPrefs();
+
+  if (categoryId === activeAmbientCategory && categoryId !== null && ambientPlayer?.playing) {
     return;
   }
   activeAmbientCategory = categoryId;
 
   if (!categoryId || !ambientEnabledState || !isAppActive) {
-    pauseAmbient();
+    pauseAmbient(true);
     return;
   }
 
   await startAmbientForCategory(categoryId);
 };
 
-export const pauseAmbient = (): void => {
-  try {
-    if (ambientPlayer) {
-      ambientPlayer.pause();
-    }
-  } catch {
-    // Ignore
+export const pauseAmbient = (smooth = false): void => {
+  ambientTransitionToken += 1;
+  if (!ambientPlayer) {
+    clearFade();
+    return;
   }
+  if (!smooth) {
+    clearFade();
+    try {
+      ambientPlayer.pause();
+    } catch {
+      // Ignore
+    }
+    return;
+  }
+  fadeAmbientTo(0, 200, () => {
+    try {
+      ambientPlayer?.pause();
+    } catch {
+      // Ignore
+    }
+  });
 };
 
 export const setAmbientDucked = (ducked: boolean): void => {
   isSpeechDucking = ducked;
-  applyAmbientVolume();
+  if (ambientPlayer && ambientPlayer.playing && ambientEnabledState && isAppActive) {
+    fadeAmbientTo(getTargetAmbientVolume(), 180);
+  }
 };
 
 export const handleAppStateAudio = (active: boolean): void => {
   isAppActive = active;
   if (!active) {
-    pauseAmbient();
+    pauseAmbient(false);
   } else if (ambientEnabledState && activeAmbientCategory) {
     startAmbientForCategory(activeAmbientCategory).catch(() => {});
   }
