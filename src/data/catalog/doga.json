@@ -960,16 +960,6 @@
     "fascinating_detail": "Sahra Çölü'nden rüzgarla kalkan milyonlarca ton ince mineral parçacığı Atlas Okyanusu'nu aşarak Amazon yağmur ormanlarını doğal gübre gibi besler."
   },
   {
-    "tr": "Fosil",
-    "en": "Fossil",
-    "ku": "Fosîl",
-    "description": "Milyonlarca yıl önce yaşamış dinozorların, deniz canlılarının veya antik bitkilerin tortul kayalar içinde taşlaşarak günümüze kadar korunmuş kalıntı veya ayak izleridir. Dünya'nın eski çağlarının en güçlü kanıtlarıdır.",
-    "classification_or_origin": "Taşlaşmış Tarih Öncesi Kalıntı",
-    "location_or_function": "Tortul kaya katmanlarında geçmiş yaşam formlarının tarihini belgeleme",
-    "distinctive_feature": "Canlının kemik, kabuk veya yaprak dokusu binlerce yıl içinde yer altı mineralleriyle yer değiştirerek tamamen taşa dönüşür.",
-    "fascinating_detail": "Himalaya Dağları'nın en yüksek zirvelerinde bile eski deniz kabuklularının taşlaşmış izleri bulunmuştur; bu da o dağların milyonlarca yıl önce deniz tabanı olduğunu kanıtlar."
-  },
-  {
     "tr": "Kıta",
     "en": "Continent",
     "ku": "Parzemîn",
@@ -990,16 +980,6 @@
     "fascinating_detail": "Endonezya on yedi binden fazla adayı barındıran dünyanın en kalabalık ada zinciri ülkesidir."
   },
   {
-    "tr": "Kumsal",
-    "en": "Sandy beach",
-    "ku": "Perava Xîzî",
-    "description": "Deniz veya göl kıyısında iri taşlar yerine ayaklarımızın altında yumuşacık hissedilen ince kum taneleriyle kaplı geniş kıyı şerididir. Kumdan kaleler yapmak ve deniz kabuğu toplamak için harika bir yerdir.",
-    "classification_or_origin": "Kumlu Kıyı Oluşumu",
-    "location_or_function": "Kıyılarda dalga enerjisini yumuşatma ve deniz kaplumbağalarına yuvalama alanı sunma",
-    "distinctive_feature": "Kayalık kıyılardan farklı olarak rüzgar ve dalgaların binlerce yılda öğüttüğü ince taneli yumuşak bir zeminle örtülüdür.",
-    "fascinating_detail": "Ülkemizdeki Patara ve İztuzu gibi uzun yumuşak kıyılar, nesli tehlike altındaki Caretta caretta kaplumbağalarının her yaz yumurta bıraktığı kutsal yuvalardır."
-  },
-  {
     "tr": "Falez",
     "en": "Sea cliff",
     "ku": "Zinarê Peravê",
@@ -1008,16 +988,6 @@
     "location_or_function": "Yüksek kıyı şeritlerinde denize bakan dik doğal taş duvarlar oluşturma",
     "distinctive_feature": "Denizin hemen kenarından neredeyse dikey biçimde yükselir ve alt kesiminde dalgaların oyduğu küçük oyuklar bulunur.",
     "fascinating_detail": "Antalya'da Düden Çayı bu yüksek kıyı duvarlarından doğrudan Akdeniz'in masmavi sularına dökülerek eşsiz bir deniz şelalesi oluşturur."
-  },
-  {
-    "tr": "Pınar",
-    "en": "Natural spring",
-    "ku": "Kaniya Avê",
-    "description": "Dağ eteklerinden veya kayaların arasından doğal olarak fışkırıp şırıl şırıl akan berrak, serin ve içilebilir tatlı su gözüdür. Doğada yürüyen gezginler ve yaban hayvanları için en temiz su durağıdır.",
-    "classification_or_origin": "Doğal Tatlı Su Gözü",
-    "location_or_function": "Kırsal alanlarda ve dağ yamaçlarında temiz yer altı suyunu yüzeye çıkarma",
-    "distinctive_feature": "İnsan eliyle kuyu kazılmadan toprağın altından kendiliğinden süzülerek çıkan soğuk ve taze su akıntısıdır.",
-    "fascinating_detail": "Kayalık katmanlar doğal bir süzgeç görevi gördüğü için buradan çıkan sular genellikle kristal berraklığında olur ve yıl boyu serinliğini korur."
   },
   {
     "tr": "Zirve",
@@ -1180,16 +1150,6 @@
     "fascinating_detail": "Su içindeki çakıllara çarpıp köpürdükçe havadan bolca oksijen emer ve bu sayede berrak soğuk sularda yaşayan balıklara nefes olur."
   },
   {
-    "tr": "Irmak",
-    "en": "Large river",
-    "ku": "Rûbar",
-    "description": "Çok sayıda dere ve kolun birleşmesiyle büyüyüp yüzlerce hatta binlerce kilometre yol katederek denizlere dökülen çok geniş ve gür akarsudur. Kızılırmak ve Yeşilırmak ülkemizin en tanınmış örneklerindendir.",
-    "classification_or_origin": "Çok Büyük Akarsu Sistemi",
-    "location_or_function": "Geniş havzaların suyunu toplayarak denizlere taşıma ve verimli ovalar oluşturma",
-    "distinctive_feature": "Yatağı çok geniştir, yıl boyunca hiç kurumadan güçlü debisiyle akmaya devam eder.",
-    "fascinating_detail": "Ülkemizin sınırları içinde doğup yine ülkemizden denize dökülen en uzun akarsu olan Kızılırmak, tam 1.355 kilometre yol kat eder."
-  },
-  {
     "tr": "Girdap",
     "en": "Whirlpool",
     "ku": "Gerînek",
@@ -1348,16 +1308,6 @@
     "location_or_function": "Dere yatakları ve sahillerde su geçişini kolaylaştırma ve zemin sağlamlaştırma",
     "distinctive_feature": "İki milimetreden birkaç santimetreye kadar değişen küçük taş kırıntılarının toplu halde oluşturduğu su geçirgen katmandır.",
     "fascinating_detail": "Yağmur suyu bu küçük taşların arasındaki boşluklardan kolayca sızıp yer altına iner; bu yüzden şehir bahçelerinde su birikmesini önlemek için kullanılır."
-  },
-  {
-    "tr": "Çakıl Taşı",
-    "en": "Pebble",
-    "ku": "Kevirê Xîçê",
-    "description": "Nehir akıntılarının veya deniz dalgalarının yüzyıllar boyunca birbirine sürterek tüm keskin köşelerini törpülediği, avuç içine sığan pürüzsüz ve yuvarlak küçük taştır. Islandığında renkleri ve desenleri çok canlı görünür.",
-    "classification_or_origin": "Suyla Yuvarlanmış Küçük Kaya Parçası",
-    "location_or_function": "Sahillerde ve dere kenarlarında pürüzsüz doğal taş çeşitliliği oluşturma",
-    "distinctive_feature": "Kırık kayaların aksine pürüzsüz, oval ve yuvarlak hatlıdır; bu pürüzsüzlüğü suyun içindeki uzun yolculuğuna borçludur.",
-    "fascinating_detail": "Antarktika'da yaşayan Gentoo penguenleri, eşlerine hediye etmek ve yuvalarını inşa etmek için sahildeki en pürüzsüz ve en güzel yuvarlak taşları özenle seçer."
   },
   {
     "tr": "Sarkıt",

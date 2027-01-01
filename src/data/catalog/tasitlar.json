@@ -180,16 +180,6 @@
     "fascinating_detail": "İçindeki gaz havadan hafif olduğu için motorları kapalıyken bile gökyüzünde yavaşça süzülmeye devam edebilir."
   },
   {
-    "tr": "Uzay Mekiği",
-    "en": "Space Shuttle",
-    "ku": "Mekîka fezayê",
-    "description": "Uzay Mekiği, astronotları ve uyduları yörüngeye taşıyıp ardından Dünya'ya tekrar inebilen kanatlı uzay aracıdır. Roket gibi dikey fırlatılır fakat dönüşte pistlere planör gibi iner.",
-    "classification_or_origin": "Tekrar kullanılabilen uzay aracı",
-    "location_or_function": "Dünya ile yörünge arasında astronot ve bilimsel ekipman taşır",
-    "distinctive_feature": "Alt yüzeyi, atmosfere girerken oluşan aşırı sıcaklığa dayanması için binlerce özel seramik karoyla kaplıdır.",
-    "fascinating_detail": "Yörüngeye ulaşmak için fırlatmadan sadece sekiz buçuk dakika sonra saatte yirmi sekiz bin kilometre hıza çıkabilir."
-  },
-  {
     "tr": "Tramvay",
     "en": "Tram",
     "ku": "Tramway",
@@ -370,16 +360,6 @@
     "fascinating_detail": "Hiç yakıt yakmadan sadece rüzgar ve sıcak hava sütunlarıyla tek seferde üç bin kilometreden fazla uçabilen rekor modelleri vardır."
   },
   {
-    "tr": "Balon",
-    "en": "Balloon aircraft",
-    "ku": "Balon",
-    "description": "Balon, havadan daha hafif gaz veya sıcak hava ile şişirilerek gökyüzüne yükselen renkli bir hava aracıdır. Altındaki sepet yolcuları taşırken rüzgarın yönüne doğru huzurla süzülür.",
-    "classification_or_origin": "Havadan hafif hava taşıtı",
-    "location_or_function": "Gökyüzü gezileri ve meteoroloji ölçümleri için kullanılır",
-    "distinctive_feature": "Kanadı veya pervanesi yoktur; yükselmek ve alçalmak için yalnızca içindeki gazın yoğunluğunu değiştirir.",
-    "fascinating_detail": "İnsanların gökyüzüne çıktığı ilk hava aracı 1783 yılında Fransa'da Montgolfier Kardeşler tarafından uçurulmuştur."
-  },
-  {
     "tr": "Paraşüt",
     "en": "Parachute",
     "ku": "Paraşût",
@@ -388,16 +368,6 @@
     "location_or_function": "Hava sporlarında, kurtarma ve uzay kapsülü inişlerinde kullanılır",
     "distinctive_feature": "Çok hafif ama son derece sağlam iplerle bağlı geniş naylon kubbesi, düşüş hızını büyük ölçüde azaltır.",
     "fascinating_detail": "İlk çizimlerinden biri 1485 yılında ünlü sanatçı ve mucit Leonardo da Vinci'nin not defterinde yer almıştır."
-  },
-  {
-    "tr": "Roket",
-    "en": "Rocket",
-    "ku": "Roket",
-    "description": "Roket, çok güçlü yakıtları yakarak ürettiği itme gücüyle Dünya'nın yerçekimini aşıp uzaya çıkabilen taşıttır. Uyduları, uzay sondalarını ve astronotları gökyüzünün ötesine taşır.",
-    "classification_or_origin": "Uzay fırlatma aracı",
-    "location_or_function": "Uyduları yörüngeye yerleştirmek ve uzay keşifleri yapmak için kullanılır",
-    "distinctive_feature": "Kendi oksijenini yanında taşıdığı için havanın bulunmadığı uzay boşluğunda bile motorlarını çalıştırabilir.",
-    "fascinating_detail": "Yükselirken yükünü hafifletmek için yakıtı biten alt kademelerini sırayla ayırır; modern olanlar ise tekrar dikey inebilir."
   },
   {
     "tr": "Scooter",
@@ -750,16 +720,6 @@
     "fascinating_detail": "Sürücülerden farklı olarak yorulmaz, uykusu gelmez ve aynı anda üç yüz altmış derece her yönü birden izleyebilir."
   },
   {
-    "tr": "İtfaiye Kamyonu",
-    "en": "Fire truck",
-    "ku": "Kamyona agirkujiyê",
-    "description": "İtfaiye Kamyonu, büyük yangınlarda ve yüksek binalardaki kurtarma operasyonlarında kullanılan ağır tonajlı özel donanımlı büyük müdahale aracıdır. Dev teleskopik merdiveni ve geniş ekipman dolaplarıyla öne çıkar.",
-    "classification_or_origin": "Ağır kurtarma ve yangın söndürme aracı",
-    "location_or_function": "Büyük afet, yüksek bina kurtarma ve geniş çaplı yangınlarda kullanılır",
-    "distinctive_feature": "Gövdesinin iki yanında dev denge ayakları açılır ve tepesindeki döner platform onlarca metre göğe uzanır.",
-    "fascinating_detail": "Bazı dev modellerin hidrolik merdivenleri otuz katlı bir apartmanın yüksekliğine kadar uzanıp insanları güvenle aşağı indirebilir."
-  },
-  {
     "tr": "Beton Mikseri",
     "en": "Concrete mixer",
     "ku": "Mîksera betonê",
@@ -778,16 +738,6 @@
     "location_or_function": "Arızalı araçları yoldan alıp servise güvenli biçimde ulaştırır",
     "distinctive_feature": "Arkasına eğilip yere inebilen kayar platformu ve halatlı makarasıyla başka bir taşıtı sırtına kolayca yükler.",
     "fascinating_detail": "İlk motorlu kurtarma modeli 1916 yılında bir tamircinin dereye düşen bir aracı çıkarmak için kamyonuna vinç takmasıyla icat edilmiştir."
-  },
-  {
-    "tr": "Dozer",
-    "en": "Crawler dozer",
-    "ku": "Dozer",
-    "description": "Dozer, en zorlu dağ, maden ve inşaat arazilerinde büyük toprak kütlelerini itip düzleştiren ağır paletli iş makinesidir. Güçlü motoru sayesinde dev kayaları bile kolayca hareket ettirebilir.",
-    "classification_or_origin": "Ağır hafriyat iş makinesi",
-    "location_or_function": "Yol açma, baraj inşaatı ve maden sahalarında kazı düzleme yapar",
-    "distinctive_feature": "Kalın çelik paletleri ve ön tarafındaki devasa itme kalkanı en dik yamaçlarda bile güç kaybı yaşamaz.",
-    "fascinating_detail": "Dünyadaki en büyük maden modelleri yüz elli tondan daha ağırdır ve tek başına küçük bir tepeyi saatler içinde düzleyebilir."
   },
   {
     "tr": "Ekskavatör",
@@ -818,16 +768,6 @@
     "location_or_function": "Turistik gökyüzü turları ve festivallerde manzara gezisi için kullanılır",
     "distinctive_feature": "Hasır sepetinin hemen üstündeki brülör alev püskürttüğünde kubbenin içi ısınıp hafiflemesiyle gövdeyi gökyüzüne taşır.",
     "fascinating_detail": "Pilot yön vermek için direksiyon kullanmaz; farklı yüksekliklerde farklı yöne esen rüzgar katmanlarını bularak rotasını seçer."
-  },
-  {
-    "tr": "Uydu",
-    "en": "Artificial satellite",
-    "ku": "Peyk",
-    "description": "Uydu, roketlerle uzaya fırlatılıp Dünya'nın çevresindeki yörüngeye yerleştirilen yüksek teknolojili bir uzay aracıdır. Hava durumunu tahmin etmemize, haritalarda yol bulmamıza ve uzaktan iletişim kurmamıza yardım eder.",
-    "classification_or_origin": "Yörünge uzay aracı",
-    "location_or_function": "Uzayda haberleşme, navigasyon, bilimsel gözlem ve meteoroloji görevi yapar",
-    "distinctive_feature": "İki yanına açılan geniş güneş panelleri sayesinde uzayda yıllarca kendi elektriğini üretebilir.",
-    "fascinating_detail": "İnsan yapımı ilk yörünge aracı Sputnik 1, 1957 yılında fırlatılmış ve sadece bir plaj topu büyüklüğündeydi."
   },
   {
     "tr": "Drone",

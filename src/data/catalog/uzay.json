@@ -200,16 +200,6 @@
     "fascinating_detail": "İçindeki görünür yıldızlar ve gezegenler toplam yapının yalnızca yüzde beşini oluşturur; geri kalanı gizemli karanlık madde ve enerjidir."
   },
   {
-    "tr": "Kozmos",
-    "en": "Cosmos",
-    "ku": "Kozmos",
-    "description": "Kozmos, evreni yalnızca boş bir uzay olarak değil, matematiksel yasalarla işleyen düzenli, uyumlu ve estetik bir bütün olarak anlatan bilim ve felsefe kavramıdır. Yıldızların ve galaksilerin kusursuz ahengini ifade eder.",
-    "classification_or_origin": "Astronomi ve felsefe kavramı, Antik Yunanca kökenli",
-    "location_or_function": "Evrenin düzenli işleyişini ve doğa yasalarının uyumunu tanımlar",
-    "distinctive_feature": "Kaosun tam tersi olarak gök cisimlerinin belirli fizik kuralları ve düzenli yörüngelerle hareket etmesini vurgular.",
-    "fascinating_detail": "Antik Yunancada hem 'düzenli evren' hem de 'süs ve güzellik' anlamına gelir; hatta 'kozmetik' kelimesi de aynı kökten türemiştir."
-  },
-  {
     "tr": "Yörünge",
     "en": "Orbit",
     "ku": "Rêgeh",
@@ -480,10 +470,10 @@
     "fascinating_detail": "Yaygın inanışın aksine gökyüzünün en parlak yıldızı değildir; çıplak gözle görülen en parlak yıldızlar arasında yaklaşık ellinci sıradadır."
   },
   {
-    "tr": "Exoplanet",
+    "tr": "Ötegezegen",
     "en": "Exoplanet",
     "ku": "Gerstêrka Derve",
-    "description": "Exoplanet, Güneş Sistemi'mizin dışında, uzaktaki başka yıldızların etrafında dönen ötegezegenlere verilen bilimsel addır. Bilim insanları uzay teleskoplarıyla bunların arasında Dünya gibi yaşanabilir dünyalar aramaktadır.",
+    "description": "Ötegezegen, Güneş Sistemi'mizin dışında, uzaktaki başka yıldızların etrafında dönen ötegezegenlere verilen bilimsel addır. Bilim insanları uzay teleskoplarıyla bunların arasında Dünya gibi yaşanabilir dünyalar aramaktadır.",
     "classification_or_origin": "Güneş dışı gezegen, ilk kesin keşif 1990'larda yapıldı",
     "location_or_function": "Samanyolu'ndaki diğer yıldızların çevresinde dönen uzak dünyalar",
     "distinctive_feature": "Kendi yıldızının önünden geçerken yıldızın ışığında oluşturduğu minicik kararma ölçülerek keşfedilir.",

@@ -490,16 +490,6 @@
     "fascinating_detail": "Eskiden bu sözcük saraylardaki uzun, aydınlık yürüme koridorları için kullanılırdı; zamanla duvarlarına tablolar asılınca sanat mekanı anlamı kazandı."
   },
   {
-    "tr": "Müze",
-    "en": "Museum",
-    "ku": "Muzexane",
-    "description": "Tarihi eserleri, sanat başyapıtlarını, dinozor fosillerini ve bilimsel keşifleri koruyarak gelecek nesillere aktaran zaman yolculuğu mekanıdır.",
-    "classification_or_origin": "Kültür ve Miras Kurumu",
-    "location_or_function": "İnsanlığın ortak tarihini, sanatını ve doğasını korur, araştırır ve ziyaretçilere eğitici biçimde sunar.",
-    "distinctive_feature": "İçindeki eşyalar çok değerli ve eski olduğu için ısı, nem ve ışık seviyeleri özel cihazlarla özenle dengelenir.",
-    "fascinating_detail": "Kelimenin kökeni Antik Yunan'da sanat ve bilim perileri olan 'Musa'ların tapınağı anlamına gelen 'Mouseion' sözcüğüne dayanır."
-  },
-  {
     "tr": "Edebiyat",
     "en": "Literature",
     "ku": "Wêje",
@@ -690,16 +680,6 @@
     "fascinating_detail": "1800'lerde geliştirilen delikli kartlı desen tezgahları, yüz yıl sonra modern bilgisayarların çalışma mantığına ilham veren ilk adımlardan biri olmuştur."
   },
   {
-    "tr": "Halı",
-    "en": "Carpet",
-    "ku": "Xalîçe",
-    "description": "Tezgahta binlerce yün veya ipek ipliğin tek tek elle düğümlenip kesilmesiyle oluşturulan kalın, yumuşak, sıcak ve desenli yer örtüsüdür.",
-    "classification_or_origin": "Düğümlü Geleneksel Dokuma Sanatı",
-    "location_or_function": "Evlerin zeminini sıcak ve yumuşak tutar, sesi yumuşatır ve üzerindeki sembollerle Anadolu hikayeleri anlatır.",
-    "distinctive_feature": "Düz dokumalardan farklı olarak her sıraya tek tek ilmek düğümlendiği için üzerinde yumuşak, havlı bir tüy tabakası bulunur.",
-    "fascinating_detail": "Sibirya'da buzların içinde donarak korunan 2500 yıllık Pazırık örneği, dünyada bugüne ulaşan en eski düğümlü yer yaygısıdır."
-  },
-  {
     "tr": "Kilim",
     "en": "Kilim (Flatwoven Rug)",
     "ku": "Berik",
@@ -738,16 +718,6 @@
     "location_or_function": "Tarihi yapıların pencerelerinde, kubbelerde ve dekoratif lambalarda güneş ışığını rengarenk tablolara dönüştürür.",
     "distinctive_feature": "Güneş gün içinde hareket ettikçe iç mekana düşen renkli ışık desenleri de canlı bir tablo gibi yer değiştirir.",
     "fascinating_detail": "Cam ustaları erimiş cama minik miktarda metal tozları ekler: örneğin kobalt derin mavi, altın tozu ise parlak yakut kırmızısı cam oluşturur."
-  },
-  {
-    "tr": "Hattat",
-    "en": "Calligrapher",
-    "ku": "Xetat",
-    "description": "Güzel yazı sanatını yıllar süren sabırlı eğitimle ustalaşarak icra eden, kamış kalemle harflere zarafet ve ruh kazandıran sanatçıdır.",
-    "classification_or_origin": "Geleneksel Yazı Sanatçısı",
-    "location_or_function": "Atölyelerde özenli el yazması eserler, sanat levhaları ve mimari yazı tasarımları ortaya koyar.",
-    "distinctive_feature": "Sadece güzel yazmakla kalmaz; kullanacağı kamış kalemin ucunu da özel bıçaklarla kendi eline göre milimetrik açıyla yontar.",
-    "fascinating_detail": "Eskiden bu zanaatı öğrenmek isteyen bir çırak, tek bir harfi ustasının onayını alana kadar aylarca her gün defalarca tekrar çizerek sabır geliştirirdi."
   },
   {
     "tr": "Şövale",

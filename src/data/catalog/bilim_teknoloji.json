@@ -30,26 +30,6 @@
     "fascinating_detail": "Adını binlerce yıl önce insanların üzerine yazı yazdığı ince kil veya taş levhalardan alır."
   },
   {
-    "tr": "Televizyon",
-    "en": "Television",
-    "ku": "Televîzyon",
-    "description": "Uzaklarda çekilen görüntüleri ve sesleri sinyaller aracılığıyla evlerimizdeki ekrana taşıyan yayın cihazıdır. Haberleri, belgeselleri ve çizgi filmleri izlememizi sağlar.",
-    "classification_or_origin": "Görsel-İşitsel Yayın Cihazı",
-    "location_or_function": "Evlerde haber, belgesel ve eğlence yayınlarını görüntüleme",
-    "distinctive_feature": "Saniyede onlarca sabit kareyi art arda göstererek insan gözünde akıcı hareket hissi yaratır.",
-    "fascinating_detail": "İlk yayınlar yalnızca siyah ve beyaz tonlardaydı; renkli yayınların yaygınlaşması ise icadından onlarca yıl sonra gerçekleşti."
-  },
-  {
-    "tr": "Teleskop",
-    "en": "Telescope",
-    "ku": "Teleskop",
-    "description": "Çok uzaktaki yıldızları, gezegenleri ve galaksileri yakından görmemizi sağlayan güçlü bir gözlem aracıdır. Mercekler veya aynalar kullanarak gökyüzünden gelen ışığı toplar.",
-    "classification_or_origin": "Optik Gökbilim Aleti",
-    "location_or_function": "Gözlemevlerinde ve uzay yörüngesinde evreni inceleme",
-    "distinctive_feature": "İnsan gözünün toplayabileceğinden kat kat fazla ışığı odaklayarak sönük gök cisimlerini görünür kılar.",
-    "fascinating_detail": "Galileo Galilei bu aleti 1609 yılında gökyüzüne çevirdiğinde Ay yüzeyindeki kraterleri ve Jüpiter'in dört büyük uydusunu ilk kez keşfetmiştir."
-  },
-  {
     "tr": "Mikroskop",
     "en": "Microscope",
     "ku": "Mîkroskop",
@@ -140,16 +120,6 @@
     "fascinating_detail": "1997 yılında bu teknolojiyle geliştirilen Deep Blue adlı sistem, dünya satranç şampiyonu Garry Kasparov'u yenerek bilim dünyasında büyük yankı uyandırdı."
   },
   {
-    "tr": "Drone",
-    "en": "Unmanned aerial vehicle",
-    "ku": "Dron",
-    "description": "İçinde pilot bulunmadan uzaktan kumandayla veya önceden yüklenen uçuş planıyla havalanabilen insansız hava aracıdır. Doğa çekimleri, haritalama ve arama kurtarma çalışmalarında kullanılır.",
-    "classification_or_origin": "İnsansız Hava Aracı",
-    "location_or_function": "Gökyüzünden görüntüleme, tarım takibi ve acil yardım ulaştırma",
-    "distinctive_feature": "Genellikle dört veya daha fazla pervaneyi farklı hızlarda döndürerek havada sabit asılı kalabilir.",
-    "fascinating_detail": "NASA'nın Ingenuity adlı minik uzay modeli, Mars'ın çok ince atmosferinde uçarak başka bir gezegende motorlu uçuş yapan ilk araç oldu."
-  },
-  {
     "tr": "Uydu",
     "en": "Satellite",
     "ku": "Peyk",
@@ -168,16 +138,6 @@
     "location_or_function": "Tıp, sanayi kesimi, ölçüm ve iletişim sistemlerinde hassas odaklanma",
     "distinctive_feature": "Normal lambaların aksine ışık dalgalarını aynı fazda ve tek doğrultuda yoğunlaştırır.",
     "fascinating_detail": "Bilim insanları bu ışık demetini Ay yüzeyine yerleştirilen özel aynalara gönderip geri dönüş süresini ölçerek Ay'ın uzaklığını milimetrik hassasiyetle hesaplar."
-  },
-  {
-    "tr": "Batarya",
-    "en": "Electric battery",
-    "ku": "Batarya",
-    "description": "Kimyasal enerjiyi depolayıp gerektiğinde elektrik enerjisine dönüştürerek cihazların kablosuz çalışmasını sağlayan güç kaynağıdır. Elektrikli araçlardan taşınabilir cihazlara kadar her yerde enerji sunar.",
-    "classification_or_origin": "Enerji Depolama Birimi",
-    "location_or_function": "Taşınabilir elektronik cihazlara ve elektrikli araçlara elektrik sağlama",
-    "distinctive_feature": "İçindeki artı ve eksi kutuplar arasında elektron akışı oluşturarak elektrik üretir.",
-    "fascinating_detail": "Alessandro Volta, 1800 yılında çinko ve bakır diskleri tuzlu suya batırılmış kartonlarla üst üste dizerek tarihin ilk sürekli elektrik kaynağını yaptı."
   },
   {
     "tr": "Kablo",
@@ -680,16 +640,6 @@
     "fascinating_detail": "Sıfır derece kabul edilen başlangıç çizgisi İngiltere'deki Greenwich Gözlemevi'nden geçer ve ziyaretçiler çizginin iki yanında aynı anda fotoğraf çektirebilir."
   },
   {
-    "tr": "Saat",
-    "en": "Clock",
-    "ku": "Saet",
-    "description": "Zamanın geçişini saniye, dakika ve saat birimleriyle düzenli biçimde ölçüp gösteren alettir. Okula gitmekten roket fırlatmaya kadar günlük yaşamın ritmini düzenler.",
-    "classification_or_origin": "Zaman Ölçme Aleti",
-    "location_or_function": "Evlerde, bileklerde ve laboratuvarlarda zamanı takip etme",
-    "distinctive_feature": "Güneş gölgesinden sarkaçlara, kuvars kristallerinden atom titreşimlerine kadar düzenli ritimlerle zamanı sayar.",
-    "fascinating_detail": "Günümüzdeki en hassas atomik zaman ölçerler, milyarlarca yıl boyunca çalışsalar bile tek bir saniye bile şaşmaz."
-  },
-  {
     "tr": "Takvim",
     "en": "Calendar",
     "ku": "Salname",
@@ -748,16 +698,6 @@
     "location_or_function": "Mühendislik atölyelerinde ve laboratuvarlarda çok ince kalınlıkları ölçme",
     "distinctive_feature": "İnce dişli bir vida mekanizması sayesinde gözle fark edilemeyecek kadar küçük kalınlık farklarını net biçimde gösterir.",
     "fascinating_detail": "Sıradan bir cetvelle ölçemeyeceğimiz tek bir insan saç telinin kalınlığı bu hassas aletle kolayca yaklaşık 0,07 milimetre olarak ölçülebilir."
-  },
-  {
-    "tr": "Işık Yılı",
-    "en": "Light-year",
-    "ku": "Sala Ronahiyê",
-    "description": "Işığın uzay boşluğunda bir yıl boyunca katettiği devasa mesafeyi ifade eden gökbilim uzunluk birimidir. Yıldızlar ve galaksiler arasındaki uzaklıklar kilometreyle yazılamayacak kadar büyük olduğu için kullanılır.",
-    "classification_or_origin": "Astronomik Uzunluk Birimi",
-    "location_or_function": "Gökbilimde yıldızlar ve galaksiler arasındaki devasa mesafeleri ölçme",
-    "distinctive_feature": "Adında zaman sözcüğü geçse de zamanı değil, yaklaşık 9,5 trilyon kilometrelik bir mesafeyi anlatır.",
-    "fascinating_detail": "Güneş'ten sonra bize en yakın yıldız olan Proxima Centauri'den çıkan parlaklık, saniyede 300 bin kilometre hızla bile gezegenimize dört yıldan fazla sürede ulaşır."
   },
   {
     "tr": "Astronomi",

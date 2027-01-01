@@ -33,7 +33,7 @@ const parseBundledUri = (
 };
 
 /**
- * Renders either a 0ms offline tile from our 6x6 sprite-sheet atlas (all 1,593 built-in cards)
+ * Renders either a 0ms offline tile from our 6x6 sprite-sheet atlas (all 1,528 built-in cards)
  * or a standard remote/local-file URI image (for user-created custom AI cards).
  * Uses exact `cover` geometry so square tiles never stretch or bleed adjacent tiles.
  */

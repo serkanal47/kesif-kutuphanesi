@@ -250,16 +250,6 @@
     "fascinating_detail": "Geleneksel denizcilik kuralına göre tehlike anında gemiden herkesin güvenle ayrıldığından emin olmadan kendisi gemiyi terk etmez."
   },
   {
-    "tr": "Astronot",
-    "en": "Astronaut",
-    "ku": "Astronot",
-    "description": "Roketlerle uzaya gidip yerçekimsiz ortamda bilimsel deneyler yapan ve evreni inceleyen kâşiftir. Yıllar süren zorlu fiziksel ve teknik eğitimlerden geçer.",
-    "classification_or_origin": "Uzay Bilimleri ve Keşif Mesleği",
-    "location_or_function": "Uzay istasyonlarında ve uzay araçlarında araştırma ve bakım görevleri yürütür.",
-    "distinctive_feature": "Havasız ve dondurucu boşlukta hayatta kalmak için kendi oksijenini taşıyan basınçlı bir kıyafet giyer.",
-    "fascinating_detail": "Yerçekimi olmadığı için yörüngede omurga esner ve görev süresince boy birkaç santimetre uzayabilir."
-  },
-  {
     "tr": "Bilim İnsanı",
     "en": "Scientist",
     "ku": "Zanyar",
@@ -500,16 +490,6 @@
     "fascinating_detail": "Fransa'nın Paris kentinde her yıl tepsi üzerinde dolu bardaklarla dökmeden hızlı yürüme yarışı düzenlenir."
   },
   {
-    "tr": "Barmen",
-    "en": "Bartender",
-    "ku": "Barmen",
-    "description": "Kafe ve otel tezgâhlarında farklı meyve suları, şuruplar ve buzlarla özenli içecek karışımları hazırlayan servis uzmanıdır. İçeceklerin tadını olduğu kadar görsel sunumunu da dengeler.",
-    "classification_or_origin": "İçecek Hazırlama ve Servis Mesleği",
-    "location_or_function": "Otel, restoran ve kafe içecek tezgâhlarında soğuk ve sıcak karışımlar hazırlar.",
-    "distinctive_feature": "Ölçü kapları ve çalkalama kabıyla ekşi, tatlı ve ferah aromaları tam oranında birleştirir.",
-    "fascinating_detail": "Alkolsüz meyveli ve taze naneli karışımlara dünya genelinde 'mocktail' adı verilir."
-  },
-  {
     "tr": "Kuaför",
     "en": "Hairdresser",
     "ku": "Kuafor",
@@ -620,16 +600,6 @@
     "fascinating_detail": "Dünyanın ilk düzenli basılı haber kâğıtları 1605 yılında Avrupa'da haftalık olarak dağıtılmaya başlamıştır."
   },
   {
-    "tr": "Muhabir",
-    "en": "Reporter",
-    "ku": "Nûçegihan",
-    "description": "Haberin yaşandığı yere bizzat giderek olayları yerinde gözlemleyen ve tanıklarla konuşan saha gazetecisidir. Kimi zaman bir spor salonundan, kimi zaman uzak bir dağ köyünden canlı yayın yapar.",
-    "classification_or_origin": "Basın ve Saha Haberciliği Mesleği",
-    "location_or_function": "Olay yerlerinde mikrofonu ve not defteriyle doğrudan bilgi aktarır.",
-    "distinctive_feature": "Gelişmelerin tam merkezinde bulunarak sıcak bilgileri hızlı ve anlaşılır şekilde stüdyoya ulaştırır.",
-    "fascinating_detail": "Telefon ve internet icat edilmeden önce uzak cephelerden gelen haberler telgraf hatlarıyla veya posta güvercinleriyle merkeze ulaştırılırdı."
-  },
-  {
     "tr": "Sunucu",
     "en": "Television presenter",
     "ku": "Pêşkêşvan",
@@ -638,16 +608,6 @@
     "location_or_function": "Televizyon stüdyolarında ve etkinlik sahnelerinde program akışını yönlendirir.",
     "distinctive_feature": "Canlı yayında beklenmedik bir durum yaşansa bile soğukkanlılığını koruyup sohbeti akıcı sürdürür.",
     "fascinating_detail": "Stüdyoda kulağa takılan minicik gizli kulaklık sayesinde reji odasından sürenin kaç saniye kaldığı anlık olarak bildirilir."
-  },
-  {
-    "tr": "Spiker",
-    "en": "News presenter",
-    "ku": "Bêjer",
-    "description": "Haber bültenlerini veya spor karşılaşmalarını doğru telaffuz, net vurgu ve etkileyici bir ses tonuyla aktaran yayıncıdır. Dilin kurallarını kusursuz kullanmak için özel diksiyon eğitimi alır.",
-    "classification_or_origin": "Radyo ve Televizyon Yayıncılığı",
-    "location_or_function": "Radyo ve televizyon stüdyolarında haber bültenlerini ve maç anlatımlarını seslendirir.",
-    "distinctive_feature": "Hızlı akan cümleleri tek bir heceyi bile yutmadan temiz ve anlaşılır bir tonlamayla okuyabilir.",
-    "fascinating_detail": "Kamera merceğinin önündeki yarı saydam ekrana yansıtılan akan metin, doğrudan izleyicinin gözüne bakarak konuşmayı mümkün kılar."
   },
   {
     "tr": "Çevirmen",
@@ -760,16 +720,6 @@
     "fascinating_detail": "Büyük keşifler ve filmler genellikle tek bir kişinin değil, arka planda titizlikle destek veren yardımcılarla dolu ekiplerin başarısıdır."
   },
   {
-    "tr": "Sekreter",
-    "en": "Secretary",
-    "ku": "Sekreter",
-    "description": "Bir kurumda yazışmaları, randevu takvimlerini, telefonları ve belgeleri düzenli biçimde yöneten ofis görevlisidir. Bilgi akışının karışmadan doğru kişilere ulaşmasını sağlar.",
-    "classification_or_origin": "Büro Yönetimi ve İletişim Mesleği",
-    "location_or_function": "Ofislerde toplantı ayarlar, evrakları dosyalar ve iletişimi koordine eder.",
-    "distinctive_feature": "Karmaşık programları düzenli bir takvime dönüştürerek hiçbir önemli buluşmanın unutulmamasını sağlar.",
-    "fascinating_detail": "Bu kelimenin kökeni Latince 'sır' anlamına gelen 'secretum' sözcüğünden gelir; çünkü eskiden en gizli devlet mektuplarını güvenilir kâtipler yazardı."
-  },
-  {
     "tr": "Güvenlik Görevlisi",
     "en": "Security guard",
     "ku": "Pasevanê ewlehiyê",
@@ -858,16 +808,6 @@
     "location_or_function": "Sahalarda, spor salonlarında ve pistlerde idman yönetir ve strateji kurar.",
     "distinctive_feature": "Her oyuncunun güçlü ve zayıf yönlerini analiz ederek doğru idmanla en iyi performansını ortaya çıkarır.",
     "fascinating_detail": "Saha kenarından verdiği taktikler kadar, sporcular kaybettiğinde onları yeniden motive edebilmesi de büyük başarıların anahtarıdır."
-  },
-  {
-    "tr": "Hakem",
-    "en": "Referee",
-    "ku": "Hakem",
-    "description": "Spor karşılaşmalarında oyunun kurallara uygun, adil ve güvenli biçimde oynanmasını sağlayan tarafsız görevlidir. Düdüğü ve kartlarıyla kararlarını saniyeler içinde verir.",
-    "classification_or_origin": "Spor Yönetimi ve Adalet Mesleği",
-    "location_or_function": "Stadyumlarda, kortlarda ve salonlarda maçları yönetir ve kuralları uygular.",
-    "distinctive_feature": "Tüm heyecanlı tezahüratlara rağmen tarafsız kalır ve hızlı hareketleri anlık olarak değerlendirir.",
-    "fascinating_detail": "Futbolda sarı ve kırmızı kart fikri 1966'da bir trafik ışığından ilham alınarak ortaya çıkmış ve tüm dillerde anlaşılan bir sembol olmuştur."
   },
   {
     "tr": "Sporcu",

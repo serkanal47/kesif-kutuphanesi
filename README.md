@@ -1,6 +1,6 @@
 # Keşif Kütüphanesi (Expo / iOS App Store Edition)
 
-Çocuklar için üç dilli (**Türkçe / İngilizce / Kürtçe-Kurmanci**) interaktif keşif ve bilgi ansiklopedisi uygulaması. Orijinal tek dosyalık prototipin tüm ana yapısı, 18 kategorisi, 1.593 kelimelik sözlüğü ve 5 sekmesi korunarak **Expo Router + TypeScript + iOS App Store uyumlu** modüler bir mobil uygulamaya dönüştürülmüştür.
+Çocuklar için üç dilli (**Türkçe / İngilizce / Kürtçe-Kurmanci**) interaktif keşif ve bilgi ansiklopedisi uygulaması. Orijinal tek dosyalık prototipin tüm ana yapısı, 18 kategorisi, 1.528 kelimelik sözlüğü ve 5 sekmesi korunarak **Expo Router + TypeScript + iOS App Store uyumlu** modüler bir mobil uygulamaya dönüştürülmüştür.
 
 ---
 
@@ -57,7 +57,7 @@ kesif-kutuphanesi/
 │       └── manage.tsx          # 5. Yönetim (Öğrenilmişler / Keşfedilecekler / Yedekle-Yükle)
 ├── src/
 │   ├── types/                  # TypeScript veri modelleri
-│   ├── constants/              # Tema, 18 kategori, seviyeler ve 1.593 temel kelime
+│   ├── constants/              # Tema, 18 kategori, seviyeler ve 1.528 temel kelime
 │   ├── services/               # Gemini AI, yerel AsyncStorage, Firebase, native TTS, sıkıştırma, yedekleme
 │   ├── context/                # Merkezi uygulama durumu (AppContext)
 │   ├── components/             # Tekrar kullanılabilir native bileşenler & Ebeveyn Kilidi

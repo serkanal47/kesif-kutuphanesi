@@ -198,7 +198,7 @@ export const generateDiscoveryCard = async (
   seed: WordSeed,
   targetCategory: Category,
 ): Promise<NewDiscoveryCard> => {
-  // 1. OFFLINE-FIRST: Check built-in 1,593-card trilingual encyclopedia catalog (0ms!)
+  // 1. OFFLINE-FIRST: Check built-in 1,528-card trilingual encyclopedia catalog (0ms!)
   const offlineEntry = getOfflineCard(targetCategory.id, seed.tr);
   if (offlineEntry) {
     const imageUrl = await resolveCardImage({

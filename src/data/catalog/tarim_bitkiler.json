@@ -210,26 +210,6 @@
     "fascinating_detail": "Antik Mısır'da firavunların sarıldığı ince kumaşların neredeyse tamamı bu bitkinin gövde liflerinden dokunmuştur."
   },
   {
-    "tr": "Kenevir",
-    "en": "Hemp",
-    "ku": "Kinif",
-    "description": "Kenevir, çok hızlı büyüyen ve gövdesinden son derece sağlam lifler elde edilen eski bir endüstriyel tarım bitkisidir. Lifleri halat, çuval, kağıt ve çevre dostu kumaş yapımında kullanılır.",
-    "classification_or_origin": "Kendirgiller familyası, Orta Asya kökenli lif bitkisi",
-    "location_or_function": "Dayanıklı halat, yelken bezi, kağıt ve ekolojik yapı malzemesi üretiminde kullanılır",
-    "distinctive_feature": "El parmaklarını andıran tırtıklı yaprakları ve birkaç ayda iki metreyi aşan lifli uzun gövdesi vardır.",
-    "fascinating_detail": "Tarihteki ilk gemi yelkenlerinin, denizci halatlarının ve bazı eski kağıtların yapımında bu bitkinin güçlü lifleri kullanılmıştır."
-  },
-  {
-    "tr": "Tütün",
-    "en": "Tobacco plant",
-    "ku": "Titûn",
-    "description": "Tütün, sıcak iklimlerde tarımı yapılan, geniş ve yapışkan yapraklı bir bitkidir. Yapraklarında bulunan nikotin maddesi insan sağlığına, özellikle de akciğerlere ve kalbe ciddi zarar verir.",
-    "classification_or_origin": "Patlıcangiller familyası, Amerika kıtası kökenli bitki",
-    "location_or_function": "Geniş yaprakları kurutularak sanayide işlenir ancak tüketimi sağlığa zararlıdır",
-    "distinctive_feature": "İri, geniş ve hafif tüylü yeşil yaprakları ile borazan biçimli pembe-beyaz çiçekleri vardır.",
-    "fascinating_detail": "Doğada kendi yapraklarını böceklerin yemesinden korumak için acı ve zehirli bir savunma maddesi olan nikotini üretir."
-  },
-  {
     "tr": "Şeker Pancarı",
     "en": "Sugar beet",
     "ku": "Silqê şekir",
@@ -348,26 +328,6 @@
     "location_or_function": "Yaz bahçelerinde ve uzun boylu çiçek aranjmanlarında kullanılır",
     "distinctive_feature": "Uzun dik gövdesinin tek bir yanında alttan üste doğru sırayla açan büyük çiçekler dizilir.",
     "fascinating_detail": "Adı Latincede 'küçük kılıç' anlamına gelir çünkü yaprakları tıpkı eski Romalıların kısa kılıçlarına benzer."
-  },
-  {
-    "tr": "Sarmaşık",
-    "en": "Ivy",
-    "ku": "Lavlavk",
-    "description": "Sarmaşık, duvarlara, çitlere ve ağaç gövdelerine tutunarak yukarı doğru tırmanan yeşil bir bitkidir. Yaz kış yapraklarını dökmeden yapıları yemyeşil bir örtü gibi kaplar.",
-    "classification_or_origin": "Sarmaşıkgiller familyası, Avrupa ve Asya kökenli tırmanıcı bitki",
-    "location_or_function": "Bahçe duvarlarını süsler, kuşlara ve böceklere doğal sığınak sağlar",
-    "distinctive_feature": "Gövdesinden çıkan minik tutunma kökleri sayesinde dik duvarlara bile kolayca yapışıp tırmanabilir.",
-    "fascinating_detail": "Binaların dış duvarlarını örttüğünde yazın serinlik, kışın ise yalıtım sağlayarak doğal bir battaniye görevi görür."
-  },
-  {
-    "tr": "Yosun",
-    "en": "Moss",
-    "ku": "Kevz",
-    "description": "Yosun, nemli ormanlarda taşların, toprağın ve ağaç gövdelerinin üzerini yumuşacık yeşil bir halı gibi kaplayan minik bir bitkidir. Çiçeği ve gerçek kökü olmadan sporlarla çoğalır.",
-    "classification_or_origin": "Karayosunları bölümü, dünyanın en eski kara bitkilerinden",
-    "location_or_function": "Nemli orman tabanlarında suyu tutar ve toprağın aşınmasını önler",
-    "distinctive_feature": "Kökleri yerine ince tutunma iplikçikleri bulunur ve suyunu doğrudan yaprakçıklarıyla emer.",
-    "fascinating_detail": "Kuzey Yarımküre'deki ormanlarda genellikle ağaçların daha nemli ve gölge olan kuzey yüzünde büyüyerek yön bulmaya yardım eder."
   },
   {
     "tr": "Mantar",

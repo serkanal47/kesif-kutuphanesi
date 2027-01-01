@@ -150,16 +150,6 @@
     "fascinating_detail": "Paris'teki Louvre o kadar devasa bir koleksiyona sahiptir ki her bir eserin önünde sadece otuz saniye dursan tümünü görmek yüz günden fazla sürer."
   },
   {
-    "tr": "Tiyatro Binası",
-    "en": "Theater",
-    "ku": "Avahiya şanoyê",
-    "description": "Tiyatro Binası, oyuncuların sahnede canlı olarak hikayeler canlandırdığı ve izleyicilerin alkışlarıyla sanatla buluştuğu gösteri yapısıdır. Perde açıldığında sahnede bambaşka dünyalar canlanır.",
-    "classification_or_origin": "Sahne sanatları yapısı",
-    "location_or_function": "Canlı oyunların, müzikallerin ve çocuk gösterilerinin sahnelenmesini sağlar",
-    "distinctive_feature": "Arkadaki izleyicilerin de sahneyi rahat görebilmesi için koltuklar arkaya doğru yükselen eğimli bir düzende sıralanır.",
-    "fascinating_detail": "Eski Yunan ve Roma'daki taş açık hava sahneleri o kadar kusursuz akustikle yapılmıştır ki sahnede yere düşen bir madeni paranın sesi en üst sıradan duyulabilir."
-  },
-  {
     "tr": "Stadyum",
     "en": "Stadium",
     "ku": "Stadyûm",
@@ -238,16 +228,6 @@
     "location_or_function": "Mevsim dışında sebze, meyve ve süs bitkileri yetiştirmek için kullanılır",
     "distinctive_feature": "Güneş ışınlarının tamamını geçiren şeffaf tavan ve duvarlarıyla içeride kontrollü ılık ve nemli bir iklim oluşturur.",
     "fascinating_detail": "İlk örnekleri neredeyse iki bin yıl önce Roma döneminde kışın bile taze salatalık yemek isteyen imparator için şeffaf mika taşlarıyla yapılmıştır."
-  },
-  {
-    "tr": "Gözlemevi",
-    "en": "Observatory",
-    "ku": "Çavdêrgeh",
-    "description": "Gözlemevi, gökbilimcilerin dev teleskoplarla yıldızları, gezegenleri ve uzak galaksileri incelediği bilimsel araştırma binasıdır. Genellikle şehir ışıklarından uzak yüksek dağ zirvelerine kurulur.",
-    "classification_or_origin": "Astronomi araştırma yapısı",
-    "location_or_function": "Yüksek ve karanlık zirvelerde uzay cisimlerini gözlemlemek için kullanılır",
-    "distinctive_feature": "Kendi ekseninde dönebilen ve ortadan ikiye açılan yuvarlak metal kubbesinin içinden dev teleskop gökyüzüne bakar.",
-    "fascinating_detail": "Türkiye'nin en büyük ulusal gökyüzü araştırma merkezlerinden biri Antalya'da iki bin beş yüz metre yükseklikteki Bakırlıtepe'de kuruludur."
   },
   {
     "tr": "Baraj",
@@ -520,26 +500,6 @@
     "fascinating_detail": "Simgesi olan gözleri bağlı terazi figürü, karar verilirken kişilerin kimliğine değil yalnızca gerçeğe ve hakkaniyete bakılması gerektiğini anlatır."
   },
   {
-    "tr": "Cezaevi",
-    "en": "Prison",
-    "ku": "Girtîgeh",
-    "description": "Cezaevi, yasalara aykırı ciddi suçlar işlediği mahkeme kararıyla belirlenen kişilerin belirli bir süre kaldığı yüksek güvenlikli devlet kurumudur. İçinde eğitim ve meslek kazandırma atölyeleri de bulunabilir.",
-    "classification_or_origin": "Yüksek güvenlikli kamu kurumu",
-    "location_or_function": "Mahkeme kararlarının uygulanması ve toplumsal düzenin korunması için kullanılır",
-    "distinctive_feature": "Yüksek çevre duvarları, gözetleme kuleleri ve sıkı kontrollü giriş çıkış kapılarıyla çevrilidir.",
-    "fascinating_detail": "Tarihi örneklerden biri olan Sinop'taki eski taş yapı, bugün artık kapatılmış olup ziyaretçilerin gezebildiği bir kültür müzesine dönüştürülmüştür."
-  },
-  {
-    "tr": "Mezarlık",
-    "en": "Cemetery",
-    "ku": "Goristan",
-    "description": "Mezarlık, hayatını kaybetmiş insanların saygıyla defnedildiği ve sevdiklerinin onları çiçeklerle anmak için ziyaret ettiği sessiz, ağaçlık ve huzurlu alandır. Eski taşları tarihe ışık tutan önemli belgeler taşır.",
-    "classification_or_origin": "Anma ve defin alanı",
-    "location_or_function": "Vefat eden kişilerin anısını yaşatmak ve saygıyla ziyaret etmek için ayrılır",
-    "distinctive_feature": "Genellikle uzun selvi ağaçlarının gölgesinde sıralanmış yazılı taşlar ve sakin yürüyüş yollarıyla kaplıdır.",
-    "fascinating_detail": "Bitlis'in Ahlat ilçesindeki bin yıllık Selçuklu taşları, dört metreyi bulan boyları ve ince desenleriyle açık hava sanat müzesi olarak UNESCO listesindedir."
-  },
-  {
     "tr": "Park",
     "en": "Park",
     "ku": "Park",
@@ -678,16 +638,6 @@
     "location_or_function": "Özel kurumlarda veya kırsal noktalarda küçük grupların ibadeti için kullanılır",
     "distinctive_feature": "Küçük boyutlu tek bir salondan oluşur ve büyük katedrallere göre çok daha sade, samimi bir iç atmosfere sahiptir.",
     "fascinating_detail": "Vatikan'daki ünlü Sistina yapısı küçük ölçülerine rağmen tavanı Michelangelo'nun dört yılda boyadığı eşsiz fresklerle tüm dünyada tanınır."
-  },
-  {
-    "tr": "Şelale Binası",
-    "en": "Fallingwater",
-    "ku": "Avahiya şelaleyê",
-    "description": "Şelale Binası, ünlü mimar Frank Lloyd Wright tarafından doğayla tam uyum içinde, doğrudan akan bir çağlayanın tam üzerine inşa edilen dünyaca meşhur modern mimari eseridir. Su sesini evin yaşamının bir parçası haline getirir.",
-    "classification_or_origin": "Ünlü modern organik mimari eseri",
-    "location_or_function": "Doğayla iç içe konut olarak tasarlanmış, günümüzde mimarlık müzesi olarak gezilmektedir",
-    "distinctive_feature": "Kat kat ileri uzanan geniş beton terasları, altından akan doğal su çağlayanının tam üstünde havada asılı duruyormuş gibi görünür.",
-    "fascinating_detail": "Mimar bu evi 1935'te tasarlarken evin oturma odasına akan doğal kayayı kırmak yerine doğrudan şömine zemininin bir parçası olarak bırakmıştır."
   },
   {
     "tr": "Viyadük",

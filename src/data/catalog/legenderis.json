@@ -100,16 +100,6 @@
     "fascinating_detail": "En eski anlatılardan biri iki bin yıl önce Antik Yunan'da Arkadya Kralı Lykaon hakkında yazılmıştır."
   },
   {
-    "tr": "Vampir",
-    "en": "Vampire",
-    "ku": "Vampîr",
-    "description": "Vampir, Doğu Avrupa halk hikayelerinden doğan, gece yaşayan, uzun pelerinli ve güneş ışığından kaçınan gizemli bir efsanevi karakterdir. Günümüzde çocuk çizgi filmlerinde genellikle sevimli ve komik yönleriyle de yer alır.",
-    "classification_or_origin": "Doğu Avrupa ve Balkan folkloru, 19. yüzyıl edebiyatıyla ünlendi",
-    "location_or_function": "Eski şatolar ve gece hikayeleri; gizemli masal figürü",
-    "distinctive_feature": "İki sivri köpek dişi vardır, aynalarda yansıması görünmez ve yarasaya dönüşüp uçabilir.",
-    "fascinating_detail": "Eski masallara göre sarımsak kokusundan hiç hoşlanmaz ve davet edilmeden kimsenin evinden içeri adım atamaz."
-  },
-  {
     "tr": "Golem",
     "en": "Golem",
     "ku": "Golem",
@@ -128,16 +118,6 @@
     "location_or_function": "Tarsus ve Mardin efsaneleri; yeraltındaki bahçede yaşayan şifa ve bilgelik kraliçesi",
     "distinctive_feature": "İnsan üst gövdesi, süslü tacı ve uzun kıvrımlı yılan kuyruğuyla geleneksel cam altı resimlerinin yıldızıdır.",
     "fascinating_detail": "Adı Farsça ve Kürtçede 'yılanların şahı' anlamına gelir ve Anadolu'da pek çok evde bereket ile iyilik getirmesi için resmi asılır."
-  },
-  {
-    "tr": "Zümrüdüanka",
-    "en": "Simurgh",
-    "ku": "Sîmir",
-    "description": "Zümrüdüanka, Doğu ve Anadolu masallarında Kaf Dağı'nın erişilmez zirvesinde yaşayan, tüm sırları bilen rengarenk dev bilgelik kuşudur. Keloğlan ve masal kahramanlarını kanatlarına alıp uzak diyarlara uçurur.",
-    "classification_or_origin": "Türk, İran ve Doğu masal geleneği, Kaf Dağı efsanesi",
-    "location_or_function": "Efsanevi Kaf Dağı; masallarda iyi kalpli kahramanlara yardım eden bilge kuş",
-    "distinctive_feature": "Zümrüt yeşili başta olmak üzere gökkuşağının tüm renklerinde parlayan dev kanatlara sahiptir.",
-    "fascinating_detail": "Masallarda tek bir tüyünü bıraktığı dostları dara düştüğünde o tüyü yakarak kendisini hemen yardıma çağırabilir."
   },
   {
     "tr": "Kentaur",
@@ -160,10 +140,10 @@
     "fascinating_detail": "Bazı paleontologlar bu efsanenin, Orta Asya çöllerinde gagalı ve dört bacaklı Protoceratops dinozor fosillerini bulan eski gezginlerden doğduğunu düşünür."
   },
   {
-    "tr": "Krakken",
+    "tr": "Kraken",
     "en": "Kraken",
     "ku": "Kraken",
-    "description": "Krakken, Norveç ve İzlanda denizcilerinin anlattığı, soğuk kuzey okyanuslarının derinliklerinde uyuyan ada büyüklüğündeki dev dokunaçlı deniz canavarıdır. Gemilerin etrafında dev girdaplar oluşturduğu söylenir.",
+    "description": "Kraken, Norveç ve İzlanda denizcilerinin anlattığı, soğuk kuzey okyanuslarının derinliklerinde uyuyan ada büyüklüğündeki dev dokunaçlı deniz canavarıdır. Gemilerin etrafında dev girdaplar oluşturduğu söylenir.",
     "classification_or_origin": "İskandinav denizcilik efsanesi, 18. yüzyıl kayıtları",
     "location_or_function": "Kuzey Atlantik ve Norveç Denizi derinlikleri",
     "distinctive_feature": "Kocaman ahtapot veya kalamar gibi dev vantuzlu kollarıyla suyun üstüne uzanır.",
@@ -190,16 +170,6 @@
     "fascinating_detail": "Yarım yüzyılı aşkın süredir binlerce kişi izini aramış olsa da şimdiye kadar varlığını kanıtlayan kesin bir bilimsel bulguya rastlanmamıştır."
   },
   {
-    "tr": "Chupacabra",
-    "en": "Chupacabra",
-    "ku": "Çûpakabra",
-    "description": "Chupacabra, ilk kez 1995 yılında Porto Riko'da anlatılmaya başlanan ve Latin Amerika köylerinde geceleri görüldüğü söylenen modern bir gizemli yaratık efsanesidir. Kısa sürede tüm dünyada merak uyandıran bir şehir efsanesine dönüşmüştür.",
-    "classification_or_origin": "Modern Latin Amerika folkloru, 1995 Porto Riko kökenli",
-    "location_or_function": "Porto Riko, Meksika ve Güney Amerika kırsalı gece hikayeleri",
-    "distinctive_feature": "Hikayelerde iri parlak gözleri ve sırtı boyunca dizili küçük dikenimsi çıkıntılarıyla betimlenir.",
-    "fascinating_detail": "Biyologlar, bu efsanevi yaratık sanılan tuhaf görünümlü hayvanların aslında tüyleri dökülmüş yaban çakalları olduğunu tespit etmiştir."
-  },
-  {
     "tr": "Kelpie",
     "en": "Kelpie",
     "ku": "Kelpî",
@@ -220,10 +190,10 @@
     "fascinating_detail": "Antik dönemde evleri ve çömlek fırınlarını koruduğuna inanıldığı için çatı kiremitlerine ve kalkanlara figürleri işlenirdi."
   },
   {
-    "tr": "Mantikore",
+    "tr": "Mantikor",
     "en": "Manticore",
     "ku": "Mantîkor",
-    "description": "Mantikore, eski İran efsanelerinden Yunan tarihçilerin kitaplarına geçmiş, üç farklı canlının özelliğini birleştiren hayal ürünü bir masal yaratığıdır. Kırmızı kürkü ve trompeti andıran güçlü sesiyle eski el yazmalarında sıkça çizilmiştir.",
+    "description": "Mantikor, eski İran efsanelerinden Yunan tarihçilerin kitaplarına geçmiş, üç farklı canlının özelliğini birleştiren hayal ürünü bir masal yaratığıdır. Kırmızı kürkü ve trompeti andıran güçlü sesiyle eski el yazmalarında sıkça çizilmiştir.",
     "classification_or_origin": "Antik İran mitolojisi, Orta Çağ efsane kitapları",
     "location_or_function": "Eski seyahatnamelerde anlatılan uzak doğu ormanları",
     "distinctive_feature": "Kızıl bir aslan gövdesi, insan yüzü ve ucunda dikenler bulunan uzun bir akrep kuyruğu taşır.",

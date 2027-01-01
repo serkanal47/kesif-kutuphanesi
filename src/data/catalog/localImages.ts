@@ -56,8 +56,6 @@ const SPRITE_SHEETS: ImageSourcePropType[] = [
   require('../../../assets/sheets/sheet_40.jpg'),
   require('../../../assets/sheets/sheet_41.jpg'),
   require('../../../assets/sheets/sheet_42.jpg'),
-  require('../../../assets/sheets/sheet_43.jpg'),
-  require('../../../assets/sheets/sheet_44.jpg'),
 ];
 
 const SPRITE_INDEX = spriteIndexRaw as unknown as Record<string, [number, number, number]>;

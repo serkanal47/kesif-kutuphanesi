@@ -90,26 +90,6 @@
     "fascinating_detail": "Orta Asya'dan Anadolu'ya bin yılı aşkın süredir bilinen bu içecek, bakır maşrapalarla havalandırıldığında üstünde kalın ve enfes bir köpük oluşturur."
   },
   {
-    "tr": "Şarap",
-    "en": "Wine",
-    "ku": "Şerab",
-    "description": "Şarap, üzüm suyunun tarihte binlerce yıldır bilinen doğal fermantasyon yöntemiyle dönüştürülmesiyle elde edilen ve yalnızca yetişkinlere yönelik bir içecektir. Çocuklar için uygun değildir; ancak üzüm bağcılığı ve tarih araştırmalarında kültürel bir yere sahiptir.",
-    "classification_or_origin": "Yalnızca yetişkinlere yönelik fermente üzüm içeceği",
-    "location_or_function": "Tarih, tarım ve gastronomi kültüründe yalnızca yetişkinlerin tüketimi ve bazı sosların pişirilmesiyle bilinir",
-    "distinctive_feature": "Kullanılan üzümün cinsine göre yakut kırmızısı, pembe veya açık altın sarısı renkte olup fıçılarda dinlendirilir.",
-    "fascinating_detail": "Arkeologlar Gürcistan ve Anadolu çevresinde sekiz bin yıl öncesine ait büyük toprak küplerde bunun en eski izlerine rastlamıştır."
-  },
-  {
-    "tr": "Bira",
-    "en": "Beer",
-    "ku": "Bîra",
-    "description": "Bira, arpa ve buğday gibi tahılların su ve maya ile fermente edilmesiyle üretilen, yalnızca yetişkinlere yönelik tarihi bir içecektir. Çocuklar kesinlikle tüketmez; ancak antik Mezopotamya ve Mısır tarihindeki tahıl işleme tekniklerinin bir parçası olarak bilinir.",
-    "classification_or_origin": "Yalnızca yetişkinlere yönelik fermente tahıl içeceği",
-    "location_or_function": "Antik tarım tarihinde tahılların işlenmesiyle ortaya çıkmış olup günümüzde yalnızca yetişkinlere yöneliktir",
-    "distinctive_feature": "Altın sarısı veya koyu kehribar renginde, üstü beyaz köpüklü ve şerbetçiotundan gelen belirgin aromalı bir sıvıdır.",
-    "fascinating_detail": "Beş bin yıl önceki eski Sümer kil tabletlerinde bu tahıl içeceğinin yapım aşamalarını anlatan tarihin bilinen en eski tariflerinden biri yer alır."
-  },
-  {
     "tr": "Çorba",
     "en": "Soup",
     "ku": "Şorbe",
@@ -680,10 +660,10 @@
     "fascinating_detail": "Sıradan içeceğe sonradan gaz basılarak yapılan sodadan farklıdır; bunun içindeki değerli mineraller doğanın yer altında yüzlerce yılda hazırladığı bir hazinedir."
   },
   {
-    "tr": "Boz",
+    "tr": "Boza",
     "en": "Boza",
     "ku": "Boza",
-    "description": "Boz, geleneksel kış içeceğimiz bozanın kısa yazılışı olup darı irmiği, su ve şekerin mayalanmasıyla hazırlanan koyu kıvamlı, hafif ekşimsi-tatlı ve çok besleyici bir içecektir. Soğuk kış akşamlarında üzerine tarçın ve sarı leblebi serpilerek kaşıkla bile içilebilir.",
+    "description": "Boza, geleneksel kış içeceğimiz bozanın kısa yazılışı olup darı irmiği, su ve şekerin mayalanmasıyla hazırlanan koyu kıvamlı, hafif ekşimsi-tatlı ve çok besleyici bir içecektir. Soğuk kış akşamlarında üzerine tarçın ve sarı leblebi serpilerek kaşıkla bile içilebilir.",
     "classification_or_origin": "Geleneksel fermente tahıl kış içeceği",
     "location_or_function": "Kış gecelerinde enerji vermek ve vitamin sağlamak için tarçın ile leblebi eşliğinde tüketilir",
     "distinctive_feature": "Krem renginde, oldukça yoğun kremamsı kıvamlıdır ve üstüne serpilen tarçın ile çıtır leblebi taneleriyle servis edilir.",

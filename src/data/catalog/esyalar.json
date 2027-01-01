@@ -360,26 +360,6 @@
     "fascinating_detail": "Güvenli modern modellerde devrilme anında elektriği kendi kendine kesen akıllı koruma anahtarları bulunur."
   },
   {
-    "tr": "Bilgisayar",
-    "en": "Computer",
-    "ku": "Komputer",
-    "description": "Bilgileri işleyen, hesaplamalar yapan, çizim, araştırma ve oyun için kullanılan akıllı elektronik cihazdır. Birbirine bağlı donanım ve yazılımlar sayesinde saniyede milyarlarca işlem gerçekleştirebilir.",
-    "classification_or_origin": "Bilgi Teknolojisi ve Elektronik Cihaz",
-    "location_or_function": "Evlerde, okullarda ve ofislerde öğrenme, yazma, tasarım ve iletişim için kullanılır.",
-    "distinctive_feature": "Ekranı, klavyesi ve işlemcisiyle yalnızca 0 ve 1 sayılarından oluşan ikili kodları karmaşık görevlere çevirir.",
-    "fascinating_detail": "1945 yılında yapılan ilk genel amaçlı elektronik örneklerden ENIAC, tam bir spor salonu büyüklüğünde ve otuz ton ağırlığındaydı."
-  },
-  {
-    "tr": "Telefon",
-    "en": "Telephone",
-    "ku": "Telefon",
-    "description": "Dünyanın öbür ucundaki sevdiklerimizle anında konuşmamızı, mesajlaşmamızı ve bilgiye ulaşmamızı sağlayan iletişim aracıdır. İlk kablolu modellerinden bugün cebe sığan akıllı ekranlara kadar büyük bir gelişim göstermiştir.",
-    "classification_or_origin": "İletişim ve Elektronik Cihaz",
-    "location_or_function": "Her yerde sesli, görüntülü ve yazılı haberleşme için kullanılır.",
-    "distinctive_feature": "İnsan sesini elektrik veya radyo sinyallerine çevirip saniyeler içinde kilometrelerce uzağa iletir.",
-    "fascinating_detail": "1876'da Alexander Graham Bell'in bu cihazla ilettiği ilk ünlü cümle, yan odadaki yardımcısına seslendiği 'Bay Watson, buraya gelin!' sözü olmuştur."
-  },
-  {
     "tr": "Şarj Aleti",
     "en": "Battery charger",
     "ku": "Şarjker",
@@ -448,16 +428,6 @@
     "location_or_function": "Yüzde takılarak görme keskinliğini düzeltir veya gözleri parlak ışıktan korur.",
     "distinctive_feature": "Özel eğimli mercekleri ışığı doğru açıya bükerek görüntünün retina üzerinde net odaklanmasını sağlar.",
     "fascinating_detail": "Bilinen ilk takılabilir mercekli çerçeveler yaklaşık yedi yüz yıl önce İtalya'nın Kuzey şehirlerindeki cam ustaları tarafından üretilmiştir."
-  },
-  {
-    "tr": "Saat (Kol)",
-    "en": "Wristwatch",
-    "ku": "Saeta destan",
-    "description": "Bileğimize kayışla takarak gün boyunca zamanı tek bir bakışla öğrenmemizi sağlayan taşınabilir zaman ölçerdir. Analog, dijital ve adım sayabilen akıllı çeşitleri bulunur.",
-    "classification_or_origin": "Kişisel Zaman Ölçüm Aksesuarı",
-    "location_or_function": "Bilekte taşınarak her an saati, tarihi ve süreyi takip etmeyi sağlar.",
-    "distinctive_feature": "Deri, silikon veya metal kordonuyla bileği sarar ve el hareket etse bile darbelere dayanıklı çalışır.",
-    "fascinating_detail": "20. yüzyılın başlarında pilotlar uçarken ellerini kumandadan çekip ceplerine uzanamadıkları için bileğe takılan modeller hızla popüler oldu."
   },
   {
     "tr": "Yastık",
@@ -760,16 +730,6 @@
     "fascinating_detail": "İnce porselen yapımının sırrı yüzlerce yıl boyunca yalnızca Çinli ustalar tarafından bilindiği için Avrupa'da uzun süre 'beyaz altın' olarak anıldı."
   },
   {
-    "tr": "Tirbuşon",
-    "en": "Corkscrew",
-    "ku": "Tîrbuşon",
-    "description": "Doğal mantar tıpayla sıkıca kapatılmış cam şişeleri kolayca açmaya yarayan burgulu metal mutfak aletidir. Kaldıraç prensibi sayesinde çok az güç harcayarak tıpayı dışarı çeker.",
-    "classification_or_origin": "Mutfak Açacak Aleti",
-    "location_or_function": "Mutfaklarda mantar kapaklı şişeleri tıpayı parçalamadan açmak için kullanılır.",
-    "distinctive_feature": "Ucundaki spiral metal burgu tıpanın içine dönerek girer ve kolları kaldırıldığında tıpayı yukarı çeker.",
-    "fascinating_detail": "Cam şişelerin ağzı 17. yüzyılda meşe ağacı kabuğundan yapılan mantarlarla kapatılmaya başlanınca bu spiral açacak da hemen ardından icat edilmiştir."
-  },
-  {
     "tr": "Rende",
     "en": "Grater",
     "ku": "Rende",
@@ -1018,16 +978,6 @@
     "location_or_function": "Salonlarda, çocuk odalarında ve antrelerde oturmak veya ayak dinlendirmek için kullanılır.",
     "distinctive_feature": "Genellikle yuvarlak ya da küp biçimindedir ve bazılarının kapağı açılarak içi oyuncak saklama sandığına dönüşür.",
     "fascinating_detail": "İngilizce'de 'Ottoman' olarak da anılan bu alçak minderli oturaklar, Osmanlı ev kültüründeki rahat divan geleneğinden dünyaya yayılmıştır."
-  },
-  {
-    "tr": "Yemek Masası",
-    "en": "Dining table",
-    "ku": "Maseya xwarinê",
-    "description": "Aile bireylerinin ve misafirlerin kahvaltıda, öğle ve akşam öğünlerinde bir araya gelip sohbet ederek karınlarını doyurduğu geniş masadır. Evin paylaşma ve birliktelik merkezidir.",
-    "classification_or_origin": "Mutfak ve Yemek Odası Mobilyası",
-    "location_or_function": "Mutfaklarda ve yemek odalarında sofraların kurulması için kullanılır.",
-    "distinctive_feature": "Birden fazla sandalyenin etrafına rahatça sığabileceği yükseklikte ve çoğu zaman misafirler için açılıp büyüyebilen yapıdadır.",
-    "fascinating_detail": "Eski dönemlerde büyük ziyafetlerde şölen bittiğinde salonu açabilmek için tahta tablalar portatif ayaklar üzerinden kaldırılıp kenara konurdu."
   },
   {
     "tr": "Tabure",
